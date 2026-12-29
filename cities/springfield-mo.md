@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Springfield, MO (2027)"
-description: "33 open therapy jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
+description: "32 open therapy jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Springfield, MO (2027)
 
-**33 open therapy jobs in Springfield, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Missouri: [physical therapists](https://carejobs.now/occupations/physical-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
+**32 open therapy jobs in Springfield, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Missouri: [physical therapists](https://carejobs.now/occupations/physical-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -23,7 +23,6 @@ description: "33 open therapy jobs in Springfield, Missouri, with the pay each p
 | Mercy | [Physical Therapy Assistant - Full-time - Mercy Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-mercy-springfield?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 1 |
 | Mercy | [Physical Therapy Assistant-Full Time-Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-springfield?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 1 |
 | Mercy | [Physical Therapist-Flex/Per Diem](https://carejobs.now/jobs/mercy/physical-therapist-flex-per-diem?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 1 |
-| Mercy | [Physical Therapist - Full-Time - $10K Sign On Bonus - Mercy Republic](https://carejobs.now/jobs/mercy/physical-therapist-full-time-10k-sign-on-bonus-mercy-republic?utm_source=github&utm_medium=therapy-jobs-list) |  | Aug 3 |
 | Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | CoxHealth | [Occupational Therapist - Hand Clinic - Full Time](https://carejobs.now/jobs/coxhealth/occupational-therapist-hand-clinic-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | BAYADA Home Health Care | [New Grad Occupational Therapist, Home Health](https://carejobs.now/jobs/bayada/new-grad-occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |

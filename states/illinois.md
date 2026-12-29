@@ -17,13 +17,12 @@ Jump to: [Physical therapists](#physical-therapists) (632), [Physical therapist 
 
 ## Physical therapists
 
-**632 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.73 and $55.31, with $50.44 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list).
+**632 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.73 and $55.31, with $50.44 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Metropolis, IL |  | Dec 24 |
 | UnitedHealth Group | [Physical Therapist, Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Mount Vernon and Monmouth, IL |  | Dec 22 |
-| Endeavor Health | [Physical Therapist II- Outpatient- Days/Evenings](https://carejobs.now/jobs/endeavor-health/physical-therapist-ii-outpatient-days-evenings?utm_source=github&utm_medium=therapy-jobs-list) | Elmhurst, IL | $43.38 - $67.24/hour | Nov 2 |
 | Endeavor Health | [Physical Therapist II - Outpatient - Ortho/Lymph - Days/Evenings](https://carejobs.now/jobs/endeavor-health/physical-therapist-ii-outpatient-ortho-lymph-days-evenings?utm_source=github&utm_medium=therapy-jobs-list) | Rolling Meadows, IL | $43.38 - $67.24/hour | Sep 29 |
 | UnitedHealth Group | [Physical Therapist - Home Health 10k Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-10k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mount Carmel, IL | $76,608 - $114,912/year | Dec 2 |
 | UnitedHealth Group | [Physical Therapist 10,000 sign on!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Fairview Heights, IL |  | Nov 9 |
@@ -68,10 +67,11 @@ Jump to: [Physical therapists](#physical-therapists) (632), [Physical therapist 
 
 ## Physical therapist assistants
 
-**226 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.28 and $35.50, with $32.87 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list).
+**226 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.28 and $35.50, with $32.87 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CORA Physical Therapy | [Physical Therapist Assistant - Sterling, IL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-sterling-il?utm_source=github&utm_medium=therapy-jobs-list) | Sterling, IL |  | Nov 4 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Springfield, IL](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-springfield-il?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, IL | $1377/wk | Dec 29 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Rockford, IL](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-rockford-il?utm_source=github&utm_medium=therapy-jobs-list) | Rockford, IL | $1590/wk | Dec 28 |
 | Ignite Medical Resorts | [Physical Therapist Assistant Full Time](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Hanover Park and Batavia, IL | $25-$35/hr | Dec 28 |

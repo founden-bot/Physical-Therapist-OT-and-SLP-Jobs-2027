@@ -5,7 +5,7 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 
 # Mercy: therapy jobs (2027)
 
-**71 open therapy jobs at Mercy on this list. Updated Dec 29, 2026.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**69 open therapy jobs at Mercy on this list. Updated Dec 29, 2026.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -18,7 +18,6 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 | [Physical Therapist-Home Care Services-PRN](https://carejobs.now/jobs/mercy/physical-therapist-home-care-services-prn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 17 |
 | [Acute Occupational Therapist - Full Time Sign On](https://carejobs.now/jobs/mercy/acute-occupational-therapist-full-time-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 14 |
 | [Outpatient Physical Therapist – Per Diem](https://carejobs.now/jobs/mercy/outpatient-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 10 |
-| [Physical Therapist/FT Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapist-ft-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 10 |
 | [Physical Therapist - Full-Time/Sign-On Bonus - Mercy Hospital Kingfisher](https://carejobs.now/jobs/mercy/physical-therapist-full-time-sign-on-bonus-mercy-hospital-kingfisher?utm_source=github&utm_medium=therapy-jobs-list) | Kingfisher, OK |  | Dec 9 |
 | [Physical Therapy Assistant/Per Diem - Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-per-diem-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 4 |
 | [Physical Therapist/FT Mercy Clinic Town & Country](https://carejobs.now/jobs/mercy/physical-therapist-ft-mercy-clinic-town-country?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 3 |
@@ -75,7 +74,6 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 | [Physical Therapist/Full-time/Mercy Hazelwood](https://carejobs.now/jobs/mercy/physical-therapist-full-time-mercy-hazelwood?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Aug 24 |
 | [Speech Therapist (PRN) Ardmore](https://carejobs.now/jobs/mercy/speech-therapist-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Aug 4 |
 | [Outpatient PTA (PRN)](https://carejobs.now/jobs/mercy/outpatient-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Aug 3 |
-| [Physical Therapist - Full-Time - $10K Sign On Bonus - Mercy Republic](https://carejobs.now/jobs/mercy/physical-therapist-full-time-10k-sign-on-bonus-mercy-republic?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Aug 3 |
 | [Physical Therapist (Outpatient Therapy - Ardmore, OK) $20K SIGN ON BONUS!!](https://carejobs.now/jobs/mercy/physical-therapist-outpatient-therapy-ardmore-ok-20k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Jul 24 |
 | [Cert Occupational Therapy Assistant (PRN) Ardmore, OK](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-prn-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Jul 7 |
 | [Occupational Therapist/Per Diem NICU - Mercy Hospital STL](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-nicu-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Jun 30 |

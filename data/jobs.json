@@ -3793,6 +3793,7 @@
     "CO",
     "ID",
     "KY",
+    "MO",
     "OR",
     "WA"
    ],
@@ -6821,20 +6822,6 @@
    "url": "https://carejobs.now/jobs/kootenai-health/op-orthopedics-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
-   "title": "Physical Therapist II- Outpatient- Days/Evenings",
-   "employer": "Endeavor Health",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "Elmhurst, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$43.38 - $67.24/hour",
-   "posted_on": "2026-11-02",
-   "url": "https://carejobs.now/jobs/endeavor-health/physical-therapist-ii-outpatient-days-evenings?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
    "title": "Physical Therapist II - Outpatient - Ortho/Lymph - Days/Evenings",
    "employer": "Endeavor Health",
    "kinds": [
@@ -7153,6 +7140,7 @@
     "IL",
     "MA",
     "MI",
+    "MO",
     "OH"
    ],
    "posted_on": "2026-12-23",
@@ -11224,19 +11212,6 @@
    "url": "https://carejobs.now/jobs/mercy/outpatient-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
-   "title": "Physical Therapist/FT Mercy Hospital STL",
-   "employer": "Mercy",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/mercy/physical-therapist-ft-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
    "title": "Physical Therapist/FT Mercy Clinic Town & Country",
    "employer": "Mercy",
    "kinds": [
@@ -11430,19 +11405,6 @@
    ],
    "posted_on": "2026-08-24",
    "url": "https://carejobs.now/jobs/mercy/physical-therapist-full-time-mercy-hazelwood?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
-   "title": "Physical Therapist - Full-Time - $10K Sign On Bonus - Mercy Republic",
-   "employer": "Mercy",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-08-03",
-   "url": "https://carejobs.now/jobs/mercy/physical-therapist-full-time-10k-sign-on-bonus-mercy-republic?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Home Health Physical Therapist 15k Bonus",
@@ -24880,6 +24842,84 @@
    "url": "https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Physical Therapist Assistant-Full-Time $5K sign-on bonus-Outpatient Clinic- West Melbourne, FL - West Melbourne, FL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "West Melbourne, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-5k-sign-on-bonus-outpatient-clinic-west-melbourne?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist Assistant - Holiday, FL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "Holiday, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-18",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-holiday-fl?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist Assistant-full-time $5K Sign-on Bonus-Outpatient Clinic-Orange City, FL - Orange City, FL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "Orange City, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-5k-sign-on-bonus-outpatient-clinic-orange-city-fl?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist Assistant PTA - full time - Lake Worth - Lake Worth, FL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "Lake Worth Beach, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-pta-full-time-lake-worth-lake-worth-fl?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist Assistant-Full-Time-$5K Sign-On Bonus-Outpatient Clinic-Ocala, FL - Ocala, FL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "Ocala, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-04",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-5k-sign-on-bonus-outpatient-clinic-ocala-fl-ocala?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist Assistant -Multi Sites-$5K Sign-On Bonus-Mileage Reimbursement-Outpatient Clinic,-Largo, FL - Largo, FL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "Largo, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-11-04",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-multi-sites-5k-sign-on-bonus-mileage-reimbursement?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Physical Therapist Assistant Outpatient",
    "employer": "Ascension",
    "kinds": [
@@ -26022,6 +26062,19 @@
    "pay": "$32 - $40 per hour",
    "posted_on": "2026-07-14",
    "url": "https://carejobs.now/jobs/elite-home-health-and-hospice/physical-therapy-assistant-full-time-elite-home-health-hospice-orofino-area?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist Assistant - Sterling, IL",
+   "employer": "CORA Physical Therapy",
+   "kinds": [
+    "physical-therapist-assistant"
+   ],
+   "where": "Sterling, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2026-11-04",
+   "url": "https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-sterling-il?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Travel Physical Therapist Assistant (PTA) - Springfield, IL",
