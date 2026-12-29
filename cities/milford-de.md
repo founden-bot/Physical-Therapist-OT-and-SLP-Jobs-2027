@@ -1,0 +1,27 @@
+---
+title: "Physical Therapist, OT and SLP Jobs in Milford, DE (2027)"
+description: "12 open therapy jobs in Milford, Delaware, with the pay each posting states. Updated every day."
+---
+
+# Physical Therapist, OT and SLP Jobs in Milford, DE (2027)
+
+**12 open therapy jobs in Milford, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Delaware](../states/delaware.md) · [All therapy jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Aquacare & Fitness Forum Physical Therapy | [Orthopedic Physical Therapist (PT), Milford Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/orthopedic-physical-therapist-pt-milford-delaware?utm_source=github&utm_medium=therapy-jobs-list) | $82000-$100000/yr | Dec 28 |
+| BenchMark Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $25-$38/hr | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
+| ATI Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| ATI Physical Therapy | [Occupational Therapist](https://carejobs.now/jobs/ati-physical-therapy/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
+| Bayhealth | [Physical Therapist](https://carejobs.now/jobs/bayhealth/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
+| Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| Genesis HealthCare | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/genesis-healthcare/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | $36-$75/hr | Nov 20 |
+| Nationwide Healthcare Services | [SLP](https://carejobs.now/jobs/nationwide-healthcare-services/slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 19 |
+| Polaris Healthcare and Rehabilitation Center | [SLP](https://carejobs.now/jobs/polaris-healthcare-and-rehabilitation-center/slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 19 |
+| Aveanna Healthcare | [Occupational Therapist OT Part Time PRN Visits - Milford, DE](https://carejobs.now/jobs/aveanna-healthcare/occupational-therapist-ot-part-time-prn-visits-milford-de?utm_source=github&utm_medium=therapy-jobs-list) | $41-$51/hr | Nov 3 |
+| Athletico | [Physical Therapist Assistant Part Time](https://carejobs.now/jobs/athletico/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | $ 26.50 Hr | Oct 29 |

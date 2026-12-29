@@ -1,0 +1,165 @@
+---
+title: "Physical Therapist, OT and SLP Jobs in North Dakota (2027)"
+description: "140 open therapy jobs in North Dakota, at RehabVisions, Sanford Health, Anne Carlsen Center and others, with the pay each posting states. Updated every day."
+---
+
+# Physical Therapist, OT and SLP Jobs in North Dakota (2027)
+
+Jobs whose page sends you on to that same job come first, then the newest.
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[All therapy jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Fargo](../cities/fargo-nd.md) (41), [Grand Forks](../cities/grand-forks-nd.md) (15), [Bismarck](../cities/bismarck-nd.md) (9), [Minot](../cities/minot-nd.md) (9), [Dickinson](../cities/dickinson-nd.md) (8), [Jamestown](../cities/jamestown-nd.md) (7), [Williston](../cities/williston-nd.md) (6)
+
+Jump to: [Physical therapists](#physical-therapists) (59), [Physical therapist assistants](#physical-therapist-assistants) (14), [Occupational therapists](#occupational-therapists) (35), [Occupational therapy assistants](#occupational-therapy-assistants) (13), [Speech-language pathologists](#speech-language-pathologists) (19)
+
+## Physical therapists
+
+**59 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.50 and $47.27, with $46.58 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Altru Health System | [Physical Therapist](https://carejobs.now/jobs/altru-health-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Dec 28 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Harvey, ND](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-harvey-nd?utm_source=github&utm_medium=therapy-jobs-list) | Harvey, ND | $2507/wk | Dec 22 |
+| Anne Carlsen Center | [Physical Therapist (PT) - EI Devils Lake](https://carejobs.now/jobs/anne-carlsen-center/physical-therapist-pt-ei-devils-lake?utm_source=github&utm_medium=therapy-jobs-list) | Devils Lake, ND |  | Dec 21 |
+| Anne Carlsen Center | [Physical Therapist (PT) - EI Jamestown](https://carejobs.now/jobs/anne-carlsen-center/physical-therapist-pt-ei-jamestown?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND |  | Dec 21 |
+| ARMStaffing | [Travel PT Physical Therapist - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2379/wk | Dec 19 |
+| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Fargo, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2245/wk | Dec 18 |
+| Advantis Medical | [Travel Physical Therapist - Fargo, ND](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2420/wk | Dec 18 |
+| Northern Lights Rehab and Long Term Care | [SIGN ON BONUS Physical Therapist](https://carejobs.now/jobs/northern-lights-rehab-and-long-term-care/sign-on-bonus-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND |  | Dec 18 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Fargo, ND](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2467/wk | Dec 18 |
+| Altru Health System | [Pediatric & Pelvic Floor Outpatient Physical Therapist](https://carejobs.now/jobs/altru-health-system/pediatric-pelvic-floor-outpatient-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $37.26 - $55.89/hour | Dec 17 |
+| CommonSpirit Health | [Physical Therapist](https://carejobs.now/jobs/commonspirit-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Garrison and Valley City, ND |  | Dec 16 |
+| Sanford Health | [Physical Therapist - West Fargo Clinic](https://carejobs.now/jobs/sanford-health/physical-therapist-west-fargo-clinic?utm_source=github&utm_medium=therapy-jobs-list) | West Fargo, ND | $33.00 - $52.00/hour | Dec 16 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Kenmare, ND](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-kenmare-nd?utm_source=github&utm_medium=therapy-jobs-list) | Kenmare, ND | $2607/wk | Dec 14 |
+| TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Kenmare, ND](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-kenmare-nd?utm_source=github&utm_medium=therapy-jobs-list) | Kenmare, ND | $2595.54/wk | Dec 10 |
+| RehabVisions | [Clinical Launch Lead - Physical Therapist](https://carejobs.now/jobs/rehabvisions/clinical-launch-lead-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Dakota | $125,000 - $145,000/year | Dec 5 |
+| RehabVisions | [Physical Therapist](https://carejobs.now/jobs/rehabvisions/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND |  | Dec 4 |
+| CommonSpirit Health | [Physical Therapist Home Health](https://carejobs.now/jobs/commonspirit-health/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Valley City and Dickinson, ND | $23.05-$78.23/hr | Nov 30 |
+| Mountrail County Health Center | [Physical Therapist - Stanley, ND](https://carejobs.now/jobs/mountrail-county-health-center/physical-therapist-stanley-nd?utm_source=github&utm_medium=therapy-jobs-list) | Stanley, ND | $30-$36/hr | Nov 27 |
+| Vibra Healthcare | [Physical Therapist PRN](https://carejobs.now/jobs/vibra-healthcare/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 25 |
+| Sanford Health | [Physical Therapist - Outpatient Neuro](https://carejobs.now/jobs/sanford-health/physical-therapist-outpatient-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $33-$52/hr | Nov 20 |
+| PAM Health | [Physical Therapist (PT) - FT Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-pt-ft-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 19 |
+| Advantis Medical | [Travel Physical Therapist - Garrison, ND](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-garrison-nd?utm_source=github&utm_medium=therapy-jobs-list) | Garrison, ND | $2297/wk | Nov 13 |
+| RehabVisions | [Physical Therapist - Hospital IP/OP](https://carejobs.now/jobs/rehabvisions/physical-therapist-hospital-ip-op?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND | $40 - $55 per hour | Nov 5 |
+| PAM Health | [Physical Therapist (PT) - PRN Weekends / Fargo Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-pt-prn-weekends-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 4 |
+| Sanford Health | [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wahpeton, Dickinson and 3 more, ND |  | Nov 3 |
+| Big Stone Therapies | [Physical Therapist - Casual/PRN](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31-$49/hr | Oct 29 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Oct 28 |
+| Big Stone Therapies | [Physical Therapist](https://carejobs.now/jobs/big-stone-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31-$52/hr | Oct 27 |
+| Aveanna Healthcare | [Home Health Physical Therapist PT Full Time 45K Bonus Brainerd MN - Fargo, ND](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-pt-full-time-45k-bonus-brainerd-mn-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $100000-$120000/yr | Oct 21 |
+| Aveanna Healthcare | [Home Health Physical Therapist PT Full Time 45K Bonus Brainerd MN - Grand Forks, ND](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-pt-full-time-45k-bonus-brainerd-mn-grand-forks-nd?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $100000-$120000/yr | Oct 21 |
+| Evolve Therapy Services | [Physical Therapist (PT) Flexible Hours (Minot)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-pt-flexible-hours-minot?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $50-$65/hr | Oct 21 |
+| Evolve Therapy Services | [Physical Therapist (PT) Flexible Scheduling (PT or PRN)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-pt-flexible-scheduling-pt-or-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND |  | Oct 21 |
+| Evolve Therapy Services | [Physical Therapist (PT) New Grad Mentorship (MInot)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-pt-new-grad-mentorship-minot?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $50-$65/hr | Oct 21 |
+| Altru Health System | [Clinic Physical Therapist (ND/MN), Grand Forks, Days](https://carejobs.now/jobs/altru-health-system/clinic-physical-therapist-nd-mn-grand-forks-days?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $37.26 - $55.89/hour | Oct 9 |
+| Essentia Health | [Physical Therapist - Acute Care (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/physical-therapist-acute-care-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Oct 7 |
+| Essentia Health | [Physical Therapist - Occupational Health (FT) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/physical-therapist-occupational-health-ft-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Oct 7 |
+| Essentia Health | [Physical Therapist - Outpatient General Practice (Casual) - Bismarck - Bismarck, ND](https://carejobs.now/jobs/essentia-health/physical-therapist-outpatient-general-practice-casual-bismarck-bismarck-nd?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND |  | Oct 7 |
+| Cross Country Healthcare | [Travel Physical Therapist Home Health - Dickinson, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-home-health-dickinson-nd?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND | $2305/wk | Oct 6 |
+| Cross Country Healthcare | [Travel Physical Therapist Inpatient - Garrison, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-garrison-nd?utm_source=github&utm_medium=therapy-jobs-list) | Garrison, ND | $2305/wk | Oct 3 |
+| TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Garrison, ND](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-garrison-nd?utm_source=github&utm_medium=therapy-jobs-list) | Garrison, ND | $2248.14/wk | Sep 5 |
+
+## Physical therapist assistants
+
+**14 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.23 and $32.50, with $31.53 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Williston, ND](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-williston-nd?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND | $1566/wk | Dec 23 |
+| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Dec 21 |
+| Altru Health System | [Physical Therapist Assistant RTS (ND/MN)](https://carejobs.now/jobs/altru-health-system/physical-therapist-assistant-rts-nd-mn?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $25.22 - $37.83/hour | Nov 30 |
+| CommonSpirit Health | [Physical Therapy Assistant](https://carejobs.now/jobs/commonspirit-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Turtle Lake, ND | $20.65-$49.22/hr | Nov 30 |
+| Vibra Healthcare | [Physical Therapist Assistant PTA Full Time](https://carejobs.now/jobs/vibra-healthcare/physical-therapist-assistant-pta-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 25 |
+| PAM Health | [Physical Therapist Assistant (PTA) - FT Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-ft-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 24 |
+| CommonSpirit Health | [Physical Therapist Assistant](https://carejobs.now/jobs/commonspirit-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND |  | Nov 20 |
+| Big Stone Therapies | [Physical Therapist Assistant](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, ND | $19.90-$33/hr | Nov 19 |
+| RehabVisions | [Physical Therapist Assistant - Hospital IP/OP](https://carejobs.now/jobs/rehabvisions/physical-therapist-assistant-hospital-ip-op?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND | $28 - $38 per hour | Nov 5 |
+| RehabVisions | [Physical Therapist Assistant - SNF/ALF](https://carejobs.now/jobs/rehabvisions/physical-therapist-assistant-snf-alf?utm_source=github&utm_medium=therapy-jobs-list) | Velva, ND | $28/hr - $36/hr | Nov 5 |
+| PAM Health | [Physical Therapist Assistant (PTA) - PRN Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-prn-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 4 |
+| Big Stone Therapies | [Physical Therapist Assistant - Paid Travel](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-assistant-paid-travel?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $23-$29/hr | Oct 19 |
+| Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND | $25-$35/hr | Oct 13 |
+| Northern Lights Rehab and Long Term Care | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/northern-lights-rehab-and-long-term-care/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND |  | Oct 10 |
+
+## Occupational therapists
+
+**35 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.75 and $42.25, with $38.75 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Dec 28 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Williston, ND](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-williston-nd?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND | $2227/wk | Dec 23 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Jamestown, ND](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-jamestown-nd?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND | $2647/wk | Dec 15 |
+| Sanford Health | [Occupational Therapist - Inpatient Peds](https://carejobs.now/jobs/sanford-health/occupational-therapist-inpatient-peds?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31.00 - $46.50/hour | Dec 14 |
+| Sevita | [Pediatric Occupational Therapist](https://carejobs.now/jobs/sevita/pediatric-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Dec 10 |
+| Sanford Health | [Occupational Therapist - Acute Care](https://carejobs.now/jobs/sanford-health/occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31.00 - $46.50/hour | Dec 8 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo and Grand Forks, ND |  | Dec 1 |
+| PAM Health | [Occupational Therapist (OT) - PRN Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-prn-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Dec 1 |
+| Big Stone Therapies | [Occupational Therapist](https://carejobs.now/jobs/big-stone-therapies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo and Hillsboro, ND | $31-$52/hr | Dec 1 |
+| RehabVisions | [Occupational Therapist](https://carejobs.now/jobs/rehabvisions/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND |  | Nov 26 |
+| Vibra Healthcare | [Occupational Therapist OT PRN](https://carejobs.now/jobs/vibra-healthcare/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 25 |
+| Sanford Health | [Occupational Therapist](https://carejobs.now/jobs/sanford-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31.00 - $46.50/hour | Nov 23 |
+| RehabVisions | [Occupational Therapist - SNF/ALF](https://carejobs.now/jobs/rehabvisions/occupational-therapist-snf-alf?utm_source=github&utm_medium=therapy-jobs-list) | Velva, ND | $40 - $50/hour | Nov 5 |
+| CommonSpirit Health | [Occupational Therapist](https://carejobs.now/jobs/commonspirit-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck and Valley City, ND |  | Oct 31 |
+| Benedictine | [Occupational Therapist - Casual](https://carejobs.now/jobs/benedictine/occupational-therapist-casual?utm_source=github&utm_medium=therapy-jobs-list) | Wahpeton, ND |  | Oct 23 |
+| Evolve Therapy Services | [Occupational Therapist (OT) New to SNF Mentorship Available](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-new-to-snf-mentorship-available?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND |  | Oct 21 |
+| Big Stone Therapies | [Occupational Therapist - Paid Travel Available](https://carejobs.now/jobs/big-stone-therapies/occupational-therapist-paid-travel-available?utm_source=github&utm_medium=therapy-jobs-list) | Larimore, ND | $38-$52/hr | Oct 19 |
+| TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Minot, ND](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-minot-nd?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND | $2595.54/wk | Oct 17 |
+| Anne Carlsen Center | [Occupational Therapist-Bismarck](https://carejobs.now/jobs/anne-carlsen-center/occupational-therapist-bismarck?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND |  | Oct 13 |
+| Universal Health Services | [Occupational Therapist (PRN)](https://carejobs.now/jobs/universal-health-services/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Oct 13 |
+| Northern Lights Rehab and Long Term Care | [Occupational Therapist (OT) SIGN ON BONUS](https://carejobs.now/jobs/northern-lights-rehab-and-long-term-care/occupational-therapist-ot-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND |  | Oct 8 |
+| Essentia Health | [Occupational Therapist - Acute Care (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/occupational-therapist-acute-care-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Oct 7 |
+| Essentia Health | [Occupational Therapist - Acute Care/General Practice (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/occupational-therapist-acute-care-general-practice-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Oct 7 |
+| Anne Carlsen Center | [Occupational Therapist](https://carejobs.now/jobs/anne-carlsen-center/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND |  | Aug 26 |
+| Avera Health | [Occupational Therapist (OT) OR Physical Therapist (PT) / Outpatient Lymphedema](https://carejobs.now/jobs/avera-health/occupational-therapist-ot-or-physical-therapist-pt-outpatient-lymphedema?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $30.75 - $53.75/hour | Aug 20 |
+| Anne Carlsen Center | [Occupational Therapist I - Fargo](https://carejobs.now/jobs/anne-carlsen-center/occupational-therapist-i-fargo?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Aug 8 |
+| CommonSpirit Health | [Occupational Therapist - Minot](https://carejobs.now/jobs/commonspirit-health/occupational-therapist-minot?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $35.53-$52.85/hr | Jul 15 |
+| Altru Health System | [Occupational Therapist](https://carejobs.now/jobs/altru-health-system/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Devils Lake, ND | $33.80 - $50.69/hour | Jun 29 |
+
+## Occupational therapy assistants
+
+**13 open in North Dakota. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Dec 28 |
+| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Williston, ND](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-williston-nd?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND | $1636/wk | Dec 23 |
+| Cross Country Healthcare | [Travel Occupational Therapist Assistant Outpatient - Jamestown, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-outpatient-jamestown-nd?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND | $2571/wk | Dec 21 |
+| RehabVisions | [OTA - Occupational Therapist Assistant](https://carejobs.now/jobs/rehabvisions/ota-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND |  | Dec 11 |
+| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Minot, ND](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-minot-nd?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND | $1760/wk | Nov 28 |
+| Vibra Healthcare | [COTA Certified Occupational Therapy Assistant Part Time](https://carejobs.now/jobs/vibra-healthcare/cota-certified-occupational-therapy-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 25 |
+| Vibra Healthcare | [Certified Occupational Therapy Assistant COTA PRN](https://carejobs.now/jobs/vibra-healthcare/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 25 |
+| Big Stone Therapies | [Occupational Therapy Assistant](https://carejobs.now/jobs/big-stone-therapies/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mayville and Fargo, ND | $22-$32/hr | Nov 17 |
+| PAM Health | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 4 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (OTA) In House (Per Diem)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-ota-in-house-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND |  | Oct 29 |
+| Anne Carlsen Center | [Certified Occupational Therapy Assistant - (COTA)](https://carejobs.now/jobs/anne-carlsen-center/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND |  | Oct 16 |
+| Sanford Health | [Certified Occupational Therapy Assistant - COTA - Long Term Care](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-long-term-care?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $24.00 - $38.50/hour | Jul 13 |
+| Big Stone Therapies | [Occupational Therapy Assistant - Paid Travel Available](https://carejobs.now/jobs/big-stone-therapies/occupational-therapy-assistant-paid-travel-available?utm_source=github&utm_medium=therapy-jobs-list) | Larimore, ND | $22-$30.5/hr | Mar 27 |
+
+## Speech-language pathologists
+
+**19 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.25 and $44.00, with $39.25 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Fargo, ND](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2,467-$2,727/wk | Dec 29 |
+| Anne Carlsen Center | [Speech Language Pathologist (SLP) - EI Devils Lake](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist-slp-ei-devils-lake?utm_source=github&utm_medium=therapy-jobs-list) | Devils Lake, ND |  | Dec 21 |
+| Anne Carlsen Center | [Speech Language Pathologist (SLP)- EI Jamestown](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist-slp-ei-jamestown?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND |  | Dec 21 |
+| Altru Health System | [Pediatric Speech Language Pathologist](https://carejobs.now/jobs/altru-health-system/pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $35.49 - $53.23/hour | Dec 17 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Fargo, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2,245-$2,499/wk | Dec 16 |
+| ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2379/wk | Dec 10 |
+| RehabVisions | [Speech Language Pathologist](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND |  | Dec 4 |
+| Advantis Medical | [Travel Speech Language Pathologist - Fargo, ND](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2,294-$2,517/wk | Dec 2 |
+| PAM Health | [Speech Language Pathologist (SLP) - Part Time Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-part-time-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 21 |
+| Evolve Therapy Services | [Speech Language Pathologist (SLP) In House Therapy Team](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND |  | Nov 20 |
+| RehabVisions | [Speech Language Pathologist - Hospital IP/OP](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist-hospital-ip-op?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND | $38-$50/hr | Nov 5 |
+| Anne Carlsen Center | [Speech Language Pathologist](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck and Jamestown, ND |  | Nov 4 |
+| PAM Health | [Speech Language Pathologist (SLP) - PRN / Fargo Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 4 |
+| Sanford Health | [Speech Therapist - Inpatient](https://carejobs.now/jobs/sanford-health/speech-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $32.00 - $46.50/hour | Nov 2 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Oct 21 |
+| Essentia Health | [Speech Language Pathologist (SLP) - Acute Care (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/speech-language-pathologist-slp-acute-care-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Oct 7 |
+| Sanford Health | [Speech Therapist](https://carejobs.now/jobs/sanford-health/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $32-$46.50/hr | Sep 8 |
+| Sanford Health | [Speech-Language Pathologist - Rehab](https://carejobs.now/jobs/sanford-health/speech-language-pathologist-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31.00 - $46.50/hour | Oct 30, 2025 |
+

@@ -1,0 +1,58 @@
+---
+title: "Physical Therapist, OT and SLP Jobs in Washington, DC (2027)"
+description: "43 open therapy jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+---
+
+# Physical Therapist, OT and SLP Jobs in Washington, DC (2027)
+
+**43 open therapy jobs in Washington, DC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [physical therapists](https://carejobs.now/occupations/physical-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in District of Columbia](../states/district-of-columbia.md) · [All therapy jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| UnitedHealth Group | [Physical Therapist, Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
+| Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| Select Medical | [Physical Therapist](https://carejobs.now/jobs/select-medical/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| Universal Health Services | [Occupational Therapist](https://carejobs.now/jobs/universal-health-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| Universal Health Services | [Physical Therapist](https://carejobs.now/jobs/universal-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | $1713/wk | Dec 15 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | $1960/wk | Dec 15 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | $1786/wk | Dec 14 |
+| MedStar Health | [Occupational Therapist - Inpatient](https://carejobs.now/jobs/medstar-health/occupational-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | $74,214.00 - $134,596.00 /Yr | Dec 11 |
+| MedStar Health | [Occupational Therapist - Level 1 Trauma Center in Washington D.C.](https://carejobs.now/jobs/medstar-health/occupational-therapist-level-1-trauma-center-in-washington-d-c?utm_source=github&utm_medium=therapy-jobs-list) | $74,214.00 - $134,596.00 /Yr | Dec 11 |
+| MedStar Health | [Physical Therapist PT - Outpatient Ortho](https://carejobs.now/jobs/medstar-health/physical-therapist-pt-outpatient-ortho?utm_source=github&utm_medium=therapy-jobs-list) | $72,758-$134,596/yr | Dec 11 |
+| MedStar Health | [Physical Therapist PT - Spinal Cord Injury (SCI)](https://carejobs.now/jobs/medstar-health/physical-therapist-pt-spinal-cord-injury-sci?utm_source=github&utm_medium=therapy-jobs-list) | $74,214.00 - $134,596.00 /Yr | Dec 11 |
+| Select Medical | [Physical Therapist in Cap Hill](https://carejobs.now/jobs/select-medical/physical-therapist-in-cap-hill?utm_source=github&utm_medium=therapy-jobs-list) | $80,000.00 - $100,000.00 /Yr | Dec 10 |
+| Universal Health Services | [Occupational Therapist Outpatient Rehab (Full Time/ Weekdays)](https://carejobs.now/jobs/universal-health-services/occupational-therapist-outpatient-rehab-full-time-weekdays?utm_source=github&utm_medium=therapy-jobs-list) | $39.96-$57.94/hr | Dec 5 |
+| Universal Health Services | [Pelvic Floor Physical Therapist Outpatient Rehab (Full Time/ Weekdays)](https://carejobs.now/jobs/universal-health-services/pelvic-floor-physical-therapist-outpatient-rehab-full-time-weekdays?utm_source=github&utm_medium=therapy-jobs-list) | $43.16-$62.58/hr | Dec 5 |
+| Stanton Park Health & Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/stanton-park-health-and-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $45-$58/hr | Dec 4 |
+| Luna Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/luna-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
+| Cole Health | [Physical Therapist](https://carejobs.now/jobs/cole-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
+| Cole Health | [Occupational Therapist](https://carejobs.now/jobs/cole-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| Cole Health | [Occupational Therapist Contractor](https://carejobs.now/jobs/cole-health/occupational-therapist-contractor?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| Genesis HealthCare | [Physical Therapist (PT)](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| KidsCare Home Health | [D.C. Occupational Therapist](https://carejobs.now/jobs/kidscare-home-health/d-c-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| KidsCare Home Health | [D.C. Physical Therapist](https://carejobs.now/jobs/kidscare-home-health/d-c-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| KidsCare Home Health | [D.C. Speech Language Pathologist](https://carejobs.now/jobs/kidscare-home-health/d-c-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
+| MedStar Health | [Physical Therapist - PRN Acute Care](https://carejobs.now/jobs/medstar-health/physical-therapist-prn-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | $65.00 - $65.00 /Hr | Dec 1 |
+| MedStar Health | [Speech Language Pathologist - PRN](https://carejobs.now/jobs/medstar-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $65.00 - $65.00 /Hr | Nov 23 |
+| Children's National Hospital | [Occupational Therapist I](https://carejobs.now/jobs/childrens-national-hospital/occupational-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | $77,584.00 - $137,051.20/year | Nov 18 |
+| Harborside Health & Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/harborside-health-and-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $45-$58/hr | Nov 11 |
+| Harborside Health & Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/harborside-health-and-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $52-$65/hr | Nov 11 |
+| Stanton Park Health & Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/stanton-park-health-and-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $45-$58/hr | Nov 11 |
+| Universal Health Services | [Occupational Therapist (Per DI](https://carejobs.now/jobs/universal-health-services/occupational-therapist-per-di?utm_source=github&utm_medium=therapy-jobs-list) | $60/hr | Nov 5 |
+| Universal Health Services | [PHYSICAL THERAPIST (Full Time/ Weekdays) Outpatient Rehab Orthopedic or Pelvic Floor](https://carejobs.now/jobs/universal-health-services/physical-therapist-full-time-weekdays-outpatient-rehab-orthopedic-or-pelvic-floor?utm_source=github&utm_medium=therapy-jobs-list) | $43.16-$62.58/hr | Oct 31 |
+| Creative Health Care Management | [Occupational Therapist Full Time or PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapist-full-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 20 |
+| Creative Health Care Management | [Physical Therapist Part-Time or PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-part-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 20 |
+| Cole Health | [School-Based Speech Language Pathologist (CCC-SLP)](https://carejobs.now/jobs/cole-health/school-based-speech-language-pathologist-ccc-slp?utm_source=github&utm_medium=therapy-jobs-list) | $80-$140/hr | Oct 19 |
+| Genesis HealthCare | [Physical Therapist (Journey Travel) - PT](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-journey-travel-pt?utm_source=github&utm_medium=therapy-jobs-list) | $55-$70/hr | Sep 17 |
+| UnitedHealth Group | [Physical Therapist - $25,000 Sign On, $10,000 Relocation Assistance](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-25-000-sign-on-10-000-relocation-assistance?utm_source=github&utm_medium=therapy-jobs-list) |  | Aug 17 |
+| Children's National Hospital | [Physical Therapist II - Neonatal ICU](https://carejobs.now/jobs/childrens-national-hospital/physical-therapist-ii-neonatal-icu?utm_source=github&utm_medium=therapy-jobs-list) | $82,222.40 - $137,051.20/year | Aug 10 |
+| MedStar Health | [Burn Rehabilitation Therapist - PRN PT or OT](https://carejobs.now/jobs/medstar-health/burn-rehabilitation-therapist-prn-pt-or-ot?utm_source=github&utm_medium=therapy-jobs-list) | $65.00 - $65.00 /Hr | Mar 31 |
+| Ergo Solutions | [Occupational Therapist](https://carejobs.now/jobs/ergo-solutions/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jun 15, 2022 |
+| Ergo Solutions | [Speech Language Pathologist- Clinical](https://carejobs.now/jobs/ergo-solutions/speech-language-pathologist-clinical?utm_source=github&utm_medium=therapy-jobs-list) |  | Apr 27, 2022 |
+| Ergo Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/ergo-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $70-$75/hr | Sep 26, 2021 |

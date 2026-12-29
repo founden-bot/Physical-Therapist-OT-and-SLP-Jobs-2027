@@ -1,0 +1,27 @@
+---
+title: "Advocate Health: therapy jobs (2027)"
+description: "Open therapy jobs at Advocate Health, with the pay each posting states. Updated every day."
+---
+
+# Advocate Health: therapy jobs (2027)
+
+**12 open therapy jobs at Advocate Health on this list. Updated Dec 29, 2026.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[All therapy jobs](../README.md)
+
+| Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|
+| [Physical Therapist (PT) - Outpatient (Pediatric)](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, WI | $41.1-$61.65/hr | Dec 21 |
+| [Physical Therapist (PT) - Outpatient (Pelvic Health)](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, Milwaukee and 3 more, WI | $41.1-$61.65/hr | Dec 21 |
+| [Occupational Therapist (OT) - Outpatient](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $38.2-$57.3/hr | Dec 18 |
+| [Physical Therapist (PT) - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Kenosha, Wautoma and 6 more, WI | $41.1-$61.65/hr | Dec 18 |
+| [Occupational Therapist - Acute Rehab, Atrium Health Lincoln, PRN](https://carejobs.now/jobs/advocate-health/occupational-therapist-acute-rehab-atrium-health-lincoln-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lincolnton, NC | $49/hr | Dec 17 |
+| [Speech Language Pathologist - Acute Rehab, Atrium Health Lincoln, PRN](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-acute-rehab-atrium-health-lincoln-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lincolnton, NC | $49/hr | Dec 17 |
+| [Occupational Therapist (OT) - Acute - PRN](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-acute-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Allis, WI | $38.2-$57.3/hr | Dec 15 |
+| [Speech Pathologist (SP)- Advocate Good Samaritan](https://carejobs.now/jobs/advocate-health/speech-pathologist-sp-advocate-good-samaritan?utm_source=github&utm_medium=therapy-jobs-list) | Downers Grove, IL | $38.2-$57.3/hr | Dec 14 |
+| [Speech Therapist (SP) - Acute Care](https://carejobs.now/jobs/advocate-health/speech-therapist-sp-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Barrington, IL | $38.2-$57.3/hr | Dec 14 |
+| [Speech Therapist (SLP) - Inpatient PRN](https://carejobs.now/jobs/advocate-health/speech-therapist-slp-inpatient-prn?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $38.2-$57.3/hr | Nov 24 |
+| [Occupational Therapy Assistant - Atrium Health Floyd, PRN](https://carejobs.now/jobs/advocate-health/occupational-therapy-assistant-atrium-health-floyd-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rome, GA | $40/hr | Nov 20 |
+| [Physical Therapy Assistant (PTA) - Inpatient](https://carejobs.now/jobs/advocate-health/physical-therapy-assistant-pta-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Two Rivers, WI | $25.3-$37.95/hr | Nov 11 |

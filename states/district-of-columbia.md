@@ -1,0 +1,85 @@
+---
+title: "Physical Therapist, OT and SLP Jobs in District of Columbia (2027)"
+description: "67 open therapy jobs in District of Columbia, at MedStar Health, Universal Health Services, CareRing Health and others, with the pay each posting states. Updated every day."
+---
+
+# Physical Therapist, OT and SLP Jobs in District of Columbia (2027)
+
+Jobs whose page sends you on to that same job come first, then the newest.
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[All therapy jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Washington](../cities/washington-dc.md) (43)
+
+Jump to: [Physical therapists](#physical-therapists) (38), [Occupational therapists](#occupational-therapists) (21), [Speech-language pathologists](#speech-language-pathologists) (8)
+
+## Physical therapists
+
+**38 open in District of Columbia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $53.58 and $62.50, with $60.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| UnitedHealth Group | [Physical Therapist, Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 22 |
+| Select Medical | [Physical Therapist](https://carejobs.now/jobs/select-medical/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 17 |
+| Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 17 |
+| Universal Health Services | [Physical Therapist](https://carejobs.now/jobs/universal-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 17 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $1960/wk | Dec 15 |
+| MedStar Health | [Physical Therapist PT - Outpatient Ortho](https://carejobs.now/jobs/medstar-health/physical-therapist-pt-outpatient-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $72,758-$134,596/yr | Dec 11 |
+| MedStar Health | [Physical Therapist PT - Spinal Cord Injury (SCI)](https://carejobs.now/jobs/medstar-health/physical-therapist-pt-spinal-cord-injury-sci?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $74,214.00 - $134,596.00 /Yr | Dec 11 |
+| Select Medical | [Physical Therapist in Cap Hill](https://carejobs.now/jobs/select-medical/physical-therapist-in-cap-hill?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $80,000.00 - $100,000.00 /Yr | Dec 10 |
+| Universal Health Services | [Pelvic Floor Physical Therapist Outpatient Rehab (Full Time/ Weekdays)](https://carejobs.now/jobs/universal-health-services/pelvic-floor-physical-therapist-outpatient-rehab-full-time-weekdays?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $43.16-$62.58/hr | Dec 5 |
+| Luna Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/luna-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 3 |
+| Cole Health | [Physical Therapist](https://carejobs.now/jobs/cole-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 2 |
+| Genesis HealthCare | [Physical Therapist (PT)](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| MedStar Health | [Physical Therapist - PRN Acute Care](https://carejobs.now/jobs/medstar-health/physical-therapist-prn-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $65.00 - $65.00 /Hr | Dec 1 |
+| KidsCare Home Health | [D.C. Physical Therapist](https://carejobs.now/jobs/kidscare-home-health/d-c-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| Harborside Health & Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/harborside-health-and-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $52-$65/hr | Nov 11 |
+| Stanton Park Health & Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/stanton-park-health-and-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $45-$58/hr | Nov 11 |
+| Universal Health Services | [PHYSICAL THERAPIST (Full Time/ Weekdays) Outpatient Rehab Orthopedic or Pelvic Floor](https://carejobs.now/jobs/universal-health-services/physical-therapist-full-time-weekdays-outpatient-rehab-orthopedic-or-pelvic-floor?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $43.16-$62.58/hr | Oct 31 |
+| Creative Health Care Management | [Physical Therapist Part-Time or PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-part-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Oct 20 |
+| CareRing Health | [Physical Therapist Sign On Bonus](https://carejobs.now/jobs/carering-health/physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | District of Columbia |  | Oct 19 |
+| Genesis HealthCare | [Physical Therapist (Journey Travel) - PT](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-journey-travel-pt?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $55-$70/hr | Sep 17 |
+| UnitedHealth Group | [Physical Therapist - $25,000 Sign On, $10,000 Relocation Assistance](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-25-000-sign-on-10-000-relocation-assistance?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Aug 17 |
+| Children's National Hospital | [Physical Therapist II - Neonatal ICU](https://carejobs.now/jobs/childrens-national-hospital/physical-therapist-ii-neonatal-icu?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $82,222.40 - $137,051.20/year | Aug 10 |
+
+## Occupational therapists
+
+**21 open in District of Columbia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $53.63 and $60.00, with $60.00 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Universal Health Services | [Occupational Therapist](https://carejobs.now/jobs/universal-health-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 17 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $1713/wk | Dec 15 |
+| MedStar Health | [Occupational Therapist - Level 1 Trauma Center in Washington D.C.](https://carejobs.now/jobs/medstar-health/occupational-therapist-level-1-trauma-center-in-washington-d-c?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $74,214.00 - $134,596.00 /Yr | Dec 11 |
+| MedStar Health | [Occupational Therapist - Inpatient](https://carejobs.now/jobs/medstar-health/occupational-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $74,214.00 - $134,596.00 /Yr | Dec 11 |
+| Universal Health Services | [Occupational Therapist Outpatient Rehab (Full Time/ Weekdays)](https://carejobs.now/jobs/universal-health-services/occupational-therapist-outpatient-rehab-full-time-weekdays?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $39.96-$57.94/hr | Dec 5 |
+| Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| Cole Health | [Occupational Therapist](https://carejobs.now/jobs/cole-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| Cole Health | [Occupational Therapist Contractor](https://carejobs.now/jobs/cole-health/occupational-therapist-contractor?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| KidsCare Home Health | [D.C. Occupational Therapist](https://carejobs.now/jobs/kidscare-home-health/d-c-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| Children's National Hospital | [Occupational Therapist I](https://carejobs.now/jobs/childrens-national-hospital/occupational-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $77,584.00 - $137,051.20/year | Nov 18 |
+| Harborside Health & Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/harborside-health-and-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $45-$58/hr | Nov 11 |
+| Universal Health Services | [Occupational Therapist (Per DI](https://carejobs.now/jobs/universal-health-services/occupational-therapist-per-di?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $60/hr | Nov 5 |
+| Creative Health Care Management | [Occupational Therapist Full Time or PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapist-full-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Oct 20 |
+| CareRing Health | [Occupational Therapist](https://carejobs.now/jobs/carering-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | District of Columbia |  | Oct 19 |
+| CareRing Health | [Occupational Therapist, PRN](https://carejobs.now/jobs/carering-health/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | District of Columbia |  | Oct 19 |
+| MedStar Health | [Burn Rehabilitation Therapist - PRN PT or OT](https://carejobs.now/jobs/medstar-health/burn-rehabilitation-therapist-prn-pt-or-ot?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $65.00 - $65.00 /Hr | Mar 31 |
+| Ergo Solutions | [Occupational Therapist](https://carejobs.now/jobs/ergo-solutions/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Jun 15, 2022 |
+
+## Speech-language pathologists
+
+**8 open in District of Columbia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.63 and $81.88, with $68.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $1786/wk | Dec 14 |
+| Stanton Park Health & Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/stanton-park-health-and-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $45-$58/hr | Dec 4 |
+| KidsCare Home Health | [D.C. Speech Language Pathologist](https://carejobs.now/jobs/kidscare-home-health/d-c-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
+| MedStar Health | [Speech Language Pathologist - PRN](https://carejobs.now/jobs/medstar-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $65.00 - $65.00 /Hr | Nov 23 |
+| Cole Health | [School-Based Speech Language Pathologist (CCC-SLP)](https://carejobs.now/jobs/cole-health/school-based-speech-language-pathologist-ccc-slp?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $80-$140/hr | Oct 19 |
+| CareRing Health | [Speech Language Pathologist, PRN](https://carejobs.now/jobs/carering-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | District of Columbia |  | Oct 19 |
+| Ergo Solutions | [Speech Language Pathologist- Clinical](https://carejobs.now/jobs/ergo-solutions/speech-language-pathologist-clinical?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Apr 27, 2022 |
+| Ergo Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/ergo-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $70-$75/hr | Sep 26, 2021 |
+

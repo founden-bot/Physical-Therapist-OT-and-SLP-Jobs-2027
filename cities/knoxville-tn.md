@@ -1,0 +1,22 @@
+---
+title: "Physical Therapist, OT and SLP Jobs in Knoxville, TN (2027)"
+description: "7 open therapy jobs in Knoxville, Tennessee, with the pay each posting states. Updated every day."
+---
+
+# Physical Therapist, OT and SLP Jobs in Knoxville, TN (2027)
+
+**7 open therapy jobs in Knoxville, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Tennessee: [physical therapists](https://carejobs.now/occupations/physical-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/tennessee?utm_source=github&utm_medium=therapy-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Tennessee](../states/tennessee.md) · [All therapy jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| UnitedHealth Group | [Physical Therapist Assistant PTA Weekends](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-weekends?utm_source=github&utm_medium=therapy-jobs-list) | $26.60-39.90 Hourly | Nov 2 |
+| Hopebridge | [Certified Occupational Therapy Assistant (COTA) - Knoxville, TN](https://carejobs.now/jobs/hopebridge/certified-occupational-therapy-assistant-cota-knoxville-tn?utm_source=github&utm_medium=therapy-jobs-list) | $25.58-$36.32/hr | Dec 28 |
+| UnitedHealth Group | [Speech Therapist Per Diem - Senior Living](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
+| Aveanna Healthcare | [Home Health Occupational Therapist OT Full Time 20K Relocation Bonus - Knoxville, TN](https://carejobs.now/jobs/aveanna-healthcare/home-health-occupational-therapist-ot-full-time-20k-relocation-bonus-knoxville-tn?utm_source=github&utm_medium=therapy-jobs-list) | $90000-$105000/yr | Dec 16 |
+| BrightSpring Health Services | [PTA / Physical Therapist Assistant](https://carejobs.now/jobs/brightspring-health-services/pta-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
+| Humana | [Speech Therapist, Home Health](https://carejobs.now/jobs/humana/speech-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $85,400-$141,000/yr | Dec 15 |
+| Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
