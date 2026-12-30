@@ -5,7 +5,7 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 
 # Mercy: therapy jobs (2027)
 
-**69 open therapy jobs at Mercy on this list. Updated Dec 30, 2026.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**66 open therapy jobs at Mercy on this list. Updated Dec 30, 2026.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -27,7 +27,6 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 | [Speech Therapist (Part-time) Ardmore, OK](https://carejobs.now/jobs/mercy/speech-therapist-part-time-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Dec 2 |
 | [Speech Therapist](https://carejobs.now/jobs/mercy/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Carthage, MO |  | Nov 30 |
 | [Physical Therapist-PRN (Non-Exempt)](https://carejobs.now/jobs/mercy/physical-therapist-prn-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Nov 25 |
-| [Physical Therapist (PRN)](https://carejobs.now/jobs/mercy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Carthage and Cape Girardeau, MO |  | Nov 24 |
 | [Physical Therapist (Part Time)](https://carejobs.now/jobs/mercy/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Nov 24 |
 | [Physical Therapy Assistant (PRN)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Carthage and Cape Girardeau, MO |  | Nov 24 |
 | [Physical Therapist (Exempt)](https://carejobs.now/jobs/mercy/physical-therapist-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith and Rogers, AR |  | Nov 23 |
@@ -37,7 +36,6 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 | [Physical Therapy Assistant](https://carejobs.now/jobs/mercy/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 20 |
 | [Physical Therapist (Fort Smith & Surrounding Areas)](https://carejobs.now/jobs/mercy/physical-therapist-fort-smith-surrounding-areas?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, AR |  | Nov 19 |
 | [Physical Therapy Assistant (PRN) Ardmore](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Nov 13 |
-| [Physical Therapy Assistant/FT Mercy STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-ft-mercy-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 12 |
 | [Occupational Therapist - Per Diem](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Nov 11 |
 | [Physical Therapist, Full-Time Ortho/Sports, St. Peters](https://carejobs.now/jobs/mercy/physical-therapist-full-time-ortho-sports-st-peters?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 11 |
 | [Physical Therapist - FT (Ardmore, OK) $20,000 SIGN ON BONUS!!](https://carejobs.now/jobs/mercy/physical-therapist-ft-ardmore-ok-20-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Nov 9 |
@@ -46,7 +44,6 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 | [Occupational Therapist/Per Diem NICU - Mercy Hospital STL](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-nicu-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 5 |
 | [Physical Therapist Home Health- Fort Smith](https://carejobs.now/jobs/mercy/physical-therapist-home-health-fort-smith?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, AR |  | Nov 5 |
 | [Physical Therapist- Mercy Washington- FT Days](https://carejobs.now/jobs/mercy/physical-therapist-mercy-washington-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 4 |
-| [Occupational Therapist (PRN)](https://carejobs.now/jobs/mercy/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Joplin and Cape Girardeau, MO |  | Nov 2 |
 | [Speech Therapist (PRN)](https://carejobs.now/jobs/mercy/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Nov 2 |
 | [Physical Therapist - Full Time - Mercy St. Robert](https://carejobs.now/jobs/mercy/physical-therapist-full-time-mercy-st-robert?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 29 |
 | [Physical Therapist - weekend/PT Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapist-weekend-pt-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Oct 29 |

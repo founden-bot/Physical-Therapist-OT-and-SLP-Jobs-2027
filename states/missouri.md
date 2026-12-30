@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (37), [Springfield](../cities/springfield-mo.md) (30), [Kansas City](../cities/kansas-city-mo.md) (17), [Joplin](../cities/joplin-mo.md) (12), [Oak Grove](../cities/oak-grove-mo.md) (9), [Cape Girardeau](../cities/cape-girardeau-mo.md) (8), [Florissant](../cities/florissant-mo.md) (8), [Washington](../cities/washington-mo.md) (8), [Chesterfield](../cities/chesterfield-mo.md) (7), [Independence](../cities/independence-mo.md) (6), [Jefferson City](../cities/jefferson-city-mo.md) (6), [Lebanon](../cities/lebanon-mo.md) (6), [Ozark](../cities/ozark-mo.md) (6), [Columbia](../cities/columbia-mo.md) (5), [Humansville](../cities/humansville-mo.md) (5), [North Kansas City](../cities/north-kansas-city-mo.md) (5), [Rolla](../cities/rolla-mo.md) (5), [Saint Peters](../cities/saint-peters-mo.md) (5), [West Plains](../cities/west-plains-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (36), [Springfield](../cities/springfield-mo.md) (30), [Kansas City](../cities/kansas-city-mo.md) (17), [Joplin](../cities/joplin-mo.md) (11), [Oak Grove](../cities/oak-grove-mo.md) (9), [Florissant](../cities/florissant-mo.md) (8), [Washington](../cities/washington-mo.md) (8), [Chesterfield](../cities/chesterfield-mo.md) (7), [Cape Girardeau](../cities/cape-girardeau-mo.md) (6), [Independence](../cities/independence-mo.md) (6), [Jefferson City](../cities/jefferson-city-mo.md) (6), [Lebanon](../cities/lebanon-mo.md) (6), [Ozark](../cities/ozark-mo.md) (6), [Rolla](../cities/rolla-mo.md) (6), [Columbia](../cities/columbia-mo.md) (5), [Humansville](../cities/humansville-mo.md) (5), [North Kansas City](../cities/north-kansas-city-mo.md) (5), [Saint Peters](../cities/saint-peters-mo.md) (5), [West Plains](../cities/west-plains-mo.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (332), [Physical therapist assistants](#physical-therapist-assistants) (160), [Occupational therapists](#occupational-therapists) (182), [Occupational therapy assistants](#occupational-therapy-assistants) (82), [Speech-language pathologists](#speech-language-pathologists) (163)
 
@@ -27,7 +27,6 @@ Jump to: [Physical therapists](#physical-therapists) (332), [Physical therapist 
 | Mercy | [Physical Therapist-Flex](https://carejobs.now/jobs/mercy/physical-therapist-flex?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Dec 2 |
 | Mercy | [Physical Therapist - Full-time - $10K Sign-on - Mercy Springfield, MO](https://carejobs.now/jobs/mercy/physical-therapist-full-time-10k-sign-on-mercy-springfield-mo?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Dec 2 |
 | Mercy | [Physical Therapist (Part Time)](https://carejobs.now/jobs/mercy/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Nov 24 |
-| Mercy | [Physical Therapist (PRN)](https://carejobs.now/jobs/mercy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Carthage and Cape Girardeau, MO |  | Nov 24 |
 | Mercy | [Physical Therapist -Mercy Washington- Per Diem](https://carejobs.now/jobs/mercy/physical-therapist-mercy-washington-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 20 |
 | Mercy | [Physical Therapist, Full-Time Ortho/Sports, St. Peters](https://carejobs.now/jobs/mercy/physical-therapist-full-time-ortho-sports-st-peters?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 11 |
 | Mercy | [Physical Therapist- Mercy Washington- FT Days](https://carejobs.now/jobs/mercy/physical-therapist-mercy-washington-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 4 |
@@ -69,6 +68,7 @@ Jump to: [Physical therapists](#physical-therapists) (332), [Physical therapist 
 | BAYADA Home Health Care | [New Grad Physical Therapist, Home Health](https://carejobs.now/jobs/bayada/new-grad-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Springfield and Joplin, MO |  | Dec 23 |
 | BAYADA Home Health Care | [Physical Therapist, Full Time, Home Health](https://carejobs.now/jobs/bayada/physical-therapist-full-time-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Dec 23 |
 | Aspire Senior Living Warsaw | [Physical Therapist (PT)](https://carejobs.now/jobs/aspire-senior-living-warsaw/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Warsaw, MO |  | Dec 23 |
+| Elara Caring | [Physical Therapist PT Home Health PRN](https://carejobs.now/jobs/elara-caring/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rolla, MO |  | Dec 23 |
 
 ## Physical therapist assistants
 
@@ -79,7 +79,6 @@ Jump to: [Physical therapists](#physical-therapists) (332), [Physical therapist 
 | Mercy | [Physical Therapy Assistant/Per Diem - Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-per-diem-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 4 |
 | Mercy | [Physical Therapy Assistant (PRN)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Carthage and Cape Girardeau, MO |  | Nov 24 |
 | Mercy | [Physical Therapy Assistant](https://carejobs.now/jobs/mercy/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 20 |
-| Mercy | [Physical Therapy Assistant/FT Mercy STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-ft-mercy-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 12 |
 | Mercy | [Physical Therapy Assistant (Full Time)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Oct 29 |
 | Mercy | [PTA- FT Days](https://carejobs.now/jobs/mercy/pta-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Oct 27 |
 | Mercy | [Physical Therapy Assistant - Full-time - Mercy Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-mercy-springfield?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 1 |
@@ -124,17 +123,17 @@ Jump to: [Physical therapists](#physical-therapists) (332), [Physical therapist 
 | Select Medical | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, Ferguson and 1 more, MO |  | Dec 16 |
 | Symbria | [Physical Therapy Assistant - PTA - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ballwin and St. Charles, MO |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapy Assistant (PTA) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, MO |  | Dec 16 |
+| Phoenix Home Care and Hospice | [Physical Therapist Assistant](https://carejobs.now/jobs/phoenix-home-care-and-hospice/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Eldon, Lake Ozark and 1 more, MO | $65,000 - $80,000/year | Dec 16 |
 
 ## Occupational therapists
 
-**182 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.59 and $52.38, with $48.71 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
+**182 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.59 and $52.38, with $48.71 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Occupational Therapist - Per Diem- IP/OP Float](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-ip-op-float?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Dec 17 |
 | Mercy | [Occupational Therapist - Per Diem](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Nov 11 |
 | Mercy | [Occupational Therapist/Per Diem NICU - Mercy Hospital STL](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-nicu-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 5 |
-| Mercy | [Occupational Therapist (PRN)](https://carejobs.now/jobs/mercy/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Joplin and Cape Girardeau, MO |  | Nov 2 |
 | Mercy | [Occupational Therapist-Weekend/PT Mercy Hospital STL (Non-Exempt)](https://carejobs.now/jobs/mercy/occupational-therapist-weekend-pt-mercy-hospital-stl-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Oct 8 |
 | Mercy | [Occupational Hand Therapist/FT South County Medical Building](https://carejobs.now/jobs/mercy/occupational-hand-therapist-ft-south-county-medical-building?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Sep 2 |
 | Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Columbia and Town and Country, MO |  | Dec 29 |

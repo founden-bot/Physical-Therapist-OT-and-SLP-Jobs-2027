@@ -77,6 +77,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
 | UnitedHealth Group | [SLP Speech Pathologist Home Health](https://carejobs.now/jobs/unitedhealth-group/slp-speech-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Pensacola, Cape Coral and 3 more, FL |  | Dec 28 |
 | Elara Caring | [PRN SLP Home Health](https://carejobs.now/jobs/elara-caring/prn-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Many and Natchitoches, LA |  | Dec 23 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT |  | Dec 23 |
@@ -186,7 +187,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | TRS Healthcare | [Travel Speech Language Pathologist - Long Term Acute Care - Spartanburg, SC](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-long-term-acute-care-spartanburg-sc?utm_source=github&utm_medium=therapy-jobs-list) | Spartanburg, SC | $2308.26/wk | Dec 29 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Rehab Inpatient - Norfolk, NE](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-rehab-inpatient-norfolk-ne?utm_source=github&utm_medium=therapy-jobs-list) | Norfolk, NE | $2296.74/wk | Dec 29 |
 | Trinity Health | [Speech-Language Pathologist- Outpatient](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Grand Haven, MI |  | Dec 29 |
-| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
 | UnitedHealth Group | [Speech Therapist PRN (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-prn-berkley-home-health-aurora?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $86,768 - $130,152/year | Dec 29 |
 | University Medical Center of El Paso | [SLP, PRN](https://carejobs.now/jobs/university-medical-center-of-el-paso/slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | El Paso, TX |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Aurora, CO](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-aurora-co?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $2239/wk | Dec 29 |

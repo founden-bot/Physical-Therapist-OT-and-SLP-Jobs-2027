@@ -23,8 +23,8 @@ Jump to: [Physical therapists](#physical-therapists) (185), [Physical therapist 
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, Albertville and 2 more, AL |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Red Bay and Decatur, AL |  | Oct 24 |
-| UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Tuscaloosa, AL | $80,864-$127,680/yr | Dec 29 |
 | UnitedHealth Group | [Physical Therapist (Atmore Community Home Care)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-atmore-community-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Atmore, AL | $76,608 - $114,912/year | Dec 14 |
+| UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Tuscaloosa, AL | $80,864-$127,680/yr | Dec 29 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Prattville, Moody and 7 more, AL |  | Dec 30 |
 | Drayer Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Prattville, Scottsboro and 1 more, AL |  | Dec 30 |
 | BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Moody, Mobile and 1 more, AL |  | Dec 29 |

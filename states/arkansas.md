@@ -30,9 +30,9 @@ Jump to: [Physical therapists](#physical-therapists) (122), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ash Flat, AR |  | Aug 30 |
 | UnitedHealth Group | [Physical Therapist - New Grads Welcome! - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-new-grads-welcome-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Horseshoe Bend, AR | $34.23 to $61.15 per hour | May 15 |
 | UnitedHealth Group | [Physical Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Fordyce, AR | $39.45-$72.32/hr | Dec 24 |
+| UnitedHealth Group | [Physical Therapist PT Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, AR | $25.20-$59.17/hr | Oct 6 |
 | UnitedHealth Group | [Physical Therapist - Home Health - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Calico Rock, AR |  | Nov 13 |
 | UnitedHealth Group | [Physical Therapist - Home Health - Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, AR |  | Nov 12 |
-| UnitedHealth Group | [Physical Therapist PT Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, AR | $25.20-$59.17/hr | Oct 6 |
 | UnitedHealth Group | [Physical Therapist - Option of 4 day work week!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-option-of-4-day-work-week?utm_source=github&utm_medium=therapy-jobs-list) | Helena-West Helena, AR |  | Sep 22 |
 | LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Forrest City and 1 more, AR | $57,600-$166,400/yr | Dec 29 |
@@ -217,10 +217,10 @@ Jump to: [Physical therapists](#physical-therapists) (122), [Physical therapist 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Speech Language Pathologist (SLP) - Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Texarkana, AR | $45.00 to $62.50 per hour | Sep 28 |
-| UnitedHealth Group | [Speech Language Pathologist / Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Crossett, AR | $45.00 to $51.20 per hour | Sep 28 |
-| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
 | UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
+| UnitedHealth Group | [Speech Language Pathologist / Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Crossett, AR | $45.00 to $51.20 per hour | Sep 28 |
+| UnitedHealth Group | [Speech Language Pathologist (SLP) - Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Texarkana, AR | $45.00 to $62.50 per hour | Sep 28 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Newport, AR](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-newport-ar?utm_source=github&utm_medium=therapy-jobs-list) | Newport, AR | $1889/wk | Dec 25 |
 | Humana | [Speech Language Pathologist](https://carejobs.now/jobs/humana/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Waldron, AR | $76,900-$152,800/yr | Dec 21 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lonoke, Piggott and 16 more, AR |  | Dec 17 |

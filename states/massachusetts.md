@@ -23,8 +23,8 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Braintree, Duxbury and 6 more, MA |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Boxford and West Bridgewater, MA |  | Oct 24 |
-| Thom Child & Family Services | [Physical Therapist](https://carejobs.now/jobs/thom-child-and-family-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Worcester, Norwood and 3 more, MA |  | Nov 25 |
 | Element Care | [Physical Therapist](https://carejobs.now/jobs/element-care/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Beverly, MA | $81900-$117000/yr | Dec 8 |
+| Thom Child & Family Services | [Physical Therapist](https://carejobs.now/jobs/thom-child-and-family-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Worcester, Norwood and 3 more, MA |  | Nov 25 |
 | Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, New Bedford and 10 more, MA |  | Dec 29 |
 | LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Rochdale, MA |  | Dec 29 |
 | LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rochdale, MA |  | Dec 29 |

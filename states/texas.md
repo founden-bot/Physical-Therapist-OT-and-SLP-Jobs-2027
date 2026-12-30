@@ -23,14 +23,15 @@ Jump to: [Physical therapists](#physical-therapists) (964), [Physical therapist 
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Longview, Corpus Christi and 2 more, TX |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Nederland, TX |  | Dec 14 |
-| UnitedHealth Group | [Physical Therapist - Bonus Available](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Gilmer, Burleson and 6 more, TX |  | Nov 19 |
 | UnitedHealth Group | [Physical Therapist - Canton, TX](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-canton-tx?utm_source=github&utm_medium=therapy-jobs-list) | Canton, TX |  | Oct 13 |
-| UnitedHealth Group | [Physical Therapist - $10,000 Sign On Bonus - Greenville TX](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-greenville-tx?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, TX |  | Oct 6 |
 | UnitedHealth Group | [Physical Therapist - $10,000 Sign On Bonus - Palestine TX](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-palestine-tx?utm_source=github&utm_medium=therapy-jobs-list) | Palestine, TX |  | Sep 9 |
+| UnitedHealth Group | [Physical Therapist - Bonus Available](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Gilmer, Burleson and 6 more, TX |  | Nov 19 |
+| UnitedHealth Group | [Physical Therapist - $10,000 Sign On Bonus - Greenville TX](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-greenville-tx?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, TX |  | Oct 6 |
 | University Health System - San Antonio | [Physical Therapist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $45-$64/hr | Nov 12 |
 | University Health System - San Antonio | [Physical Therapist](https://carejobs.now/jobs/university-health-system-san-antonio/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $39-$60/hr | Jun 9 |
 | ARMStaffing | [Travel PT Physical Therapist - Dallas, TX - $1947 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-dallas-tx-1947-est-wkly-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX | $1947.5/wk | Dec 20 |
 | BenchMark Physical Therapy | [Physical Therapist National Traveler](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) | Wylie, TX |  | Dec 17, 2025 |
+| UTMB Health | [Physical Therapist or Senior PT - PCP Galveston – Outpatient Experience (Neuro Exp. Preferred)](https://carejobs.now/jobs/utmb-health/physical-therapist-or-senior-pt-pcp-galveston-outpatient-experience-neuro-exp-preferred?utm_source=github&utm_medium=therapy-jobs-list) | Galveston, TX |  | Dec 14 |
 | UT Southwestern Medical Center | [Physical Therapist - Texas Behavioral Health Center](https://carejobs.now/jobs/ut-southwestern-medical-center/physical-therapist-texas-behavioral-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX |  | Dec 30 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Van Alstyne, Lavon and 23 more, TX |  | Dec 30 |
 | Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Bastrop, TX |  | Dec 30 |
@@ -68,7 +69,6 @@ Jump to: [Physical therapists](#physical-therapists) (964), [Physical therapist 
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Athens, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-athens-tx?utm_source=github&utm_medium=therapy-jobs-list) | Athens, TX | $2065/wk | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | The Woodlands, Montgomery and 5 more, TX |  | Dec 28 |
 | Candor Consulting & Diagnostics | [Physical Therapist](https://carejobs.now/jobs/candor-consulting-and-diagnostics/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Austin, TX | $50.00 per hour | Dec 28 |
-| ClearSky Health | [Physical Therapist - PRN](https://carejobs.now/jobs/clearsky-health/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Harker Heights, TX | $60-$65/hr | Dec 28 |
 
 ## Physical therapist assistants
 

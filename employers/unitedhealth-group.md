@@ -17,6 +17,7 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [Physical Therapist (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-berkley-home-health-aurora?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $93,632 - $140,448/year | Dec 29 |
 | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Tuscaloosa, AL | $80,864-$127,680/yr | Dec 29 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL |  | Dec 29 |
+| [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
 | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta and Sylacauga, AL |  | Dec 28 |
 | [PT Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/pt-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Cedartown, Rome and 5 more, GA | $76,608-$127,680/yr | Dec 28 |
 | [Physical Therapist $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Flagstaff and Bullhead City, AZ |  | Dec 28 |
@@ -143,7 +144,6 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [Physical Therapist - New Grads Welcome! - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-new-grads-welcome-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Horseshoe Bend, AR | $34.23 to $61.15 per hour | May 15 |
 | [Occupational Therapist Assistant - COTA](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Nutley Township, NJ | $25.73-$44.39/hr | Dec 29 |
 | [PRN Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Opp, AL |  | Dec 29 |
-| [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
 | [Speech Therapist PRN (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-prn-berkley-home-health-aurora?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $86,768 - $130,152/year | Dec 29 |
 | [Lead Physical Therapist Assistant - Senior Living](https://carejobs.now/jobs/unitedhealth-group/lead-physical-therapist-assistant-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Southfield, MI | $28.00 - $42.00 hourly | Dec 28 |
 | [Occupational Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL | $78,508-$142,554/yr | Dec 28 |

@@ -23,8 +23,8 @@ Jump to: [Physical therapists](#physical-therapists) (521), [Physical therapist 
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fredericksburg, Staunton and 1 more, VA |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Pulaski, VA |  | Oct 24 |
-| UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Chesapeake, VA | $80,864-$127,680/yr | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - $15,000 Sign-On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-15-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Warrenton, VA |  | Oct 14 |
+| UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Chesapeake, VA | $80,864-$127,680/yr | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - Suffolk area](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-suffolk-area?utm_source=github&utm_medium=therapy-jobs-list) | Chesapeake, VA | $80,864 - $121,296/year | Oct 22 |
 | Athletico | [Travel Physical Therapist](https://carejobs.now/jobs/athletico/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fredericksburg, VA | $94,000.00/Yr | Oct 19 |
 | Riverside Health | [Outpatient Physical Therapist](https://carejobs.now/jobs/riverside-health/outpatient-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hampton, Smithfield and 1 more, VA |  | Dec 30 |
