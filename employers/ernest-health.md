@@ -5,9 +5,9 @@ description: "Open therapy jobs at Ernest Health, with the pay each posting stat
 
 # Ernest Health: therapy jobs (2027)
 
-**26 open therapy jobs at Ernest Health on this list. Updated Dec 29, 2026.** [Ernest Health on CareJobs.Now](https://carejobs.now/employers/ernest-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**25 open therapy jobs at Ernest Health on this list. Updated Dec 30, 2026.** [Ernest Health on CareJobs.Now](https://carejobs.now/employers/ernest-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -20,7 +20,6 @@ description: "Open therapy jobs at Ernest Health, with the pay each posting stat
 | [Occupational Therapist - Inpatient Rehab - Per Diem](https://carejobs.now/jobs/ernest-health/occupational-therapist-inpatient-rehab-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Provo, UT |  | Dec 16 |
 | [Occupational Therapist - Per Diem](https://carejobs.now/jobs/ernest-health/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ |  | Dec 16 |
 | [Physical Therapist](https://carejobs.now/jobs/ernest-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 16 |
-| [Physical Therapist - Full Time](https://carejobs.now/jobs/ernest-health/physical-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Green Bay, WI |  | Dec 16 |
 | [Physical Therapist - Inpatient Rehab - Per Diem](https://carejobs.now/jobs/ernest-health/physical-therapist-inpatient-rehab-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Provo, UT |  | Dec 16 |
 | [Physical Therapist - Per Diem](https://carejobs.now/jobs/ernest-health/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 16 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/ernest-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Prescott Valley, AZ |  | Dec 16 |

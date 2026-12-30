@@ -1,41 +1,37 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Las Vegas, NV (2027)"
-description: "93 open therapy jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "94 open therapy jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Las Vegas, NV (2027)
 
-**93 open therapy jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Nevada: [physical therapists](https://carejobs.now/occupations/physical-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
+**94 open therapy jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nevada: [physical therapists](https://carejobs.now/occupations/physical-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 27 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 12 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Scion](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-scion?utm_source=github&utm_medium=therapy-jobs-list) |  | Jun 20, 2025 |
+| Comfort Hospice Care | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/comfort-hospice-care/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Cornerstone Healthcare | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/cornerstone-healthcare/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| PACS Group | [Speech Therapist](https://carejobs.now/jobs/pacs-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Adaptive Home Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/adaptive-home-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | PACS Group | [Occupational Therapist - PRN](https://carejobs.now/jobs/pacs-group/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | PACS Group | [Physical Therapist-H](https://carejobs.now/jobs/pacs-group/physical-therapist-h?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| PACS Group | [Speech Therapist](https://carejobs.now/jobs/pacs-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Las Vegas, NV](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-las-vegas-nv?utm_source=github&utm_medium=therapy-jobs-list) | $2435/wk | Dec 25 |
 | Addus HomeCare | [Physical Therapist](https://carejobs.now/jobs/addus-homecare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
 | PACS Group | [Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
 | Cranial Technologies | [Occupational Therapist](https://carejobs.now/jobs/cranial-technologies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | Cranial Technologies | [Physical Therapist](https://carejobs.now/jobs/cranial-technologies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$105,000/yr | Dec 23 |
 | Intermountain Health | [Home Health Occupational Therapist](https://carejobs.now/jobs/intermountain-health/home-health-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $47.38 - $73.11/hour | Dec 23 |
 | Care Options for Kids | [Occupational Therapist (OT)](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
+| Cleveland Clinic | [Occupational Therapist - Center for Brain Health](https://carejobs.now/jobs/cleveland-clinic/occupational-therapist-center-for-brain-health?utm_source=github&utm_medium=therapy-jobs-list) | $83,512.00/year | Dec 22 |
 | PACS Group | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
 | Care First Home Health Care | [Speech Therapist (ST) - Home Health -PRN](https://carejobs.now/jobs/care-first-home-health-care/speech-therapist-st-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
-| Cleveland Clinic | [Occupational Therapist - Center for Brain Health](https://carejobs.now/jobs/cleveland-clinic/occupational-therapist-center-for-brain-health?utm_source=github&utm_medium=therapy-jobs-list) | $83,512.00/year | Dec 21 |
-| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | Humana | [Speech Language Pathologist](https://carejobs.now/jobs/humana/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $76,900-$152,800/yr | Dec 21 |
 | LifeCare Home Health | [Speech Therapist (ST) - Home Health -PRN](https://carejobs.now/jobs/lifecare-home-health/speech-therapist-st-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | Advantis Medical | [Travel Occupational Therapist - Las Vegas, NV](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-las-vegas-nv?utm_source=github&utm_medium=therapy-jobs-list) | $3008/wk | Dec 18 |
@@ -75,7 +71,9 @@ description: "93 open therapy jobs in Las Vegas, Nevada, with the pay each posti
 | PACS Group | [Speech Language Pathologist-H (part time)](https://carejobs.now/jobs/pacs-group/speech-language-pathologist-h-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | PAM Health | [Occupational Therapist (OTR) FT / Centennial Hills Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-otr-ft-centennial-hills-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) FT Days / Centennial Hills Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-ft-days-centennial-hills-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
+| Care Options for Kids | [Physical Therapist (PT)](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
 | Integrity Rehab Group | [Physical Therapist - Desert Orthopaedic Center](https://carejobs.now/jobs/integrity-rehab-group/physical-therapist-desert-orthopaedic-center?utm_source=github&utm_medium=therapy-jobs-list) | $82,000 - $104,000 / year | Dec 3 |
+| Luna Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/luna-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) PRN / Centennial Hills Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-centennial-hills-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
 | Upstream Rehabilitation | [Physical Therapist - Desert Orthopaedic Center](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-desert-orthopaedic-center?utm_source=github&utm_medium=therapy-jobs-list) | $82,000 - $104,000 / year | Dec 3 |
 | BrightSpring Health Services | [Occupational Therapist Assistant](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
@@ -101,8 +99,11 @@ description: "93 open therapy jobs in Las Vegas, Nevada, with the pay each posti
 | Universal Health Services | [Occupational Therapy Assistant - COTA (Full Time)](https://carejobs.now/jobs/universal-health-services/occupational-therapy-assistant-cota-full-time?utm_source=github&utm_medium=therapy-jobs-list) | $30.15-$39.95/hr | Nov 2 |
 | CommonSpirit Health | [Occupational Therapist](https://carejobs.now/jobs/commonspirit-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 31 |
 | One Therapy Network | [Pediatric Speech-Language Pathologist (SLP) – Contractor / Home Health](https://carejobs.now/jobs/one-therapy-network/pediatric-speech-language-pathologist-slp-contractor-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $70-$100/hour | Oct 29 |
+| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 28 |
 | Concentra | [Occupational Therapist](https://carejobs.now/jobs/concentra/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 27 |
+| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 27 |
 | Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
+| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 12 |
 | Cleveland Clinic | [Occupational Therapist - Outpatient - Neuro - PRN](https://carejobs.now/jobs/cleveland-clinic/occupational-therapist-outpatient-neuro-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 7 |
 | Cleveland Clinic | [Occupational Therapist Assistant - Neuro - PRN](https://carejobs.now/jobs/cleveland-clinic/occupational-therapist-assistant-neuro-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 7 |
 | Adaptive Home Health | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/adaptive-home-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 6 |

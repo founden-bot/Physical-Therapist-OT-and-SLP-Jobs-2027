@@ -1,18 +1,20 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Birmingham, AL (2027)"
-description: "25 open therapy jobs in Birmingham, Alabama, with the pay each posting states. Updated every day."
+description: "28 open therapy jobs in Birmingham, Alabama, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Birmingham, AL (2027)
 
-**25 open therapy jobs in Birmingham, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Alabama: [physical therapists](https://carejobs.now/occupations/physical-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**28 open therapy jobs in Birmingham, AL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Alabama: [physical therapists](https://carejobs.now/occupations/physical-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alabama](../states/alabama.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Birmingham Rehabilitation and Wellness Center | [Physical Therapist](https://carejobs.now/jobs/birmingham-rehabilitation-and-wellness-center/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| CHS (Community Health Systems) | [Physical Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | UAB Medicine | [Occupational Therapist - Psych Therapy - AM (005)](https://carejobs.now/jobs/uab-medicine/occupational-therapist-psych-therapy-am-005?utm_source=github&utm_medium=therapy-jobs-list) | $70,425.00 - $114,440.00 / year | Dec 22 |
 | UAB Medicine | [PT - Physical Therapist - Acute Physical Therapy - Flexi/PRN (801)](https://carejobs.now/jobs/uab-medicine/pt-physical-therapist-acute-physical-therapy-flexi-prn-801?utm_source=github&utm_medium=therapy-jobs-list) | $57.00 / hour | Dec 22 |
@@ -35,6 +37,7 @@ description: "25 open therapy jobs in Birmingham, Alabama, with the pay each pos
 | UAB Medicine | [OT - Occupational Therapist - PRN](https://carejobs.now/jobs/uab-medicine/ot-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 7 |
 | Encompass Health | [Occupational Therapy Team Leader](https://carejobs.now/jobs/encompass-health/occupational-therapy-team-leader?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
 | Birmingham Rehabilitation and Wellness Center | [Licensed Physical Therapy Assistant PTA](https://carejobs.now/jobs/birmingham-rehabilitation-and-wellness-center/licensed-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 28 |
+| FOX Rehabilitation | [Occupational Therapist - Birmingham, AL](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-birmingham-al?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 17 |
 | UAB Medicine | [SLP - Speech Language Pathologist- PRN](https://carejobs.now/jobs/uab-medicine/slp-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 9 |
 | UAB Medicine | [OTA - Occupational Therapist Assistant](https://carejobs.now/jobs/uab-medicine/ota-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 2 |
 | Redmont Health and Rehabilitation Center | [COTA Occupational Therapy Assistant](https://carejobs.now/jobs/redmont-health-and-rehabilitation-center/cota-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 29 |

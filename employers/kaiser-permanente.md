@@ -5,14 +5,15 @@ description: "Open therapy jobs at Kaiser Permanente, with the pay each posting 
 
 # Kaiser Permanente: therapy jobs (2027)
 
-**9 open therapy jobs at Kaiser Permanente on this list. Updated Dec 29, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Kaiser Permanente on this list. Updated Dec 30, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Senior Physical Therapist](https://carejobs.now/jobs/kaiser-permanente/senior-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salida and Roseville, CA | $71.02-$75.21/hr | Dec 29 |
 | [Speech Therapist II, Inpatient, On Call](https://carejobs.now/jobs/kaiser-permanente/speech-therapist-ii-inpatient-on-call?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento, Fremont and 1 more, CA | $71.02-$75.21/hr | Dec 23 |
 | [Speech Therapist II, Pediatrics](https://carejobs.now/jobs/kaiser-permanente/speech-therapist-ii-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento, San Jose and 2 more, CA | $66.69-$75.21/hr | Dec 23 |
 | [Speech Therapist I, Pediatrics, Part Time 32 Hours](https://carejobs.now/jobs/kaiser-permanente/speech-therapist-i-pediatrics-part-time-32-hours?utm_source=github&utm_medium=therapy-jobs-list) | Tracy, CA | $60.35 - $60 / hour | Dec 19 |

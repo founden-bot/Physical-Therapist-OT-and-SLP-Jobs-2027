@@ -7,41 +7,44 @@ description: "673 open therapy jobs in Minnesota, at Aegis Therapies, Ventura Me
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (22), [Rochester](../cities/rochester-mn.md) (15), [St. Cloud](../cities/st-cloud-mn.md) (10), [St. Paul](../cities/st-paul-mn.md) (10), [Marshall](../cities/marshall-mn.md) (9), [Duluth](../cities/duluth-mn.md) (6), [St. Louis Park](../cities/st-louis-park-mn.md) (5), [St. Peter](../cities/st-peter-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (23), [Rochester](../cities/rochester-mn.md) (15), [St. Paul](../cities/st-paul-mn.md) (10), [St. Cloud](../cities/st-cloud-mn.md) (9), [Marshall](../cities/marshall-mn.md) (7), [Duluth](../cities/duluth-mn.md) (6), [St. Louis Park](../cities/st-louis-park-mn.md) (6), [Albert Lea](../cities/albert-lea-mn.md) (5), [Little Falls](../cities/little-falls-mn.md) (5), [St. Peter](../cities/st-peter-mn.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist assistants](#physical-therapist-assistants) (81), [Occupational therapists](#occupational-therapists) (171), [Occupational therapy assistants](#occupational-therapy-assistants) (62), [Speech-language pathologists](#speech-language-pathologists) (98)
+Jump to: [Physical therapists](#physical-therapists) (264), [Physical therapist assistants](#physical-therapist-assistants) (81), [Occupational therapists](#occupational-therapists) (173), [Occupational therapy assistants](#occupational-therapy-assistants) (60), [Speech-language pathologists](#speech-language-pathologists) (95)
 
 ## Physical therapists
 
-**261 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.67 and $51.45, with $50.01 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**264 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.92 and $51.45, with $50.33 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hennepin Healthcare | [Physical Therapist I - Neuro](https://carejobs.now/jobs/hennepin-healthcare/physical-therapist-i-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $41.26-$49.51/hr | Dec 30 |
+| Mayo Clinic | [Physical Therapist](https://carejobs.now/jobs/mayo-clinic/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | St. James, MN | $64,100-$128,253/yr | Dec 29 |
+| Aegis Therapies | [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fergus Falls, Becker and 11 more, MN |  | Dec 29 |
+| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Sauk Rapids, Moose Lake and 3 more, MN |  | Dec 29 |
+| Sanford Health | [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Thief River Falls, Bemidji and 2 more, MN |  | Dec 29 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Crookston, MN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-crookston-mn?utm_source=github&utm_medium=therapy-jobs-list) | Crookston, MN | $2787/wk | Dec 29 |
 | Advantis Medical | [Travel Physical Therapist - Detroit Lakes, MN](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-detroit-lakes-mn?utm_source=github&utm_medium=therapy-jobs-list) | Detroit Lakes, MN | $1969/wk | Dec 28 |
+| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Albert Lea, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-albert-lea-mn?utm_source=github&utm_medium=therapy-jobs-list) | Albert Lea, MN | $1857/wk | Dec 28 |
 | Adara Home Health | [Home Health Physical Therapist](https://carejobs.now/jobs/adara-home-health/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | St. Cloud, Sauk Centre and 1 more, MN | $80,000 - $115,000 per year | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Moose Lake, Clara City and 2 more, MN |  | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Becker, St. Cloud and 1 more, MN |  | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Cook, MN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-cook-mn?utm_source=github&utm_medium=therapy-jobs-list) | Cook, MN | $2775/wk | Dec 27 |
 | Essentia Health | [Physical Therapist - Inpatient (Casual) - Detroit Lakes - Detroit Lakes, MN](https://carejobs.now/jobs/essentia-health/physical-therapist-inpatient-casual-detroit-lakes-detroit-lakes-mn?utm_source=github&utm_medium=therapy-jobs-list) | Detroit Lakes, MN |  | Dec 25 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Albert Lea, MN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-albert-lea-mn?utm_source=github&utm_medium=therapy-jobs-list) | Albert Lea, MN | $2327/wk | Dec 24 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Staples, MN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-staples-mn?utm_source=github&utm_medium=therapy-jobs-list) | Staples, MN | $2327/wk | Dec 24 |
 | Cassia | [Physical Therapist Float PT](https://carejobs.now/jobs/cassia/physical-therapist-float-pt?utm_source=github&utm_medium=therapy-jobs-list) | Starbuck, MN | $47-$55/hr | Dec 24 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Staples, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-staples-mn?utm_source=github&utm_medium=therapy-jobs-list) | Staples, MN | $2355/wk | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Staples, MN](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-staples-mn?utm_source=github&utm_medium=therapy-jobs-list) | Staples, MN | $2214/wk | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Albert Lea, MN](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-albert-lea-mn?utm_source=github&utm_medium=therapy-jobs-list) | Albert Lea, MN | $2214/wk | Dec 23 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Thief River Falls, MN |  | Dec 23 |
 | Allina Health | [Physical Therapist](https://carejobs.now/jobs/allina-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, New Ulm and 4 more, MN | $38.52-$55.89/hr | Dec 23 |
-| Aegis Therapies | [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Becker, Carver and 10 more, MN |  | Dec 23 |
 | Aspirus Health | [Physical Therapist-MN - PT-Mount Royal](https://carejobs.now/jobs/aspirus/physical-therapist-mn-pt-mount-royal?utm_source=github&utm_medium=therapy-jobs-list) | Duluth, MN | $37.48 - $54.35 Hourly | Dec 23 |
 | Evolve Therapy Services | [Physical Therapist (In House SNF in Rochester)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-in-house-snf-in-rochester?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, MN | $45-$70/hr | Dec 23 |
 | Evolve Therapy Services | [Physical Therapist (Rochester SNF)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-rochester-snf?utm_source=github&utm_medium=therapy-jobs-list) | Owatonna, MN | $45-$70/hr | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Minneapolis, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-minneapolis-mn?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $2549/wk | Dec 21 |
-| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Grand Marais, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-grand-marais-mn?utm_source=github&utm_medium=therapy-jobs-list) | Grand Marais, MN | $2749/wk | Dec 21 |
 | Hennepin Healthcare | [Physical Therapist I - Outpatient](https://carejobs.now/jobs/hennepin-healthcare/physical-therapist-i-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $41.26-$49.51/hr | Dec 18 |
+| Aegis Therapies | [Home Health Physical Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wilmar and Otsego, MN |  | Dec 18 |
 | FOX Rehabilitation | [Physical Therapist - St. Paul, MN](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-st-paul-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Paul, MN |  | Dec 18 |
 | Therapy Spot | [Physical Therapist (PT) – Duluth, MN (North Shore) / Full-Time School-Based](https://carejobs.now/jobs/therapy-spot/physical-therapist-pt-duluth-mn-north-shore-full-time-school-based?utm_source=github&utm_medium=therapy-jobs-list) | Duluth, MN | $47-$55/hr | Dec 18 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Thief River Falls, MN](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-thief-river-falls-mn?utm_source=github&utm_medium=therapy-jobs-list) | Thief River Falls, MN | $2191.62/wk | Dec 17 |
@@ -58,20 +61,17 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | EmpowerMe Wellness | [Licensed Physical Therapist (PT) PRN or Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-pt-prn-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN |  | Dec 14 |
 | BrightStar Care Franchise Network | [Per Diem Physical Therapist - Home Care](https://carejobs.now/jobs/brightstar-care-franchise-network/per-diem-physical-therapist-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Maple Grove, MN |  | Dec 14 |
 | Concentra | [Physical Therapist](https://carejobs.now/jobs/concentra/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Coon Rapids, MN |  | Dec 12 |
-| Benedictine | [Physical Therapist (PT) - New Grads Welcome!](https://carejobs.now/jobs/benedictine/physical-therapist-pt-new-grads-welcome?utm_source=github&utm_medium=therapy-jobs-list) | Winona, MN | $40-$54/hr | Dec 12 |
-| Fairview Health Services | [Physical Therapist - Outpatient](https://carejobs.now/jobs/fairview-health-services/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | North Branch, MN | $86507.2-$124945.6/yr | Dec 11 |
-| TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Redwood Falls, MN](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-redwood-falls-mn?utm_source=github&utm_medium=therapy-jobs-list) | Redwood Falls, MN | $2810.82/wk | Dec 10 |
 
 ## Physical therapist assistants
 
-**81 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.70 and $35.63, with $33.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**81 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.70 and $35.63, with $33.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Clara City, St. Cloud and 3 more, MN |  | Dec 29 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Buffalo Lake, MN |  | Dec 29 |
 | Adara Home Health | [Home Health Physical Therapy Assistant](https://carejobs.now/jobs/adara-home-health/home-health-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Cloud, MN | $62,000 - $77,000 per year | Dec 28 |
 | Aegis Therapies | [Licensed Physical Therapy Assistant Outpatient](https://carejobs.now/jobs/aegis-therapies/licensed-physical-therapy-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | St. Michael, MN |  | Dec 28 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Clara City, St. Cloud and 3 more, MN |  | Dec 28 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA - Part-time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Buffalo Lake, MN |  | Dec 28 |
 | Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | West St. Paul, MN |  | Dec 28 |
 | Evolve Therapy Services | [Physical Therapist Assistant (New Grad Friendly in Rochester)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-grad-friendly-in-rochester?utm_source=github&utm_medium=therapy-jobs-list) | Owatonna, MN | $35-$45/hr | Dec 23 |
 | Evolve Therapy Services | [Physical Therapist Assistant (Rochester SNF)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-rochester-snf?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, MN | $35-$45/hr | Dec 23 |
@@ -98,7 +98,7 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | Benedictine | [Physical Therapist Assistant](https://carejobs.now/jobs/benedictine/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Peter, MN | $28-$34/hr | Nov 21 |
 | Benedictine | [PT Assistant](https://carejobs.now/jobs/benedictine/pt-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Peter and Cold Spring, MN | $28-$37.50/hr | Nov 21 |
 | HealthPartners | [Physical Therapist Assistant - Neck and Back specialty (casual position)](https://carejobs.now/jobs/healthpartners/physical-therapist-assistant-neck-and-back-specialty-casual-position?utm_source=github&utm_medium=therapy-jobs-list) | Woodbury and Roseville, MN | $27.05-$40.57/hr | Nov 20 |
-| Big Stone Therapies | [Physical Therapist Assistant](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hendricks, Marshall and 1 more, MN | $19.90-$33/hr | Nov 19 |
+| Big Stone Therapies | [Physical Therapist Assistant](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, Hendricks and 1 more, MN | $19.90-$33/hr | Nov 20 |
 | FOX Rehabilitation | [Physical Therapist Assistant - Greater Savage, MN](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-greater-savage-mn?utm_source=github&utm_medium=therapy-jobs-list) | Minnesota | $21.63 - $31.25/hour | Nov 18 |
 | CentraCare | [Physical Therapist Assistant / Adult Rehabilitation](https://carejobs.now/jobs/centracare/physical-therapist-assistant-adult-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Sartell and St. Cloud, MN | $26.74-$40.11/hr | Nov 12 |
 | HealthPartners | [Physical Therapist Assistant - General Orthopedics](https://carejobs.now/jobs/healthpartners/physical-therapist-assistant-general-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Woodbury, MN | $27.05-$40.57/hr | Nov 11 |
@@ -111,10 +111,11 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 
 ## Occupational therapists
 
-**171 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.21 and $50.44, with $45.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**173 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.21 and $50.41, with $45.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| HealthPartners | [Occupational Therapist - Homecare](https://carejobs.now/jobs/healthpartners/occupational-therapist-homecare?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $38.4-$57.6/hr | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Little Falls, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-little-falls-mn?utm_source=github&utm_medium=therapy-jobs-list) | Little Falls, MN | $2403/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Preston, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-preston-mn?utm_source=github&utm_medium=therapy-jobs-list) | Preston, MN | $1590/wk | Dec 28 |
 | Adara Home Health | [Home Health Occupational Therapist](https://carejobs.now/jobs/adara-home-health/home-health-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lindstrom, MN | $70,000 - $100,000 per year | Dec 28 |
@@ -123,8 +124,8 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | Essentia Health | [Occupational Therapist - Outpatient Pediatrics - Virginia, MN](https://carejobs.now/jobs/essentia-health/occupational-therapist-outpatient-pediatrics-virginia-mn?utm_source=github&utm_medium=therapy-jobs-list) | Virginia, MN |  | Dec 25 |
 | Advantis Medical | [Travel Occupational Therapist - Little Falls, MN](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-little-falls-mn?utm_source=github&utm_medium=therapy-jobs-list) | Little Falls, MN | $2336/wk | Dec 23 |
 | Children's Minnesota | [Occupational Therapist](https://carejobs.now/jobs/childrens-minnesota/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | St. Paul, MN | $78400-$113600/yr | Dec 23 |
-| Allina Health | [Occupational Therapist](https://carejobs.now/jobs/allina-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, Forest Lake and 1 more, MN | $35.61-$51.20/hr | Dec 23 |
 | Essentia Health | [Occupational Therapist - Physical Therapist - Pelvic Floor (Full Time) - Moorhead - Moorhead, MN](https://carejobs.now/jobs/essentia-health/occupational-therapist-physical-therapist-pelvic-floor-full-time-moorhead-moorhead-mn?utm_source=github&utm_medium=therapy-jobs-list) | Moorhead, MN |  | Dec 23 |
+| Allina Health | [Occupational Therapist](https://carejobs.now/jobs/allina-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, Forest Lake and 1 more, MN | $35.61-$51.20/hr | Dec 23 |
 | Sanford Health | [Occupational Therapist / Full-Time](https://carejobs.now/jobs/sanford-health/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Brainerd, Austin and 2 more, MN |  | Dec 23 |
 | Sanford Health | [Occupational Therapist / PRN](https://carejobs.now/jobs/sanford-health/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Luverne, Brainerd and 1 more, MN | $32.50-$52/hr | Dec 23 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Little Falls, MN](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-little-falls-mn?utm_source=github&utm_medium=therapy-jobs-list) | Little Falls, MN | $2327/wk | Dec 23 |
@@ -154,18 +155,16 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | Ivy Rehab | [Pediatric Occupational Therapist - St. Cloud, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-st-cloud-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Cloud, MN | $69260-$103890/yr | Dec 8 |
 | Aveanna Healthcare | [Home Health Occupational Therapist Full Time 15K Winona - Rochester, MN](https://carejobs.now/jobs/aveanna-healthcare/home-health-occupational-therapist-full-time-15k-winona-rochester-mn?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN | $95000-$110000/yr | Dec 7 |
 | Concentra | [Occupational Therapist PRN](https://carejobs.now/jobs/concentra/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coon Rapids, MN |  | Dec 5 |
-| Cassia | [Occupational Therapist Float OT](https://carejobs.now/jobs/cassia/occupational-therapist-float-ot?utm_source=github&utm_medium=therapy-jobs-list) | Starbuck, MN | $45-$53/hr | Dec 3 |
 
 ## Occupational therapy assistants
 
-**62 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.40 and $35.00, with $32.06 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**60 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.48 and $35.00, with $32.28 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Le Sueur, Clara City and 3 more, MN |  | Dec 29 |
 | Ivy Rehab | [Pediatric Occupational Therapist Assistant (COTA) - Maple Grove, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-assistant-cota-maple-grove-mn?utm_source=github&utm_medium=therapy-jobs-list) | Maple Grove, MN | $23.52-$35.28/hr | Dec 29 |
 | Adara Home Health | [Home Health Occupational Therapy Assistant](https://carejobs.now/jobs/adara-home-health/home-health-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mora, MN | $62,000 - $77,000 per year | Dec 28 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Le Sueur, Clara City and 3 more, MN |  | Dec 28 |
-| Ivy Rehab | [COTA - Maple Grove, MN](https://carejobs.now/jobs/ivy-rehab/cota-maple-grove-mn?utm_source=github&utm_medium=therapy-jobs-list) | Maple Grove, MN |  | Dec 25 |
 | Advantis Medical | [Travel Occupational Therapy Assistant - Preston, MN](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-preston-mn?utm_source=github&utm_medium=therapy-jobs-list) | Preston, MN | $1644/wk | Dec 24 |
 | Sanford Health | [Certified Occupational Therapy Assistant (COTA) - PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | New Hope, Albert Lea and 1 more, MN | $20.50-$38.50/hr | Dec 22 |
 | Aegis Therapies | [Home Health Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/home-health-occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wilmar, MN | $27 to $40 per hour | Dec 18 |
@@ -202,26 +201,25 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | Evolve Therapy Services | [Occupational Therapist Assistant (OTA) New Grad Friendly](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-assistant-ota-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Wabasso, MN |  | Oct 21 |
 | Benedictine | [Casual COTA](https://carejobs.now/jobs/benedictine/casual-cota?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN | $37.50/hour | Oct 19 |
 | Benedictine | [On-Call COTA](https://carejobs.now/jobs/benedictine/on-call-cota?utm_source=github&utm_medium=therapy-jobs-list) | St. Paul, MN |  | Oct 19 |
+| Big Stone Therapies | [Occupational Therapy Assistant - Start Up Team](https://carejobs.now/jobs/big-stone-therapies/occupational-therapy-assistant-start-up-team?utm_source=github&utm_medium=therapy-jobs-list) | Minnesota | $35-$45/hr | Oct 19 |
 
 ## Speech-language pathologists
 
-**98 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.98 and $52.50, with $48.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**95 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.91 and $52.50, with $48.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Ivy Rehab | [Pediatric Speech Language Pathologist PRN - St Louis Park, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-prn-st-louis-park-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $33.3-$49.95/hr | Dec 29 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Moose Lake, Buffalo Lake and 2 more, MN |  | Dec 28 |
 | Ivy Rehab | [Pediatric Speech Language Pathologist - Blaine, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-blaine-mn?utm_source=github&utm_medium=therapy-jobs-list) | Blaine, MN |  | Dec 25 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Marshall, MN](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-marshall-mn?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MN | $2267/wk | Dec 25 |
 | Mayo Clinic | [Speech Pathologist - Charter House Senior Living](https://carejobs.now/jobs/mayo-clinic/speech-pathologist-charter-house-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN | $37.33-$54.9/hr | Dec 24 |
 | Advantis Medical | [Travel Speech Language Pathologist - Alexandria, MN](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-alexandria-mn?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, MN | $2288/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist Outpatient - Marshall, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-marshall-mn?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MN | $2056/wk | Dec 23 |
 | Advantis Medical | [Travel Speech Language Pathologist - Marshall, MN](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-marshall-mn?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MN | $2167/wk | Dec 23 |
-| TRS Healthcare | [Travel Speech Language Pathologist - Clinic/Outpatient - Marshall, MN](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-clinic-outpatient-marshall-mn?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MN | $2248.86/wk | Dec 23 |
 | Allina Health | [Speech Language Pathologist](https://carejobs.now/jobs/allina-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, Coon Rapids and 2 more, MN |  | Dec 23 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Alexandria, MN](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-alexandria-mn?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, MN | $2427/wk | Dec 23 |
-| Aegis Therapies | [Speech Language Pathologist - Part Time](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Crosby, MN |  | Dec 18 |
 | Aegis Therapies | [Speech Language Pathologist - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Mounds View, Little Canada and 1 more, MN |  | Dec 18 |
+| Aegis Therapies | [Speech Language Pathologist (SLP) - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Orono and Little Falls, MN |  | Dec 18 |
 | Cassia | [Speech Language Pathologist Float SLP PRN](https://carejobs.now/jobs/cassia/speech-language-pathologist-float-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clarkfield and Starbuck, MN | $40-$50/hr | Dec 18 |
 | Cassia | [Speech Language Pathologist SLP Part-Time/PRN](https://carejobs.now/jobs/cassia/speech-language-pathologist-slp-part-time-prn?utm_source=github&utm_medium=therapy-jobs-list) | Dassel, MN | $36-$46/hr | Dec 18 |
 | Cassia | [Speech Language Pathologist SLP PRN](https://carejobs.now/jobs/cassia/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, Truman and 1 more, MN | $45-$75/hr | Dec 18 |
@@ -238,6 +236,7 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) PRN](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Grand Rapids, MN |  | Dec 10 |
 | Shriners Children's | [US - Speech Language Pathologist](https://carejobs.now/jobs/shriners-childrens/us-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Woodbury, MN |  | Dec 10 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Inpatient/Acute - Saint Cloud, MN](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-inpatient-acute-saint-cloud-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Cloud, MN | $2591.94/wk | Dec 9 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Burnsville, MN](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-burnsville-mn?utm_source=github&utm_medium=therapy-jobs-list) | Burnsville, MN | $2367/wk | Dec 4 |
 | Essentia Health | [Speech Language Pathologist (SLP) - Infant Feeding - Duluth, MN](https://carejobs.now/jobs/essentia-health/speech-language-pathologist-slp-infant-feeding-duluth-mn?utm_source=github&utm_medium=therapy-jobs-list) | Duluth, MN |  | Nov 25 |
 | Hennepin Healthcare | [Speech Language Pathologist - Adult - Casual](https://carejobs.now/jobs/hennepin-healthcare/speech-language-pathologist-adult-casual?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $37.84-$46.94/hr | Nov 25 |
 | Advantis Medical | [Travel Speech Language Pathologist - Rochester, MN](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-rochester-mn?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN | $2296/wk | Nov 21 |
@@ -249,4 +248,5 @@ Jump to: [Physical therapists](#physical-therapists) (261), [Physical therapist 
 | Rochester Restorative Care Center | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/rochester-restorative-care-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN | $50-$60/hr | Nov 11 |
 | Valley View Manor (Lamberton, MN) | [Speech Language Pathologist](https://carejobs.now/jobs/valley-view-manor-lamberton-mn/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lamberton, MN | $50-$55/hr | Nov 11 |
 | Bayshore Residence and Rehabilitation Center | [Speech Language Pathologist](https://carejobs.now/jobs/bayshore-residence-and-rehabilitation-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Duluth, MN | $45-$53/hr | Nov 11 |
+| Riverwood Healthcare | [Speech-Language Pathologist](https://carejobs.now/jobs/riverwood-healthcare/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Aitkin, MN | $32.47-$41.9/hr | Nov 5 |
 

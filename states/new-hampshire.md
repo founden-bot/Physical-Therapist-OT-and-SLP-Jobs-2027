@@ -1,45 +1,46 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in New Hampshire (2027)"
-description: "324 open therapy jobs in New Hampshire, at Cross Country Healthcare, Ventura MedStaff, Genesis HealthCare and others, with the pay each posting states. Updated every day."
+description: "325 open therapy jobs in New Hampshire, at Cross Country Healthcare, Genesis HealthCare, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in New Hampshire (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Manchester](../cities/manchester-nh.md) (18), [Keene](../cities/keene-nh.md) (15), [Portsmouth](../cities/portsmouth-nh.md) (15), [Concord](../cities/concord-nh.md) (14), [Laconia](../cities/laconia-nh.md) (11), [Nashua](../cities/nashua-nh.md) (11), [Salem](../cities/salem-nh.md) (10), [Bedford](../cities/bedford-nh.md) (9), [Lebanon](../cities/lebanon-nh.md) (9), [New London](../cities/new-london-nh.md) (9), [Rochester](../cities/rochester-nh.md) (7), [Conway](../cities/conway-nh.md) (6), [Derry](../cities/derry-nh.md) (5)
+By city: [Manchester](../cities/manchester-nh.md) (17), [Keene](../cities/keene-nh.md) (16), [Portsmouth](../cities/portsmouth-nh.md) (16), [Concord](../cities/concord-nh.md) (13), [Laconia](../cities/laconia-nh.md) (11), [Nashua](../cities/nashua-nh.md) (11), [Bedford](../cities/bedford-nh.md) (10), [Salem](../cities/salem-nh.md) (10), [Lebanon](../cities/lebanon-nh.md) (9), [New London](../cities/new-london-nh.md) (9), [Rochester](../cities/rochester-nh.md) (8), [Derry](../cities/derry-nh.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist assistants](#physical-therapist-assistants) (46), [Occupational therapists](#occupational-therapists) (56), [Occupational therapy assistants](#occupational-therapy-assistants) (15), [Speech-language pathologists](#speech-language-pathologists) (58)
+Jump to: [Physical therapists](#physical-therapists) (148), [Physical therapist assistants](#physical-therapist-assistants) (46), [Occupational therapists](#occupational-therapists) (55), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (60)
 
 ## Physical therapists
 
-**149 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.17 and $55.00, with $47.58 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**148 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.17 and $55.00, with $47.58 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 24 |
-| Home Healthcare and Hospice Community Services | [Physical Therapist](https://carejobs.now/jobs/home-healthcare-and-hospice-community-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH |  | Oct 9 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 29 |
+| Home Healthcare and Hospice Community Services | [Physical Therapist](https://carejobs.now/jobs/home-healthcare-and-hospice-community-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH |  | Oct 20 |
+| Advantis Medical | [Travel Physical Therapist - Wakefield, NH](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-wakefield-nh?utm_source=github&utm_medium=therapy-jobs-list) | Wakefield, NH | $2091/wk | Dec 30 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Union, NH](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-union-nh?utm_source=github&utm_medium=therapy-jobs-list) | Union, NH | $2057/wk | Dec 30 |
 | SolutionHealth | [Physical Therapist Clinical Leader - Hampshire Hills Outpatient Rehab - Full Time](https://carejobs.now/jobs/solutionhealth/physical-therapist-clinical-leader-hampshire-hills-outpatient-rehab-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Milford, NH |  | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Manchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $1,679-$2,573/wk | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Derry, NH](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-derry-nh?utm_source=github&utm_medium=therapy-jobs-list) | Derry, NH | $1882/wk | Dec 26 |
 | BAYADA Home Health Care | [Physical Therapist- Home Health](https://carejobs.now/jobs/bayada/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Bow, Windham and 1 more, NH |  | Dec 23 |
-| ARMStaffing | [Travel PT Physical Therapist - Conway, NH - $1910 Est. Wkly - Conway, NH](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-conway-nh-1910-est-wkly-conway-nh?utm_source=github&utm_medium=therapy-jobs-list) | Conway, NH | $1910.8/wk | Dec 23 |
 | ARMStaffing | [Travel PT Physical Therapist - New London, NH - $2379 Est. Wkly - New London, NH](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-new-london-nh-2379-est-wkly-new-london-nh?utm_source=github&utm_medium=therapy-jobs-list) | New London, NH | $2379/wk | Dec 23 |
 | CJ Physical Therapy & Pilates | [Physical Therapist - Outpatient Orthopedics](https://carejobs.now/jobs/cj-physical-therapy-and-pilates/physical-therapist-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH | $85000-$115000/yr | Dec 23 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Center Conway, NH](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-center-conway-nh?utm_source=github&utm_medium=therapy-jobs-list) | Conway, NH | $1,446-$2,127/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapist Inpatient - New London, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-new-london-nh?utm_source=github&utm_medium=therapy-jobs-list) | New London, NH | $2440/wk | Dec 22 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - New London, NH](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-new-london-nh?utm_source=github&utm_medium=therapy-jobs-list) | New London, NH | $2377.38/wk | Dec 22 |
-| Fusion Physical Therapy Partners | [Physical Therapist](https://carejobs.now/jobs/fusion-physical-therapy-partners/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, Hanover and 8 more, NH |  | Dec 21 |
+| Fusion Physical Therapy Partners | [Physical Therapist](https://carejobs.now/jobs/fusion-physical-therapy-partners/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, Hanover and 7 more, NH |  | Dec 21 |
 | Mass General Brigham | [Physical Therapist O/P Durham](https://carejobs.now/jobs/mass-general-brigham/physical-therapist-o-p-durham?utm_source=github&utm_medium=therapy-jobs-list) | Durham, NH | $71,822.40 - $109,470.40/year | Dec 21 |
 | ARMStaffing | [Travel PT Physical Therapist - Derry, NH - $1938 Est. Wkly - Derry, NH](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-derry-nh-1938-est-wkly-derry-nh?utm_source=github&utm_medium=therapy-jobs-list) | Derry, NH | $1938/wk | Dec 20 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Keene, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2296/wk | Dec 18 |
 | Advantis Medical | [Travel Physical Therapist - Keene, NH](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2,261-$2,542/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Laconia, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-laconia-nh?utm_source=github&utm_medium=therapy-jobs-list) | Laconia, NH | $2609/wk | Dec 18 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Keene, NH](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2243.82/wk | Dec 18 |
+| ARMStaffing | [Travel PT Physical Therapist - Keene, NH - $2419 Est. Wkly - Keene, NH](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-keene-nh-2419-est-wkly-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2419/wk | Dec 18 |
 | Elara Caring | [Physical Therapist PT Home Health](https://carejobs.now/jobs/elara-caring/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Exeter, NH |  | Dec 18 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Nashua, NH |  | Dec 17 |
 | Select Medical | [Physical Therapist-OP/Ortho-Sign On Bonus!](https://carejobs.now/jobs/select-medical/physical-therapist-op-ortho-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | New London, Portsmouth and 1 more, NH |  | Dec 17 |
@@ -57,7 +58,6 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 | Mass General Brigham | [Physical Therapist](https://carejobs.now/jobs/mass-general-brigham/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, NH |  | Dec 11 |
 | Dartmouth Health | [Neurologic Physical Therapist, Outpatient - Full-time](https://carejobs.now/jobs/dartmouth-health/neurologic-physical-therapist-outpatient-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH |  | Dec 8 |
 | Pathways Healthcare | [Physical Therapist - Home Health](https://carejobs.now/jobs/pathways-healthcare/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Londonderry, NH |  | Dec 7 |
-| Advantis Medical | [Travel Physical Therapist - Manchester, NH](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $1,809-$2,490/wk | Dec 4 |
 | Fusion Physical Therapy Partners | [Physical Therapist - Sign-On Bonus Eligible](https://carejobs.now/jobs/fusion-physical-therapy-partners/physical-therapist-sign-on-bonus-eligible?utm_source=github&utm_medium=therapy-jobs-list) | Pelham, NH |  | Dec 2 |
 | Genesis HealthCare | [Physical Therapist (PT)](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, Franklin and 13 more, NH |  | Dec 1 |
 | Genesis HealthCare | [Physical Therapist (PT) - Mobile Outpatient](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt-mobile-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Hudson, Hampton and 7 more, NH |  | Dec 1 |
@@ -65,7 +65,7 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 
 ## Physical therapist assistants
 
-**46 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.00 and $38.88, with $37.13 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**46 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $38.88, with $37.13 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -80,7 +80,6 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Salem, NH](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-salem-nh?utm_source=github&utm_medium=therapy-jobs-list) | Salem, NH | $1804/wk | Dec 17 |
 | TRS Healthcare | [Travel Physical Therapy Assistant - Rehab Inpatient - Littleton, NH](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-rehab-inpatient-littleton-nh?utm_source=github&utm_medium=therapy-jobs-list) | Littleton, NH | $1712.82/wk | Dec 16 |
 | ARMStaffing | [Travel PTA Physical Therapist Assistant - Conway, NH - $1319 Est. Wkly - Conway, NH](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-conway-nh-1319-est-wkly-conway-nh?utm_source=github&utm_medium=therapy-jobs-list) | Conway, NH | $1319.3/wk | Dec 16 |
-| ARMStaffing | [Travel PTA Physical Therapist Assistant - Glen, NH - $1319 Est. Wkly - Glen, NH](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-glen-nh-1319-est-wkly-glen-nh?utm_source=github&utm_medium=therapy-jobs-list) | Glen, NH | $1319.3/wk | Dec 16 |
 | Select Medical | [Physical Therapist Assistant-OP/Ortho-Sign On Bonus!](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-op-ortho-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Glen, NH | $30-$40/hr | Dec 15 |
 | Select Medical | [Physical Therapist Assistant-Sign On Bonus!](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Conway, NH | $30-$40/hr | Dec 15 |
 | BrightSpring Health Services | [Physical Therapist Assistant - PTA](https://carejobs.now/jobs/brightspring-health-services/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Laconia, Merrimack and 1 more, NH |  | Dec 5 |
@@ -90,6 +89,7 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 | Genesis HealthCare | [Physical Therapy Assistant (Journey Travel) - PTA](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-journey-travel-pta?utm_source=github&utm_medium=therapy-jobs-list) | New Hampshire | $45.00 - $50.00 /Hr | Nov 20 |
 | Genesis HealthCare | [Physical Therapy Assistant (PTA) - Mobile Outpatient](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-pta-mobile-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Laconia, Nashua and 1 more, NH | $35-$44/hr | Nov 17 |
 | FOX Rehabilitation | [Physical Therapist Assistant - Dover, NH](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-dover-nh?utm_source=github&utm_medium=therapy-jobs-list) | New Hampshire | $21.63 - $33.65/hour | Nov 17 |
+| Coordinated Therapy Solutions | [physical therapist assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, NH |  | Nov 11 |
 | Alpine Healthcare Center | [PRN PTA](https://carejobs.now/jobs/alpine-healthcare-center/prn-pta?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH |  | Nov 11 |
 | UnitedHealth Group | [Physical Therapist Assistant - $2500 Bonus Availab](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-2500-bonus-availab?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH | $29.40 - $44.10 hourly | Nov 6 |
 | Birch Healthcare Center | [full-time PTA](https://carejobs.now/jobs/birch-healthcare-center/full-time-pta?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, NH |  | Oct 29 |
@@ -109,11 +109,13 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 
 ## Occupational therapists
 
-**56 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.12 and $53.00, with $48.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**55 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.12 and $50.75, with $47.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Concord, NH |  | Dec 28 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Concord, NH |  | Dec 29 |
+| Cross Country Healthcare | [Travel Occupational Therapist SNF - Lebanon, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-lebanon-nh?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH | $2350/wk | Dec 29 |
+| Concord Hospital | [Occupational Therapist Inpatient / Per Diem / Day](https://carejobs.now/jobs/concord-hospital/occupational-therapist-inpatient-per-diem-day?utm_source=github&utm_medium=therapy-jobs-list) | Laconia and Franklin, NH |  | Dec 29 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Manchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $2413/wk | Dec 28 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Claremont, NH](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-claremont-nh?utm_source=github&utm_medium=therapy-jobs-list) | Claremont, NH | $2087/wk | Dec 24 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - North Haverhill, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-north-haverhill-nh?utm_source=github&utm_medium=therapy-jobs-list) | North Haverhill, NH | $2706/wk | Dec 23 |
@@ -121,7 +123,6 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Derry, NH |  | Dec 17 |
 | Covenant Health (New England) | [Occupational Therapist- Rehab- 20 Hours Weekly](https://carejobs.now/jobs/covenant-health-new-england/occupational-therapist-rehab-20-hours-weekly?utm_source=github&utm_medium=therapy-jobs-list) | Nashua, NH |  | Dec 17 |
 | BrightSpring Health Services | [Occupational Therapist / OT](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Keene, Concord and 1 more, NH |  | Dec 16 |
-| Ventura MedStaff | [Travel Occupational Therapist (OT) - Winchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-winchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Winchester, NH | $2187/wk | Dec 16 |
 | Select Medical | [Occupational Therapist-Outpatient](https://carejobs.now/jobs/select-medical/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Conway, NH |  | Dec 15 |
 | Lake Sunapee VNA | [Occupational Therapist (OT)](https://carejobs.now/jobs/lake-sunapee-vna/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Claremont, NH |  | Dec 15 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Winchester, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-winchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Winchester, NH | $2152/wk | Dec 14 |
@@ -145,21 +146,21 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 | Northeast Rehabilitation Hospital Network | [Occupational Therapist](https://carejobs.now/jobs/northeast-rehabilitation-hospital-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, Manchester and 1 more, NH | up to $60/hr | Nov 3 |
 | Birch Healthcare Center | [Occupational Therapist](https://carejobs.now/jobs/birch-healthcare-center/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, NH |  | Oct 29 |
 | Applied ABC | [Occupational Therapist](https://carejobs.now/jobs/applied-abc/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $45-$58/hr | Oct 29 |
-| Therapy Spot | [Occupational Therapist](https://carejobs.now/jobs/therapy-spot/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Concord, Manchester and 1 more, NH | $40-$75/hr | Oct 29 |
-| Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Lebanon, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-lebanon-nh?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH | $2318/wk | Oct 23 |
 | Lakes Region Visiting Nurse Association | [Occupational Therapist](https://carejobs.now/jobs/lakes-region-visiting-nurse-association/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Meredith, NH |  | Oct 21 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Lebanon, NH](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-lebanon-nh?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH | $2243.82/wk | Oct 19 |
 | Dartmouth Health | [Occupational Therapist - Inpatient Psychiatry](https://carejobs.now/jobs/dartmouth-health/occupational-therapist-inpatient-psychiatry?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH |  | Oct 19 |
 | Dartmouth Health | [Occupational Therapist - Inpatient - Rehab - Med Occ Therapy](https://carejobs.now/jobs/dartmouth-health/occupational-therapist-inpatient-rehab-med-occ-therapy?utm_source=github&utm_medium=therapy-jobs-list) | New London, NH |  | Oct 19 |
-| Concord Hospital | [Occupational Therapist 1 OP / Part time - 32 hours / Day / Gilford & Meredith](https://carejobs.now/jobs/concord-hospital/occupational-therapist-1-op-part-time-32-hours-day-gilford-meredith?utm_source=github&utm_medium=therapy-jobs-list) | Meredith and Gilford, NH |  | Oct 19 |
 | Evolve Therapy Services | [Occupational Therapist (OT) In House SNF (Relo) Tupper Lake NY](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf-relo-tupper-lake-ny?utm_source=github&utm_medium=therapy-jobs-list) | Lee, NH | $40-$60/hr | Oct 15 |
+| SolutionHealth | [Occupational Therapist - Inpatient/Hospital - Per Diem](https://carejobs.now/jobs/solutionhealth/occupational-therapist-inpatient-hospital-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH |  | Aug 14 |
+| Valley Regional Hospital | [Occupational Therapist](https://carejobs.now/jobs/valley-regional-hospital/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Claremont, NH | $34.73 - $53.83/hour | Aug 14 |
 
 ## Occupational therapy assistants
 
-**15 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.83 and $36.13, with $34.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**16 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.83 and $36.13, with $34.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Coordinated Therapy Solutions | [Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 29 |
 | UnitedHealth Group | [OT Assistant](https://carejobs.now/jobs/unitedhealth-group/ot-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Somersworth, NH | $23.16-$44.39/hr | Dec 18 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Manchester, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $1,526-$1,690/wk | Dec 17 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Jaffrey, NH |  | Dec 17 |
@@ -178,10 +179,11 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 
 ## Speech-language pathologists
 
-**58 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.27 and $55.00, with $50.90 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**60 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.27 and $55.00, with $50.90 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Coordinated Therapy Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/coordinated-therapy-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bedford, NH |  | Dec 29 |
 | Northeast Rehabilitation Hospital Network | [Speech Therapist](https://carejobs.now/jobs/northeast-rehabilitation-hospital-network/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, Portsmouth and 1 more, NH | $36-$55/hr | Dec 21 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Keene, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2,152-$2,302/wk | Dec 18 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Keene, NH](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2327/wk | Dec 18 |
@@ -221,5 +223,4 @@ Jump to: [Physical therapists](#physical-therapists) (149), [Physical therapist 
 | TRS Healthcare | [Travel Speech Language Pathologist - Clinic/Outpatient - New London, NH](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-clinic-outpatient-new-london-nh?utm_source=github&utm_medium=therapy-jobs-list) | New London, NH | $2566.02/wk | Oct 19 |
 | Dartmouth Health | [Speech Pathologist - Pediatric](https://carejobs.now/jobs/dartmouth-health/speech-pathologist-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH |  | Oct 19 |
 | Dartmouth Health | [Speech Pathologist - Rehab Med Speech Therapy](https://carejobs.now/jobs/dartmouth-health/speech-pathologist-rehab-med-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) | New London, NH |  | Oct 19 |
-| Concord Hospital | [Speech Language Pathologist 1 / Per Diem / Day](https://carejobs.now/jobs/concord-hospital/speech-language-pathologist-1-per-diem-day?utm_source=github&utm_medium=therapy-jobs-list) | Laconia, NH |  | Oct 19 |
 

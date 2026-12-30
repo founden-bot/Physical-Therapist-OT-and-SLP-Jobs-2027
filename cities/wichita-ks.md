@@ -5,21 +5,21 @@ description: "40 open therapy jobs in Wichita, Kansas, with the pay each posting
 
 # Physical Therapist, OT and SLP Jobs in Wichita, KS (2027)
 
-**40 open therapy jobs in Wichita, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**40 open therapy jobs in Wichita, KS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Kansas](../states/kansas.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Ascension | [Speech Language Pathologist](https://carejobs.now/jobs/ascension/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Upstream Rehabilitation | [Physical Therapist - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | $75,000-$100,000/yr | Dec 28 |
 | VitalCaring | [Physical Therapist PT](https://carejobs.now/jobs/vitalcaring/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Wichita, KS](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-wichita-ks?utm_source=github&utm_medium=therapy-jobs-list) | $2,005-$2,227/wk | Dec 26 |

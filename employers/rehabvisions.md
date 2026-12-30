@@ -5,9 +5,9 @@ description: "Open therapy jobs at RehabVisions, with the pay each posting state
 
 # RehabVisions: therapy jobs (2027)
 
-**14 open therapy jobs at RehabVisions on this list. Updated Dec 29, 2026.** [RehabVisions on CareJobs.Now](https://carejobs.now/employers/rehabvisions?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**13 open therapy jobs at RehabVisions on this list. Updated Dec 30, 2026.** [RehabVisions on CareJobs.Now](https://carejobs.now/employers/rehabvisions?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "Open therapy jobs at RehabVisions, with the pay each posting state
 | [Physical Therapist Assistant - Hospital IP/OP](https://carejobs.now/jobs/rehabvisions/physical-therapist-assistant-hospital-ip-op?utm_source=github&utm_medium=therapy-jobs-list) | Williston, ND | $28 - $38 per hour | Nov 5 |
 | [Physical Therapist Assistant - SNF/ALF](https://carejobs.now/jobs/rehabvisions/physical-therapist-assistant-snf-alf?utm_source=github&utm_medium=therapy-jobs-list) | Velva, ND | $28/hr - $36/hr | Nov 5 |
 | [Speech Language Pathologist - Hospital IP/OP](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist-hospital-ip-op?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND | $38-$50/hr | Nov 5 |
-| [Speech Language Pathologist-Hospital Acute Care/OP](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist-hospital-acute-care-op?utm_source=github&utm_medium=therapy-jobs-list) | Oregon | $45/hr - $56/hr | Nov 5 |

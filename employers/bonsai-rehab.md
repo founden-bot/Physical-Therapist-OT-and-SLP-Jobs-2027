@@ -5,9 +5,9 @@ description: "Open therapy jobs at Bonsai Rehab, with the pay each posting state
 
 # Bonsai Rehab: therapy jobs (2027)
 
-**11 open therapy jobs at Bonsai Rehab on this list. Updated Dec 29, 2026.** [Bonsai Rehab on CareJobs.Now](https://carejobs.now/employers/bonsai-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**11 open therapy jobs at Bonsai Rehab on this list. Updated Dec 30, 2026.** [Bonsai Rehab on CareJobs.Now](https://carejobs.now/employers/bonsai-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 

@@ -1,38 +1,36 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Louisiana (2027)"
-description: "405 open therapy jobs in Louisiana, at Ochsner Health, UnitedHealth Group, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "406 open therapy jobs in Louisiana, at Ochsner Health, UnitedHealth Group, Moreau Physical Therapy and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Shreveport](../cities/shreveport-la.md) (32), [Alexandria](../cities/alexandria-la.md) (14), [Baton Rouge](../cities/baton-rouge-la.md) (14), [New Orleans](../cities/new-orleans-la.md) (14), [Lake Charles](../cities/lake-charles-la.md) (11), [Houma](../cities/houma-la.md) (9), [Hammond](../cities/hammond-la.md) (8), [Jefferson](../cities/jefferson-la.md) (8), [Lafayette](../cities/lafayette-la.md) (8), [Zachary](../cities/zachary-la.md) (8), [Covington](../cities/covington-la.md) (6), [Metairie](../cities/metairie-la.md) (6), [Morgan City](../cities/morgan-city-la.md) (5)
+By city: [Shreveport](../cities/shreveport-la.md) (32), [Baton Rouge](../cities/baton-rouge-la.md) (14), [New Orleans](../cities/new-orleans-la.md) (14), [Alexandria](../cities/alexandria-la.md) (13), [Lake Charles](../cities/lake-charles-la.md) (11), [Houma](../cities/houma-la.md) (9), [Hammond](../cities/hammond-la.md) (8), [Jefferson](../cities/jefferson-la.md) (8), [Lafayette](../cities/lafayette-la.md) (8), [Zachary](../cities/zachary-la.md) (7), [Covington](../cities/covington-la.md) (6), [Metairie](../cities/metairie-la.md) (6), [Morgan City](../cities/morgan-city-la.md) (5), [Natchitoches](../cities/natchitoches-la.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist assistants](#physical-therapist-assistants) (62), [Occupational therapists](#occupational-therapists) (85), [Occupational therapy assistants](#occupational-therapy-assistants) (25), [Speech-language pathologists](#speech-language-pathologists) (59)
+Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist assistants](#physical-therapist-assistants) (62), [Occupational therapists](#occupational-therapists) (86), [Occupational therapy assistants](#occupational-therapy-assistants) (25), [Speech-language pathologists](#speech-language-pathologists) (59)
 
 ## Physical therapists
 
-**174 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.87 and $53.50, with $49.50 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**174 open in Louisiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.87 and $53.50, with $49.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist, Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, DeRidder and 3 more, LA |  | Dec 22 |
+| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, DeRidder and 3 more, LA |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist PT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Nov 17 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Lady of the Sea General Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-lady-of-the-sea-general-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Cut Off, LA |  | Jul 16 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at West Jefferson Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-west-jefferson-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Marrero, LA |  | Jul 13 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Lane Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-lane-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Jun 23 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, LA |  | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, LA |  | Dec 30 |
+| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge and Houma, LA | $57,600-$166,400/yr | Dec 29 |
+| UnitedHealth Group | [PRN Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bunkie and Jonesville, LA |  | Dec 29 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Dec 28 |
-| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Monroe, LA |  | Dec 28 |
+| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Monroe, LA | $93,000-$153,600/yr | Dec 28 |
 | LCMC Health | [Physical Therapist Inpatient Rehab FT](https://carejobs.now/jobs/lcmc-health/physical-therapist-inpatient-rehab-ft?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 28 |
 | TRS Healthcare | [Travel Physical Therapist - Home Health - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-home-health-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $3050.58/wk | Dec 27 |
 | Limitlessli | [Outpatient Orthopedic Physical Therapist](https://carejobs.now/jobs/limitlessli/outpatient-orthopedic-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West, LA |  | Dec 24 |
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge and Houma, LA | $57,600-$166,400/yr | Dec 24 |
 | Elara Caring | [PRN PT Home Health](https://carejobs.now/jobs/elara-caring/prn-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Natchitoches, LA |  | Dec 23 |
 | Ochsner Health | [Physical Therapist - Acute Care - Full Time - Ochsner St. Mary](https://carejobs.now/jobs/ochsner-health/physical-therapist-acute-care-full-time-ochsner-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 23 |
 | Ochsner Health | [Physical Therapist - Acute Care - PRN - Ochsner St. Mary](https://carejobs.now/jobs/ochsner-health/physical-therapist-acute-care-prn-ochsner-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 23 |
@@ -68,17 +66,16 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 
 ## Physical therapist assistants
 
-**62 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.45 and $38.38, with $36.22 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**62 open in Louisiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.45 and $38.38, with $36.22 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Alexandria, LA |  | Dec 18 |
+| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Alexandria, LA |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, LA |  | Dec 18 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA - Part-time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Sulphur, LA |  | Dec 28 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Sulphur, LA |  | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sulphur, LA |  | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Lake Charles, LA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-lake-charles-la?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA | $1755/wk | Dec 25 |
 | UnitedHealth Group | [Physical Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Mansfield, LA | $24-$47.88/hr | Dec 22 |
-| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Dec 21 |
 | Humana | [Home Health Physical Therapist Assistant PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Houma and Lake Charles, LA | $57,600-$105,000/yr | Dec 21 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, New Iberia and 4 more, LA |  | Dec 17 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Alexandria, LA](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1359/wk | Dec 17 |
@@ -103,6 +100,7 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 | Ochsner Health | [Physical Therapy Assistant (PTA) - OLGMC Physical Therapy - PRN](https://carejobs.now/jobs/ochsner-health/physical-therapy-assistant-pta-olgmc-physical-therapy-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Nov 4 |
 | Topaz Fiscal Services | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/topaz-fiscal-services/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Oct 30 |
 | Franklin Medical Center | [Physical Therapist Assistant - PRN](https://carejobs.now/jobs/franklin-medical-center/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Winnsboro, LA |  | Oct 29 |
+| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Oct 28 |
 | Terrebonne General Health System | [Physical Therapy Assistant Resource Pool](https://carejobs.now/jobs/terrebonne-general-health-system/physical-therapy-assistant-resource-pool?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Oct 19 |
 | FMOL Health | [Physical Therapy Assistant](https://carejobs.now/jobs/fmol-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Monroe, LA |  | Oct 14 |
 | LCMC Health | [Licensed Physical Therapist Assistant PRN](https://carejobs.now/jobs/lcmc-health/licensed-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, LA |  | Sep 25 |
@@ -115,15 +113,14 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 
 ## Occupational therapists
 
-**85 open in Louisiana. Updated Dec 29, 2026.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**86 open in Louisiana. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Mansfield, LA |  | Dec 28 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Lane Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-lane-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Nov 12 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at West Jefferson Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-west-jefferson-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Marrero, LA |  | Sep 24 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Dec 28 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Dec 29 |
 | Shriners Children's | [Occupational Therapist](https://carejobs.now/jobs/shriners-childrens/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 27 |
+| Elara Caring | [PRN OT Home Health](https://carejobs.now/jobs/elara-caring/prn-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Natchitoches and Gonzales, LA |  | Dec 23 |
 | Aegis Therapies | [Occupational Therapist](https://carejobs.now/jobs/aegis-therapies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 22 |
 | Lake Charles Memorial Health System | [Occupational Therapist- PRN](https://carejobs.now/jobs/lake-charles-memorial-health-system/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 19 |
 | Aegis Therapies | [Occupational Therapist / OT - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 18 |
@@ -146,6 +143,7 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 | FOX Rehabilitation | [Occupational Therapist – Baton Rouge, LA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-baton-rouge-la?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 17 |
 | Ochsner Health | [Occupational Therapist - CHT (Outpatient) - Ochsner Therapy & Wellness - Baptist](https://carejobs.now/jobs/ochsner-health/occupational-therapist-cht-outpatient-ochsner-therapy-wellness-baptist?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Nov 16 |
 | LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Lane Regional Medical Center, PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-lane-regional-medical-center-prn?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Nov 12 |
+| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Lane Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-lane-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Nov 12 |
 | Seaside Health System | [PRN Occupational Therapist](https://carejobs.now/jobs/seaside-health-system/prn-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 11 |
 | FOX Rehabilitation | [Occupational Therapist – Thibodaux, LA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-thibodaux-la?utm_source=github&utm_medium=therapy-jobs-list) | Louisiana |  | Nov 11 |
 | Moreau Physical Therapy | [Occupational Therapist - New Orleans, LA](https://carejobs.now/jobs/moreau-physical-therapy/occupational-therapist-new-orleans-la?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Nov 10 |
@@ -159,17 +157,16 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 | Ochsner Health | [Occupational Therapist- Acute- PRN- Ochsner Medical Center - Baton Rouge](https://carejobs.now/jobs/ochsner-health/occupational-therapist-acute-prn-ochsner-medical-center-baton-rouge?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 4 |
 | Catholic Charities Archdiocese of New Orleans | [Occupational Therapist - New Orleans, LA](https://carejobs.now/jobs/catholic-charities-archdiocese-of-new-orleans/occupational-therapist-new-orleans-la?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Nov 3 |
 | Topaz Fiscal Services | [Occupational Therapist](https://carejobs.now/jobs/topaz-fiscal-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Oct 29 |
-| Franklin Medical Center | [Occupational Therapist- Part Time](https://carejobs.now/jobs/franklin-medical-center/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Winnsboro, LA |  | Oct 29 |
 
 ## Occupational therapy assistants
 
-**25 open in Louisiana. Updated Dec 29, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**25 open in Louisiana. Updated Dec 30, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | Dec 28 |
 | LCMC Health | [Certified Occupational Therapy Assistant - PRN Float](https://carejobs.now/jobs/lcmc-health/certified-occupational-therapy-assistant-prn-float?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 24 |
-| Aegis Therapies | [Occupational Therapy Assistant /COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | New Iberia, Patterson and 3 more, LA |  | Dec 17 |
 | Select Medical | [Certified Occupational Therapy Assistant (COTA) - Per Diem](https://carejobs.now/jobs/select-medical/certified-occupational-therapy-assistant-cota-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson, LA |  | Dec 17 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Shreveport](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-shreveport?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 17 |
@@ -193,7 +190,7 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 
 ## Speech-language pathologists
 
-**59 open in Louisiana. Updated Dec 29, 2026.** The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**59 open in Louisiana. Updated Dec 30, 2026.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -201,10 +198,9 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 | UnitedHealth Group | [Speech Language Pathologist SLP](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | Dec 23 |
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 17 |
 | Elara Caring | [PRN SLP Home Health](https://carejobs.now/jobs/elara-caring/prn-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Many and Natchitoches, LA |  | Dec 23 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Lake Charles, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-lake-charles-la?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 23 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy Pediatric - Alexandria, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-pediatric-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | May 21 |
 | Opelousas General Health System | [Speech and Language Pathologist](https://carejobs.now/jobs/opelousas-general-health-system/speech-and-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Opelousas, LA |  | Dec 28 |
 | Legacy Nursing and Rehabilitation | [Speech-Language Pathologist (SLP) - Port Allen, LA](https://carejobs.now/jobs/legacy-nursing-and-rehabilitation/speech-language-pathologist-slp-port-allen-la?utm_source=github&utm_medium=therapy-jobs-list) | Port Allen, LA |  | Dec 28 |
+| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Lake Charles, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-lake-charles-la?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 23 |
 | Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $59,300-$129,300/yr | Dec 21 |
 | Humana | [Speech Language Pathologist](https://carejobs.now/jobs/humana/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Coushatta, LA | $76,900-$152,800/yr | Dec 21 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Vivian, LA |  | Dec 17 |
@@ -230,6 +226,7 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 | Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Alexandria, LA |  | Oct 21 |
 | Select Medical | [Speech Language Pathologist (CCC) - PRN](https://carejobs.now/jobs/select-medical/speech-language-pathologist-ccc-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lacombe, LA |  | Oct 19 |
 | Select Medical | [Speech Language Pathologist (SLP - CCC) - PRN](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp-ccc-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson, LA | $45-$59/hr | Oct 19 |
+| Terrebonne General Health System | [Speech Therapist Resource Pool](https://carejobs.now/jobs/terrebonne-general-health-system/speech-therapist-resource-pool?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Oct 19 |
 | VitalCaring | [Speech Language Pathologist, SLP - Home Health - PRN](https://carejobs.now/jobs/vitalcaring/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City and Bossier City, LA |  | Oct 16 |
 | Moreau Physical Therapy | [Pediatric Speech Language Pathologist - Opelousas, LA](https://carejobs.now/jobs/moreau-physical-therapy/pediatric-speech-language-pathologist-opelousas-la?utm_source=github&utm_medium=therapy-jobs-list) | Opelousas, LA |  | Oct 12 |
 | Moreau Physical Therapy | [Pediatric Speech Language Pathologist - Plaquemine, LA](https://carejobs.now/jobs/moreau-physical-therapy/pediatric-speech-language-pathologist-plaquemine-la?utm_source=github&utm_medium=therapy-jobs-list) | Plaquemine, LA |  | Oct 12 |
@@ -237,6 +234,5 @@ Jump to: [Physical therapists](#physical-therapists) (174), [Physical therapist 
 | Intensive Specialty Hospital | [Speech Therapist (SLP)](https://carejobs.now/jobs/intensive-specialty-hospital/speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Oct 9 |
 | FMOL Health | [Speech Pathologist-Pediatric Developmental Therapy Center at College](https://carejobs.now/jobs/fmol-health/speech-pathologist-pediatric-developmental-therapy-center-at-college?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Sep 15 |
 | LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Lady of the Sea General Hospital, PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-lady-of-the-sea-general?utm_source=github&utm_medium=therapy-jobs-list) | Cut Off, LA |  | Aug 25 |
-| Terrebonne General Health System | [Speech Therapist Resource Pool](https://carejobs.now/jobs/terrebonne-general-health-system/speech-therapist-resource-pool?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Aug 12 |
 | FMOL Health | [Speech Pathologist 1 PRN FLT Main Campus](https://carejobs.now/jobs/fmol-health/speech-pathologist-1-prn-flt-main-campus?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Jul 14 |
 

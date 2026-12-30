@@ -5,15 +5,14 @@ description: "Open therapy jobs at Virtua Health, with the pay each posting stat
 
 # Virtua Health: therapy jobs (2027)
 
-**8 open therapy jobs at Virtua Health on this list. Updated Dec 29, 2026.** [Virtua Health on CareJobs.Now](https://carejobs.now/employers/virtua-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**7 open therapy jobs at Virtua Health on this list. Updated Dec 30, 2026.** [Virtua Health on CareJobs.Now](https://carejobs.now/employers/virtua-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Occupational Therapy Assistant (COTA), Outpatient Rehab - (Per Diem) Hand treatment experience Preferred!](https://carejobs.now/jobs/virtua-health/occupational-therapy-assistant-cota-outpatient-rehab-per-diem-hand-treatment-experience?utm_source=github&utm_medium=therapy-jobs-list) | Moorestown Township, NJ |  | Dec 22, 2025 |
 | [Physical Therapist (PT), Outpatient Rehab - Full Time (40hrs/week), West Deptford](https://carejobs.now/jobs/virtua-health/physical-therapist-pt-outpatient-rehab-full-time-40hrs-week-west-deptford?utm_source=github&utm_medium=therapy-jobs-list) | West Deptford Township, NJ |  | Dec 22 |
 | [Occupational Therapist (OT), Home Health - Part Time (20hrs/week)](https://carejobs.now/jobs/virtua-health/occupational-therapist-ot-home-health-part-time-20hrs-week?utm_source=github&utm_medium=therapy-jobs-list) | Marlton, NJ |  | Dec 21 |
 | [Physical Therapist (PT), Outpatient at Home - Full Time (40hrs/week)](https://carejobs.now/jobs/virtua-health/physical-therapist-pt-outpatient-at-home-full-time-40hrs-week?utm_source=github&utm_medium=therapy-jobs-list) | Marlton, NJ |  | Dec 21 |

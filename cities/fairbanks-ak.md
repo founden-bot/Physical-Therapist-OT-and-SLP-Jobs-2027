@@ -5,9 +5,9 @@ description: "20 open therapy jobs in Fairbanks, Alaska, with the pay each posti
 
 # Physical Therapist, OT and SLP Jobs in Fairbanks, AK (2027)
 
-**20 open therapy jobs in Fairbanks, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Alaska: [physical therapists](https://carejobs.now/occupations/physical-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
+**20 open therapy jobs in Fairbanks, AK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Alaska: [physical therapists](https://carejobs.now/occupations/physical-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alaska](../states/alaska.md) · [All therapy jobs](../README.md)
 

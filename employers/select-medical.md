@@ -5,9 +5,9 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 
 # Select Medical: therapy jobs (2027)
 
-**77 open therapy jobs at Select Medical on this list. Updated Dec 29, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**77 open therapy jobs at Select Medical on this list. Updated Dec 30, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -27,7 +27,7 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 | [Physical Therapist - Industrial Rehab](https://carejobs.now/jobs/select-medical/physical-therapist-industrial-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Stratford, CT | $85,000.00 - $100,000.00 /Yr | Dec 17 |
 | [Physical Therapist - Ortho/Oncology](https://carejobs.now/jobs/select-medical/physical-therapist-ortho-oncology?utm_source=github&utm_medium=therapy-jobs-list) | Payson, Tucson and 1 more, AZ |  | Dec 17 |
 | [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wetumpka and Montgomery, AL |  | Dec 17 |
-| [Physical Therapist - Pelvic Health](https://carejobs.now/jobs/select-medical/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, Fountain and 1 more, CO |  | Dec 17 |
+| [Physical Therapist - Pelvic Health](https://carejobs.now/jobs/select-medical/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Poland, Saco and 10 more, ME |  | Dec 17 |
 | [Physical Therapist - Per Diem](https://carejobs.now/jobs/select-medical/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springdale, AR |  | Dec 17 |
 | [Physical Therapist - part-time](https://carejobs.now/jobs/select-medical/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Scottsdale, AZ |  | Dec 17 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla and Fairbanks, AK |  | Dec 17 |
@@ -66,9 +66,9 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 | [Lymphedema Certified Occupational Therapist](https://carejobs.now/jobs/select-medical/lymphedema-certified-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, WV | $72,800.00 - $85,000.00 /Yr | Dec 8 |
 | [Speech Language Pathologist](https://carejobs.now/jobs/select-medical/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 8 |
 | [Speech Language Pathologist - Pediatrics](https://carejobs.now/jobs/select-medical/speech-language-pathologist-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Altoona, IA |  | Dec 8 |
-| [Speech Language Pathologist / PRN](https://carejobs.now/jobs/select-medical/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Tucson and Peoria, AZ |  | Dec 8 |
+| [Speech Language Pathologist / PRN](https://carejobs.now/jobs/select-medical/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY |  | Dec 8 |
 | [COTA- PRN](https://carejobs.now/jobs/select-medical/cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake St. Louis, MO | $23/hour | Dec 5 |
-| [Speech Language Pathologist - Per Diem](https://carejobs.now/jobs/select-medical/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Fort Wayne, IN |  | Dec 5 |
+| [Speech Language Pathologist - Per Diem](https://carejobs.now/jobs/select-medical/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV |  | Dec 5 |
 | [Certified Occupational Therapist Assistant (COTA) - PRN](https://carejobs.now/jobs/select-medical/certified-occupational-therapist-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Scottsdale, AZ | $33-$40/hr | Dec 3 |
 | [Occupational Therapist-Full-time](https://carejobs.now/jobs/select-medical/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV |  | Dec 3 |
 | [Physical Therapist - Part time (32 hours/week)](https://carejobs.now/jobs/select-medical/physical-therapist-part-time-32-hours-week?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE | $33/hr | Nov 26 |

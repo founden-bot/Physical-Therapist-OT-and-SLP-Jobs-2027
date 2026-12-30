@@ -1,49 +1,51 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Oregon (2027)"
-description: "470 open therapy jobs in Oregon, at PACS Group, Ventura MedStaff, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "474 open therapy jobs in Oregon, at PACS Group, Ventura MedStaff, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Oregon (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (39), [Salem](../cities/salem-or.md) (19), [Medford](../cities/medford-or.md) (17), [Eugene](../cities/eugene-or.md) (11), [Oregon City](../cities/oregon-city-or.md) (11), [Beaverton](../cities/beaverton-or.md) (10), [Tillamook](../cities/tillamook-or.md) (10), [Bend](../cities/bend-or.md) (9), [Springfield](../cities/springfield-or.md) (9), [Albany](../cities/albany-or.md) (8), [Roseburg](../cities/roseburg-or.md) (8), [Grants Pass](../cities/grants-pass-or.md) (7), [McMinnville](../cities/mcminnville-or.md) (6), [Baker City](../cities/baker-city-or.md) (5), [La Grande](../cities/la-grande-or.md) (5), [The Dalles](../cities/the-dalles-or.md) (5), [Tigard](../cities/tigard-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (36), [Salem](../cities/salem-or.md) (20), [Eugene](../cities/eugene-or.md) (16), [Medford](../cities/medford-or.md) (16), [Oregon City](../cities/oregon-city-or.md) (12), [Tillamook](../cities/tillamook-or.md) (10), [Beaverton](../cities/beaverton-or.md) (8), [Albany](../cities/albany-or.md) (7), [Bend](../cities/bend-or.md) (7), [McMinnville](../cities/mcminnville-or.md) (7), [Roseburg](../cities/roseburg-or.md) (7), [Springfield](../cities/springfield-or.md) (7), [Tigard](../cities/tigard-or.md) (6), [Molalla](../cities/molalla-or.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist assistants](#physical-therapist-assistants) (78), [Occupational therapists](#occupational-therapists) (121), [Occupational therapy assistants](#occupational-therapy-assistants) (38), [Speech-language pathologists](#speech-language-pathologists) (56)
+Jump to: [Physical therapists](#physical-therapists) (179), [Physical therapist assistants](#physical-therapist-assistants) (79), [Occupational therapists](#occupational-therapists) (122), [Occupational therapy assistants](#occupational-therapy-assistants) (39), [Speech-language pathologists](#speech-language-pathologists) (55)
 
 ## Physical therapists
 
-**177 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $53.51 and $62.49, with $57.43 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**179 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $53.51 and $62.06, with $57.65 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Roseburg, OR |  | Dec 24 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Roseburg, OR |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - $10K Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Clackamas, Grants Pass and 1 more, OR |  | Nov 24 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Nov 16 |
 | Providence | [Physical Therapist](https://carejobs.now/jobs/providence/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Central Point, Medford and 3 more, OR | $37.87-$87.98/hr | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Eugene West and 11 more, OR |  | Dec 30 |
+| Providence | [Physical Therapist - Outpatient: Neuro & Vestibular](https://carejobs.now/jobs/providence/physical-therapist-outpatient-neuro-vestibular?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukie, OR | $49.65-$77.08/hr | Dec 30 |
+| Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, Gearhart and 2 more, OR |  | Dec 30 |
+| Cascadia Healthcare | [Physical Therapist-Full time](https://carejobs.now/jobs/cascadia-healthcare/physical-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR | $55-$62/hr | Dec 29 |
+| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Salem and 9 more, OR |  | Dec 29 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Eugene and Coos Bay, OR |  | Dec 29 |
+| Cascadia Healthcare | [Physical Therapist - Village Park in Eugene, OR](https://carejobs.now/jobs/cascadia-healthcare/physical-therapist-village-park-in-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 29 |
 | Advantis Medical | [Travel Physical Therapist - Medford, OR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-medford-or?utm_source=github&utm_medium=therapy-jobs-list) | Medford, OR | $2,269-$2,543/wk | Dec 29 |
-| Adventist Health | [Physical Therapist](https://carejobs.now/jobs/adventist-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | The Dalles, OR | $43.11-$75.71/hr | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, Grants Pass and 7 more, OR |  | Dec 28 |
-| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, Grants Pass and 7 more, OR |  | Dec 28 |
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Eugene and Coos Bay, OR |  | Dec 28 |
+| PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Creswell, Oregon City and 2 more, OR |  | Dec 29 |
+| Adventist Health | [Physical Therapist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $46.67-$75.71/hr | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Stayton and Portland, OR |  | Dec 28 |
-| PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Creswell, Oregon City and 2 more, OR |  | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Springfield, OR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-springfield-or?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR | $2099/wk | Dec 28 |
 | Upstream Rehabilitation | [Physical Therapist - Industrial Rehabilitation](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-industrial-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Fairview, OR |  | Dec 27 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 26 |
 | PACS Group | [PRN Physical Therapist](https://carejobs.now/jobs/pacs-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Molalla, OR |  | Dec 26 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Newport, OR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-newport-or?utm_source=github&utm_medium=therapy-jobs-list) | Newport, OR | $2,393-$2,573/wk | Dec 25 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapist Inpatient - Tualatin, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-tualatin-or?utm_source=github&utm_medium=therapy-jobs-list) | Tualatin, OR | $2449/wk | Dec 23 |
 | ARMStaffing | [Travel PT Physical Therapist - Tillamook, OR - $2839 Est. Wkly - Tillamook, OR](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-tillamook-or-2839-est-wkly-tillamook-or?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $2839/wk | Dec 23 |
 | PACS Group | [Physical Therapist - PRN](https://carejobs.now/jobs/pacs-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Forest Grove, OR |  | Dec 23 |
 | St. Charles Health System | [Physical Therapist (Relief)](https://carejobs.now/jobs/st-charles-health-system/physical-therapist-relief?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR | $47.54 - $71.30 per hour | Dec 23 |
 | Upstream Rehabilitation | [Physical Therapist - National Traveler (Journey by Upstream)](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler-journey-by-upstream?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Oregon City, OR | $120,000 - $145,000/year | Dec 22 |
-| Adventist Health | [Physical Therapist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $46.67-$75.71/hr | Dec 22 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Scappoose, OR](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-scappoose-or?utm_source=github&utm_medium=therapy-jobs-list) | Scappoose, OR | $2425.62/wk | Dec 22 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Tillamook, OR](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-tillamook-or?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $2770.14/wk | Dec 22 |
 | Therapeutic Associates Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/therapeutic-associates-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, Portland and 18 more, OR |  | Dec 22 |
@@ -52,7 +54,6 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Tillamook, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-tillamook-or?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $3086/wk | Dec 21 |
 | Therapeutic Associates Physical Therapy | [Physical Therapist - Pelvic Health](https://carejobs.now/jobs/therapeutic-associates-physical-therapy/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Eugene, OR | $85,000-$105,000/yr | Dec 18 |
 | Kaiser Permanente | [Therapist, Physical - Dual](https://carejobs.now/jobs/kaiser-permanente/therapist-physical-dual?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $52.31-$78.03/hr | Dec 18 |
-| Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, Gearhart and 2 more, OR |  | Dec 17 |
 | Advantis Medical | [Travel Physical Therapist - The Dalles, OR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-the-dalles-or?utm_source=github&utm_medium=therapy-jobs-list) | The Dalles, OR | $2222/wk | Dec 17 |
 | AccentCare | [Physical Therapist / PT, Home Health](https://carejobs.now/jobs/accentcare/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Medford and Grants Pass, OR | $92,000-$152,282/yr | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Scappoose, The Dalles and 5 more, OR |  | Dec 17 |
@@ -61,30 +62,28 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Baker City, OR |  | Dec 17 |
 | FOX Rehabilitation | [Physical Therapist- Beaverton, OR](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-beaverton-or?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, OR | $79,000 - $113,000/year | Dec 17 |
 | Regent Surgical Health | [Oregon Surgical Institute - Physical Therapist](https://carejobs.now/jobs/regent-surgical-health/oregon-surgical-institute-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, OR |  | Dec 16 |
-| CommonSpirit Health | [Physical Therapist](https://carejobs.now/jobs/commonspirit-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg and Pendleton, OR |  | Dec 16 |
-| Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | La Grande and Baker City, OR |  | Dec 16 |
 
 ## Physical therapist assistants
 
-**78 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.28 and $40.00, with $37.92 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**79 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.47 and $40.26, with $37.74 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Bend and 4 more, OR |  | Dec 29 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Coos Bay, OR |  | Dec 29 |
+| BenchMark Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Salem and 3 more, OR | $25-$38/hr | Dec 29 |
+| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, OR |  | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Woodburn, OR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-woodburn-or?utm_source=github&utm_medium=therapy-jobs-list) | Woodburn, OR | $1469/wk | Dec 29 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Coos Bay, OR |  | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, Salem and 3 more, OR |  | Dec 28 |
-| BenchMark Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, Salem and 3 more, OR | $25-$38/hr | Dec 28 |
 | Providence | [Physical Therapy Assistant](https://carejobs.now/jobs/providence/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Medford, OR | $24.18-$57.09/hr | Dec 28 |
 | PACS Group | [Physical Therapy Assistant](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albany, Portland and 1 more, OR |  | Dec 28 |
 | Compassus | [Physical Therapist Assistant PTA Home Health](https://carejobs.now/jobs/compassus/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton, OR |  | Dec 23 |
 | Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lake Oswego, OR | $57,600-$105,000/yr | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Newport, OR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-newport-or?utm_source=github&utm_medium=therapy-jobs-list) | Newport, OR | $1776/wk | Dec 23 |
 | PACS Group | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Molalla, OR |  | Dec 22 |
+| UnitedHealth Group | [Physical Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR | $24-$47.88/hr | Dec 22 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Eugene, OR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR | $1,238-$1,762/wk | Dec 22 |
 | Independence Rehab | [PTA PRN Eugene - Eugene, OR](https://carejobs.now/jobs/independence-rehab/pta-prn-eugene-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR | $38-$40/hr | Dec 21 |
-| UnitedHealth Group | [Physical Therapy Asst](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-asst?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Salem, OR | $27.25-$45/hr | Dec 21 |
-| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, OR |  | Dec 18 |
-| UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Grants Pass, OR |  | Dec 18 |
+| UnitedHealth Group | [Physical Therapy Asst](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-asst?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $30.00 to $45.00 per hour | Dec 21 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Tigard, OR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-tigard-or?utm_source=github&utm_medium=therapy-jobs-list) | Tigard, OR | $1571/wk | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gresham, Tigard and 4 more, OR |  | Dec 17 |
 | Marquis Companies | [Physical Therapist Assistant](https://carejobs.now/jobs/marquis-companies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Newberg, Astoria and 5 more, OR |  | Dec 17 |
@@ -113,15 +112,19 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 
 ## Occupational therapists
 
-**121 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $51.79 and $59.42, with $56.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**122 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $51.84 and $59.36, with $55.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Roseburg, OR |  | Dec 28 |
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, OR |  | Dec 23 |
 | UnitedHealth Group | [Occupational Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR | $78,508-$154,950/yr | Nov 18 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Nov 12 |
-| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oregon City, Portland and 2 more, OR |  | Dec 28 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, OR |  | Dec 29 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Woodburn, OR](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-woodburn-or?utm_source=github&utm_medium=therapy-jobs-list) | Woodburn, OR | $2064/wk | Dec 30 |
+| Mission Healthcare | [Occupational Therapist / OT (Home Health)](https://carejobs.now/jobs/mission-healthcare/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Oregon City, OR | $42-$66/hr | Dec 29 |
+| Cascadia Healthcare | [Occupational Therapist - Village Park in Eugene, OR](https://carejobs.now/jobs/cascadia-healthcare/occupational-therapist-village-park-in-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR |  | Dec 29 |
+| Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tigard, Medford and 1 more, OR | $41.65-$75.74/hr | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 29 |
+| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oregon City, Portland and 2 more, OR |  | Dec 29 |
 | PACS Group | [Occupational Therapist - PRN](https://carejobs.now/jobs/pacs-group/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Molalla, OR |  | Dec 28 |
 | Upstream Rehabilitation | [Occupational Therapist - Industrial Rehab](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-industrial-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fairview, OR |  | Dec 27 |
 | Shriners Children's | [Occupational Therapist](https://carejobs.now/jobs/shriners-childrens/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR |  | Dec 27 |
@@ -133,10 +136,8 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | LifePoint Health | [Occupational Therapist (OT) PRN Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Dec 22 |
 | Care Options for Kids | [School-Based Occupational Therapist](https://carejobs.now/jobs/care-options-for-kids/school-based-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, OR | $46-$58/hr | Dec 22 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Independence, OR](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-independence-or?utm_source=github&utm_medium=therapy-jobs-list) | Independence, OR | $1987/wk | Dec 22 |
-| Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Medford and Portland, OR | $41.65-$75.74/hr | Dec 21 |
 | Advantis Medical | [Travel Occupational Therapist - Independence, OR](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-independence-or?utm_source=github&utm_medium=therapy-jobs-list) | Independence, OR | $2019/wk | Dec 21 |
 | Advantis Medical | [Travel Occupational Therapist - Salem, OR](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-salem-or?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR | $2253/wk | Dec 18 |
-| Ventura MedStaff | [Travel Occupational Therapist (OT) - Albany, OR](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-albany-or?utm_source=github&utm_medium=therapy-jobs-list) | Albany, OR | $2387/wk | Dec 18 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Salem, OR](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-salem-or?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR | $2193.42/wk | Dec 17 |
 | Advantis Medical | [Travel Occupational Therapist - Albany, OR](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-albany-or?utm_source=github&utm_medium=therapy-jobs-list) | Albany, OR | $2291/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Albany, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-albany-or?utm_source=github&utm_medium=therapy-jobs-list) | Albany, OR | $2402/wk | Dec 17 |
@@ -145,7 +146,6 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | BrightSpring Health Services | [Occupational Therapist](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR |  | Dec 17 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-portland-or?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $2324/wk | Dec 17 |
 | Kaiser Permanente | [Therapist, Occupational](https://carejobs.now/jobs/kaiser-permanente/therapist-occupational?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $52.31-$78.03/hr | Dec 17 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 16 |
 | Legacy Health | [Occupational Therapist - RIO](https://carejobs.now/jobs/legacy-health/occupational-therapist-rio?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $48.69-$69.65/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | La Grande and Baker City, OR |  | Dec 16 |
 | Marquis Companies | [Occupational Therapist](https://carejobs.now/jobs/marquis-companies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, The Dalles and 4 more, OR |  | Dec 15 |
@@ -157,20 +157,20 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | BrightSpring Health Services | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Dec 9 |
 | KidsCare Home Health | [Occupational Therapist](https://carejobs.now/jobs/kidscare-home-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland, Beaverton and 6 more, OR |  | Dec 8 |
 | RehabVisions | [Occupational Therapist - Hospital Outpatient](https://carejobs.now/jobs/rehabvisions/occupational-therapist-hospital-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Oregon | $42/hr - $56/hr | Dec 8 |
-| Good Shepherd Health Care System | [Occupational Therapist - Home Health](https://carejobs.now/jobs/good-shepherd-health-care-system/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Hermiston, OR | $99,199.55/Yr | Dec 4 |
-| Volare Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/volare-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Medford and 2 more, OR |  | Dec 4 |
 
 ## Occupational therapy assistants
 
-**38 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.64 and $42.50, with $39.75 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**39 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.64 and $42.50, with $39.75 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, Coos Bay and 1 more, OR |  | Dec 28 |
+| Cascadia Healthcare | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/cascadia-healthcare/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Salem, Medford and 3 more, OR |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, Coos Bay and 1 more, OR |  | Dec 29 |
+| Compassus | [Home Health Certified Occupational Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR |  | Dec 29 |
+| PACS Group | [COTA, PRN](https://carejobs.now/jobs/pacs-group/cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Molalla, OR |  | Dec 29 |
 | Upstream Rehabilitation | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fairview, OR |  | Dec 27 |
 | PACS Group | [COTA](https://carejobs.now/jobs/pacs-group/cota?utm_source=github&utm_medium=therapy-jobs-list) | Oregon City and Portland, OR |  | Dec 27 |
 | PACS Group | [Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albany and Ashland, OR |  | Dec 24 |
-| PACS Group | [Certified Occupational Therapy Assistant - Full time](https://carejobs.now/jobs/pacs-group/certified-occupational-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Forest Grove, OR |  | Dec 23 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Grants Pass, OR](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-grants-pass-or?utm_source=github&utm_medium=therapy-jobs-list) | Grants Pass, OR | $1461/wk | Dec 23 |
 | Providence | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/providence/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, OR | $29.56-$57.14/hr | Dec 22 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gresham, Portland and 3 more, OR |  | Dec 17 |
@@ -182,15 +182,14 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | EmpowerMe Wellness | [Licensed Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR |  | Dec 10 |
 | Adventist Health | [Occupational Therapy Assistant (Per-Diem, Day Shift)](https://carejobs.now/jobs/adventist-health/occupational-therapy-assistant-per-diem-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $31.41-$47.07/hr | Dec 10 |
 | Marquis Companies | [Occupational Therapy Assistant](https://carejobs.now/jobs/marquis-companies/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lake Oswego, Newberg and 3 more, OR |  | Dec 8 |
-| Cascadia Healthcare | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/cascadia-healthcare/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Medford, Portland and 3 more, OR |  | Dec 5 |
 | Volare Health | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/volare-health/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Medford, OR | $35 - $45/hour | Dec 4 |
 | Volare Health | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/volare-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Roseburg and 1 more, OR | $33-$46/hr | Dec 4 |
 | LifePoint Health | [Occupational Therapist Assistant, Certified COTA](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-assistant-certified-cota?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 3 |
-| Compassus | [Home Health Certified Occupational Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR |  | Nov 25 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Mcminnville, OR](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-mcminnville-or?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, OR | $1692/wk | Nov 25 |
 | Connect the Dots Pediatric Therapy | [Pediatric Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/connect-the-dots-pediatric-therapy/pediatric-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Eugene and Corvallis, OR | $30-$40/hr | Nov 20 |
 | Cascadia Healthcare | [COTA](https://carejobs.now/jobs/cascadia-healthcare/cota?utm_source=github&utm_medium=therapy-jobs-list) | Junction City, OR |  | Nov 11 |
 | LifePoint Health | [Occupational Therapist Assistant (COTA) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-assistant-cota-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Nov 10 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - McMinnville, OR](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-mcminnville-or?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, OR | $1876/wk | Nov 6 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - McMinnville, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-mcminnville-or?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, OR | $1367/wk | Nov 4 |
 | Laurelhurst Rehabilitation | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/laurelhurst-rehabilitation/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $37-$48/hr | Oct 29 |
 | Pediatric Therapy Services Oregon | [Pediatric Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/pediatric-therapy-services-oregon/pediatric-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Oregon City, OR | $62,400- $85,000 per year | Oct 21 |
@@ -201,19 +200,19 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 
 ## Speech-language pathologists
 
-**56 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $50.07 and $59.23, with $52.56 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**55 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $49.72 and $59.30, with $53.34 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Speech Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Dec 15 |
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR |  | Dec 17 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Jul 7 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 28 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coos Bay and McMinnville, OR |  | Dec 28 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coos Bay and McMinnville, OR |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 29 |
+| PACS Group | [PRN Telehealth Speech Language Pathologist](https://carejobs.now/jobs/pacs-group/prn-telehealth-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Hood River, OR |  | Dec 29 |
+| PACS Group | [Speech Therapist](https://carejobs.now/jobs/pacs-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hood River, OR |  | Dec 29 |
 | PACS Group | [Speech Language Pathologist](https://carejobs.now/jobs/pacs-group/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Oregon City and McMinnville, OR |  | Dec 28 |
-| Cascadia Healthcare | [Speech Therapist](https://carejobs.now/jobs/cascadia-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Dec 24 |
+| Cascadia Healthcare | [Speech Language Pathologist-Part Time](https://carejobs.now/jobs/cascadia-healthcare/speech-language-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Dec 24 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Tillamook, OR - $2483 Est. Wkly - Tillamook, OR](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-tillamook-or-2483-est-wkly-tillamook-or?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $2483.8/wk | Dec 23 |
-| PACS Group | [Speech-Language Pathologist (SLP) PRN](https://carejobs.now/jobs/pacs-group/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $45-$75/hr | Dec 23 |
 | Cascadia Healthcare | [Speech Language Pathologist](https://carejobs.now/jobs/cascadia-healthcare/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Portland, Myrtle Point and 1 more, OR |  | Dec 22 |
 | Advantis Medical | [Travel Speech Language Pathologist - Tillamook, OR](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-tillamook-or?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $2786/wk | Dec 22 |
 | Care Options for Kids | [School-Based Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/care-options-for-kids/school-based-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sandy and Salem, OR | $42-$60/hr | Dec 22 |
@@ -222,10 +221,9 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Portland, The Dalles and 4 more, OR |  | Dec 17 |
 | KidsCare Home Health | [Speech Language Pathologist](https://carejobs.now/jobs/kidscare-home-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Scappoose, Salem and 1 more, OR |  | Dec 16 |
 | Marquis Companies | [Speech Language Pathologist](https://carejobs.now/jobs/marquis-companies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Klamath Falls, Wheeler and 1 more, OR |  | Dec 15 |
-| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 15 |
 | LifePoint Health | [Speech Pathologist (SLP) PRN Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-prn-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Dec 15 |
 | Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | La Grande and Baker City, OR |  | Dec 15 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Roseburg, OR](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-roseburg-or?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, OR | $2,467-$2,705/wk | Dec 13 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Roseburg, OR](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-roseburg-or?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, OR | $2467/wk | Dec 13 |
 | Compassus | [Home Health Speech Language Pathologist - PRN](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hood River, OR |  | Dec 10 |
 | BrightSpring Health Services | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/brightspring-health-services/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Dec 9 |
 | KidsCare Home Health | [Bilingual Speech Language Pathologist](https://carejobs.now/jobs/kidscare-home-health/bilingual-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Beaverton and Forest Grove, OR |  | Dec 8 |
@@ -244,6 +242,6 @@ Jump to: [Physical therapists](#physical-therapists) (177), [Physical therapist 
 | Adventist Health | [Speech Pathologist, Per Diem, Dayshift](https://carejobs.now/jobs/adventist-health/speech-pathologist-per-diem-dayshift?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $41.44-$62.11/hr | Nov 12 |
 | Legacy Health | [Speech Language Pathologist - RIO](https://carejobs.now/jobs/legacy-health/speech-language-pathologist-rio?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $48.69-$69.65/hr | Nov 10 |
 | AccentCare | [Speech Language Pathologist / SLP, Home Health](https://carejobs.now/jobs/accentcare/speech-language-pathologist-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Medford, OR | $83,000-$124,190/yr | Nov 6 |
-| RehabVisions | [Speech Language Pathologist-Hospital Acute Care/OP](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist-hospital-acute-care-op?utm_source=github&utm_medium=therapy-jobs-list) | Oregon | $45/hr - $56/hr | Nov 5 |
 | Isaac Health | [Speech Language Pathologist - Telehealth (active Oregon or New York License)](https://carejobs.now/jobs/isaac-health/speech-language-pathologist-telehealth-active-oregon-or-new-york-license?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR |  | Nov 5 |
+| Samaritan Health Services | [Speech Pathologist (SLP)](https://carejobs.now/jobs/samaritan-health-services/speech-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Newport, OR | $41.15-$55.01/hr | Oct 19 |
 

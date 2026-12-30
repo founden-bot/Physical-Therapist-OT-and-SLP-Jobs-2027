@@ -1,15 +1,15 @@
 ---
 title: "Speech-Language Pathologist (SLP) Jobs by State (2027)"
-description: "5,291 open jobs for speech-language pathologists, by state, with the pay each posting states. Updated every day."
+description: "5,281 open jobs for speech-language pathologists, by state, with the pay each posting states. Updated every day."
 ---
 
 # Speech-Language Pathologist (SLP) Jobs by State (2027)
 
-**5,291 open in 50 states and Washington, DC. Updated Dec 29, 2026.** Half of the hourly pay in the postings is between $47.40 and $60.00, with $53.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list).
+**5,281 open in 50 states and Washington, DC. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $47.40 and $60.00, with $53.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Pay, state by state](https://carejobs.now/salaries/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) · [All therapy jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -20,54 +20,54 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
 | [Alabama](../states/alabama.md) | 83 | $47.49 to $52.00 |
-| [Alaska](../states/alaska.md) | 29 | $55.92 to $61.13 |
+| [Alaska](../states/alaska.md) | 30 | $57.83 to $60.57 |
 | [Arizona](../states/arizona.md) | 121 | $48.23 to $56.53 |
-| [Arkansas](../states/arkansas.md) | 68 | $50.93 to $57.86 |
-| [California](../states/california.md) | 564 | $58.08 to $68.82 |
+| [Arkansas](../states/arkansas.md) | 69 | $50.93 to $57.86 |
+| [California](../states/california.md) | 558 | $58.00 to $68.82 |
 | [Colorado](../states/colorado.md) | 139 | $46.00 to $54.71 |
-| [Connecticut](../states/connecticut.md) | 64 | $46.80 to $55.42 |
-| [Delaware](../states/delaware.md) | 50 | $48.00 to $59.00 |
+| [Connecticut](../states/connecticut.md) | 65 | $46.85 to $56.66 |
+| [Delaware](../states/delaware.md) | 49 | $48.00 to $59.00 |
 | [District of Columbia](../states/district-of-columbia.md) | 8 | $61.63 to $81.88 |
-| [Florida](../states/florida.md) | 454 | $45.91 to $57.13 |
-| [Georgia](../states/georgia.md) | 161 | $47.66 to $55.13 |
+| [Florida](../states/florida.md) | 456 | $45.62 to $57.00 |
+| [Georgia](../states/georgia.md) | 162 | $47.66 to $55.13 |
 | [Hawaii](../states/hawaii.md) | 26 |  |
-| [Idaho](../states/idaho.md) | 33 | $50.50 to $54.78 |
-| [Illinois](../states/illinois.md) | 233 | $45.50 to $51.50 |
+| [Idaho](../states/idaho.md) | 34 | $50.50 to $54.78 |
+| [Illinois](../states/illinois.md) | 234 | $45.50 to $51.44 |
 | [Indiana](../states/indiana.md) | 164 | $45.00 to $53.00 |
 | [Iowa](../states/iowa.md) | 94 | $41.50 to $46.76 |
 | [Kansas](../states/kansas.md) | 76 | $45.00 to $50.16 |
 | [Kentucky](../states/kentucky.md) | 102 | $47.88 to $57.05 |
 | [Louisiana](../states/louisiana.md) | 59 |  |
 | [Maine](../states/maine.md) | 42 | $45.56 to $55.00 |
-| [Maryland](../states/maryland.md) | 146 | $46.47 to $60.00 |
+| [Maryland](../states/maryland.md) | 145 | $46.10 to $60.00 |
 | [Massachusetts](../states/massachusetts.md) | 178 | $47.92 to $55.06 |
-| [Michigan](../states/michigan.md) | 188 | $43.97 to $50.75 |
-| [Minnesota](../states/minnesota.md) | 98 | $43.98 to $52.50 |
-| [Mississippi](../states/mississippi.md) | 33 |  |
-| [Missouri](../states/missouri.md) | 161 | $45.07 to $51.76 |
-| [Montana](../states/montana.md) | 32 | $37.43 to $53.13 |
+| [Michigan](../states/michigan.md) | 187 | $43.97 to $51.00 |
+| [Minnesota](../states/minnesota.md) | 95 | $43.91 to $52.50 |
+| [Mississippi](../states/mississippi.md) | 32 |  |
+| [Missouri](../states/missouri.md) | 163 | $45.15 to $52.76 |
+| [Montana](../states/montana.md) | 30 | $37.43 to $53.13 |
 | [Nebraska](../states/nebraska.md) | 62 | $40.94 to $46.19 |
 | [Nevada](../states/nevada.md) | 56 | $48.89 to $69.20 |
-| [New Hampshire](../states/new-hampshire.md) | 58 | $44.27 to $55.00 |
-| [New Jersey](../states/new-jersey.md) | 178 | $56.50 to $75.00 |
-| [New Mexico](../states/new-mexico.md) | 47 | $47.45 to $52.00 |
-| [New York](../states/new-york.md) | 315 | $46.11 to $62.50 |
-| [North Carolina](../states/north-carolina.md) | 209 | $47.00 to $55.00 |
-| [North Dakota](../states/north-dakota.md) | 19 | $39.25 to $44.00 |
-| [Ohio](../states/ohio.md) | 245 | $47.50 to $57.50 |
-| [Oklahoma](../states/oklahoma.md) | 94 | $50.00 to $63.13 |
-| [Oregon](../states/oregon.md) | 56 | $50.07 to $59.23 |
-| [Pennsylvania](../states/pennsylvania.md) | 213 | $47.18 to $58.75 |
+| [New Hampshire](../states/new-hampshire.md) | 60 | $44.27 to $55.00 |
+| [New Jersey](../states/new-jersey.md) | 177 | $56.58 to $75.00 |
+| [New Mexico](../states/new-mexico.md) | 46 | $47.45 to $52.00 |
+| [New York](../states/new-york.md) | 314 | $46.00 to $62.50 |
+| [North Carolina](../states/north-carolina.md) | 207 | $47.00 to $55.00 |
+| [North Dakota](../states/north-dakota.md) | 20 | $39.25 to $44.00 |
+| [Ohio](../states/ohio.md) | 240 | $47.50 to $57.50 |
+| [Oklahoma](../states/oklahoma.md) | 93 | $51.88 to $63.13 |
+| [Oregon](../states/oregon.md) | 55 | $49.72 to $59.30 |
+| [Pennsylvania](../states/pennsylvania.md) | 214 | $47.18 to $58.75 |
 | [Rhode Island](../states/rhode-island.md) | 28 |  |
-| [South Carolina](../states/south-carolina.md) | 112 | $45.00 to $54.50 |
+| [South Carolina](../states/south-carolina.md) | 111 | $45.00 to $54.50 |
 | [South Dakota](../states/south-dakota.md) | 31 | $40.25 to $42.63 |
-| [Tennessee](../states/tennessee.md) | 128 | $44.75 to $55.55 |
-| [Texas](../states/texas.md) | 503 | $47.54 to $65.00 |
+| [Tennessee](../states/tennessee.md) | 127 | $44.75 to $55.55 |
+| [Texas](../states/texas.md) | 507 | $47.87 to $65.00 |
 | [Utah](../states/utah.md) | 20 |  |
 | [Vermont](../states/vermont.md) | 26 | $47.50 to $52.69 |
-| [Virginia](../states/virginia.md) | 208 | $48.00 to $58.70 |
-| [Washington](../states/washington.md) | 113 | $55.00 to $61.64 |
-| [West Virginia](../states/west-virginia.md) | 42 | $48.50 to $54.35 |
+| [Virginia](../states/virginia.md) | 207 | $48.00 to $58.70 |
+| [Washington](../states/washington.md) | 113 | $55.00 to $61.86 |
+| [West Virginia](../states/west-virginia.md) | 41 | $48.50 to $54.35 |
 | [Wisconsin](../states/wisconsin.md) | 143 | $47.75 to $56.50 |
 | [Wyoming](../states/wyoming.md) | 17 | $45.42 to $49.38 |
 
@@ -78,17 +78,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [SLP Speech Pathologist Home Health](https://carejobs.now/jobs/unitedhealth-group/slp-speech-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Pensacola, Cape Coral and 3 more, FL |  | Dec 28 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Lake Charles, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-lake-charles-la?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 23 |
 | Elara Caring | [PRN SLP Home Health](https://carejobs.now/jobs/elara-caring/prn-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Many and Natchitoches, LA |  | Dec 23 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT |  | Dec 23 |
 | UnitedHealth Group | [ST Speech Pathologist Home Health](https://carejobs.now/jobs/unitedhealth-group/st-speech-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Mount Pleasant and Bluffton, SC | $74,936 - $112,404/year | Dec 17 |
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fayette and Roanoke, AL |  | Dec 17 |
 | UnitedHealth Group | [Speech Therapist -Per Diem (Colorado Springs)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-colorado-springs?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $71,200 - $127,200/year | Dec 17 |
-| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Tampa and Coral Gables, FL |  | Dec 15 |
 | UnitedHealth Group | [Speech Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Port Charlotte, FL |  | Dec 15 |
-| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Norwich and Waterford, CT |  | Dec 14 |
 | UnitedHealth Group | [Speech Therapist (Thomas Home Health)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-thomas-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fairhope, AL | $70,992 - $106,488/year | Dec 11 |
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at St. Catherine Rehab Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-st-catherine-rehab-center?utm_source=github&utm_medium=therapy-jobs-list) | East Chicago, IN |  | Dec 9 |
 | UnitedHealth Group | [Speech Pathologist SLP](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Kennesaw, GA | $78,880 - $118,320/year | Dec 8 |
 | Mercy | [Speech Therapist/Per Diem - NICU](https://carejobs.now/jobs/mercy/speech-therapist-per-diem-nicu?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 3 |
 | Mercy | [Speech Therapist (Part-time) Ardmore, OK](https://carejobs.now/jobs/mercy/speech-therapist-part-time-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Dec 2 |
@@ -97,11 +93,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Mercy | [Speech Therapist](https://carejobs.now/jobs/mercy/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Carthage, MO |  | Nov 30 |
 | Woven Care | [Speech-Language Pathologist (SLP) - Early Career](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp-early-career?utm_source=github&utm_medium=therapy-jobs-list) | Monument and Pueblo, CO |  | Nov 30 |
 | Woven Care | [Speech-Language Pathologist (SLP) - Experienced Clinician](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | Monument and Pueblo, CO |  | Nov 30 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy Rehab - Texarkana, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-rehab-texarkana-tx?utm_source=github&utm_medium=therapy-jobs-list) | Texarkana, TX |  | Nov 25 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Sovah Health - Danville](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-sovah-health-danville?utm_source=github&utm_medium=therapy-jobs-list) | Danville, VA | $40-$50 per hour | Nov 25 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Mercy Hospital Ada](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-mercy-hospital-ada?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK |  | Nov 19 |
 | UnitedHealth Group | [Speech Therapist - $5000 Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-5000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Forest City, NC | $71,200-$127,200/yr | Nov 13 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Cornerstone Specialty Hospitals](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-cornerstone-specialty-hospitals?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, OK |  | Nov 11 |
 | UnitedHealth Group | [Speech Pathologist - Part-time](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Campbell, CA |  | Nov 11 |
 | UnitedHealth Group | [Home Health Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/home-health-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Williamsburg, VA |  | Nov 10 |
 | UnitedHealth Group | [Speech Therapist - Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Chestertown, MD | $78,800 - $118,320/year | Nov 9 |
@@ -110,62 +102,107 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Mercy | [Speech Therapist (PRN)](https://carejobs.now/jobs/mercy/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Nov 2 |
 | UnitedHealth Group | [Speech Pathologist - Part-time Sussex County](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time-sussex-county?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE | $78,880 - $118,320/year | Oct 30 |
 | UnitedHealth Group | [Speech Language Pathologist SLP Part Time](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Middlesborough, KY | $67,048 - $100,572/year | Oct 28 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Corpus Christi, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-corpus-christi-tx?utm_source=github&utm_medium=therapy-jobs-list) | Corpus Christi, TX |  | Oct 26 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy Speech - San Antonio, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-speech-san-antonio-tx?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX |  | Oct 26 |
 | UnitedHealth Group | [SLP-Home Health](https://carejobs.now/jobs/unitedhealth-group/slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Kennewick, WA | $82,824 - $124,236/year | Oct 21 |
 | UnitedHealth Group | [Speech Pathologist $5K Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-5k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Lake Zurich, IL | $82,824 - $124,236/year | Oct 21 |
-| LifePoint Health | [Speech Language Pathologist (SLP), Lifepoint Rehabilitation at Kindred Hospital](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-kindred-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, KY |  | Oct 20 |
 | UnitedHealth Group | [Speech-Language Pathologist - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden and Albertville, AL | $34.15-$62.50/hr | Oct 14 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | San Leandro, CA |  | Oct 12 |
 | UnitedHealth Group | [Licensed Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/licensed-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bainbridge, GA | $72,800 - $130,000/year | Oct 12 |
 | Mercy | [Speech Therapist- Per Diem](https://carejobs.now/jobs/mercy/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Oct 7 |
 | UnitedHealth Group | [Speech Language Pathologist (SLP) - Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Texarkana, AR | $45.00 to $62.50 per hour | Sep 28 |
 | UnitedHealth Group | [Speech Language Pathologist / Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Crossett, AR | $45.00 to $51.20 per hour | Sep 28 |
 | UnitedHealth Group | [Speech Therapist Home Health Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Hickory and Fayetteville, NC |  | Sep 25 |
 | UnitedHealth Group | [Speech Therapist- Per Diem (Saint Mary's Homecare-Reno)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-saint-mary-s-homecare-reno?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $78,880 - $118,320/year | Sep 23 |
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at Kindred Hospital Riverside](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-kindred-hospital-riverside?utm_source=github&utm_medium=therapy-jobs-list) | Perris, CA | $37.60-$63.00 per hour | Sep 15 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred Hospital Tarrant County-Fort Worth Southwest](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred-hospital-tarrant-county-fort?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, TX |  | Sep 11 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at St. Luke's Health - The Woodlands Hospital](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-st-luke-s-health-the?utm_source=github&utm_medium=therapy-jobs-list) | Conroe, TX |  | Aug 14 |
 | UnitedHealth Group | [Speech Therapist (SLP) - Full-Time](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-slp-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Gainesville, FL | $70,992 - $106,488/year | Aug 12 |
-| LifePoint Health | [Speech Language Pathologist (SLP-CCC)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-ccc?utm_source=github&utm_medium=therapy-jobs-list) | Rochdale, MA | $40.00 - $50.00 per hour | Aug 5 |
 | Mercy | [Speech Therapist (PRN) Ardmore](https://carejobs.now/jobs/mercy/speech-therapist-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Aug 4 |
-| LifePoint Health | [Speech Language Pathologist (SLP), Outpatient](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | Jul 16 |
 | University Health System - San Antonio | [NICU Speech Pathologist](https://carejobs.now/jobs/university-health-system-san-antonio/nicu-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $37-$54/hr | Jul 13 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Jul 7 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Beeville, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-beeville-tx?utm_source=github&utm_medium=therapy-jobs-list) | Beeville, TX |  | Jul 5 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy Multi - San Antonio, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-multi-san-antonio-tx?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX |  | Jul 3 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Alamogordo, NM](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-alamogordo-nm?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM |  | Jun 26 |
 | UnitedHealth Group | [Speech Therapist - Palestine TX](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-palestine-tx?utm_source=github&utm_medium=therapy-jobs-list) | Palestine, TX | $71,200 - $127,200/year | Jun 9 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - PRN - Corpus Christi, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-prn-corpus-christi-tx?utm_source=github&utm_medium=therapy-jobs-list) | Corpus Christi, TX |  | May 26 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy Pediatric - Alexandria, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-pediatric-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | May 21 |
-| LifePoint Health | [Speech Language Pathologist (SLP), ARU](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-aru?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | May 18 |
 | Ochsner Health | [Speech Language Pathologist- PRN - NICU exp +](https://carejobs.now/jobs/ochsner-health/speech-language-pathologist-prn-nicu-exp?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Apr 28 |
-| LifePoint Health | [Speech Pathologist (SLP), Acute rehabilitation](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-acute-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS |  | Oct 3, 2025 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - PRN - San Antonio, TX](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-prn-san-antonio-tx?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX |  | Sep 12, 2025 |
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at Dominican Outpatient Rehabilitation Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-dominican-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Santa Cruz, CA | $37.60-$63.00 per hour | Jul 15, 2025 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Valley View Medical Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-valley-view-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Fort Mohave, AZ |  | Jun 26, 2025 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), Outpatient - Lifepoint Rehabilitation at McLeod Health](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-outpatient-lifepoint-rehabilitation-at-mcleod-health?utm_source=github&utm_medium=therapy-jobs-list) | Cheraw, SC |  | Jun 22, 2025 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Scion](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-scion?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Jun 20, 2025 |
+| ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2379/wk | Dec 30 |
+| Advantis Medical | [Travel Speech Language Pathologist - Harrison, NY](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-harrison-ny?utm_source=github&utm_medium=therapy-jobs-list) | Harrison, NY | $1990/wk | Dec 30 |
+| Leaps & Bounds Pediatric Therapy | [Speech-Language Pathologist](https://carejobs.now/jobs/leaps-and-bounds-pediatric-therapy/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Norco, CA | $89440-$120000/yr | Dec 30 |
+| Providence | [Speech Language Pathologist - Hybrid Acute Care and Out Patient Pediatrics](https://carejobs.now/jobs/providence/speech-language-pathologist-hybrid-acute-care-and-out-patient-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Apple Valley, CA | $48.79-$75.74/hr | Dec 30 |
+| Providence | [Speech Language Pathologist - Providence Anchorage](https://carejobs.now/jobs/providence/speech-language-pathologist-providence-anchorage?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 30 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Temple, TX](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-temple-tx?utm_source=github&utm_medium=therapy-jobs-list) | Temple, TX | $1,798-$2,087/wk | Dec 30 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Anchorage, AK - $2697 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-anchorage-ak-2697-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2697.54/wk | Dec 29 |
+| Advantis Medical | [Travel Speech Language Pathologist - Temple, TX](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-temple-tx?utm_source=github&utm_medium=therapy-jobs-list) | Temple, TX | $2,173-$2,288/wk | Dec 29 |
+| AdventHealth | [Acute Speech Language Pathologist PRN](https://carejobs.now/jobs/adventhealth/acute-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ocala, FL | $31.86 - $59.27/hour | Dec 29 |
+| Apple Rehab Mystic | [Licensed Speech Language Pathologist, Per Diem](https://carejobs.now/jobs/apple-rehab-mystic/licensed-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Stonington, CT | $55-$60/hr | Dec 29 |
+| Applied ABC | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/applied-abc/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Raleigh, NC | $80000/yr | Dec 29 |
+| Ascend Health Idaho | [SLT - Speech Language Therapist - Pocatello, ID](https://carejobs.now/jobs/ascend-health-idaho/slt-speech-language-therapist-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 29 |
+| Ascension | [Speech Language Pathologist Acute](https://carejobs.now/jobs/ascension/speech-language-pathologist-acute?utm_source=github&utm_medium=therapy-jobs-list) | Hoffman Estates, IL | $36.69-$59.30/hr | Dec 29 |
+| Ascension | [Speech Language Pathologist Pediatrics](https://carejobs.now/jobs/ascension/speech-language-pathologist-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Pensacola, FL | $34.76-$56.48/hr | Dec 29 |
+| Atlantic Health | [CCC-SLP: Per Diem Days, Atlantic Health Morristown Medical Center](https://carejobs.now/jobs/atlantic-health/ccc-slp-per-diem-days-atlantic-health-morristown-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $41.79-$73.56/hr | Dec 29 |
+| Atlantic Health | [Speech Pathologist I (CCC-SLP) w/Infant Feeding experience, Per Diem, Atlantic Rehab Morristown](https://carejobs.now/jobs/atlantic-health/speech-pathologist-i-ccc-slp-w-infant-feeding-experience-per-diem-atlantic-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Pompton Plains, NJ | $41.79-$73.56/hr | Dec 29 |
+| Atlantic Health | [Speech Pathologist I - AVN, Per Diem CCC-SLP, Morris County](https://carejobs.now/jobs/atlantic-health/speech-pathologist-i-avn-per-diem-ccc-slp-morris-county?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $41.79-$73.56/hr | Dec 29 |
+| Banner Health | [Speech Pathologist](https://carejobs.now/jobs/banner-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mesa and Phoenix, AZ |  | Dec 29 |
 | CVHCare | [Home Health Speech Language Pathologist, SLP - Contra Costa](https://carejobs.now/jobs/cvhcare/home-health-speech-language-pathologist-slp-contra-costa?utm_source=github&utm_medium=therapy-jobs-list) | Contra Costa County, CA | $140000/yr | Dec 29 |
 | CVHCare | [Home Health Speech Language Pathologist, SLP - Napa/Vacaville](https://carejobs.now/jobs/cvhcare/home-health-speech-language-pathologist-slp-napa-vacaville?utm_source=github&utm_medium=therapy-jobs-list) | Vallejo/Vacaville, CA | $140000/yr | Dec 29 |
 | CVHCare | [Home Health Speech Language Pathologist, SLP - Oakland/Hayward](https://carejobs.now/jobs/cvhcare/home-health-speech-language-pathologist-slp-oakland-hayward?utm_source=github&utm_medium=therapy-jobs-list) | Oakland/Hayward/San Ramon, CA | $140000/yr | Dec 29 |
+| Candor Consulting & Diagnostics | [Speech Language Pathologist](https://carejobs.now/jobs/candor-consulting-and-diagnostics/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Marion, Fort Worth and 11 more, TX |  | Dec 29 |
+| ClearSky Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/clearsky-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Mansfield, TX | $ 92,500/yr | Dec 29 |
+| Cole Health | [School-Based Speech Language Pathologist (CCC-SLP)](https://carejobs.now/jobs/cole-health/school-based-speech-language-pathologist-ccc-slp?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $80-$140/hr | Dec 29 |
+| Cole Health | [Speech Language Pathologist](https://carejobs.now/jobs/cole-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Cary, NC |  | Dec 29 |
+| Cole Health | [Speech Language Pathologist (CCC or CF-SLP)](https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-or-cf-slp?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, NC | $65000-$85000/yr | Dec 29 |
+| Cole Health | [Speech Language Pathologist-CCC-SLP Bilingual Spanish & English](https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-slp-bilingual-spanish-english?utm_source=github&utm_medium=therapy-jobs-list) | San Marcos, TX | $72000-$90000/yr | Dec 29 |
+| Cole Health | [Speech-Language Pathologist (CCC-SLP)](https://carejobs.now/jobs/cole-health/speech-language-pathologist-ccc-slp?utm_source=github&utm_medium=therapy-jobs-list) | Frisco, TX | $33-$80/hr | Dec 29 |
+| Collage Rehabilitation Partners | [Speech Language Pathologist-PRN](https://carejobs.now/jobs/collage-rehabilitation-partners/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Killeen, Waco and 3 more, TX |  | Dec 29 |
+| Compassus | [Home Health Speech Language Pathologist - PPV](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Pendleton, IN |  | Dec 29 |
+| Concept Rehab | [Speech-Language Pathologist (SLP) – Full-Time / Okemos, MI](https://carejobs.now/jobs/concept-rehab/speech-language-pathologist-slp-full-time-okemos-mi?utm_source=github&utm_medium=therapy-jobs-list) | Okemos, MI |  | Dec 29 |
+| Concept Rehab | [Speech-Language Pathologist (SLP) – PRN / Okemos, MI](https://carejobs.now/jobs/concept-rehab/speech-language-pathologist-slp-prn-okemos-mi?utm_source=github&utm_medium=therapy-jobs-list) | Okemos, MI |  | Dec 29 |
+| Concept Rehab | [Speech-Language Pathologist (SLP) – PRN / Owosso, MI](https://carejobs.now/jobs/concept-rehab/speech-language-pathologist-slp-prn-owosso-mi?utm_source=github&utm_medium=therapy-jobs-list) | Owosso, MI |  | Dec 29 |
+| Continuum Rehab Group | [PRN Speech Language Pathologist St. Charles MO](https://carejobs.now/jobs/continuum-rehab-group/prn-speech-language-pathologist-st-charles-mo?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, MO | $60/hr | Dec 29 |
+| Coordinated Therapy Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/coordinated-therapy-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bedford, NH |  | Dec 29 |
+| Corewell Health | [Speech Language Pathologist Inpatient and Outpatient](https://carejobs.now/jobs/corewell-health/speech-language-pathologist-inpatient-and-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Big Rapids, MI |  | Dec 29 |
+| Corewell Health | [Speech Language Pathologist Outpatient Peds PRN](https://carejobs.now/jobs/corewell-health/speech-language-pathologist-outpatient-peds-prn?utm_source=github&utm_medium=therapy-jobs-list) | Zeeland, MI |  | Dec 29 |
+| Corewell Health | [Speech Pathologist Part time](https://carejobs.now/jobs/corewell-health/speech-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Wayne, MI |  | Dec 29 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Norfolk, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-norfolk-ne?utm_source=github&utm_medium=therapy-jobs-list) | Norfolk, NE | $2214/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist Outpatient - Fargo, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2245/wk | Dec 29 |
+| East Carolina Health and Rehabilitation Center | [Speech Language Pathologist SLP](https://carejobs.now/jobs/east-carolina-health-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, NC | $42-$60/hr | Dec 29 |
+| Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
+| Exalt Health Rehabilitation Hospital Sarasota | [Speech Language Therapist PRN](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/speech-language-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Venice, FL | $70/hr | Dec 29 |
+| Exalt Health Rehabilitation Hospital WP | [Speech Language Therapist PRN](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-wp/speech-language-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Venice, FL | $70/hr | Dec 29 |
+| InHome Therapy | [Speech Language Pathologist, SLP](https://carejobs.now/jobs/inhome-therapy/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Port St. Lucie, Delray Beach and 1 more, FL |  | Dec 29 |
 | Ivy Rehab | [Pediatric Speech Language Pathologist PRN - St Louis Park, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-prn-st-louis-park-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $33.3-$49.95/hr | Dec 29 |
+| Kadima at Palmyra | [Speech Therapist](https://carejobs.now/jobs/kadima-at-palmyra/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Palmyra, PA |  | Dec 29 |
+| Liberty Healthcare Management | [Speech Language Pathologist (SLP) - Three Rivers Health and Rehabilitation Center](https://carejobs.now/jobs/liberty-healthcare-management/speech-language-pathologist-slp-three-rivers-health-and-rehabilitation-center?utm_source=github&utm_medium=therapy-jobs-list) | Windsor, NC |  | Dec 29 |
+| Liberty Healthcare Management | [Speech Language Pathologist (SLP) - Woodhaven](https://carejobs.now/jobs/liberty-healthcare-management/speech-language-pathologist-slp-woodhaven?utm_source=github&utm_medium=therapy-jobs-list) | Lumberton, NC |  | Dec 29 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, Payson and 4 more, AZ |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sunnyvale, CA |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
+| LifePoint Health | [Speech Pathologist (SLP), Med/Surg](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-med-surg?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | Dec 29 |
+| MedCare Pediatric Group | [Home Health SLP – Pediatric Speech Therapy](https://carejobs.now/jobs/medcare-pediatric/home-health-slp-pediatric-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Houston and Fulshear, TX |  | Dec 29 |
+| MedCare Pediatric Group | [Pediatric Speech Therapist – Home-Based Therapy](https://carejobs.now/jobs/medcare-pediatric/pediatric-speech-therapist-home-based-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Tomball, TX |  | Dec 29 |
+| MedCare Pediatric Group | [Pediatric Speech-Language Pathologist – Home Health Visits](https://carejobs.now/jobs/medcare-pediatric/pediatric-speech-language-pathologist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Spring, TX |  | Dec 29 |
+| Memorial Healthcare System (South Florida) | [Speech-Language Pathologist - Outpatient - FT - Evenings - $15K Sign on Bonus - MHW](https://carejobs.now/jobs/memorial-healthcare-system/speech-language-pathologist-outpatient-ft-evenings-15k-sign-on-bonus-mhw?utm_source=github&utm_medium=therapy-jobs-list) | Florida |  | Dec 29 |
+| Memorial Healthcare System (South Florida) | [Speech-Language Pathologist - Outpatient Pediatrics - FT - Days - $10K Sign on Bonus - Wellington - JDCH](https://carejobs.now/jobs/memorial-healthcare-system/speech-language-pathologist-outpatient-pediatrics-ft-days-10k-sign-on-bonus-wellington?utm_source=github&utm_medium=therapy-jobs-list) | Wellington, FL |  | Dec 29 |
 | Merakey | [Speech Language Pathologist - School Based](https://carejobs.now/jobs/merakey/speech-language-pathologist-school-based?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, PA |  | Dec 29 |
+| MultiCare Health System | [Speech Pathologist - Home Health](https://carejobs.now/jobs/multicare-health-system/speech-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Tacoma, WA | $118,234.40 per year | Dec 29 |
+| PACS Group | [PRN Telehealth Speech Language Pathologist](https://carejobs.now/jobs/pacs-group/prn-telehealth-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Hood River, OR |  | Dec 29 |
+| PACS Group | [Speech Therapist](https://carejobs.now/jobs/pacs-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Diego and La Mesa, CA |  | Dec 29 |
+| Pike Creek Nursing and Rehabilitation Center | [Speech Language Pathologist SLP CCC](https://carejobs.now/jobs/pike-creek-nursing-and-rehabilitation-center/speech-language-pathologist-slp-ccc?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $42-$52/hr | Dec 29 |
+| Platinum Therapy | [Speech Language Pathologist Elk Grove](https://carejobs.now/jobs/platinum-therapy/speech-language-pathologist-elk-grove?utm_source=github&utm_medium=therapy-jobs-list) | Elk Grove, CA | $55-$85/hr | Dec 29 |
+| Providence | [Senior Speech Language Pathologist - Speech Pathology](https://carejobs.now/jobs/providence/senior-speech-language-pathologist-speech-pathology?utm_source=github&utm_medium=therapy-jobs-list) | Eureka and Fortuna, CA | $51.76-$80.34/hr | Dec 29 |
+| Providence | [Speech Language Pathologist - Speech Pathology](https://carejobs.now/jobs/providence/speech-language-pathologist-speech-pathology?utm_source=github&utm_medium=therapy-jobs-list) | Fortuna, CA | $48.79-$75.74/hr | Dec 29 |
+| Sentara Health | [Speech Therapist (Pediatrics)](https://carejobs.now/jobs/sentara-health/speech-therapist-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Williamsburg, VA | $94265.6-$139048/yr | Dec 29 |
+| TRS Healthcare | [Travel Speech Language Pathologist - Long Term Acute Care - Spartanburg, SC](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-long-term-acute-care-spartanburg-sc?utm_source=github&utm_medium=therapy-jobs-list) | Spartanburg, SC | $2308.26/wk | Dec 29 |
+| TRS Healthcare | [Travel Speech Language Pathologist - Rehab Inpatient - Norfolk, NE](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-rehab-inpatient-norfolk-ne?utm_source=github&utm_medium=therapy-jobs-list) | Norfolk, NE | $2296.74/wk | Dec 29 |
+| Trinity Health | [Speech-Language Pathologist- Outpatient](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Grand Haven, MI |  | Dec 29 |
+| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
+| UnitedHealth Group | [Speech Therapist PRN (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-prn-berkley-home-health-aurora?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $86,768 - $130,152/year | Dec 29 |
 | University Medical Center of El Paso | [SLP, PRN](https://carejobs.now/jobs/university-medical-center-of-el-paso/slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | El Paso, TX |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Aurora, CO](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-aurora-co?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $2239/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Brighton, MA](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-brighton-ma?utm_source=github&utm_medium=therapy-jobs-list) | Boston, MA | $2558/wk | Dec 29 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2327/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Ducktown, TN](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-ducktown-tn?utm_source=github&utm_medium=therapy-jobs-list) | Ducktown, TN | $1945/wk | Dec 29 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Fairfax, MO](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-fairfax-mo?utm_source=github&utm_medium=therapy-jobs-list) | Fairfax, MO | $2507/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Fargo, ND](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2,467-$2,727/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Glendive, MT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2467/wk | Dec 29 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Rome, NY](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-rome-ny?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY | $2147/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Scarborough, ME](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-scarborough-me?utm_source=github&utm_medium=therapy-jobs-list) | Scarborough, ME | $2353/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Sheridan, WY](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-sheridan-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $2467/wk | Dec 29 |
+| Wellstar Health System | [PRN Speech Language Pathologist (SLP) - Outpatient (Neuro) - Marietta, GA](https://carejobs.now/jobs/wellstar-health-system/prn-speech-language-pathologist-slp-outpatient-neuro-marietta-ga?utm_source=github&utm_medium=therapy-jobs-list) | Marietta, GA |  | Dec 29 |
 | Advantis Medical | [Travel Speech Language Pathologist - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2,036-$2,393/wk | Dec 28 |
 | Advantis Medical | [Travel Speech Language Pathologist - Webster, MA](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-webster-ma?utm_source=github&utm_medium=therapy-jobs-list) | Webster, MA | $2420/wk | Dec 28 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville, AL |  | Dec 28 |
 | Ascension | [Speech Language Pathologist](https://carejobs.now/jobs/ascension/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Middleburg, FL |  | Dec 28 |
-| Candor Consulting & Diagnostics | [Speech Language Pathologist](https://carejobs.now/jobs/candor-consulting-and-diagnostics/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Killeen, Katy and 8 more, TX |  | Dec 28 |
 | Candor Consulting & Diagnostics | [Speech Language Pathologist (Bilingual)](https://carejobs.now/jobs/candor-consulting-and-diagnostics/speech-language-pathologist-bilingual?utm_source=github&utm_medium=therapy-jobs-list) | Dallas and Austin, TX | $55.00 per hour | Dec 28 |
 | Candor Consulting & Diagnostics | [Speech Language Pathologist CF](https://carejobs.now/jobs/candor-consulting-and-diagnostics/speech-language-pathologist-cf?utm_source=github&utm_medium=therapy-jobs-list) | Katy, TX | $45.00 per hour | Dec 28 |
 | Chestnut Park Rehabilitation & Nursing Center | [Per diem SLP](https://carejobs.now/jobs/chestnut-park-rehabilitation-and-nursing-center/per-diem-slp?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta, NY | $55-$65/hr | Dec 28 |
@@ -185,20 +222,15 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | HelloHero | [SLP (Virtual School Based Washington State)](https://carejobs.now/jobs/hellohero/slp-virtual-school-based-washington-state?utm_source=github&utm_medium=therapy-jobs-list) | N/a, OH | $60-$66/hr | Dec 28 |
 | HelloHero | [School SLP (Hybrid Ohio)](https://carejobs.now/jobs/hellohero/school-slp-hybrid-ohio?utm_source=github&utm_medium=therapy-jobs-list) | Akron, OH | $275-$325/day | Dec 28 |
 | Hopebridge | [Speech Language Pathologist (SLP) - Westerville, OH](https://carejobs.now/jobs/hopebridge/speech-language-pathologist-slp-westerville-oh?utm_source=github&utm_medium=therapy-jobs-list) | Westerville, OH | $36-$54/hr | Dec 28 |
-| Humana | [Home Health Speech Therapist](https://carejobs.now/jobs/humana/home-health-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hauppauge, NY |  | Dec 28 |
-| InHome Therapy | [Speech Language Pathologist, SLP](https://carejobs.now/jobs/inhome-therapy/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Port St. Lucie, Delray Beach and 1 more, FL |  | Dec 28 |
+| Humana | [Home Health Speech Therapist](https://carejobs.now/jobs/humana/home-health-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hauppauge, NY | $85,400-$141,000/yr | Dec 28 |
 | Inspired Homecare | [Home Health - Speech Therapist - Hondo, TX](https://carejobs.now/jobs/inspired-homecare/home-health-speech-therapist-hondo-tx?utm_source=github&utm_medium=therapy-jobs-list) | Hondo, TX |  | Dec 28 |
 | Jump Ahead Pediatrics | [Speech Language Pathologist](https://carejobs.now/jobs/jump-ahead-pediatrics/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Elizabeth, Pennington and 4 more, NJ | $55-$65/hr | Dec 28 |
 | Legacy Nursing and Rehabilitation | [Speech-Language Pathologist (SLP) - Port Allen, LA](https://carejobs.now/jobs/legacy-nursing-and-rehabilitation/speech-language-pathologist-slp-port-allen-la?utm_source=github&utm_medium=therapy-jobs-list) | Port Allen, LA |  | Dec 28 |
-| Liberty Healthcare Management | [Speech Language Pathologist (SLP) - Woodhaven](https://carejobs.now/jobs/liberty-healthcare-management/speech-language-pathologist-slp-woodhaven?utm_source=github&utm_medium=therapy-jobs-list) | Lumberton, NC |  | Dec 28 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, Payson and 4 more, AZ |  | Dec 28 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 28 |
 | Limitlessli | [Speech Language Pathologist](https://carejobs.now/jobs/limitlessli/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Hagerstown, MD |  | Dec 28 |
 | Northern Light Health | [Speech Language Pathologist I](https://carejobs.now/jobs/northern-light-health/speech-language-pathologist-i?utm_source=github&utm_medium=therapy-jobs-list) | Bangor, ME | $39.00 - $50.11/hour | Dec 28 |
 | Opelousas General Health System | [Speech and Language Pathologist](https://carejobs.now/jobs/opelousas-general-health-system/speech-and-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Opelousas, LA |  | Dec 28 |
 | Owensboro Health | [Speech Therapist - Rehabilitation](https://carejobs.now/jobs/owensboro-health/speech-therapist-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Owensboro, KY |  | Dec 28 |
 | PACS Group | [Speech Language Pathologist](https://carejobs.now/jobs/pacs-group/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 28 |
-| PACS Group | [Speech Therapist](https://carejobs.now/jobs/pacs-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Diego and La Mesa, CA |  | Dec 28 |
 | PACS Group | [Speech Therapist (Full Time)- $10,000 Sign On Bonus](https://carejobs.now/jobs/pacs-group/speech-therapist-full-time-10-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, GA | $45/hour | Dec 28 |
 | PACS Group | [Speech Therapist (PRN)](https://carejobs.now/jobs/pacs-group/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Visalia, CA |  | Dec 28 |
 | PACS Group | [Speech Therapist (Part Time)- $5,000 Sign On Bonus](https://carejobs.now/jobs/pacs-group/speech-therapist-part-time-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, GA | $45/hour | Dec 28 |
@@ -208,7 +240,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Premier Therapy | [Speech-Language Pathologist (SLP) - Full-Time - Youngstown, OH](https://carejobs.now/jobs/premier-therapy/speech-language-pathologist-slp-full-time-youngstown-oh?utm_source=github&utm_medium=therapy-jobs-list) | Youngstown, OH |  | Dec 28 |
 | Providence | [Speech Language Pathologist - Outpatient Pediatrics](https://carejobs.now/jobs/providence/speech-language-pathologist-outpatient-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Richland, WA | $43.64-$67.74/hr | Dec 28 |
 | PruittHealth | [Speech Therapist - Buford](https://carejobs.now/jobs/pruitthealth/speech-therapist-buford?utm_source=github&utm_medium=therapy-jobs-list) | Buford, GA | up to $130,000/year | Dec 28 |
-| Sharp HealthCare | [Acute (Adult) SLP - Per Diem- Memorial](https://carejobs.now/jobs/sharp-healthcare/acute-adult-slp-per-diem-memorial?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA |  | Dec 28 |
 | Silver Stream Nursing & Rehabilitation Center | [Speech Language Pathologist](https://carejobs.now/jobs/silver-stream-nursing-and-rehabilitation-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Spring House, PA |  | Dec 28 |
 | Southern Specialty Rehabilitation and Nursing | [Speech-Language Pathologist - Full-Time / PRN](https://carejobs.now/jobs/southern-specialty-rehabilitation-and-nursing/speech-language-pathologist-full-time-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lubbock, TX |  | Dec 28 |
 | St. Elizabeth Healthcare | [Speech Pathologist](https://carejobs.now/jobs/st-elizabeth-healthcare/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lawrenceburg, IN |  | Dec 28 |
@@ -223,15 +254,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | VNA of Florida (Tampa, FL) | [Speech Therapist Home Health Care Visits East Pasco County](https://carejobs.now/jobs/vna-of-florida-tampa-fl/speech-therapist-home-health-care-visits-east-pasco-county?utm_source=github&utm_medium=therapy-jobs-list) | Wesley Chapel, FL |  | Dec 28 |
 | Ivy Rehab | [(Float) Pediatric Speech Language Pathologist - Gibsonia, PA](https://carejobs.now/jobs/ivy-rehab/float-pediatric-speech-language-pathologist-gibsonia-pa?utm_source=github&utm_medium=therapy-jobs-list) | Gibsonia, PA |  | Dec 27 |
 | Ivy Rehab | [Peds Speech Language Pathologist - Leland, NC](https://carejobs.now/jobs/ivy-rehab/peds-speech-language-pathologist-leland-nc?utm_source=github&utm_medium=therapy-jobs-list) | Leland, NC |  | Dec 27 |
-| Jefferson Health | [Speech Language Pathologist](https://carejobs.now/jobs/jefferson-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bethlehem, Hellertown and 1 more, PA |  | Dec 27 |
+| Jefferson Health | [Speech Language Pathologist](https://carejobs.now/jobs/jefferson-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bethlehem and Hellertown, PA |  | Dec 27 |
 | Jefferson Health | [Speech Language Pathologist - Per Diem](https://carejobs.now/jobs/jefferson-health/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Bethlehem, Allentown and 2 more, PA |  | Dec 27 |
 | Jefferson Health | [Speech Language Pathologist, Home Health PT Days](https://carejobs.now/jobs/jefferson-health/speech-language-pathologist-home-health-pt-days?utm_source=github&utm_medium=therapy-jobs-list) | Hazleton, PA |  | Dec 27 |
 | Vanderbilt University Medical Center | [HC Speech Pathologist 2](https://carejobs.now/jobs/vanderbilt-university-medical-center/hc-speech-pathologist-2?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, TN |  | Dec 27 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Asheville, NC](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-asheville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Asheville, NC | $1674/wk | Dec 27 |
 | Hamden Rehabilitation and Healthcare Center | [Speech Pathologist (ST)](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/speech-pathologist-st?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT | $46-$57/hr | Dec 26 |
-| Rady Children's Health | [Speech Language Pathologist - Outpatient](https://carejobs.now/jobs/rady-childrens-health/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA | $91,936.00 - $170,726.40/year | Dec 26 |
-| Rady Children's Health | [Speech-Language Pathologist - Inpatient (Per Diem) - Speech](https://carejobs.now/jobs/rady-childrens-health/speech-language-pathologist-inpatient-per-diem-speech?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA | $44.20 - $82.08/hour | Dec 26 |
-| Rady Children's Health | [Speech-Language Pathologist â€“ Outpatient](https://carejobs.now/jobs/rady-childrens-health/speech-language-pathologist-a-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Murrieta, CA | $91,936.00 - $170,726.40/year | Dec 26 |
 | Sutter Health | [Speech Language Pathologist II, Acute](https://carejobs.now/jobs/sutter-health/speech-language-pathologist-ii-acute?utm_source=github&utm_medium=therapy-jobs-list) | Vallejo, CA | $61.65 to $86.30 / hour | Dec 26 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Clinic/Outpatient - Merced, CA](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-clinic-outpatient-merced-ca?utm_source=github&utm_medium=therapy-jobs-list) | Merced, CA | $2232.24/wk | Dec 26 |
 | Upstream Rehabilitation | [Pediatric Speech Language Pathologist](https://carejobs.now/jobs/upstream-rehabilitation/pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Beyond Starkville, MS |  | Dec 26 |
@@ -249,31 +277,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cortica | [Speech Language Pathologist (Part-Time)](https://carejobs.now/jobs/cortica/speech-language-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA | $55 to $65 per hour | Dec 25 |
 | Cortica | [Speech Language Pathologist (Sign on Bonus!)](https://carejobs.now/jobs/cortica/speech-language-pathologist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Tempe, AZ |  | Dec 25 |
 | Ivy Rehab | [Pediatric Speech Language Pathologist - Blaine, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-blaine-mn?utm_source=github&utm_medium=therapy-jobs-list) | Blaine, MN |  | Dec 25 |
-| Ivy Rehab | [Pediatric Speech Language Pathologist - Newtown, CT](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-newtown-ct?utm_source=github&utm_medium=therapy-jobs-list) | Newtown, CT |  | Dec 25 |
-| Lockport Rehab and Health Care Center | [Speech-Language Pathologist/SLP](https://carejobs.now/jobs/lockport-rehab-and-health-care-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Lockport, NY | $45-$50/hr | Dec 25 |
-| PurposeCare | [Home Health SLP](https://carejobs.now/jobs/purposecare/home-health-slp?utm_source=github&utm_medium=therapy-jobs-list) | Joliet, IL |  | Dec 25 |
-| PurposeCare | [Speech Therapist (SLP)](https://carejobs.now/jobs/purposecare/speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, IL |  | Dec 25 |
-| UT Southwestern Medical Center | [Inpatient Rehab Speech Language Pathologist Fulltime CUH](https://carejobs.now/jobs/ut-southwestern-medical-center/inpatient-rehab-speech-language-pathologist-fulltime-cuh?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX |  | Dec 25 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Ashland, WI](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-ashland-wi?utm_source=github&utm_medium=therapy-jobs-list) | Ashland, WI | $2327/wk | Dec 25 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Marshall, MN](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-marshall-mn?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MN | $2267/wk | Dec 25 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Newport, AR](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-newport-ar?utm_source=github&utm_medium=therapy-jobs-list) | Newport, AR | $1889/wk | Dec 25 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Webster, TX](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-webster-tx?utm_source=github&utm_medium=therapy-jobs-list) | Webster, TX | $2,231-$2,371/wk | Dec 25 |
-| ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Seattle, WA - $2832 Est. Wkly - Seattle, WA](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-seattle-wa-2832-est-wkly-seattle-wa?utm_source=github&utm_medium=therapy-jobs-list) | Seattle, WA | $2832/wk | Dec 24 |
-| Advantis Medical | [Travel Speech Language Pathologist - Burkeville, VA](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-burkeville-va?utm_source=github&utm_medium=therapy-jobs-list) | Burkeville, VA | $1960/wk | Dec 24 |
-| Advantis Medical | [Travel Speech Language Pathologist - Hermann, MO](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-hermann-mo?utm_source=github&utm_medium=therapy-jobs-list) | Hermann, MO | $2770/wk | Dec 24 |
-| BAYADA Home Health Care | [Speech Language Pathologist, (SLP) - Senior Living](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Durham, NC |  | Dec 24 |
-| BAYADA Home Health Care | [Speech Language Pathologist, SLP, Home Health Visits](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 24 |
-| Cascadia Healthcare | [Speech Therapist](https://carejobs.now/jobs/cascadia-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Dec 24 |
-| Corewell Health | [Speech Pathologist](https://carejobs.now/jobs/corewell-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Dearborn, MI |  | Dec 24 |
-| Hunterdon Health Care System | [Speech Language Pathologist](https://carejobs.now/jobs/hunterdon-health-care-system/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Flemington, NJ | $50.00 Hourly | Dec 24 |
-| Ignite Medical Resorts | [Speech Language Pathologist $2500 Sign On Bonus](https://carejobs.now/jobs/ignite-medical-resorts/speech-language-pathologist-2500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $39-$49/hr | Dec 24 |
-| Ignite Medical Resorts | [Speech Language Pathologist PRN](https://carejobs.now/jobs/ignite-medical-resorts/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Shelby, NC | $45-$55/hr | Dec 24 |
-| Limitlessli | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/limitlessli/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Holly Springs, NC |  | Dec 24 |
-| Mary Free Bed Rehabilitation Hospital | [Pediatric Speech Language Pathologist (Outpatient)](https://carejobs.now/jobs/mary-free-bed-rehabilitation-hospital/pediatric-speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Saginaw, MI |  | Dec 24 |
-| Mass General Brigham | [Outpatient Speech Pathologist - Spaulding](https://carejobs.now/jobs/mass-general-brigham/outpatient-speech-pathologist-spaulding?utm_source=github&utm_medium=therapy-jobs-list) | Plymouth, MA | $90,085.01 - $119,787.20/year | Dec 24 |
-| Mayo Clinic | [Speech Pathologist - Charter House Senior Living](https://carejobs.now/jobs/mayo-clinic/speech-pathologist-charter-house-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, MN | $37.33-$54.9/hr | Dec 24 |
-| Providence | [Speech Language Pathologist - Providence Seward](https://carejobs.now/jobs/providence/speech-language-pathologist-providence-seward?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $48.79-$75.74/hr | Dec 24 |
-| Providence | [Speech Language Pathologist - St Elias Specialty Hospital](https://carejobs.now/jobs/providence/speech-language-pathologist-st-elias-specialty-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 24 |
-| Sinai Chicago | [Registry/Per Diem Speech Language Pathologist](https://carejobs.now/jobs/sinai-chicago/registry-per-diem-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Chicago, IL | $47.5/hr | Dec 24 |
-| Topaz Fiscal Services | [Speech Language Pathologist](https://carejobs.now/jobs/topaz-fiscal-services/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Snellville, GA |  | Dec 24 |
-| Trinity Health | [Registry Speech Language Pathologist](https://carejobs.now/jobs/trinity-health/registry-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Melrose Park and Berwyn, IL | $29.78-$57.06/hr | Dec 24 |

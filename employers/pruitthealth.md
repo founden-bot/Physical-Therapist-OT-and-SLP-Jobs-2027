@@ -5,9 +5,9 @@ description: "Open therapy jobs at PruittHealth, with the pay each posting state
 
 # PruittHealth: therapy jobs (2027)
 
-**30 open therapy jobs at PruittHealth on this list. Updated Dec 29, 2026.** [PruittHealth on CareJobs.Now](https://carejobs.now/employers/pruitthealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**30 open therapy jobs at PruittHealth on this list. Updated Dec 30, 2026.** [PruittHealth on CareJobs.Now](https://carejobs.now/employers/pruitthealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -26,7 +26,7 @@ description: "Open therapy jobs at PruittHealth, with the pay each posting state
 | [Occupational Therapy Assistant SNF Port Wentworth](https://carejobs.now/jobs/pruitthealth/occupational-therapy-assistant-snf-port-wentworth?utm_source=github&utm_medium=therapy-jobs-list) | Port Wentworth, GA | up to $100,000/year | Dec 23 |
 | [PRN Speech Therapist](https://carejobs.now/jobs/pruitthealth/prn-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rockingham, NC |  | Dec 23 |
 | [PRN Speech Therapist SLP Home Health](https://carejobs.now/jobs/pruitthealth/prn-speech-therapist-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | New Bern, NC |  | Dec 23 |
-| [Physical Therapist](https://carejobs.now/jobs/pruitthealth/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Barnwell, Columbia and 1 more, SC |  | Dec 23 |
+| [Physical Therapist](https://carejobs.now/jobs/pruitthealth/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Barnwell and Columbia, SC |  | Dec 23 |
 | [Physical Therapist SNF Evans](https://carejobs.now/jobs/pruitthealth/physical-therapist-snf-evans?utm_source=github&utm_medium=therapy-jobs-list) | Evans, GA | up to $130,000/year | Dec 23 |
 | [Physical Therapist SNF Forsyth](https://carejobs.now/jobs/pruitthealth/physical-therapist-snf-forsyth?utm_source=github&utm_medium=therapy-jobs-list) | Forsyth, GA | up to $130,000/year | Dec 23 |
 | [Physical Therapy Assistant PTA Home Health](https://carejobs.now/jobs/pruitthealth/physical-therapy-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Albany, Union City and 7 more, GA |  | Dec 23 |

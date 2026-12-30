@@ -5,9 +5,9 @@ description: "Open therapy jobs at Angels Care Home Health, with the pay each po
 
 # Angels Care Home Health: therapy jobs (2027)
 
-**20 open therapy jobs at Angels Care Home Health on this list. Updated Dec 29, 2026.** [Angels Care Home Health on CareJobs.Now](https://carejobs.now/employers/angels-care-home-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**19 open therapy jobs at Angels Care Home Health on this list. Updated Dec 30, 2026.** [Angels Care Home Health on CareJobs.Now](https://carejobs.now/employers/angels-care-home-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -26,7 +26,6 @@ description: "Open therapy jobs at Angels Care Home Health, with the pay each po
 | [Occupational Therapist - Broken Arrow, OK](https://carejobs.now/jobs/angels-care-home-health/occupational-therapist-broken-arrow-ok?utm_source=github&utm_medium=therapy-jobs-list) | Broken Arrow, OK |  | Dec 15 |
 | [Occupational Therapist - Ponca City, OK](https://carejobs.now/jobs/angels-care-home-health/occupational-therapist-ponca-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 15 |
 | [Physical Therapist - Broken Arrow, OK](https://carejobs.now/jobs/angels-care-home-health/physical-therapist-broken-arrow-ok?utm_source=github&utm_medium=therapy-jobs-list) | Broken Arrow, OK |  | Dec 15 |
-| [Physical Therapist - Ponca City, OK](https://carejobs.now/jobs/angels-care-home-health/physical-therapist-ponca-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 15 |
 | [Speech Language Pathologist - Broken Arrow, OK](https://carejobs.now/jobs/angels-care-home-health/speech-language-pathologist-broken-arrow-ok?utm_source=github&utm_medium=therapy-jobs-list) | Broken Arrow, OK |  | Dec 15 |
 | [Speech Language Pathologist - Ponca City, OK](https://carejobs.now/jobs/angels-care-home-health/speech-language-pathologist-ponca-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 15 |
 | [Occupational Therapist - Davenport, IA](https://carejobs.now/jobs/angels-care-home-health/occupational-therapist-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Nov 23 |

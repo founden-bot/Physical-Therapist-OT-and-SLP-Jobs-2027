@@ -1,37 +1,40 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Montana (2027)"
-description: "270 open therapy jobs in Montana, at Ventura MedStaff, Advantis Medical, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "267 open therapy jobs in Montana, at Ventura MedStaff, Advantis Medical, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Montana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Billings](../cities/billings-mt.md) (42), [Butte](../cities/butte-mt.md) (22), [Clancy](../cities/clancy-mt.md) (18), [Missoula](../cities/missoula-mt.md) (17), [Great Falls](../cities/great-falls-mt.md) (15), [Helena](../cities/helena-mt.md) (13), [Glendive](../cities/glendive-mt.md) (8), [Dillon](../cities/dillon-mt.md) (7), [Bozeman](../cities/bozeman-mt.md) (6), [Kalispell](../cities/kalispell-mt.md) (6), [Laurel](../cities/laurel-mt.md) (5)
+By city: [Billings](../cities/billings-mt.md) (40), [Butte](../cities/butte-mt.md) (24), [Great Falls](../cities/great-falls-mt.md) (17), [Missoula](../cities/missoula-mt.md) (16), [Clancy](../cities/clancy-mt.md) (15), [Helena](../cities/helena-mt.md) (10), [Glendive](../cities/glendive-mt.md) (8), [Dillon](../cities/dillon-mt.md) (7), [Bozeman](../cities/bozeman-mt.md) (6), [Kalispell](../cities/kalispell-mt.md) (5), [Laurel](../cities/laurel-mt.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist assistants](#physical-therapist-assistants) (41), [Occupational therapists](#occupational-therapists) (75), [Occupational therapy assistants](#occupational-therapy-assistants) (29), [Speech-language pathologists](#speech-language-pathologists) (32)
+Jump to: [Physical therapists](#physical-therapists) (96), [Physical therapist assistants](#physical-therapist-assistants) (40), [Occupational therapists](#occupational-therapists) (71), [Occupational therapy assistants](#occupational-therapy-assistants) (30), [Speech-language pathologists](#speech-language-pathologists) (30)
 
 ## Physical therapists
 
-**93 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.35 and $54.78, with $54.33 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list).
+**96 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.35 and $54.78, with $54.33 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Community Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-community-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT |  | Oct 15 |
 | Beartooth Billings Clinic | [Physical Therapist I](https://carejobs.now/jobs/beartooth-billings-clinic/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Joliet and Red Lodge, MT | $48.08-$61.24/hr | Nov 5 |
+| Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 30 |
+| ARMStaffing | [Travel PT Physical Therapist - Sidney, MT - $2619 Est. Wkly - Sidney, MT](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-sidney-mt-2619-est-wkly-sidney-mt?utm_source=github&utm_medium=therapy-jobs-list) | Sidney, MT | $2619/wk | Dec 30 |
+| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Sidney, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-sidney-mt?utm_source=github&utm_medium=therapy-jobs-list) | Sidney, MT | $2779/wk | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Missoula and Billings, MT |  | Dec 29 |
+| TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Sidney, MT](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-sidney-mt?utm_source=github&utm_medium=therapy-jobs-list) | Sidney, MT | $2707.86/wk | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2,327-$2,367/wk | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Glendive, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2,607-$2,947/wk | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Helena, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-helena-mt?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT | $2218/wk | Dec 29 |
 | Providence | [Physical Therapist](https://carejobs.now/jobs/providence/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT | $37.87-$87.98/hr | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Missoula and Florence, MT |  | Dec 28 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Missoula and Billings, MT |  | Dec 26 |
 | PACS Group | [PRN Physical Therapist](https://carejobs.now/jobs/pacs-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT |  | Dec 26 |
 | Eden Health | [Home Health Physical Therapist (PT)](https://carejobs.now/jobs/eden-health/home-health-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Libby and Bozeman, MT |  | Dec 24 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 23 |
 | Intermountain Health | [Acute Care Physical Therapist PRN](https://carejobs.now/jobs/intermountain-health/acute-care-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapist Inpatient - Billings, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $2,287-$2,303/wk | Dec 22 |
 | ARMStaffing | [Travel PT Physical Therapist - Billings, MT - $2359 Est. Wkly - Billings, MT](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-billings-mt-2359-est-wkly-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $2359/wk | Dec 20 |
@@ -42,12 +45,10 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Helena, Butte and 1 more, MT |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kalispell, MT |  | Dec 17 |
 | Ernest Health | [Physical Therapist - Per Diem](https://carejobs.now/jobs/ernest-health/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 16 |
-| ARMStaffing | [Travel PT Physical Therapist - Glendive, MT - $2499 Est. Wkly - Glendive, MT](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-glendive-mt-2499-est-wkly-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2499/wk | Dec 10 |
 | St. Peter's Health | [Acute Care Physical Therapist - Physical Therapy](https://carejobs.now/jobs/st-peters-health/acute-care-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT |  | Dec 9 |
 | TRS Healthcare | [Travel Physical Therapist - LTC/SNF/Rehab - Clancy, MT](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-ltc-snf-rehab-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2302.86/wk | Dec 9 |
 | Granite Peak Home Health | [PT- Home Health](https://carejobs.now/jobs/granite-peak-home-health/pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Dillon, MT | $48-$60/hr | Dec 9 |
 | Advantis Medical | [Travel Physical Therapist - Clancy, MT](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2214/wk | Dec 8 |
-| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Clancy, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2342/wk | Dec 8 |
 | Big Sky Hospice | [Physical Therapist](https://carejobs.now/jobs/big-sky-hospice/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bozeman, MT |  | Dec 7 |
 | Benefis Health System | [Physical Therapist (Exempt)](https://carejobs.now/jobs/benefis-health-system/physical-therapist-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Great Falls, MT |  | Dec 2 |
 | Advantis Medical | [Travel Physical Therapist - Helena, MT](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-helena-mt?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT | $2138/wk | Dec 1 |
@@ -60,19 +61,17 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 | American Medical Associates | [Physical Therapist](https://carejobs.now/jobs/american-medical-associates/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Oct 29 |
 | Advanced Therapy Clinic | [Physical Therapist](https://carejobs.now/jobs/advanced-therapy-clinic/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Billings and Butte, MT | $85,000-$100,000/yr | Oct 29 |
 | Pioneer Care and Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/pioneer-care-and-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dillon, MT | $45-$55/hr | Oct 29 |
-| Granite Peak Home Health | [Licensed Physical Therapy Assitant](https://carejobs.now/jobs/granite-peak-home-health/licensed-physical-therapy-assitant?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Oct 29 |
-| Granite Peak Home Health | [Physical Therapist](https://carejobs.now/jobs/granite-peak-home-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kalispell, Miles City and 6 more, MT |  | Oct 29 |
 
 ## Physical therapist assistants
 
-**41 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.38 and $38.75, with $36.00 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list).
+**40 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.38 and $38.75, with $36.00 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,290-$1,987/wk | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $1,461-$1,692/wk | Dec 29 |
 | Eden Health | [Home Health Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/eden-health/home-health-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Libby, MT |  | Dec 24 |
 | Granite Peak Home Health | [Licensed Physical Therapy Assistant](https://carejobs.now/jobs/granite-peak-home-health/licensed-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Miles City, Great Falls and 3 more, MT |  | Dec 24 |
+| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,290-$1,987/wk | Dec 19 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Laurel, Billings and 2 more, MT |  | Dec 17 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist Home Health - Billings, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-home-health-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,557-$1,988/wk | Dec 17 |
 | LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 16 |
@@ -80,7 +79,6 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 | Enhabit Home Health & Hospice | [Physical Therapy Assistant (PTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bozeman, MT |  | Dec 16 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $1755/wk | Dec 14 |
 | EmpowerMe Wellness | [Licensed Physical Therapist Assistant (PTA) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 10 |
-| ARMStaffing | [Travel PTA Physical Therapist Assistant - Billings, MT - $1742 Est. Wkly - Billings, MT](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-billings-mt-1742-est-wkly-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1742/wk | Dec 10 |
 | Compassus | [Home Health Physical Therapist Assistant - PTA](https://carejobs.now/jobs/compassus/home-health-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 9 |
 | TRS Healthcare | [Travel Physical Therapy Assistant - Home Health - Billings, MT](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-home-health-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1963.38/wk | Dec 9 |
 | TRS Healthcare | [Travel Physical Therapy Assistant - LTC/SNF/Rehab - Clancy, MT](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-ltc-snf-rehab-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $1492.86/wk | Dec 9 |
@@ -106,29 +104,30 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 
 ## Occupational therapists
 
-**75 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.47 and $61.25, with $49.64 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list).
+**71 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.43 and $59.38, with $48.57 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT |  | Dec 29 |
+| Benefis Health System | [Occupational Therapist, Outpatient Pediatric Therapy (Registry)](https://carejobs.now/jobs/benefis-health-system/occupational-therapist-outpatient-pediatric-therapy-registry?utm_source=github&utm_medium=therapy-jobs-list) | Great Falls, MT | $37.43/hourly | Dec 29 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $1,907-$2,187/wk | Dec 29 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Glendive, MT](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2467/wk | Dec 29 |
-| Ventura MedStaff | [Travel Occupational Therapist (OT) - Helena, MT](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-helena-mt?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT | $2218/wk | Dec 29 |
 | Compassus | [Home Health Occupational Therapist - Sign on Bonus](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT |  | Dec 28 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Billings, MT](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1627.86/wk | Dec 21 |
 | PACS Group | [Full-Time Occupational Therapist](https://carejobs.now/jobs/pacs-group/full-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT |  | Dec 21 |
-| ARMStaffing | [Travel OT Occupational Therapist - Billings, MT - $2139 Est. Wkly - Billings, MT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-billings-mt-2139-est-wkly-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $2139/wk | Dec 19 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $2,247-$2,547/wk | Dec 19 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Billings, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,967-$2,512/wk | Dec 18 |
 | Advantis Medical | [Travel Occupational Therapist - Billings, MT](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $2096/wk | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Laurel and Billings, MT |  | Dec 17 |
 | Cross Country Healthcare | [Travel Occupational Therapist Home Health - Butte, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-home-health-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $2,117-$2,342/wk | Dec 17 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Butte, Kalispell and 1 more, MT |  | Dec 16 |
-| LifePoint Health | [Occupational Therapist (OT), PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 15 |
 | Cross Country Healthcare | [Travel Occupational Therapist Home Health - Missoula, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-home-health-missoula-mt?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT | $3222/wk | Dec 15 |
 | EmpowerMe Wellness | [Licensed Occupational Therapist (OT) PRN](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 14 |
 | TRS Healthcare | [Travel Occupational Therapist - LTC/SNF/Rehab - Deer Lodge, MT](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-ltc-snf-rehab-deer-lodge-mt?utm_source=github&utm_medium=therapy-jobs-list) | Deer Lodge, MT | $2383.86/wk | Dec 14 |
-| ARMStaffing | [Travel OT Occupational Therapist - Helena, MT - $2190 Est. Wkly - Helena, MT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-helena-mt-2190-est-wkly-helena-mt?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT | $2190/wk | Dec 10 |
 | ARMStaffing | [Travel OT Occupational Therapist - Anaconda, MT - $2069 Est. Wkly - Anaconda, MT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-anaconda-mt-2069-est-wkly-anaconda-mt?utm_source=github&utm_medium=therapy-jobs-list) | Anaconda, MT | $2069.8/wk | Dec 10 |
+| ARMStaffing | [Travel OT Occupational Therapist - Butte, MT - $2259 Est. Wkly - Butte, MT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-butte-mt-2259-est-wkly-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $2259/wk | Dec 10 |
+| ARMStaffing | [Travel OT Occupational Therapist - Glendive, MT - $2379 Est. Wkly - Glendive, MT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-glendive-mt-2379-est-wkly-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2379/wk | Dec 10 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Anaconda, MT](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-anaconda-mt?utm_source=github&utm_medium=therapy-jobs-list) | Anaconda, MT | $2302.86/wk | Dec 9 |
 | Advantis Medical | [Travel Occupational Therapist - Helena, MT](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-helena-mt?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT | $2138/wk | Dec 8 |
 | Advantis Medical | [Travel Occupational Therapist - Clancy, MT](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2096/wk | Dec 8 |
@@ -148,17 +147,17 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 | Granite Peak Home Health | [Occupational Therapist](https://carejobs.now/jobs/granite-peak-home-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Billings, Polson and 4 more, MT |  | Oct 29 |
 | Granite Peak Home Health | [Occupational Therapist Home Health](https://carejobs.now/jobs/granite-peak-home-health/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT |  | Oct 29 |
 | Park Place Transitional Care and Rehabilitation | [Occupational Therapist Park Place](https://carejobs.now/jobs/park-place-transitional-care-and-rehabilitation/occupational-therapist-park-place?utm_source=github&utm_medium=therapy-jobs-list) | Great Falls, MT | $50-$65/hr | Oct 29 |
-| St. Peter's Health | [Occupational Therapist - Home Health (0.8 FTE)](https://carejobs.now/jobs/st-peters-health/occupational-therapist-home-health-0-8-fte?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT |  | Oct 26 |
-| Compassus | [Home Health Occupational Therapist - OT](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Oct 23 |
+| Clark Fork Valley Hospital | [Occupational Therapist](https://carejobs.now/jobs/clark-fork-valley-hospital/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Plains, MT | $36.00/hr | Oct 29 |
 
 ## Occupational therapy assistants
 
-**29 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.25 and $37.50, with $37.50 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list).
+**30 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.25 and $37.50, with $37.50 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $1,608-$1,947/wk | Dec 30 |
+| Compassus | [Home Health Certified Occupational Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,608-$1,755/wk | Dec 29 |
-| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $1,608-$1,947/wk | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $1,608-$1,755/wk | Dec 29 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Billings, Laurel and 1 more, MT |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT |  | Dec 16 |
@@ -180,21 +179,19 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 
 ## Speech-language pathologists
 
-**32 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.43 and $53.13, with $44.97 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/montana?utm_source=github&utm_medium=therapy-jobs-list).
+**30 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.43 and $53.13, with $44.97 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/montana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2327/wk | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Glendive, MT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2467/wk | Dec 29 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 28 |
-| LifePoint Health | [Speech Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT |  | Dec 17 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Laurel, Butte and 1 more, MT |  | Dec 17 |
 | Ernest Health | [Speech Language Pathologist - Per Diem](https://carejobs.now/jobs/ernest-health/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 16 |
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Bozeman, MT |  | Dec 15 |
 | Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bozeman, MT |  | Dec 14 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Glendive, MT - $2379 Est. Wkly - Glendive, MT](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-glendive-mt-2379-est-wkly-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2379/wk | Dec 10 |
-| TRS Healthcare | [Travel Speech Language Pathologist - LTC/SNF/Rehab - Clancy, MT](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-ltc-snf-rehab-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2302.86/wk | Dec 9 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $2547/wk | Nov 28 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Great Falls, MT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-great-falls-mt?utm_source=github&utm_medium=therapy-jobs-list) | Great Falls, MT | $2547/wk | Nov 27 |
 | Advantis Medical | [Travel Speech Language Pathologist - Clancy, MT](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2214/wk | Nov 19 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Clancy, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $2342/wk | Nov 19 |
 | Home&Care | [Speech Therapist (ST)](https://carejobs.now/jobs/home-and-care/speech-therapist-st?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $55/hr | Nov 11 |
@@ -207,6 +204,7 @@ Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist a
 | Pioneer Care and Rehabilitation | [Speech Therapist](https://carejobs.now/jobs/pioneer-care-and-rehabilitation/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dillon, MT | $45-$60/hr | Oct 29 |
 | Granite Peak Home Health | [Speech Therapist](https://carejobs.now/jobs/granite-peak-home-health/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Miles City, MT |  | Oct 29 |
 | Park Place Transitional Care and Rehabilitation | [Speech-Language Pathologist Park Place](https://carejobs.now/jobs/park-place-transitional-care-and-rehabilitation/speech-language-pathologist-park-place?utm_source=github&utm_medium=therapy-jobs-list) | Great Falls, MT | $50-$55/hr | Oct 29 |
+| LifePoint Health | [Speech Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT |  | Oct 21 |
 | AW Holdings | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/aw-holdings/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Kalispell, MT |  | Oct 20 |
 | Advantis Medical | [Travel Speech Language Pathologist - Glendive, MT](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2416/wk | Aug 20 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Glendive, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-glendive-mt?utm_source=github&utm_medium=therapy-jobs-list) | Glendive, MT | $2227/wk | Aug 20 |

@@ -1,22 +1,23 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Albuquerque, NM (2027)"
-description: "77 open therapy jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
+description: "76 open therapy jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Albuquerque, NM (2027)
 
-**77 open therapy jobs in Albuquerque, NM, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in New Mexico: [physical therapists](https://carejobs.now/occupations/physical-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**76 open therapy jobs in Albuquerque, NM, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Mexico: [physical therapists](https://carejobs.now/occupations/physical-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New Mexico](../states/new-mexico.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | UnitedHealth Group | [Physical Therapist - Albuquerque, NM ( Sign-on bonus)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-albuquerque-nm-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $85,120 - $127,680/year | Dec 16 |
-| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 26 |
+| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Albuquerque, NM](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | $2535/wk | Dec 26 |
 | ARMStaffing | [Travel PT Physical Therapist - Albuquerque, NM - $2023 Est. Wkly - Albuquerque, NM](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-albuquerque-nm-2023-est-wkly-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | $2023.43/wk | Dec 24 |
 | Addus HomeCare | [Physical Therapist](https://carejobs.now/jobs/addus-homecare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
@@ -36,18 +37,16 @@ description: "77 open therapy jobs in Albuquerque, New Mexico, with the pay each
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapy Assistant (PTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
-| LifePoint Health | [Occupational Therapist (OT), PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Reliant Rehabilitation | [Occupational Therapist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Ardent Health | [Certified Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/ardent-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
 | Ardent Health | [Physical Therapist / PT](https://carejobs.now/jobs/ardent-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Albuquerque, NM](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | $2080.02/wk | Dec 14 |
 | Legacy Healthcare Services | [Occupational Therapy Assistant](https://carejobs.now/jobs/legacy-healthcare-services/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $25-$42/hr | Dec 12 |
 | Ardent Health | [Physical Therapist](https://carejobs.now/jobs/ardent-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 11 |
+| Continuum Rehab Group | [Physical Therapy Assistant Fiesta Park Albuquerque NM](https://carejobs.now/jobs/continuum-rehab-group/physical-therapy-assistant-fiesta-park-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | $34-$40/hr | Dec 11 |
 | Jet Health | [Physical Therapist Assistant - PTA Home Health](https://carejobs.now/jobs/jet-health/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 11 |
-| ATI Physical Therapy | [Physical Therapist - PRN](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | Ardent Health | [Occupational Therapist / OT](https://carejobs.now/jobs/ardent-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | Humana | [Home Health Speech Language Pathologist](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $59,300-$141,000/yr | Dec 9 |
-| Continuum Rehab Group | [Physical Therapy Assistant Fiesta Park Albuquerque NM](https://carejobs.now/jobs/continuum-rehab-group/physical-therapy-assistant-fiesta-park-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | $34-$40/hr | Dec 8 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Long Term Acute Care - Albuquerque, NM](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-long-term-acute-care-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | $2506.62/wk | Dec 7 |
 | UNM Health | [Speech Language Pathologist](https://carejobs.now/jobs/unm-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
 | Always Best Care Senior Services | [Occupational Therapist](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
@@ -88,5 +87,5 @@ description: "77 open therapy jobs in Albuquerque, New Mexico, with the pay each
 | Ardent Health | [Speech-Language Pathologist](https://carejobs.now/jobs/ardent-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | Corus Health | [COTA - Home Health](https://carejobs.now/jobs/corus-health/cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Jul 31 |
 | Always Best Care Senior Services | [Certified Occupational Therapy Assistant (COTA) – Home Health Always Best Care Senior Services – Albuquerque, NM](https://carejobs.now/jobs/always-best-care-senior-services/certified-occupational-therapy-assistant-cota-home-health-always-best-care-senior?utm_source=github&utm_medium=therapy-jobs-list) |  | Jul 17 |
-| Interim HealthCare CNM | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/interim-healthcare-cnm/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Mar 4 |
+| Interim HealthCare CNM | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/interim-healthcare-cnm/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Mar 4, 2026 |
 | Always Best Care Senior Services | [Occupational Therapist Assistant](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | May 24, 2025 |

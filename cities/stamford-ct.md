@@ -5,15 +5,15 @@ description: "12 open therapy jobs in Stamford, Connecticut, with the pay each p
 
 # Physical Therapist, OT and SLP Jobs in Stamford, CT (2027)
 
-**12 open therapy jobs in Stamford, CT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**12 open therapy jobs in Stamford, CT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Connecticut](../states/connecticut.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
+| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Stamford, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-stamford-ct?utm_source=github&utm_medium=therapy-jobs-list) | $2700/wk | Dec 23 |
 | Reliant Rehabilitation | [Physical Therapist Assistant Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

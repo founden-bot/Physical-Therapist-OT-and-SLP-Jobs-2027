@@ -1,28 +1,33 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Denver, CO (2027)"
-description: "33 open therapy jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "38 open therapy jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Denver, CO (2027)
 
-**33 open therapy jobs in Denver, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**38 open therapy jobs in Denver, CO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Colorado](../states/colorado.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | AdventHealth | [Oncology Physical Therapist - Outpatient Full-Time Days](https://carejobs.now/jobs/adventhealth/oncology-physical-therapist-outpatient-full-time-days?utm_source=github&utm_medium=therapy-jobs-list) | $36.14 - $67.21/hour | Nov 21 |
+| Crestmoor Care Center | [Physical Therapist - Denver, CO](https://carejobs.now/jobs/crestmoor-care-center/physical-therapist-denver-co?utm_source=github&utm_medium=therapy-jobs-list) | $45-$57/hr | Dec 29 |
+| Crestmoor Care Center | [Physical Therapist Assistant - Denver, CO](https://carejobs.now/jobs/crestmoor-care-center/physical-therapist-assistant-denver-co?utm_source=github&utm_medium=therapy-jobs-list) | $33-$44.44/hr | Dec 29 |
+| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 29 |
+| Humana | [Occupational Therapist Home Health](https://carejobs.now/jobs/humana/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $76,900-$141,000/yr | Dec 29 |
+| Intermountain Health | [Acute Care Physical Therapist](https://carejobs.now/jobs/intermountain-health/acute-care-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $43.09 - $66.47/hour | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Human Touch Health Care | [Physical Therapist](https://carejobs.now/jobs/human-touch-health-care/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | PACS Group | [Occupational Therapist - PRN](https://carejobs.now/jobs/pacs-group/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | PACS Group | [Speech Language Pathologist](https://carejobs.now/jobs/pacs-group/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 26 |
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 24 |
 | PACS Group | [Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$105,000/yr | Dec 23 |

@@ -1,21 +1,22 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Casper, WY (2027)"
-description: "38 open therapy jobs in Casper, Wyoming, with the pay each posting states. Updated every day."
+description: "39 open therapy jobs in Casper, Wyoming, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Casper, WY (2027)
 
-**38 open therapy jobs in Casper, WY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Wyoming: [physical therapists](https://carejobs.now/occupations/physical-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
+**39 open therapy jobs in Casper, WY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Wyoming: [physical therapists](https://carejobs.now/occupations/physical-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wyoming](../states/wyoming.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Casper, WY](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-casper-wy?utm_source=github&utm_medium=therapy-jobs-list) | $1840/wk | Dec 30 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Casper, WY](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-casper-wy?utm_source=github&utm_medium=therapy-jobs-list) | $1,945-$2,167/wk | Dec 25 |
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | Home&Care | [Physical Therapist PRN](https://carejobs.now/jobs/home-and-care/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $70-$85/hr | Dec 21 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

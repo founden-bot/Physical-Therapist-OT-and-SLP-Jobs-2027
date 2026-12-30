@@ -1,18 +1,20 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Fargo, ND (2027)"
-description: "41 open therapy jobs in Fargo, North Dakota, with the pay each posting states. Updated every day."
+description: "42 open therapy jobs in Fargo, North Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Fargo, ND (2027)
 
-**41 open therapy jobs in Fargo, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in North Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**42 open therapy jobs in Fargo, ND, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in North Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in North Dakota](../states/north-dakota.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2379/wk | Dec 30 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist Outpatient - Fargo, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2245/wk | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Fargo, ND](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2,467-$2,727/wk | Dec 29 |
 | ARMStaffing | [Travel PT Physical Therapist - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2379/wk | Dec 19 |
 | Advantis Medical | [Travel Physical Therapist - Fargo, ND](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2420/wk | Dec 18 |
@@ -20,7 +22,6 @@ description: "41 open therapy jobs in Fargo, North Dakota, with the pay each pos
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Fargo, ND](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2467/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Fargo, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2,245-$2,499/wk | Dec 16 |
 | Sanford Health | [Occupational Therapist - Inpatient Peds](https://carejobs.now/jobs/sanford-health/occupational-therapist-inpatient-peds?utm_source=github&utm_medium=therapy-jobs-list) | $31.00 - $46.50/hour | Dec 14 |
-| ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2379/wk | Dec 10 |
 | Sanford Health | [Occupational Therapist - Acute Care](https://carejobs.now/jobs/sanford-health/occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | $31.00 - $46.50/hour | Dec 8 |
 | Advantis Medical | [Travel Speech Language Pathologist - Fargo, ND](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2,294-$2,517/wk | Dec 2 |
 | Big Stone Therapies | [Occupational Therapist](https://carejobs.now/jobs/big-stone-therapies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $31-$52/hr | Dec 1 |
@@ -42,9 +43,9 @@ description: "41 open therapy jobs in Fargo, North Dakota, with the pay each pos
 | PAM Health | [Physical Therapist Assistant (PTA) - PRN Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-prn-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 4 |
 | PAM Health | [Speech Language Pathologist (SLP) - PRN / Fargo Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 4 |
 | Big Stone Therapies | [Physical Therapist - Casual/PRN](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) | $31-$49/hr | Oct 29 |
-| Big Stone Therapies | [Physical Therapist](https://carejobs.now/jobs/big-stone-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $31-$52/hr | Oct 27 |
 | Aveanna Healthcare | [Home Health Physical Therapist PT Full Time 45K Bonus Brainerd MN - Fargo, ND](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-pt-full-time-45k-bonus-brainerd-mn-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | $100000-$120000/yr | Oct 21 |
 | Evolve Therapy Services | [Physical Therapist (PT) New Grad Mentorship (MInot)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-pt-new-grad-mentorship-minot?utm_source=github&utm_medium=therapy-jobs-list) | $50-$65/hr | Oct 21 |
+| Big Stone Therapies | [Physical Therapist](https://carejobs.now/jobs/big-stone-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $31-$52/hr | Oct 19 |
 | Big Stone Therapies | [Physical Therapist Assistant - Paid Travel](https://carejobs.now/jobs/big-stone-therapies/physical-therapist-assistant-paid-travel?utm_source=github&utm_medium=therapy-jobs-list) | $23-$29/hr | Oct 19 |
 | Essentia Health | [Occupational Therapist - Acute Care (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/occupational-therapist-acute-care-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 7 |
 | Essentia Health | [Occupational Therapist - Acute Care/General Practice (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/occupational-therapist-acute-care-general-practice-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 7 |

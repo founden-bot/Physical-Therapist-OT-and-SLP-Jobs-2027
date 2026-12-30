@@ -5,9 +5,9 @@ description: "Open therapy jobs at Legacy Healthcare Services, with the pay each
 
 # Legacy Healthcare Services: therapy jobs (2027)
 
-**13 open therapy jobs at Legacy Healthcare Services on this list. Updated Dec 29, 2026.** [Legacy Healthcare Services on CareJobs.Now](https://carejobs.now/employers/legacy-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**13 open therapy jobs at Legacy Healthcare Services on this list. Updated Dec 30, 2026.** [Legacy Healthcare Services on CareJobs.Now](https://carejobs.now/employers/legacy-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 

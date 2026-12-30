@@ -5,9 +5,9 @@ description: "Open therapy jobs at CVHCare, with the pay each posting states. Up
 
 # CVHCare: therapy jobs (2027)
 
-**11 open therapy jobs at CVHCare on this list. Updated Dec 29, 2026.** [CVHCare on CareJobs.Now](https://carejobs.now/employers/cvhcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at CVHCare on this list. Updated Dec 30, 2026.** [CVHCare on CareJobs.Now](https://carejobs.now/employers/cvhcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -21,6 +21,5 @@ description: "Open therapy jobs at CVHCare, with the pay each posting states. Up
 | [Occupational Therapist (OT) - Camarillo](https://carejobs.now/jobs/cvhcare/occupational-therapist-ot-camarillo?utm_source=github&utm_medium=therapy-jobs-list) | Camarillo, CA | $109000/yr | Dec 29 |
 | [Occupational Therapist (OT) - Oakland](https://carejobs.now/jobs/cvhcare/occupational-therapist-ot-oakland?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, CA | $109000/yr | Dec 29 |
 | [Occupational Therapist (OT) - Vacaville](https://carejobs.now/jobs/cvhcare/occupational-therapist-ot-vacaville?utm_source=github&utm_medium=therapy-jobs-list) | Vacaville, CA | $109000/yr | Dec 29 |
-| [Home Health Physical Therapist - Berkeley/Richmond](https://carejobs.now/jobs/cvhcare/home-health-physical-therapist-berkeley-richmond?utm_source=github&utm_medium=therapy-jobs-list) | Berkeley, CA | $150000/yr | Dec 23 |
 | [Physical Therapist Assistant (PTA) - Antioch](https://carejobs.now/jobs/cvhcare/physical-therapist-assistant-pta-antioch?utm_source=github&utm_medium=therapy-jobs-list) | Antioch, CA | $80000/yr | Dec 23 |
 | [Physical Therapist Assistant (PTA) - Livermore](https://carejobs.now/jobs/cvhcare/physical-therapist-assistant-pta-livermore?utm_source=github&utm_medium=therapy-jobs-list) | Livermore, CA | $80000/yr | Dec 23 |

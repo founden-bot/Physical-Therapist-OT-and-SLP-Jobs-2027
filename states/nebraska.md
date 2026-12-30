@@ -1,23 +1,23 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Nebraska (2027)"
-description: "292 open therapy jobs in Nebraska, at Vetter Senior Living, Evolve Therapy Services, Key Rehabilitation and others, with the pay each posting states. Updated every day."
+description: "291 open therapy jobs in Nebraska, at Vetter Senior Living, Evolve Therapy Services, Key Rehabilitation and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Nebraska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (43), [Lincoln](../cities/lincoln-ne.md) (16), [North Platte](../cities/north-platte-ne.md) (14), [Central City](../cities/central-city-ne.md) (6), [Grand Island](../cities/grand-island-ne.md) (6), [Norfolk](../cities/norfolk-ne.md) (6), [Scottsbluff](../cities/scottsbluff-ne.md) (6), [South Sioux City](../cities/south-sioux-city-ne.md) (6), [Alliance](../cities/alliance-ne.md) (5), [Columbus](../cities/columbus-ne.md) (5), [Falls City](../cities/falls-city-ne.md) (5), [Fremont](../cities/fremont-ne.md) (5), [Grant](../cities/grant-ne.md) (5), [Kearney](../cities/kearney-ne.md) (5)
+By city: [Omaha](../cities/omaha-ne.md) (44), [Lincoln](../cities/lincoln-ne.md) (16), [North Platte](../cities/north-platte-ne.md) (15), [Norfolk](../cities/norfolk-ne.md) (7), [Central City](../cities/central-city-ne.md) (6), [Columbus](../cities/columbus-ne.md) (6), [Grand Island](../cities/grand-island-ne.md) (6), [Scottsbluff](../cities/scottsbluff-ne.md) (6), [South Sioux City](../cities/south-sioux-city-ne.md) (6), [Falls City](../cities/falls-city-ne.md) (5), [Fremont](../cities/fremont-ne.md) (5), [Grant](../cities/grant-ne.md) (5), [Kearney](../cities/kearney-ne.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist assistants](#physical-therapist-assistants) (46), [Occupational therapists](#occupational-therapists) (55), [Occupational therapy assistants](#occupational-therapy-assistants) (35), [Speech-language pathologists](#speech-language-pathologists) (62)
+Jump to: [Physical therapists](#physical-therapists) (93), [Physical therapist assistants](#physical-therapist-assistants) (46), [Occupational therapists](#occupational-therapists) (56), [Occupational therapy assistants](#occupational-therapy-assistants) (34), [Speech-language pathologists](#speech-language-pathologists) (62)
 
 ## Physical therapists
 
-**94 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $49.50 and $49.97, with $49.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**93 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $49.63 and $50.20, with $49.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -39,7 +39,6 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Hillcrest Health & Living | [Physical Therapist- PRN- Omaha Metro Area](https://carejobs.now/jobs/hillcrest-health-and-living/physical-therapist-prn-omaha-metro-area?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 9 |
 | Key Rehabilitation | [Physical Therapist (PT)](https://carejobs.now/jobs/key-rehabilitation/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Grant, Atkinson and 4 more, NE |  | Dec 9 |
 | Concentra | [Physical Therapy Front Office](https://carejobs.now/jobs/concentra/physical-therapy-front-office?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 8 |
-| Avera Health | [Physical Therapist (PT)](https://carejobs.now/jobs/avera-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | O'Neill, NE | $35.50-$59.75/hr | Dec 8 |
 | Prime Home Developmental Disabilities Services | [Physical Therapist](https://carejobs.now/jobs/prime-home-developmental-disabilities-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | La Vista, NE |  | Dec 8 |
 | Sanford Health | [Physical Therapist - Skilled Nursing - Home Health - Full Time](https://carejobs.now/jobs/sanford-health/physical-therapist-skilled-nursing-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Syracuse, Auburn and 3 more, NE | $37.50 - $62.00/hour | Dec 8 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Gering, NE](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-gering-ne?utm_source=github&utm_medium=therapy-jobs-list) | Gering, NE | $2127/wk | Dec 8 |
@@ -61,10 +60,11 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Sanford Health | [Physical Therapist - Full Time](https://carejobs.now/jobs/sanford-health/physical-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Beatrice, NE |  | Nov 12 |
 | Fairway Landings Senior Living | [Physical Therapist (PT)](https://carejobs.now/jobs/fairway-landings-senior-living/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Nov 11 |
 | Emerald Nursing & Rehab Lancaster | [PRN Physical Therapist](https://carejobs.now/jobs/emerald-nursing-and-rehab-lancaster/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, NE |  | Nov 11 |
+| Adept Rehab and Nursing of Midtown | [Physical Therapist](https://carejobs.now/jobs/adept-rehab-and-nursing-of-midtown/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Nov 11 |
 
 ## Physical therapist assistants
 
-**46 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.25 and $32.50, with $32.00 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**46 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.25 and $32.50, with $32.00 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -94,7 +94,7 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Hillcrest Health & Living | [Therapy - Physical Therapist Assistant](https://carejobs.now/jobs/hillcrest-health-and-living/therapy-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, NE |  | Nov 9 |
 | Banner Health | [Physical Therapist Assistant](https://carejobs.now/jobs/banner-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Ogallala, NE |  | Nov 4 |
 | Adept Nursing & Rehab of Central City | [Physical Therapy Assistant](https://carejobs.now/jobs/adept-nursing-and-rehab-of-central-city/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Central City, NE |  | Oct 29 |
-| Emerald Nursing and Rehab Columbus | [FT PTA](https://carejobs.now/jobs/emerald-nursing-and-rehab-columbus/ft-pta?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, NE |  | Oct 29 |
+| Emerald Nursing and Rehab Columbus | [Licensed Physical Therapy Assistant](https://carejobs.now/jobs/emerald-nursing-and-rehab-columbus/licensed-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, NE |  | Oct 29 |
 | Key Rehabilitation | [Rehab Coordinator (PT/PTA/OT/OTA/SLP), full-time](https://carejobs.now/jobs/key-rehabilitation/rehab-coordinator-pt-pta-ot-ota-slp-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Falls City, NE |  | Oct 27 |
 | Sanford Health | [Physical Therapist Assistant - Home Care - PRN](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-home-care-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hastings, NE | $24.00 - $38.50/hour | Oct 15 |
 | Nebraska Medicine | [Inpatient Physical Therapy Assistant - casual/PRN](https://carejobs.now/jobs/nebraska-medicine/inpatient-physical-therapy-assistant-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Sep 3 |
@@ -110,11 +110,13 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 
 ## Occupational therapists
 
-**55 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.25 and $45.69, with $42.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**56 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.25 and $45.69, with $42.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 23 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 29 |
+| Great Plains Health | [Occupational Therapist](https://carejobs.now/jobs/great-plains-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Dec 29 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Columbus, NE](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-columbus-ne?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, NE | $2787/wk | Dec 29 |
 | Vetter Senior Living | [Full-Time Occupational Therapist](https://carejobs.now/jobs/vetter-senior-living/full-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Dec 22 |
 | Vetter Senior Living | [PRN Occupational Therapist](https://carejobs.now/jobs/vetter-senior-living/prn-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Dec 22 |
 | Nebraska Methodist Health System | [Occupational Therapist - Home Health - Casual/PRN](https://carejobs.now/jobs/nebraska-methodist-health-system/occupational-therapist-home-health-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fremont, NE |  | Dec 21 |
@@ -152,16 +154,14 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Angels Care Home Health | [Occupational Therapist - Grand Island, NE](https://carejobs.now/jobs/angels-care-home-health/occupational-therapist-grand-island-ne?utm_source=github&utm_medium=therapy-jobs-list) | Grand Island, NE |  | Sep 2 |
 | Angels Care Home Health | [Occupational Therapist - Kearney, NE](https://carejobs.now/jobs/angels-care-home-health/occupational-therapist-kearney-ne?utm_source=github&utm_medium=therapy-jobs-list) | Kearney, NE |  | Aug 24 |
 | Avera Health | [Occupational Therapist (OT) OR Physical Therapist (PT) / Outpatient Lymphedema](https://carejobs.now/jobs/avera-health/occupational-therapist-ot-or-physical-therapist-pt-outpatient-lymphedema?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE | $30.75 - $53.75/hour | Aug 20 |
-| Avera Health | [Occupational Therapist](https://carejobs.now/jobs/avera-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Creighton, NE |  | Aug 7 |
-| Box Butte General Hospital | [Occupational Therapist](https://carejobs.now/jobs/box-butte-general-hospital/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alliance, NE |  | Aug 6 |
 
 ## Occupational therapy assistants
 
-**35 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.08 and $31.25, with $31.25 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**34 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.08 and $31.25, with $31.25 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 28 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 29 |
 | Fairway Landings Senior Living | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/fairway-landings-senior-living/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 28 |
 | Emerald Nursing and Rehab Lakeview | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/emerald-nursing-and-rehab-lakeview/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Grand Island, NE |  | Dec 23 |
 | Vetter Senior Living | [Certified Occupational Therapist Assistant (COTA) - PRN](https://carejobs.now/jobs/vetter-senior-living/certified-occupational-therapist-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Dec 22 |
@@ -171,7 +171,6 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Sanford Health | [Certified Occupational Therapy Assistant - Skilled Nursing - PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-skilled-nursing-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kearney, NE | $24.00 - $38.50/hour | Dec 11 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (OTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-ota-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Ashland, NE |  | Dec 10 |
 | Independence Rehab | [COTA - Ponderosa Villa - Crawford, NE](https://carejobs.now/jobs/independence-rehab/cota-ponderosa-villa-crawford-ne?utm_source=github&utm_medium=therapy-jobs-list) | Crawford, NE | $30-$35.5/hr | Dec 9 |
-| Independence Rehab | [Certified Occupational Therapy Assistant (COTA) PRN - Crawford, NE](https://carejobs.now/jobs/independence-rehab/certified-occupational-therapy-assistant-cota-prn-crawford-ne?utm_source=github&utm_medium=therapy-jobs-list) | Crawford, NE |  | Dec 8 |
 | Key Rehabilitation | [Occupational Therapist Assistant](https://carejobs.now/jobs/key-rehabilitation/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Beemer, NE |  | Dec 5 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Bellevue and Kearney, NE |  | Dec 1 |
 | Emerald Nursing & Rehab Lancaster | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/emerald-nursing-and-rehab-lancaster/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, NE |  | Nov 11 |
@@ -195,10 +194,12 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 
 ## Speech-language pathologists
 
-**62 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.94 and $46.19, with $42.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**62 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.94 and $46.19, with $42.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Norfolk, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-norfolk-ne?utm_source=github&utm_medium=therapy-jobs-list) | Norfolk, NE | $2214/wk | Dec 29 |
+| TRS Healthcare | [Travel Speech Language Pathologist - Rehab Inpatient - Norfolk, NE](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-rehab-inpatient-norfolk-ne?utm_source=github&utm_medium=therapy-jobs-list) | Norfolk, NE | $2296.74/wk | Dec 29 |
 | Fairway Landings Senior Living | [Virtual Speech Therapist](https://carejobs.now/jobs/fairway-landings-senior-living/virtual-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 28 |
 | Children's Nebraska | [Speech Language Pathologist / Speech Therapy](https://carejobs.now/jobs/childrens-nebraska/speech-language-pathologist-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln and Omaha, NE |  | Dec 17 |
 | Children's Nebraska | [Sr Speech Language Pathologist / Speech Therapy- Internal Department Only](https://carejobs.now/jobs/childrens-nebraska/sr-speech-language-pathologist-speech-therapy-internal-department-only?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 16 |
@@ -210,11 +211,9 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Scottsbluff, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-scottsbluff-ne?utm_source=github&utm_medium=therapy-jobs-list) | Scottsbluff, NE | $2942/wk | Dec 14 |
 | Humana | [Home Health Speech Language Pathologist-PRN](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, NE | $76,900-$129,300/yr | Dec 10 |
 | Key Rehabilitation | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/key-rehabilitation/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Grant, Atkinson and 1 more, NE |  | Dec 8 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Alliance, NE](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-alliance-ne?utm_source=github&utm_medium=therapy-jobs-list) | Alliance, NE | $2727/wk | Dec 3 |
 | Emerald Nursing & Rehab Cozad | [Speech Language Pathologist](https://carejobs.now/jobs/emerald-nursing-and-rehab-cozad/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Cozad, NE |  | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kearney, NE |  | Dec 1 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Beatrice, NE](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-beatrice-ne?utm_source=github&utm_medium=therapy-jobs-list) | Beatrice, NE | $2727/wk | Dec 1 |
-| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Norfolk, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-norfolk-ne?utm_source=github&utm_medium=therapy-jobs-list) | Norfolk, NE | $2214/wk | Nov 30 |
 | Key Rehabilitation | [Speech-Language Pathologist](https://carejobs.now/jobs/key-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Chadron, NE |  | Nov 25 |
 | Evolve Therapy Services | [Speech Language Pathologist (SLP) Per Diem](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Central City, NE |  | Nov 24 |
 | Great Plains Health | [Speech Therapist](https://carejobs.now/jobs/great-plains-health/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Nov 24 |
@@ -238,5 +237,5 @@ Jump to: [Physical therapists](#physical-therapists) (94), [Physical therapist a
 | Vetter Senior Living | [Home Health Speech Therapist](https://carejobs.now/jobs/vetter-senior-living/home-health-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Oct 14 |
 | Sanford Health | [SLP - Speech Language Pathologist](https://carejobs.now/jobs/sanford-health/slp-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Island, NE | $32.50 - $52.00/hour | Oct 14 |
 | Boys Town | [Staff Speech Language Pathologist (Clinical)](https://carejobs.now/jobs/boys-town/staff-speech-language-pathologist-clinical?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Oct 7 |
-| Nebraska Methodist Health System | [Speech Language Pathologist - Weekend PRN/Casual - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/speech-language-pathologist-weekend-prn-casual-days?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Sep 28 |
+| Nebraska Methodist Health System | [Speech Language Pathologist - Weekend PRN/Casual - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/speech-language-pathologist-weekend-prn-casual-days?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Oct 6 |
 

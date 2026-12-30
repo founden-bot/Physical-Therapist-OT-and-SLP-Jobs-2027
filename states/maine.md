@@ -1,34 +1,35 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Maine (2027)"
-description: "224 open therapy jobs in Maine, at Cross Country Healthcare, Northern Light Health, Select Medical and others, with the pay each posting states. Updated every day."
+description: "226 open therapy jobs in Maine, at Cross Country Healthcare, Northern Light Health, Select Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Maine (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bangor](../cities/bangor-me.md) (13), [Portland](../cities/portland-me.md) (13), [Augusta](../cities/augusta-me.md) (10), [Kennebunk](../cities/kennebunk-me.md) (8), [Lewiston](../cities/lewiston-me.md) (8), [Saco](../cities/saco-me.md) (7), [Waterville](../cities/waterville-me.md) (7), [Damariscotta](../cities/damariscotta-me.md) (6), [Bridgton](../cities/bridgton-me.md) (5), [Camden](../cities/camden-me.md) (5), [Rumford](../cities/rumford-me.md) (5), [Scarborough](../cities/scarborough-me.md) (5), [Skowhegan](../cities/skowhegan-me.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (117), [Physical therapist assistants](#physical-therapist-assistants) (17), [Occupational therapists](#occupational-therapists) (38), [Occupational therapy assistants](#occupational-therapy-assistants) (10), [Speech-language pathologists](#speech-language-pathologists) (42)
+Jump to: [Physical therapists](#physical-therapists) (118), [Physical therapist assistants](#physical-therapist-assistants) (17), [Occupational therapists](#occupational-therapists) (39), [Occupational therapy assistants](#occupational-therapy-assistants) (10), [Speech-language pathologists](#speech-language-pathologists) (42)
 
 ## Physical therapists
 
-**117 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.00 and $50.04, with $46.59 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**118 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.00 and $50.04, with $46.59 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Augusta, ME |  | Dec 24 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Augusta, ME |  | Dec 29 |
+| ARMStaffing | [Travel PT Physical Therapist - Norway, ME - $1833 Est. Wkly - Norway, ME](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-norway-me-1833-est-wkly-norway-me?utm_source=github&utm_medium=therapy-jobs-list) | Norway, ME | $1833.8/wk | Dec 30 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 29 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Ellsworth, ME](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-ellsworth-me?utm_source=github&utm_medium=therapy-jobs-list) | Ellsworth, ME | $2529.66/wk | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, ME |  | Dec 28 |
-| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bangor, ME |  | Dec 28 |
+| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bangor, ME | $93,000-$153,600/yr | Dec 28 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Rumford, ME](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-rumford-me?utm_source=github&utm_medium=therapy-jobs-list) | Rumford, ME | $2,609-$3,145/wk | Dec 27 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Dover Foxcroft, ME](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-dover-foxcroft-me?utm_source=github&utm_medium=therapy-jobs-list) | Dover-Foxcroft, ME | $2691.36/wk | Dec 27 |
 | Elara Caring | [Physical Therapist (PT) - PRN](https://carejobs.now/jobs/elara-caring/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kittery, ME |  | Dec 27 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 26 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Damariscotta, ME](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-damariscotta-me?utm_source=github&utm_medium=therapy-jobs-list) | Damariscotta, ME | $2487/wk | Dec 26 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Newcastle, ME](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-newcastle-me?utm_source=github&utm_medium=therapy-jobs-list) | Newcastle, ME | $2667/wk | Dec 26 |
 | Fusion Physical Therapy Partners | [Physical Therapist](https://carejobs.now/jobs/fusion-physical-therapy-partners/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wiscasset, ME |  | Dec 21 |
@@ -47,7 +48,6 @@ Jump to: [Physical therapists](#physical-therapists) (117), [Physical therapist 
 | Prime Healthcare | [Physical Therapist](https://carejobs.now/jobs/prime-healthcare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rumford, Lewiston and 1 more, ME |  | Dec 15 |
 | BrightSpring Health Services | [Physical Therapist](https://carejobs.now/jobs/brightspring-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland, Thomaston and 3 more, ME |  | Dec 15 |
 | ARMStaffing | [Travel PT Physical Therapist - Saco, ME - $1833 Est. Wkly - Saco, ME](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-saco-me-1833-est-wkly-saco-me?utm_source=github&utm_medium=therapy-jobs-list) | Saco, ME | $1833.8/wk | Dec 15 |
-| ARMStaffing | [Travel PT Physical Therapist - Topsham, ME - $1840 Est. Wkly - Topsham, ME](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-topsham-me-1840-est-wkly-topsham-me?utm_source=github&utm_medium=therapy-jobs-list) | Topsham, ME | $1840.8/wk | Dec 15 |
 | Northern Light Health | [Physical Therapist](https://carejobs.now/jobs/northern-light-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Blue Hill, Portland and 8 more, ME |  | Dec 15 |
 | Northern Light Health | [Physical Therapist- Graduate](https://carejobs.now/jobs/northern-light-health/physical-therapist-graduate?utm_source=github&utm_medium=therapy-jobs-list) | Blue Hill and Presque Isle, ME |  | Dec 15 |
 | Pinnacle Health & Rehab at N.Berwick | [Physical Therapist Per Diem](https://carejobs.now/jobs/pinnacle-health-and-rehab-at-nberwick/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | North Berwick, ME |  | Dec 14 |
@@ -64,11 +64,11 @@ Jump to: [Physical therapists](#physical-therapists) (117), [Physical therapist 
 
 ## Physical therapist assistants
 
-**17 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.09 and $32.15, with $31.02 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**17 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.09 and $32.15, with $31.02 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Humana | [Home Health Physical Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Sanford, ME | $58,400-$96,300/yr | Dec 23 |
+| Humana | [Home Health Physical Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Sanford, ME | $58,400-$96,300/yr | Dec 29 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Saco, Portland and 2 more, ME |  | Dec 17 |
 | Select Medical | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Auburn, ME |  | Dec 17 |
 | Select Medical | [Physical Therapist Assistant - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Poland, ME |  | Dec 15 |
@@ -88,13 +88,14 @@ Jump to: [Physical therapists](#physical-therapists) (117), [Physical therapist 
 
 ## Occupational therapists
 
-**38 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.32 and $50.00, with $42.50 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**39 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.46 and $50.00, with $42.50 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bangor and Portland, ME |  | Dec 29 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Houlton, ME](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-houlton-me?utm_source=github&utm_medium=therapy-jobs-list) | Houlton, ME | $2507/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Camden, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-camden-me?utm_source=github&utm_medium=therapy-jobs-list) | Camden, ME | $2,164-$2,170/wk | Dec 28 |
 | TRS Healthcare | [Travel Occupational Therapist - Clinic/Outpatient - Pittsfield, ME](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-clinic-outpatient-pittsfield-me?utm_source=github&utm_medium=therapy-jobs-list) | Pittsfield, ME | $2392.86/wk | Dec 28 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bangor and Portland, ME |  | Dec 28 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Pittsfield, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-pittsfield-me?utm_source=github&utm_medium=therapy-jobs-list) | Pittsfield, ME | $2463/wk | Dec 21 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Skowhegan and Waterville, ME |  | Dec 17 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Damariscotta, ME](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-damariscotta-me?utm_source=github&utm_medium=therapy-jobs-list) | Damariscotta, ME | $2433.18/wk | Dec 17 |
@@ -114,7 +115,7 @@ Jump to: [Physical therapists](#physical-therapists) (117), [Physical therapist 
 | Prime Healthcare | [Occupational Therapist - Outpatient Upper Extremity](https://carejobs.now/jobs/prime-healthcare/occupational-therapist-outpatient-upper-extremity?utm_source=github&utm_medium=therapy-jobs-list) | Bridgton, ME |  | Dec 5 |
 | Maine Veterans Homes | [Per Diem Occupational Therapist (OT)](https://carejobs.now/jobs/maine-veterans-homes/per-diem-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Scarborough, ME | $35.58-$47/hr | Dec 2 |
 | Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Orono, Skowhegan and 2 more, ME |  | Dec 1 |
-| Northern Light Health | [Occupational Therapist](https://carejobs.now/jobs/northern-light-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pittsfield, Fort Kent and 1 more, ME | $29.68 - $45.55/hour | Nov 30 |
+| Northern Light Health | [Occupational Therapist](https://carejobs.now/jobs/northern-light-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pittsfield, Fort Kent and 1 more, ME | $29.68-$50.11/hr | Nov 30 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Machias, ME](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-machias-me?utm_source=github&utm_medium=therapy-jobs-list) | Machias, ME | $2247/wk | Nov 27 |
 | Northern Light Health | [Occupational Therapist I](https://carejobs.now/jobs/northern-light-health/occupational-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Bangor and Ellsworth, ME |  | Nov 23 |
 | Prime Healthcare | [Occupational Therapist - Out Patient](https://carejobs.now/jobs/prime-healthcare/occupational-therapist-out-patient?utm_source=github&utm_medium=therapy-jobs-list) | Bridgton, ME |  | Nov 12 |
@@ -129,30 +130,30 @@ Jump to: [Physical therapists](#physical-therapists) (117), [Physical therapist 
 
 ## Occupational therapy assistants
 
-**10 open in Maine. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**10 open in Maine. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Humana | [Home Health Occupational Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Kennebunk, ME | $53,100-$96,300/yr | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Farmington, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-farmington-me?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, ME | $1466/wk | Dec 22 |
 | UnitedHealth Group | [OT Assistant](https://carejobs.now/jobs/unitedhealth-group/ot-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, ME | $23.16-$44.39/hr | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Freeport, Saco and 1 more, ME |  | Dec 17 |
 | LifePoint Health | [Certified Occupational Therapist Assistant (COTA) PRN](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 16 |
 | BrightSpring Health Services | [Occupational Therapist Assistant / COTA](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Rockland, ME |  | Dec 16 |
 | Sevita | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/sevita/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Standish, ME |  | Dec 4 |
-| Humana | [Home Health Occupational Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Kennebunk, ME | $53,100-$96,300/yr | Dec 3 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Camden, Westbrook and 4 more, ME |  | Dec 1 |
 | Maine Veterans Homes | [Certified Occupational Therapy Assistant (COTA) – 30 Hours/Week](https://carejobs.now/jobs/maine-veterans-homes/certified-occupational-therapy-assistant-cota-30-hours-week?utm_source=github&utm_medium=therapy-jobs-list) | Bangor, ME | $24.91-$32.02/hr | Aug 31 |
 | MaineGeneral Health | [Per diem Certified Occupational Therapy Assistant](https://carejobs.now/jobs/mainegeneral-health/per-diem-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, ME |  | Jul 22 |
 
 ## Speech-language pathologists
 
-**42 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.56 and $55.00, with $47.37 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**42 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.56 and $55.00, with $47.37 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist Home Health](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, ME | $70,992-$118,320/yr | Dec 1 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Scarborough, ME](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-scarborough-me?utm_source=github&utm_medium=therapy-jobs-list) | Scarborough, ME | $2353/wk | Dec 29 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 28 |
 | Northern Light Health | [Speech Language Pathologist I](https://carejobs.now/jobs/northern-light-health/speech-language-pathologist-i?utm_source=github&utm_medium=therapy-jobs-list) | Bangor, ME | $39.00 - $50.11/hour | Dec 28 |
 | BAYADA Home Health Care | [Speech Language Pathologist, Home Health](https://carejobs.now/jobs/bayada/speech-language-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Wells, ME |  | Dec 23 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Scarborough, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-scarborough-me?utm_source=github&utm_medium=therapy-jobs-list) | Scarborough, ME | $2311/wk | Dec 22 |

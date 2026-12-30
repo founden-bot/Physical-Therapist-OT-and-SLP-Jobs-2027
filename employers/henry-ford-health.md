@@ -5,9 +5,9 @@ description: "Open therapy jobs at Henry Ford Health, with the pay each posting 
 
 # Henry Ford Health: therapy jobs (2027)
 
-**5 open therapy jobs at Henry Ford Health on this list. Updated Dec 29, 2026.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at Henry Ford Health on this list. Updated Dec 30, 2026.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 

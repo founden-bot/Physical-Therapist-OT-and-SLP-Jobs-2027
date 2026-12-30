@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Iowa City, IA (2027)"
-description: "17 open therapy jobs in Iowa City, Iowa, with the pay each posting states. Updated every day."
+description: "16 open therapy jobs in Iowa City, Iowa, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Iowa City, IA (2027)
 
-**17 open therapy jobs in Iowa City, IA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Iowa: [physical therapists](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**16 open therapy jobs in Iowa City, IA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Iowa: [physical therapists](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Iowa](../states/iowa.md) · [All therapy jobs](../README.md)
 
@@ -26,7 +26,6 @@ description: "17 open therapy jobs in Iowa City, Iowa, with the pay each posting
 | Athletico | [Physical Therapist PRN](https://carejobs.now/jobs/athletico/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | ChildServe | [Occupational Therapist (Full-Time) $5, 000 sign-on bonus!](https://carejobs.now/jobs/childserve/occupational-therapist-full-time-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | EmpowerMe Wellness | [Licensed Occupational Therapist (OT) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |
-| Innovive Health | [Per Diem Physical Therapist](https://carejobs.now/jobs/innovive-health/per-diem-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |
 | Symbria | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 5 |
 | Humana | [Speech Language Pathologist, Per Diem](https://carejobs.now/jobs/humana/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | $85,400-$129,300/yr | Nov 25 |
 | Symbria | [Certified Occupational Therapy Assistant - COTA - PRN](https://carejobs.now/jobs/symbria/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 20 |

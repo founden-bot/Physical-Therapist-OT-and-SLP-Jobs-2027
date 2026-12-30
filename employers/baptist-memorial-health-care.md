@@ -5,9 +5,9 @@ description: "Open therapy jobs at Baptist Memorial Health Care, with the pay ea
 
 # Baptist Memorial Health Care: therapy jobs (2027)
 
-**14 open therapy jobs at Baptist Memorial Health Care on this list. Updated Dec 29, 2026.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**15 open therapy jobs at Baptist Memorial Health Care on this list. Updated Dec 30, 2026.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -20,6 +20,7 @@ description: "Open therapy jobs at Baptist Memorial Health Care, with the pay ea
 | [Assistant-Physical Therapist](https://carejobs.now/jobs/baptist-memorial-health-care/assistant-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Paragould and Jonesboro, AR |  | Dec 9 |
 | [Therapist-Occupational PRN I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-prn-i?utm_source=github&utm_medium=therapy-jobs-list) | Starkville, MS |  | Dec 9 |
 | [Therapist-Physical I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-physical-i?utm_source=github&utm_medium=therapy-jobs-list) | Starkville, Columbus and 1 more, MS |  | Nov 30 |
+| [Physical Therapist I](https://carejobs.now/jobs/baptist-memorial-health-care/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Madison and Jackson, MS |  | Nov 24 |
 | [Assistant-Occupational Therapy](https://carejobs.now/jobs/baptist-memorial-health-care/assistant-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko, MS |  | Nov 23 |
 | [Therapist-Occupational I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-i?utm_source=github&utm_medium=therapy-jobs-list) | Jonesboro, AR |  | Nov 5 |
 | [Therapist-Speech I PRN](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-speech-i-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jonesboro, AR |  | Oct 30 |

@@ -1,32 +1,31 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in West Virginia (2027)"
-description: "216 open therapy jobs in West Virginia, at CommuniCare Health Services, BrightSpring Health Services, WVU Medicine and others, with the pay each posting states. Updated every day."
+description: "215 open therapy jobs in West Virginia, at CommuniCare Health Services, BrightSpring Health Services, WVU Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in West Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Huntington](../cities/huntington-wv.md) (16), [Parkersburg](../cities/parkersburg-wv.md) (16), [Morgantown](../cities/morgantown-wv.md) (14), [Charleston](../cities/charleston-wv.md) (11), [Martinsburg](../cities/martinsburg-wv.md) (9), [Princeton](../cities/princeton-wv.md) (9), [Ripley](../cities/ripley-wv.md) (6), [Wheeling](../cities/wheeling-wv.md) (6), [Logan](../cities/logan-wv.md) (5)
+By city: [Huntington](../cities/huntington-wv.md) (16), [Parkersburg](../cities/parkersburg-wv.md) (15), [Morgantown](../cities/morgantown-wv.md) (14), [Charleston](../cities/charleston-wv.md) (11), [Martinsburg](../cities/martinsburg-wv.md) (9), [Princeton](../cities/princeton-wv.md) (9), [Wheeling](../cities/wheeling-wv.md) (6), [Logan](../cities/logan-wv.md) (5), [Ripley](../cities/ripley-wv.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist assistants](#physical-therapist-assistants) (42), [Occupational therapists](#occupational-therapists) (38), [Occupational therapy assistants](#occupational-therapy-assistants) (22), [Speech-language pathologists](#speech-language-pathologists) (42)
+Jump to: [Physical therapists](#physical-therapists) (73), [Physical therapist assistants](#physical-therapist-assistants) (42), [Occupational therapists](#occupational-therapists) (38), [Occupational therapy assistants](#occupational-therapy-assistants) (21), [Speech-language pathologists](#speech-language-pathologists) (41)
 
 ## Physical therapists
 
-**72 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $55.60 and $62.50, with $62.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
+**73 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $55.60 and $62.50, with $62.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Beckley, WV |  | Dec 26 |
+| Cross Country Healthcare | [Travel Physical Therapist SNF - Sheperdstown, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-sheperdstown-wv?utm_source=github&utm_medium=therapy-jobs-list) | Sheperdstown, WV | $2186/wk | Dec 29 |
+| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, Parkersburg and 1 more, WV | $57,600-$166,400/yr | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Point Pleasant, WV |  | Dec 29 |
+| WVU Medicine | [FT or PT Outpatient Pelvic Floor Physical Therapist- Fairmont](https://carejobs.now/jobs/wvu-medicine/ft-or-pt-outpatient-pelvic-floor-physical-therapist-fairmont?utm_source=github&utm_medium=therapy-jobs-list) | Fairmont, WV |  | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Princeton, WV](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-princeton-wv?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV | $2,947-$3,227/wk | Dec 25 |
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, Parkersburg and 1 more, WV | $57,600-$166,400/yr | Dec 24 |
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Point Pleasant, WV |  | Dec 24 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Beckley, WV |  | Dec 23 |
-| Cross Country Healthcare | [Travel Physical Therapist SNF - Sheperdstown, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-sheperdstown-wv?utm_source=github&utm_medium=therapy-jobs-list) | Sheperdstown, WV | $2186/wk | Dec 22 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Shepherdstown, WV](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-shepherdstown-wv?utm_source=github&utm_medium=therapy-jobs-list) | Shepherdstown, WV | $2352/wk | Dec 22 |
 | Humana | [Copy of Home Health Physical Therapist](https://carejobs.now/jobs/humana/copy-of-home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV | $83,700 - $115,200 per year | Dec 21 |
 | Advantis Medical | [Travel Physical Therapist - Parkersburg, WV](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-parkersburg-wv?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV | $2427/wk | Dec 19 |
@@ -40,7 +39,6 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | WVU Medicine | [Physical Therapist PRN](https://carejobs.now/jobs/wvu-medicine/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeport, WV |  | Dec 3 |
 | Genesis HealthCare | [Physical Therapist (PT)](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Martinsburg, Spencer and 7 more, WV |  | Dec 1 |
 | Marshall Health Network | [Physical Therapist](https://carejobs.now/jobs/marshall-health-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Huntington, WV |  | Dec 1 |
-| WVU Medicine | [Physical Therapist Level 1](https://carejobs.now/jobs/wvu-medicine/physical-therapist-level-1?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV |  | Nov 30 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Parkersburg, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-parkersburg-wv?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV | $2241/wk | Nov 27 |
 | Genesis HealthCare | [Physical Therapist](https://carejobs.now/jobs/genesis-healthcare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Beckley and Daniels, WV | $33-$75/hr | Nov 16 |
 | Marshall Health Network | [Physical Therapist (Casual) Rehab Services-7090](https://carejobs.now/jobs/marshall-health-network/physical-therapist-casual-rehab-services-7090?utm_source=github&utm_medium=therapy-jobs-list) | Huntington, WV |  | Nov 13 |
@@ -61,13 +59,16 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Marlinton, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-marlinton-wv?utm_source=github&utm_medium=therapy-jobs-list) | Marlinton, WV | $1710/wk | Jul 22 |
 | ScionHealth | [Physical Therapist NE,Days, PRN](https://carejobs.now/jobs/scionhealth/physical-therapist-ne-days-prn?utm_source=github&utm_medium=therapy-jobs-list) | Logan, WV |  | Jul 1 |
 | ScionHealth | [Physical Therapy Assist, Full Time, Days](https://carejobs.now/jobs/scionhealth/physical-therapy-assist-full-time-days?utm_source=github&utm_medium=therapy-jobs-list) | Logan, WV |  | May 22 |
+| LifePoint Health | [Physical Therapist (PT)-PT-Lifepoint Rehabilitation at Raleigh General Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-pt-lifepoint-rehabilitation-at-raleigh-general-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Beckley, WV |  | May 1 |
+| LifePoint Health | [Physical Therapist (PT) PRN-Lifepoint Rehabilitation at Raleigh General Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-lifepoint-rehabilitation-at-raleigh-general-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Beckley, WV |  | Mar 13 |
 
 ## Physical therapist assistants
 
-**42 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.47 and $40.00, with $36.49 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
+**42 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.47 and $40.00, with $36.49 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel PTA Physical Therapist Assistant - Charleston, WV - $1630 Est. Wkly - Charleston, WV](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-charleston-wv-1630-est-wkly-charleston-wv?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV | $1630/wk | Dec 30 |
 | Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Summersville, WV |  | Dec 28 |
 | Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg and South Charleston, WV | $57,600-$105,000/yr | Dec 23 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Morgantown, WV](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-morgantown-wv?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, WV | $1343/wk | Dec 22 |
@@ -77,7 +78,6 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | CommuniCare Health Services | [Full Time Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/communicare-health-services/full-time-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Wellsburg and Martinsburg, WV |  | Dec 18 |
 | BrightSpring Health Services | [PTA / Physical Therapy Assistant - Home Health - $5k Sign On](https://carejobs.now/jobs/brightspring-health-services/pta-physical-therapy-assistant-home-health-5k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV |  | Dec 17 |
 | UnitedHealth Group | [Physical Therapist Assistant Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Westover, WV | $25.20 - $37.80 hourly | Dec 17 |
-| ARMStaffing | [Travel PTA Physical Therapist Assistant - Charleston, WV - $1630 Est. Wkly - Charleston, WV](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-charleston-wv-1630-est-wkly-charleston-wv?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV | $1630/wk | Dec 16 |
 | BrightSpring Health Services | [PTA / Physical Therapy Assistant - Home Health](https://carejobs.now/jobs/brightspring-health-services/pta-physical-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Ronceverte and Fayetteville, WV |  | Dec 15 |
 | BrightSpring Health Services | [PTA / Physical Therapy Assistant - Home Health - $10k Sign On](https://carejobs.now/jobs/brightspring-health-services/pta-physical-therapy-assistant-home-health-10k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Wheeling, WV |  | Dec 15 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Charleston, WV](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-charleston-wv?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV | $1566/wk | Dec 15 |
@@ -102,15 +102,15 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 
 ## Occupational therapists
 
-**38 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.50 and $62.50, with $50.00 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
+**38 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.50 and $62.50, with $50.00 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown and Parkersburg, WV |  | Dec 28 |
-| Humana | [Occupational Therapist Home Health-Per Diem](https://carejobs.now/jobs/humana/occupational-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV | $76,900-$141,000/yr | Dec 23 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown and Parkersburg, WV |  | Dec 29 |
+| Humana | [Occupational Therapist Home Health](https://carejobs.now/jobs/humana/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Chapmanville, WV | $76,900-$141,000/yr | Dec 29 |
+| Humana | [Occupational Therapist Home Health-Per Diem](https://carejobs.now/jobs/humana/occupational-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV | $76,900-$141,000/yr | Dec 29 |
 | Aegis Therapies | [Occupational Therapist - Primary - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-primary-prn?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV |  | Dec 18 |
 | Select Medical | [Occupational Therapist- Per Diem](https://carejobs.now/jobs/select-medical/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Wheeling and Charleston, WV |  | Dec 16 |
-| Humana | [Occupational Therapist Home Health](https://carejobs.now/jobs/humana/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Chapmanville, WV | $76,900-$141,000/yr | Dec 16 |
 | VitalCaring | [Occupational Therapist, OT](https://carejobs.now/jobs/vitalcaring/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Wheeling, WV |  | Dec 14 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Elkins, WV](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-elkins-wv?utm_source=github&utm_medium=therapy-jobs-list) | Elkins, WV | $1903/wk | Dec 14 |
 | WVU Medicine | [Occupational Therapist](https://carejobs.now/jobs/wvu-medicine/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeport, Morgantown and 2 more, WV |  | Dec 14 |
@@ -135,19 +135,18 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 
 ## Occupational therapy assistants
 
-**22 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.49 and $41.88, with $37.50 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
+**21 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.49 and $41.88, with $37.50 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CommuniCare Health Services | [Full Time Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/full-time-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Martinsburg, WV |  | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV |  | Dec 28 |
 | Select Medical | [Certified Occupational Therapy Assistant (COTA) - Per Diem](https://carejobs.now/jobs/select-medical/certified-occupational-therapy-assistant-cota-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Wheeling and Charleston, WV |  | Dec 17 |
 | BrightSpring Health Services | [COTA / Certified Occupational Therapy Assistant - Home Health](https://carejobs.now/jobs/brightspring-health-services/cota-certified-occupational-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Bluefield, WV |  | Dec 8 |
 | CommuniCare Health Services | [Certified Occupational Therapy Assistant (COTA), PRN](https://carejobs.now/jobs/communicare-health-services/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hamlin, WV |  | Dec 8 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Martinsburg, Dunbar and 5 more, WV |  | Dec 1 |
-| CommuniCare Health Services | [Full Time Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/full-time-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Martinsburg, WV |  | Dec 1 |
 | Genesis HealthCare | [OT-Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/ot-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | South Charleston and Fairmont, WV | $30-$40/hr | Nov 27 |
 | CommuniCare Health Services | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg and Belmont, WV |  | Nov 25 |
-| Advantis Medical | [Travel Occupational Therapy Assistant - Ripley, WV](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-ripley-wv?utm_source=github&utm_medium=therapy-jobs-list) | Ripley, WV | $1643/wk | Nov 18 |
 | Genesis HealthCare | [Occupational Therapy Assistant (Journey Travel) - COTA](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-journey-travel-cota?utm_source=github&utm_medium=therapy-jobs-list) | West Virginia | $45.00 - $50.00 /Hr | Nov 12 |
 | New Martinsville Health & Rehabilitation | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/new-martinsville-health-and-rehabilitation/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | New Martinsville, WV | $35-$45/hr | Nov 11 |
 | Providence Groups | [Certified Occupational Therapy Assistant - PRN (As Needed)](https://carejobs.now/jobs/providence-groups/certified-occupational-therapy-assistant-prn-as-needed?utm_source=github&utm_medium=therapy-jobs-list) | Elizabeth, WV |  | Nov 9 |
@@ -160,7 +159,7 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 
 ## Speech-language pathologists
 
-**42 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.50 and $54.35, with $50.45 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
+**41 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.50 and $54.35, with $50.45 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/west-virginia?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -181,7 +180,6 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Beaver, Sissonville and 5 more, WV |  | Dec 1 |
 | Genesis HealthCare | [Speech Therapist (SLP)](https://carejobs.now/jobs/genesis-healthcare/speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | South Charleston, WV | $41.80-$60/hr | Dec 1 |
 | Genesis HealthCare | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/genesis-healthcare/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Ansted and Hilltop, WV | $36-$75/hr | Nov 20 |
-| Advantis Medical | [Travel Speech Language Pathologist - Thomas, WV](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-thomas-wv?utm_source=github&utm_medium=therapy-jobs-list) | Thomas, WV | $2369/wk | Nov 18 |
 | CommuniCare Health Services | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg and Charleston, WV |  | Nov 18 |
 | Glenville Health & Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/glenville-health-and-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Glenville, WV | $45-$55/hr | Nov 11 |
 | Cortland Acres Health & Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/cortland-acres-health-and-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Thomas, WV | $44-$52/hr | Nov 11 |

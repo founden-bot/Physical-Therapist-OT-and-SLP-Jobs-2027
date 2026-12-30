@@ -7,31 +7,31 @@ description: "318 open therapy jobs in New Mexico, at Advantis Medical, Continuu
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Albuquerque](../cities/albuquerque-nm.md) (77), [Las Cruces](../cities/las-cruces-nm.md) (21), [Santa Fe](../cities/santa-fe-nm.md) (13), [Rio Rancho](../cities/rio-rancho-nm.md) (11), [Farmington](../cities/farmington-nm.md) (10), [Carlsbad](../cities/carlsbad-nm.md) (9), [Roswell](../cities/roswell-nm.md) (9), [Clovis](../cities/clovis-nm.md) (8), [Ruidoso](../cities/ruidoso-nm.md) (7), [Alamogordo](../cities/alamogordo-nm.md) (6), [Silver City](../cities/silver-city-nm.md) (6), [Los Alamos](../cities/los-alamos-nm.md) (5)
+By city: [Albuquerque](../cities/albuquerque-nm.md) (76), [Las Cruces](../cities/las-cruces-nm.md) (21), [Santa Fe](../cities/santa-fe-nm.md) (12), [Rio Rancho](../cities/rio-rancho-nm.md) (11), [Farmington](../cities/farmington-nm.md) (10), [Carlsbad](../cities/carlsbad-nm.md) (9), [Clovis](../cities/clovis-nm.md) (9), [Roswell](../cities/roswell-nm.md) (9), [Ruidoso](../cities/ruidoso-nm.md) (7), [Silver City](../cities/silver-city-nm.md) (6), [Alamogordo](../cities/alamogordo-nm.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist assistants](#physical-therapist-assistants) (62), [Occupational therapists](#occupational-therapists) (58), [Occupational therapy assistants](#occupational-therapy-assistants) (38), [Speech-language pathologists](#speech-language-pathologists) (47)
+Jump to: [Physical therapists](#physical-therapists) (114), [Physical therapist assistants](#physical-therapist-assistants) (61), [Occupational therapists](#occupational-therapists) (58), [Occupational therapy assistants](#occupational-therapy-assistants) (39), [Speech-language pathologists](#speech-language-pathologists) (46)
 
 ## Physical therapists
 
-**113 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $53.75 and $60.50, with $55.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**114 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $53.75 and $60.50, with $55.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Albuquerque, NM ( Sign-on bonus)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-albuquerque-nm-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $85,120 - $127,680/year | Dec 16 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, Farmington and 2 more, NM |  | Dec 23 |
-| CHRISTUS Health | [Physical Therapist - Physical Therapy - Santa Fe, NM](https://carejobs.now/jobs/christus-health/physical-therapist-physical-therapy-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM |  | Nov 12 |
-| CHRISTUS Health | [Physical Therapist - Physical Therapy - PRN - Los Alamos, NM](https://carejobs.now/jobs/christus-health/physical-therapist-physical-therapy-prn-los-alamos-nm?utm_source=github&utm_medium=therapy-jobs-list) | Los Alamos, NM |  | Mar 10 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Carlsbad, NM](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-carlsbad-nm?utm_source=github&utm_medium=therapy-jobs-list) | Carlsbad, NM | $2826/wk | Dec 30 |
+| CHS (Community Health Systems) | [Physical Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 29 |
+| Angels Above Home Care | [Physical Therapist (PT)](https://carejobs.now/jobs/angels-above-home-care/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | New Mexico |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, Farmington and 2 more, NM |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 29 |
 | ARMStaffing | [Travel PT Physical Therapist - Carlsbad, NM - $2778 Est. Wkly - Carlsbad, NM](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-carlsbad-nm-2778-est-wkly-carlsbad-nm?utm_source=github&utm_medium=therapy-jobs-list) | Carlsbad, NM | $2778/wk | Dec 29 |
 | ARMStaffing | [Travel PT Physical Therapist - Santa Fe, NM - $2533 Est. Wkly - Santa Fe, NM](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-santa-fe-nm-2533-est-wkly-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM | $2533.15/wk | Dec 29 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Carlsbad, NM](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-carlsbad-nm?utm_source=github&utm_medium=therapy-jobs-list) | Carlsbad, NM | $2826/wk | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Santa Fe, NM](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM | $2267/wk | Dec 29 |
 | Advantis Medical | [Travel Physical Therapist - Santa Fe, NM](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM | $2585/wk | Dec 28 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Santa Fe, NM](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM | $2629.38/wk | Dec 28 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 26 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Santa Fe, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM | $2456/wk | Dec 26 |
 | Addus HomeCare | [Physical Therapist](https://carejobs.now/jobs/addus-homecare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque and Santa Fe, NM |  | Dec 24 |
 | ARMStaffing | [Travel PT Physical Therapist - Albuquerque, NM - $2023 Est. Wkly - Albuquerque, NM](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-albuquerque-nm-2023-est-wkly-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $2023.43/wk | Dec 24 |
@@ -50,7 +50,6 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ruidoso and Albuquerque, NM |  | Dec 17 |
 | Ernest Health | [Physical Therapist - Per Diem](https://carejobs.now/jobs/ernest-health/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 16 |
 | Ernest Health | [Physical Therapist](https://carejobs.now/jobs/ernest-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 16 |
-| CHS (Community Health Systems) | [Physical Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 16 |
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 16 |
 | Advantis Medical | [Travel Physical Therapist - Albuquerque, NM](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $1,870-$2,395/wk | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque and Roswell, NM |  | Dec 16 |
@@ -62,11 +61,10 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 | Ardent Health | [Physical Therapist](https://carejobs.now/jobs/ardent-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 11 |
 | Advantis Medical | [Travel Physical Therapist - Rio Rancho, NM](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-rio-rancho-nm?utm_source=github&utm_medium=therapy-jobs-list) | Rio Rancho, NM | $2224/wk | Dec 11 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Rio Rancho, NM](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-rio-rancho-nm?utm_source=github&utm_medium=therapy-jobs-list) | Rio Rancho, NM | $2315.46/wk | Dec 10 |
-| ATI Physical Therapy | [Physical Therapist - PRN](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 10 |
 
 ## Physical therapist assistants
 
-**62 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.50 and $38.00, with $37.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**61 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.50 and $37.63, with $37.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -82,8 +80,8 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 | Holy Cross Medical Center | [Physical Therapist Assistant](https://carejobs.now/jobs/holy-cross-medical-center/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Taos, NM |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapy Assistant (PTA) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Hobbs, Ruidoso and 2 more, NM |  | Dec 15 |
 | Jet Health | [Physical Therapist Assistant - PTA Home Health](https://carejobs.now/jobs/jet-health/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 11 |
-| Continuum Rehab Group | [Physical Therapy Assistant Fiesta Park Albuquerque NM](https://carejobs.now/jobs/continuum-rehab-group/physical-therapy-assistant-fiesta-park-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $34-$40/hr | Dec 8 |
-| Continuum Rehab Group | [Physical Therapy Assistant Las Cruces NM](https://carejobs.now/jobs/continuum-rehab-group/physical-therapy-assistant-las-cruces-nm?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM | $33-$37/hr | Dec 8 |
+| Continuum Rehab Group | [Physical Therapy Assistant Fiesta Park Albuquerque NM](https://carejobs.now/jobs/continuum-rehab-group/physical-therapy-assistant-fiesta-park-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $34-$40/hr | Dec 11 |
+| Continuum Rehab Group | [Physical Therapy Assistant Las Cruces NM](https://carejobs.now/jobs/continuum-rehab-group/physical-therapy-assistant-las-cruces-nm?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM | $33-$37/hr | Dec 11 |
 | Genesis HealthCare | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, Las Cruces and 3 more, NM |  | Dec 1 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Albuquerque, NM](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $1,632-$1,648/wk | Dec 1 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist SNF - Albuquerque, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-snf-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $1702/wk | Nov 25 |
@@ -113,22 +111,21 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 
 ## Occupational therapists
 
-**58 open in New Mexico. Updated Dec 29, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**58 open in New Mexico. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces and Farmington, NM |  | Dec 16 |
-| CHRISTUS Health | [Occupational Therapist - Physical Therapy - Santa Fe, NM](https://carejobs.now/jobs/christus-health/occupational-therapist-physical-therapy-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM |  | Nov 20 |
+| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces and Farmington, NM |  | Dec 29 |
 | Jet Health | [Occupational Therapist - Home Health](https://carejobs.now/jobs/jet-health/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 23 |
 | ARMStaffing | [Travel OT Occupational Therapist - Grants, NM - $2419 Est. Wkly - Grants, NM](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-grants-nm-2419-est-wkly-grants-nm?utm_source=github&utm_medium=therapy-jobs-list) | Grants, NM | $2419/wk | Dec 23 |
 | Presbyterian Healthcare Services | [Occupational Therapist - Home Health](https://carejobs.now/jobs/presbyterian-healthcare-services/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Socorro, NM |  | Dec 23 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Grants, NM](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-grants-nm?utm_source=github&utm_medium=therapy-jobs-list) | Grants, NM | $2507/wk | Dec 18 |
 | CHS (Community Health Systems) | [Occupational Therapist - $25K Sign-On Bonus + Relocation Assistance](https://carejobs.now/jobs/chs-community-health-systems/occupational-therapist-25k-sign-on-bonus-relocation-assistance?utm_source=github&utm_medium=therapy-jobs-list) | Carlsbad, NM |  | Dec 17 |
-| Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Alamogordo, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-alamogordo-nm?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM | $2,401-$2,679/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Alamogordo, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-alamogordo-nm?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM | $2679/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Bloomfield, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-bloomfield-nm?utm_source=github&utm_medium=therapy-jobs-list) | Bloomfield, NM | $2294/wk | Dec 16 |
 | Holy Cross Medical Center | [Occupational Therapist](https://carejobs.now/jobs/holy-cross-medical-center/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Taos, NM |  | Dec 16 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Bloomfield, NM](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-bloomfield-nm?utm_source=github&utm_medium=therapy-jobs-list) | Bloomfield, NM | $2327/wk | Dec 16 |
-| LifePoint Health | [Occupational Therapist (OT), PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 15 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Alamogordo, NM](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-alamogordo-nm?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM | $2771.94/wk | Dec 15 |
 | Reliant Rehabilitation | [Occupational Therapist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 15 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Carlsbad, Ruidoso and 1 more, NM |  | Dec 15 |
@@ -145,6 +142,7 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 | Princeton Health and Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/princeton-health-and-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Nov 25 |
 | Sierra Healthcare | [Occupational Therapist - Home Health, PRN](https://carejobs.now/jobs/sierra-healthcare/occupational-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Nov 23 |
 | InnovAge | [Occupational Therapist (Full-time)](https://carejobs.now/jobs/innovage/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Nov 23 |
+| CHRISTUS Health | [Occupational Therapist - Physical Therapy - Santa Fe, NM](https://carejobs.now/jobs/christus-health/occupational-therapist-physical-therapy-santa-fe-nm?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM |  | Nov 20 |
 | Advantis Medical | [Travel Occupational Therapist - Los Alamos, NM](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-los-alamos-nm?utm_source=github&utm_medium=therapy-jobs-list) | Los Alamos, NM | $2185/wk | Nov 18 |
 | UNM Health | [Occupational Therapist Outpatient](https://carejobs.now/jobs/unm-health/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Nov 13 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Nov 12 |
@@ -160,7 +158,7 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 
 ## Occupational therapy assistants
 
-**38 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.50 and $37.50, with $37.00 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**39 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.50 and $37.50, with $37.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -177,6 +175,7 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 | Legacy Healthcare Services | [Occupational Therapy Assistant](https://carejobs.now/jobs/legacy-healthcare-services/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $25-$42/hr | Dec 12 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Socorro, NM](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-socorro-nm?utm_source=github&utm_medium=therapy-jobs-list) | Socorro, NM | $1622/wk | Dec 12 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Carlsbad, NM |  | Dec 11 |
+| Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Clovis, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-clovis-nm?utm_source=github&utm_medium=therapy-jobs-list) | Clovis, NM | $1682/wk | Dec 7 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant - Occupational Therapist Inpatient - Silver City, NM](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-occupational-therapist-inpatient-silver-city-nm?utm_source=github&utm_medium=therapy-jobs-list) | Silver City, NM | $1568/wk | Dec 4 |
 | Advantis Medical | [Travel Occupational Therapy Assistant - Silver City, NM](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-silver-city-nm?utm_source=github&utm_medium=therapy-jobs-list) | Silver City, NM | $1820/wk | Dec 4 |
 | TRS Healthcare | [Travel Certified Occupational Therapy Assistant - Rehab Inpatient - Silver City, NM](https://carejobs.now/jobs/trs-healthcare/travel-certified-occupational-therapy-assistant-rehab-inpatient-silver-city-nm?utm_source=github&utm_medium=therapy-jobs-list) | Silver City, NM | $1690.5/wk | Dec 4 |
@@ -197,17 +196,16 @@ Jump to: [Physical therapists](#physical-therapists) (113), [Physical therapist 
 | Advantis Medical | [Travel Occupational Therapy Assistant - Los Alamos, NM](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-los-alamos-nm?utm_source=github&utm_medium=therapy-jobs-list) | Los Alamos, NM | $1569/wk | Sep 18 |
 | Corus Health | [COTA - Home Health](https://carejobs.now/jobs/corus-health/cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Jul 31 |
 | Always Best Care Senior Services | [Certified Occupational Therapy Assistant (COTA) – Home Health Always Best Care Senior Services – Albuquerque, NM](https://carejobs.now/jobs/always-best-care-senior-services/certified-occupational-therapy-assistant-cota-home-health-always-best-care-senior?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Jul 17 |
-| Interim HealthCare CNM | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/interim-healthcare-cnm/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Mar 4 |
+| Interim HealthCare CNM | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/interim-healthcare-cnm/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Mar 4, 2026 |
 | Always Best Care Senior Services | [Occupational Therapist Assistant](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | May 24, 2025 |
 
 ## Speech-language pathologists
 
-**47 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.45 and $52.00, with $50.45 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**46 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $47.45 and $52.00, with $50.45 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Farmington and Albuquerque, NM |  | Dec 15 |
-| CHRISTUS Health | [Speech Pathologist - Physical Therapy - Alamogordo, NM](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-therapy-alamogordo-nm?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM |  | Jun 26 |
+| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Farmington and Albuquerque, NM |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Albuquerque, NM](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $2535/wk | Dec 26 |
 | Providence | [Speech Language Pathologist - Physical Therapy](https://carejobs.now/jobs/providence/speech-language-pathologist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Hobbs, NM | $37.69-$58.5/hr | Dec 23 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 23 |

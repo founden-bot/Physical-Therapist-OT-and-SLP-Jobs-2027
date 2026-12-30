@@ -1,42 +1,42 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Alaska (2027)"
-description: "150 open therapy jobs in Alaska, at Cross Country Healthcare, TRS Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "152 open therapy jobs in Alaska, at Cross Country Healthcare, TRS Healthcare, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Alaska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (51), [Fairbanks](../cities/fairbanks-ak.md) (20), [Sitka](../cities/sitka-ak.md) (8), [Wasilla](../cities/wasilla-ak.md) (7), [Bethel](../cities/bethel-ak.md) (6), [Seward](../cities/seward-ak.md) (6)
+By city: [Anchorage](../cities/anchorage-ak.md) (52), [Fairbanks](../cities/fairbanks-ak.md) (20), [Sitka](../cities/sitka-ak.md) (8), [Wasilla](../cities/wasilla-ak.md) (7), [Bethel](../cities/bethel-ak.md) (6), [Seward](../cities/seward-ak.md) (6)
 
-Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist assistants](#physical-therapist-assistants) (16), [Occupational therapists](#occupational-therapists) (44), [Occupational therapy assistants](#occupational-therapy-assistants) (7), [Speech-language pathologists](#speech-language-pathologists) (29)
+Jump to: [Physical therapists](#physical-therapists) (53), [Physical therapist assistants](#physical-therapist-assistants) (18), [Occupational therapists](#occupational-therapists) (44), [Occupational therapy assistants](#occupational-therapy-assistants) (7), [Speech-language pathologists](#speech-language-pathologists) (30)
 
 ## Physical therapists
 
-**54 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $57.44 and $63.36, with $60.18 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
+**53 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $57.44 and $63.36, with $60.18 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 30 |
 | ARMStaffing | [Travel PT Physical Therapist - Anchorage, AK - $2088 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-anchorage-ak-2088-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2088.54/wk | Dec 29 |
+| PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 29 |
 | Providence | [Physical Therapist](https://carejobs.now/jobs/providence/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $37.87-$87.98/hr | Dec 28 |
 | Cross Country Healthcare | [Travel Physical Therapist Inpatient - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2016/wk | Dec 28 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Anchorage, AK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1899.3/wk | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage and Wasilla, AK |  | Dec 28 |
-| PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Fairbanks, AK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-fairbanks-ak?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $2,579-$3,268/wk | Dec 25 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Ketchikan, AK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-ketchikan-ak?utm_source=github&utm_medium=therapy-jobs-list) | Ketchikan, AK | $2,559-$3,338/wk | Dec 24 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Ketchikan, AK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-ketchikan-ak?utm_source=github&utm_medium=therapy-jobs-list) | Ketchikan, AK | $2559/wk | Dec 24 |
 | SEARHC | [Physical Therapist - Sitka, AK](https://carejobs.now/jobs/searhc/physical-therapist-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK |  | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Ketchikan, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-ketchikan-ak?utm_source=github&utm_medium=therapy-jobs-list) | Ketchikan, AK | $2363/wk | Dec 23 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Ketchikan, AK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-ketchikan-ak?utm_source=github&utm_medium=therapy-jobs-list) | Ketchikan, AK | $2514.54/wk | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Homer, AK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-homer-ak?utm_source=github&utm_medium=therapy-jobs-list) | Homer, AK | $2787/wk | Dec 22 |
 | Bonsai Rehab | [Physical Therapist - Hand Therapy](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-hand-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $104000-$124800/yr | Dec 21 |
-| Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 17 |
 | ATI Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK |  | Dec 17 |
-| Cross Country Healthcare | [Travel Physical Therapist Home Health - Ketchikan, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-home-health-ketchikan-ak?utm_source=github&utm_medium=therapy-jobs-list) | Ketchikan, AK | $2,623-$3,472/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Physical Therapist Home Health - Ketchikan, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-home-health-ketchikan-ak?utm_source=github&utm_medium=therapy-jobs-list) | Ketchikan, AK | $3,371-$3,472/wk | Dec 17 |
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK |  | Dec 16 |
 | ARMStaffing | [Travel PT Physical Therapist - Bethel, AK - $3366 Est. Wkly - Bethel, AK](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-bethel-ak-3366-est-wkly-bethel-ak?utm_source=github&utm_medium=therapy-jobs-list) | Bethel, AK | $3366/wk | Dec 15 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Bethel, AK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-bethel-ak?utm_source=github&utm_medium=therapy-jobs-list) | Bethel, AK | $3170.82/wk | Dec 14 |
@@ -59,12 +59,15 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 
 ## Physical therapist assistants
 
-**16 open in Alaska. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list).
+**18 open in Alaska. Updated Dec 30, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| TRS Healthcare | [Travel Physical Therapy Assistant - Rehab Inpatient - Cordova, AK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-rehab-inpatient-cordova-ak?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK | $1774.02/wk | Dec 29 |
 | ARMStaffing | [Travel PTA Physical Therapist Assistant - Anchorage, AK - $1885 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-anchorage-ak-1885-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1885.04/wk | Dec 29 |
+| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Cordova, AK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-cordova-ak?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK | $1918/wk | Dec 29 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,709-$1,886/wk | Dec 28 |
+| Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist Inpatient - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-inpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1820/wk | Dec 28 |
 | TRS Healthcare | [Travel Physical Therapy Assistant - Rehab Inpatient - Anchorage, AK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-rehab-inpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1711.74/wk | Dec 28 |
 | Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla, Palmer and 1 more, AK |  | Dec 28 |
 | PACS Group | [Physical Therapy Assistant](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 28 |
@@ -72,7 +75,6 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist Outpatient - Fairbanks, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-outpatient-fairbanks-ak?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $2168/wk | Dec 17 |
 | ATI Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK |  | Dec 16 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Fairbanks, AK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-fairbanks-ak?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $1899/wk | Dec 16 |
-| TRS Healthcare | [Travel Physical Therapy Assistant - Rehab Inpatient - Cordova, AK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-rehab-inpatient-cordova-ak?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK | $1774.02/wk | Dec 9 |
 | Alaska Native Tribal Health Consortium | [Physical Therapist Assistant - As needed (PRN)](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/physical-therapist-assistant-as-needed-prn?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 9 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Fairbanks, AK](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-fairbanks-ak?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $1702/wk | Dec 1 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Bethel, AK](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-bethel-ak?utm_source=github&utm_medium=therapy-jobs-list) | Bethel, AK | $1656/wk | Nov 26 |
@@ -81,16 +83,16 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 
 ## Occupational therapists
 
-**44 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.74 and $61.63, with $59.74 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
+**44 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.74 and $61.63, with $59.74 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ARMStaffing | [Travel OT Occupational Therapist - Anchorage, AK - $2088 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-anchorage-ak-2088-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2088.54/wk | Dec 29 |
+| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2016/wk | Dec 28 |
 | Advantis Medical | [Travel Occupational Therapist - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,886-$2,266/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Sitka, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK | $2918/wk | Dec 28 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Anchorage, AK](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,899-$2,929/wk | Dec 28 |
-| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 28 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Sitka, AK](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK | $2950/wk | Dec 28 |
 | Advantis Medical | [Travel Occupational Therapist - Sitka, AK](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK | $2456/wk | Dec 27 |
 | ARMStaffing | [Travel OT Occupational Therapist - Sitka, AK - $2614 Est. Wkly - Sitka, AK](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-sitka-ak-2614-est-wkly-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK | $2614.15/wk | Dec 27 |
@@ -104,9 +106,9 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 | Providence | [Occupational Therapist - Adult Inpatient - Providence Anchorage](https://carejobs.now/jobs/providence/occupational-therapist-adult-inpatient-providence-anchorage?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 19 |
 | Advantis Medical | [Travel Occupational Therapist - Kodiak, AK](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-kodiak-ak?utm_source=github&utm_medium=therapy-jobs-list) | Kodiak, AK | $2362/wk | Dec 11 |
 | Compassus | [Occupational Therapist- Home Health](https://carejobs.now/jobs/compassus/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 10 |
+| Alaska Native Tribal Health Consortium | [Occupational Therapist - DOE - Up to $18,000.00 Relocation Bonus](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/occupational-therapist-doe-up-to-18-000-00-relocation-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 10 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Bethel, AK](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-bethel-ak?utm_source=github&utm_medium=therapy-jobs-list) | Bethel, AK | $2495.82/wk | Dec 9 |
 | Select Medical | [Occupational Therapist - Pediatrics](https://carejobs.now/jobs/select-medical/occupational-therapist-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla, AK |  | Dec 9 |
-| Alaska Native Tribal Health Consortium | [Occupational Therapist - DOE - Up to $18,000.00 Relocation Bonus](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/occupational-therapist-doe-up-to-18-000-00-relocation-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 9 |
 | SEARHC | [Occupational Therapist - Sitka, AK](https://carejobs.now/jobs/searhc/occupational-therapist-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK | $47.69 - $67.19/hour | Nov 13 |
 | Strides Therapy and Educational Services | [School-Based Occupational Therapist (OT)](https://carejobs.now/jobs/strides-therapy-and-educational-services/school-based-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $55-$73/hr | Oct 23 |
 | Foundation Health Partners | [Occupational Therapist](https://carejobs.now/jobs/foundation-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK |  | Oct 19 |
@@ -118,7 +120,7 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 
 ## Occupational therapy assistants
 
-**7 open in Alaska. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list).
+**7 open in Alaska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/alaska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -132,10 +134,11 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 
 ## Speech-language pathologists
 
-**29 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $55.92 and $61.13, with $59.74 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
+**30 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $57.83 and $60.57, with $59.74 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/alaska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Speech Language Pathologist - Providence Anchorage](https://carejobs.now/jobs/providence/speech-language-pathologist-providence-anchorage?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 30 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Anchorage, AK - $2697 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-anchorage-ak-2697-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2697.54/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist Outpatient - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2,642-$2,705/wk | Dec 28 |
 | Advantis Medical | [Travel Speech Language Pathologist - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2,036-$2,393/wk | Dec 28 |
@@ -146,7 +149,7 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 | Providence | [Speech Language Pathologist - Providence Seward](https://carejobs.now/jobs/providence/speech-language-pathologist-providence-seward?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $48.79-$75.74/hr | Dec 24 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Anchorage, AK - $2533 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-anchorage-ak-2533-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2533.5/wk | Dec 21 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2,538-$2,705/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Seward, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-seward-ak?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $2,524-$2,615/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Seward, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-seward-ak?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $2615/wk | Dec 17 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Anchorage, AK - $2713 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-anchorage-ak-2713-est-wkly-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $2713.96/wk | Dec 16 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Seward, AK](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-seward-ak?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $2522/wk | Dec 16 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Inpatient/Acute - Seward, AK](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-inpatient-acute-seward-ak?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $2361.9/wk | Dec 9 |
@@ -155,7 +158,6 @@ Jump to: [Physical therapists](#physical-therapists) (54), [Physical therapist a
 | Advantis Medical | [Travel Speech Language Pathologist - Seward, AK](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-seward-ak?utm_source=github&utm_medium=therapy-jobs-list) | Seward, AK | $2060/wk | Nov 18 |
 | Ancora Home Health & Hospice | [Speech Therapist - Wasilla, AK](https://carejobs.now/jobs/ancora-home-health-and-hospice/speech-therapist-wasilla-ak?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla, AK |  | Nov 5 |
 | Angels of Care Pediatric Home Health | [Pediatric Speech-Language Therapist (SLP)](https://carejobs.now/jobs/angels-of-care-pediatric-home-health/pediatric-speech-language-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Somerset, AK | $52,000-$156,000/yr | Nov 5 |
-| Providence | [Speech Language Pathologist - Adult Inpatient - Providence Anchorage](https://carejobs.now/jobs/providence/speech-language-pathologist-adult-inpatient-providence-anchorage?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Oct 31 |
 | SEARHC | [Speech Language Pathologist - Pediatrics $25K Sign On and $10K Relo! - Juneau, AK](https://carejobs.now/jobs/searhc/speech-language-pathologist-pediatrics-25k-sign-on-and-10k-relo-juneau-ak?utm_source=github&utm_medium=therapy-jobs-list) | Juneau, AK |  | Oct 19 |
 | SEARHC | [Speech Language Pathologist - Sitka, AK](https://carejobs.now/jobs/searhc/speech-language-pathologist-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK |  | Oct 19 |
 | Foundation Health Partners | [Speech Pathologist](https://carejobs.now/jobs/foundation-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $40.08 to $64.13 hourly | Oct 19 |

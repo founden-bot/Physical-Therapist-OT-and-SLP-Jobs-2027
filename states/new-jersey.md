@@ -1,47 +1,49 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in New Jersey (2027)"
-description: "1,213 open therapy jobs in New Jersey, at Ventura MedStaff, Select Medical, Ivy Rehab and others, with the pay each posting states. Updated every day."
+description: "1,210 open therapy jobs in New Jersey, at Ventura MedStaff, Ivy Rehab, Select Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in New Jersey (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Morristown](../cities/morristown-nj.md) (13), [West Orange Township](../cities/west-orange-township-nj.md) (9), [Oakland](../cities/oakland-nj.md) (6), [Trenton](../cities/trenton-nj.md) (6), [Vineland](../cities/vineland-nj.md) (6), [Edison Township](../cities/edison-township-nj.md) (5), [Jersey City](../cities/jersey-city-nj.md) (5)
+By city: [Morristown](../cities/morristown-nj.md) (16), [West Orange Township](../cities/west-orange-township-nj.md) (9), [Oakland](../cities/oakland-nj.md) (6), [Trenton](../cities/trenton-nj.md) (6), [Edison Township](../cities/edison-township-nj.md) (5), [Jersey City](../cities/jersey-city-nj.md) (5), [Somers Point](../cities/somers-point-nj.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist assistants](#physical-therapist-assistants) (193), [Occupational therapists](#occupational-therapists) (215), [Occupational therapy assistants](#occupational-therapy-assistants) (60), [Speech-language pathologists](#speech-language-pathologists) (178)
+Jump to: [Physical therapists](#physical-therapists) (566), [Physical therapist assistants](#physical-therapist-assistants) (192), [Occupational therapists](#occupational-therapists) (215), [Occupational therapy assistants](#occupational-therapy-assistants) (60), [Speech-language pathologists](#speech-language-pathologists) (177)
 
 ## Physical therapists
 
-**567 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $53.63 and $78.36, with $57.68 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
+**566 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $54.36 and $78.63, with $57.84 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ |  | Dec 4 |
-| LifePoint Health | [Physical Therapist (PT)- FT- Lifepoint Rehabilitation at Inspira Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-ft-lifepoint-rehabilitation-at-inspira-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeton and Vineland, NJ |  | Oct 29 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Byram Township, Roxbury Township and 4 more, NJ |  | Dec 30 |
+| Drayer Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Byram Township, Roxbury Township and 4 more, NJ |  | Dec 30 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Somers Point, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-somers-point-nj?utm_source=github&utm_medium=therapy-jobs-list) | Somers Point, NJ | $2147/wk | Dec 30 |
+| Atlantic Health | [Physical Therapist I: Per Diem Days, Late Afternoon, or Evenings, Atlantic Health Morristown Medical Ctr](https://carejobs.now/jobs/atlantic-health/physical-therapist-i-per-diem-days-late-afternoon-or-evenings-atlantic-health-morristown?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $41.79-$73.56/hr | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Madison, NJ |  | Dec 29 |
 | Advantis Medical | [Travel Physical Therapist - Somers Point, NJ](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-somers-point-nj?utm_source=github&utm_medium=therapy-jobs-list) | Somers Point, NJ | $2,122-$2,151/wk | Dec 29 |
+| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Livingston Township, NJ |  | Dec 29 |
+| Ameriwell Care | [Physical Therapist (PT) - NJ DDD / Princeton N.J.](https://carejobs.now/jobs/ameriwell-care/physical-therapist-pt-nj-ddd-princeton-n-j?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, NJ | $85-$95/hr | Dec 29 |
 | ARMStaffing | [Travel PT Physical Therapist - Somers Point, NJ - $2119 Est. Wkly - Somers Point, NJ](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-somers-point-nj-2119-est-wkly-somers-point-nj?utm_source=github&utm_medium=therapy-jobs-list) | Somers Point, NJ | $2119/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Somers Point, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-somers-point-nj?utm_source=github&utm_medium=therapy-jobs-list) | Somers Point, NJ | $2,363-$2,393/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Lodi, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-lodi-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lodi, NJ | $2099/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Edison, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-edison-nj?utm_source=github&utm_medium=therapy-jobs-list) | Edison Township, NJ | $2036/wk | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Byram Township, Roxbury Township and 4 more, NJ |  | Dec 28 |
 | U.S. Physical Therapy | [Home Care Physical Therapist - Per Diem (Ocean County)](https://carejobs.now/jobs/us-physical-therapy/home-care-physical-therapist-per-diem-ocean-county?utm_source=github&utm_medium=therapy-jobs-list) | Toms River Township, NJ | $72 - $90/visit | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Livingston Township, NJ |  | Dec 28 |
 | Crystal Lake Healthcare & Rehabilitation | [Physical Therapist (PT)](https://carejobs.now/jobs/crystal-lake-healthcare-and-rehabilitation/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Berkeley Township, NJ |  | Dec 28 |
 | FOX Rehabilitation | [Physical Therapist - Robbinsville, NJ](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-robbinsville-nj?utm_source=github&utm_medium=therapy-jobs-list) | New Jersey, NJ |  | Dec 28 |
 | UnitedHealth Group | [Physical Therapist Per Diem - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Monroe Township, NJ |  | Dec 28 |
 | Ivy Rehab | [Licensed Physical Therapist - West Orange, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-west-orange-nj?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ | $95000-$110000/yr | Dec 27 |
 | Ivy Rehab | [Licensed Physical Therapist - Excel PT - Glen Rock, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-excel-pt-glen-rock-nj?utm_source=github&utm_medium=therapy-jobs-list) | Glen Rock, NJ | $95000-$110000/yr | Dec 25 |
 | Hunterdon Health Care System | [Physical Therapist](https://carejobs.now/jobs/hunterdon-health-care-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Flemington, NJ | $49.34-$65/hr | Dec 24 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Madison, NJ |  | Dec 23 |
 | BAYADA Home Health Care | [Physical Therapist](https://carejobs.now/jobs/bayada/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sewell, Freehold and 16 more, NJ |  | Dec 23 |
 | BAYADA Home Health Care | [Physical Therapist- Home Health](https://carejobs.now/jobs/bayada/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Cape May Court House and Egg Harbor Township, NJ |  | Dec 23 |
-| CareOne | [Physical Therapist](https://carejobs.now/jobs/careone/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Westwood, Teaneck Township and 12 more, NJ |  | Dec 23 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Delran Township, NJ |  | Dec 23 |
-| Drayer Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Byram Township, Roxbury Township and 4 more, NJ |  | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Edison, NJ](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-edison-nj?utm_source=github&utm_medium=therapy-jobs-list) | Edison Township, NJ | $2105/wk | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Lodi, NJ](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-lodi-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lodi, NJ | $2178/wk | Dec 23 |
 | Allaire Health Services | [Physical Therapist Per Diem](https://carejobs.now/jobs/allaire-health-services/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ |  | Dec 23 |
@@ -51,11 +53,8 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | RWJBarnabas Health | [Physical Therapist](https://carejobs.now/jobs/rwjbarnabas-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Brunswick, Bayonne and 6 more, NJ |  | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Edison, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-edison-nj?utm_source=github&utm_medium=therapy-jobs-list) | Edison Township, NJ | $2071/wk | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Lodi, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-lodi-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lodi, NJ | $2121/wk | Dec 23 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Marmora, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-marmora-nj?utm_source=github&utm_medium=therapy-jobs-list) | Marmora, NJ | $2127/wk | Dec 23 |
 | U.S. Physical Therapy | [Home Care Physical Therapist- Independent Contractor](https://carejobs.now/jobs/us-physical-therapy/home-care-physical-therapist-independent-contractor?utm_source=github&utm_medium=therapy-jobs-list) | Union County, NJ | $74 - $95/visit | Dec 22 |
-| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Teterboro, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-teterboro-nj?utm_source=github&utm_medium=therapy-jobs-list) | Teterboro, NJ | $2802/wk | Dec 22 |
 | Virtua Health | [Physical Therapist (PT), Outpatient Rehab - Full Time (40hrs/week), West Deptford](https://carejobs.now/jobs/virtua-health/physical-therapist-pt-outpatient-rehab-full-time-40hrs-week-west-deptford?utm_source=github&utm_medium=therapy-jobs-list) | West Deptford Township, NJ |  | Dec 22 |
-| Allaire Health Services | [Physical Therapist](https://carejobs.now/jobs/allaire-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morristown and East Orange, NJ |  | Dec 21 |
 | FOX Rehabilitation | [Physical Therapist - Nutley, NJ](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-nutley-nj?utm_source=github&utm_medium=therapy-jobs-list) | Montclair Township, NJ |  | Dec 21 |
 | Morris View Healthcare Center | [Physical Therapist](https://carejobs.now/jobs/morris-view-healthcare-center/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ |  | Dec 21 |
 | St. Luke's University Health Network | [Full Time Physical Therapist](https://carejobs.now/jobs/st-lukes-university-health-network/full-time-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Belvidere, NJ |  | Dec 21 |
@@ -66,11 +65,12 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 
 ## Physical therapist assistants
 
-**193 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.00 and $39.50, with $34.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
+**192 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.00 and $39.50, with $34.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Flanders, NJ |  | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Flanders, NJ |  | Dec 29 |
+| Atlantic Health | [Licensed Physical Therapist Assistant, Per-Diem Days, Atlantic Health Morristown Medical Center; 2 wknd days/mo](https://carejobs.now/jobs/atlantic-health/licensed-physical-therapist-assistant-per-diem-days-atlantic-health-morristown-medical?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $36.54/hr | Dec 29 |
 | CareOne | [Physical Therapy Assistant](https://carejobs.now/jobs/careone/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Atlantic Highlands, East Brunswick Township and 6 more, NJ |  | Dec 28 |
 | Crystal Lake Healthcare & Rehabilitation | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/crystal-lake-healthcare-and-rehabilitation/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Berkeley Township, NJ |  | Dec 28 |
 | Ivy Rehab | [Licensed Physical Therapist Assistant - Newark, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-newark-nj?utm_source=github&utm_medium=therapy-jobs-list) | Newark, NJ | $35-$40/hr | Dec 27 |
@@ -92,7 +92,6 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | Drayer Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Flanders, NJ |  | Dec 16 |
 | Drayer Physical Therapy | [Physical Therapist Assistant - Part-Time](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Hackettstown, NJ | $28.00 - $35.00 / hour | Dec 16 |
 | Upstream Rehabilitation | [Physical Therapist Assistant - Part-Time](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Hackettstown, NJ | $28-$35/hr | Dec 16 |
-| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Vineland, NJ |  | Dec 16 |
 | PT Solutions | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/pt-solutions/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Red Bank, NJ |  | Dec 16 |
 | Acts Retirement-Life Communities | [Physical Therapist Assistant](https://carejobs.now/jobs/acts-retirement-life-communities/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Moorestown Township, NJ |  | Dec 16 |
 | Belle Care Nursing and Rehabilitation Center | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/belle-care-nursing-and-rehabilitation-center/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Trenton, NJ | $40-$43/hr | Dec 15 |
@@ -113,11 +112,12 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 
 ## Occupational therapists
 
-**215 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $55.00 and $79.59, with $77.49 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
+**215 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $55.00 and $80.00, with $77.49 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Vineland and Tinton Falls, NJ |  | Dec 28 |
+| BAYADA Home Health Care | [Occupational Therapist](https://carejobs.now/jobs/bayada/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bayonne, Toms River Township and 5 more, NJ |  | Dec 29 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Vineland and Tinton Falls, NJ |  | Dec 29 |
 | CareOne | [Occupational Therapist](https://carejobs.now/jobs/careone/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Parsippany, Wall Township and 5 more, NJ |  | Dec 28 |
 | Bonsai Rehab | [Occupational Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Somerset and Parsippany, NJ |  | Dec 28 |
 | Crystal Lake Healthcare & Rehabilitation | [Occupational Therapist OT](https://carejobs.now/jobs/crystal-lake-healthcare-and-rehabilitation/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Berkeley Township, NJ |  | Dec 28 |
@@ -125,7 +125,6 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Hillsborough Township and Monroe Township, NJ | $78,508-$142,554/yr | Dec 28 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Salem, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-salem-nj?utm_source=github&utm_medium=therapy-jobs-list) | Salem, NJ | $1847/wk | Dec 25 |
-| BAYADA Home Health Care | [Occupational Therapist](https://carejobs.now/jobs/bayada/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Toms River Township, Freehold and 4 more, NJ |  | Dec 24 |
 | Hunterdon Health Care System | [Occupational Therapist](https://carejobs.now/jobs/hunterdon-health-care-system/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Flemington, NJ | $65.00 Hourly | Dec 24 |
 | Ivy Rehab | [Pediatric Occupational Therapist - Ramsey, NJ](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-ramsey-nj?utm_source=github&utm_medium=therapy-jobs-list) | Ramsey, NJ |  | Dec 24 |
 | AristaCare at Parkside | [Occupational Therapist (OT)](https://carejobs.now/jobs/aristacare-at-parkside/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Linden, NJ |  | Dec 23 |
@@ -160,13 +159,14 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 
 ## Occupational therapy assistants
 
-**60 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.13 and $40.75, with $37.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
+**60 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.02 and $40.75, with $36.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Virtua Health | [Occupational Therapy Assistant (COTA), Outpatient Rehab - (Per Diem) Hand treatment experience Preferred!](https://carejobs.now/jobs/virtua-health/occupational-therapy-assistant-cota-outpatient-rehab-per-diem-hand-treatment-experience?utm_source=github&utm_medium=therapy-jobs-list) | Moorestown Township, NJ |  | Dec 22, 2025 |
+| Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Livingston Township, NJ |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (New to SNF Mentorship)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-to-snf-mentorship?utm_source=github&utm_medium=therapy-jobs-list) | Cherry Hill Township, NJ |  | Dec 29 |
+| UnitedHealth Group | [Occupational Therapist Assistant - COTA](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Nutley Township, NJ | $25.73-$44.39/hr | Dec 29 |
 | Aegis Therapies | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bridgewater Township, NJ |  | Dec 20 |
-| Aegis Therapies | [Occupational Therapy Assistant /COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Livingston Township, NJ |  | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Point Pleasant, Florham Park and 7 more, NJ |  | Dec 17 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Oakland, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-oakland-nj?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, NJ | $1381/wk | Dec 15 |
 | Allaire Health Services | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/allaire-health-services/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ |  | Dec 14 |
@@ -179,7 +179,6 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | Allaire Health Services | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/allaire-health-services/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Perth Amboy and East Orange, NJ |  | Dec 4 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Manahawkin, Eatontown and 4 more, NJ |  | Dec 1 |
 | Evolve Therapy Services | [Occupational Therapist Assistant (OTA) Skilled Nursing Facility](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-assistant-ota-skilled-nursing-facility?utm_source=github&utm_medium=therapy-jobs-list) | City of Orange Township, NJ | $40-$42/hr | Nov 24 |
-| Evolve Therapy Services | [Occupational Therapy Assistant (New to SNF Mentorship)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-to-snf-mentorship?utm_source=github&utm_medium=therapy-jobs-list) | Cherry Hill Township, NJ |  | Nov 24 |
 | CareOne | [Occupational Therapy Assistant](https://carejobs.now/jobs/careone/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cresskill, East Brunswick Township and 7 more, NJ |  | Nov 20 |
 | Lincoln Park Center | [COTA Certified occupational therapist](https://carejobs.now/jobs/lincoln-park-center/cota-certified-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | N/a, NJ | $33-$37/hr | Nov 17 |
 | Sterling Therapy Providers | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/sterling-therapy-providers/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Wayne Township and Manalapan Township, NJ | $28-$40/hr | Nov 13 |
@@ -193,7 +192,6 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | Imperial Healthcare Rehabilitation & Nursing | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/imperial-healthcare-rehabilitation-and-nursing/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Tinton Falls, NJ |  | Nov 11 |
 | SportsMed Physical Therapy | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/sportsmed-physical-therapy/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Clifton, Union Township and 2 more, NJ | $30-36 per hour | Nov 10 |
 | Runnells Rehab Center | [Certified Occupational Therapy Assistant (OTA)](https://carejobs.now/jobs/runnells-rehab-center/certified-occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Berkeley Heights Township, NJ |  | Nov 7 |
-| UnitedHealth Group | [Occupational Therapist Assistant - COTA](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Nutley Township, NJ | $29.59 - $44.39 hourly | Nov 6 |
 | AristaCare at Edison | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/aristacare-at-edison/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Edison Township, NJ |  | Oct 29 |
 | Allaire Health Services | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/allaire-health-services/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Boonton, NJ |  | Oct 29 |
 | Accela at Manalapan | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/accela-at-manalapan/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Manalapan Township, NJ | $32-$39/hr | Oct 29 |
@@ -208,10 +206,13 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 
 ## Speech-language pathologists
 
-**178 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $56.50 and $75.00, with $65.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
+**177 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $56.58 and $75.00, with $65.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Atlantic Health | [CCC-SLP: Per Diem Days, Atlantic Health Morristown Medical Center](https://carejobs.now/jobs/atlantic-health/ccc-slp-per-diem-days-atlantic-health-morristown-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $41.79-$73.56/hr | Dec 29 |
+| Atlantic Health | [Speech Pathologist I - AVN, Per Diem CCC-SLP, Morris County](https://carejobs.now/jobs/atlantic-health/speech-pathologist-i-avn-per-diem-ccc-slp-morris-county?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $41.79-$73.56/hr | Dec 29 |
+| Atlantic Health | [Speech Pathologist I (CCC-SLP) w/Infant Feeding experience, Per Diem, Atlantic Rehab Morristown](https://carejobs.now/jobs/atlantic-health/speech-pathologist-i-ccc-slp-w-infant-feeding-experience-per-diem-atlantic-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Pompton Plains, NJ | $41.79-$73.56/hr | Dec 29 |
 | Crystal Lake Healthcare & Rehabilitation | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/crystal-lake-healthcare-and-rehabilitation/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Berkeley Township, NJ |  | Dec 28 |
 | Jump Ahead Pediatrics | [Speech Language Pathologist](https://carejobs.now/jobs/jump-ahead-pediatrics/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Elizabeth, Pennington and 4 more, NJ | $55-$65/hr | Dec 28 |
 | UnitedHealth Group | [Speech Therapist Per Diem - Senior Living](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Hillsborough Township and West Orange Township, NJ |  | Dec 28 |
@@ -227,7 +228,6 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | Homeside Rehab | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/homeside-rehab/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Plainfield and Englewood, NJ |  | Dec 19 |
 | Sunny Days | [Speech Language Pathologist](https://carejobs.now/jobs/sunny-days/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | New Jersey |  | Dec 19 |
 | Aegis Therapies | [Speech Language Pathologist (SLP) - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bridgewater Township, NJ |  | Dec 18 |
-| LifePoint Health | [Speech Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Madison, NJ |  | Dec 17 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Plainsboro Township, Oakland and 2 more, NJ |  | Dec 17 |
 | Reliant Rehabilitation | [Speech Language Pathologist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Monmouth Junction, NJ |  | Dec 17 |
 | Select Medical | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Atlantic City, NJ |  | Dec 17 |
@@ -250,6 +250,4 @@ Jump to: [Physical therapists](#physical-therapists) (567), [Physical therapist 
 | Ivy Rehab | [Pediatric Speech Language Pathologist - Brick, NJ](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-brick-nj?utm_source=github&utm_medium=therapy-jobs-list) | Brick Township, NJ | $72665-$108997/yr | Dec 10 |
 | Virtua Health | [Speech Language Pathologist (SLP), Acute Care - Per Diem](https://carejobs.now/jobs/virtua-health/speech-language-pathologist-slp-acute-care-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Voorhees Township, NJ |  | Dec 10 |
 | Master it Behavior Therapy | [Home Based Speech Language Pathologist](https://carejobs.now/jobs/master-it-behavior-therapy/home-based-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Howell Township, NJ | $85-$100/hr | Dec 9 |
-| Select Medical | [Speech Language Pathologist - Per Diem](https://carejobs.now/jobs/select-medical/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Galloway Township, NJ |  | Dec 5 |
-| Evolve Therapy Services | [Speech Language Pathologist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Roseland, NJ | $45-$50/hr | Dec 3 |
 

@@ -5,9 +5,9 @@ description: "Open therapy jobs at PAM Health, with the pay each posting states.
 
 # PAM Health: therapy jobs (2027)
 
-**91 open therapy jobs at PAM Health on this list. Updated Dec 29, 2026.** [PAM Health on CareJobs.Now](https://carejobs.now/employers/pam-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**87 open therapy jobs at PAM Health on this list. Updated Dec 30, 2026.** [PAM Health on CareJobs.Now](https://carejobs.now/employers/pam-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -28,7 +28,6 @@ description: "Open therapy jobs at PAM Health, with the pay each posting states.
 | [Speech Language Pathologist (SLP) PRN / Las Vegas LTACH](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-las-vegas-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 17 |
 | [Occupational Therapist (OT) - PRN Days / Dover Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-prn-days-dover-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 16 |
 | [Occupational Therapist (OT) - PRN Days / Rocky Mount LTACH](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-prn-days-rocky-mount-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Mount, NC |  | Dec 16 |
-| [Occupational Therapist (OT) - PRN / Hampden Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-prn-hampden-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Mechanicsburg, PA |  | Dec 16 |
 | [Occupational Therapy Assistant (COTA/OTA) - FT / Shreveport LTACH](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-ft-shreveport-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 16 |
 | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Georgetown Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-georgetown-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE |  | Dec 16 |
 | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / PAM Health Jupiter Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-pam-health-jupiter-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Jupiter, FL |  | Dec 16 |
@@ -44,7 +43,6 @@ description: "Open therapy jobs at PAM Health, with the pay each posting states.
 | [Occupational Therapy Assistant (COTA) FT / Greeley Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ft-greeley-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Greeley, CO | $29-$38/hr | Dec 15 |
 | [Occupational Therapy Assistant (COTA/OTA) - FT Days / South Point Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-ft-days-south-point-rehab?utm_source=github&utm_medium=therapy-jobs-list) | South Point, OH |  | Dec 15 |
 | [Occupational Therapy Assistant (COTA/OTA) - FT / Aiken Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-ft-aiken-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Aiken, SC |  | Dec 15 |
-| [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Wiregrass Ranch Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-wiregrass-ranch-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Wesley Chapel, FL |  | Dec 15 |
 | [Occupational Therapy Assistant (COTA/OTA) - PRN / South Point Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-south-point-rehab?utm_source=github&utm_medium=therapy-jobs-list) | South Point, OH |  | Dec 15 |
 | [Occupational Therapy Assistant (COTA/OTA) PT / Reno LTACH](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-pt-reno-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV |  | Dec 15 |
 | [Outpatient Physical Therapist (PT) / Henderson Rehab](https://carejobs.now/jobs/pam-health/outpatient-physical-therapist-pt-henderson-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV |  | Dec 15 |
@@ -54,7 +52,6 @@ description: "Open therapy jobs at PAM Health, with the pay each posting states.
 | [Speech Language Pathologist (SLP) - PRN Days / St. Luke's Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-days-st-luke-s-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Chesterfield, MO |  | Dec 15 |
 | [Speech Language Pathologist (SLP) FT / Las Vegas LTACH](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-ft-las-vegas-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 15 |
 | [Speech Language Pathologist (SLP) PRN Days/Weekends / Golden Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-days-weekends-golden-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Golden, CO | $60/hr | Dec 15 |
-| [Outpatient Physical Therapist Assistant (PTA) - FT / Greeley Rehab](https://carejobs.now/jobs/pam-health/outpatient-physical-therapist-assistant-pta-ft-greeley-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Greeley, CO | $29-$38/hr | Dec 12 |
 | [Physical Therapist (PT) / Centennial Hills Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-pt-centennial-hills-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 12 |
 | [Speech Language Pathologist (SLP) $70 /HR / Greeley Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-70-hr-greeley-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Greeley, CO | $70/hr | Dec 12 |
 | [Speech Language Pathologist (SLP) - FT Days / Greeley Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-ft-days-greeley-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Greeley, CO | $42-$60/hr | Dec 12 |
@@ -86,7 +83,6 @@ description: "Open therapy jobs at PAM Health, with the pay each posting states.
 | [Physical Therapist Assistant (PTA) - PRN / Wausau Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-prn-wausau-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI |  | Dec 1 |
 | [Physical Therapist Assistant (PTA) PRN / Surprise Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-prn-surprise-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Surprise, AZ |  | Dec 1 |
 | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Hampden Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-hampden-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Mechanicsburg, PA |  | Nov 25 |
-| [Occupational Therapy Assistant (COTA/OTA) - PRN Days / PAM Health New Albany](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-pam-health-new-albany?utm_source=github&utm_medium=therapy-jobs-list) | New Albany, IN |  | Nov 24 |
 | [Physical Therapist Assistant (PTA) - FT Days / Fargo Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-ft-days-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 24 |
 | [Occupational Therapy Assistant (COTA/OTA) - FT Days / St. Luke's Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-ft-days-st-luke-s-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Chesterfield, MO |  | Nov 21 |
 | [Speech Language Pathologist (SLP) - PRN Days / Tulsa LTACH](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-days-tulsa-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Nov 21 |

@@ -5,14 +5,17 @@ description: "Open therapy jobs at Trinity Health, with the pay each posting sta
 
 # Trinity Health: therapy jobs (2027)
 
-**34 open therapy jobs at Trinity Health on this list. Updated Dec 29, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**36 open therapy jobs at Trinity Health on this list. Updated Dec 30, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Outpatient Physical Therapist PRN Clive Aquatics](https://carejobs.now/jobs/trinity-health/outpatient-physical-therapist-prn-clive-aquatics?utm_source=github&utm_medium=therapy-jobs-list) | Clive, IA |  | Dec 29 |
+| [Physical Therapist Per Diem - Albany Memorial Outpatient](https://carejobs.now/jobs/trinity-health/physical-therapist-per-diem-albany-memorial-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Albany, NY | $43.73 - $56.58/hour | Dec 29 |
+| [Speech-Language Pathologist- Outpatient](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Grand Haven, MI |  | Dec 29 |
 | [Patient Service Team - Probility Physical Therapy](https://carejobs.now/jobs/trinity-health/patient-service-team-probility-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Ypsilanti, MI |  | Dec 28 |
 | [Physical Therapist - Albany Memorial Outpatient](https://carejobs.now/jobs/trinity-health/physical-therapist-albany-memorial-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Albany, NY | $43.73 - $56.58/hour | Dec 28 |
 | [Occupational Therapist - Inpatient Rehab](https://carejobs.now/jobs/trinity-health/occupational-therapist-inpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Melrose Park, IL | $29.78-$48.84 per hour | Dec 24 |
@@ -28,7 +31,6 @@ description: "Open therapy jobs at Trinity Health, with the pay each posting sta
 | [Physical Therapist](https://carejobs.now/jobs/trinity-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hartford, CT |  | Dec 17 |
 | [Physical Therapist- Outpatient](https://carejobs.now/jobs/trinity-health/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Waterbury and Hartford, CT |  | Dec 17 |
 | [Speech Language Pathologist - Samaritan Hospital - Per Diem](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-samaritan-hospital-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Troy, NY | $42.89 - $55.52/hour | Dec 16 |
-| [Occupational Therapist-Sunnyview Rehab- OUTPATIENT](https://carejobs.now/jobs/trinity-health/occupational-therapist-sunnyview-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Schenectady, NY | $41.51 - $53.72/hour | Dec 15 |
 | [Speech Language Pathologist Per Diem](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Hartford, CT |  | Dec 15 |
 | [Speech Therapist ( Acute Care ) PRN, Days](https://carejobs.now/jobs/trinity-health/speech-therapist-acute-care-prn-days?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 15 |
 | [Speech Therapist - Per Diem](https://carejobs.now/jobs/trinity-health/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Darby, PA |  | Dec 15 |

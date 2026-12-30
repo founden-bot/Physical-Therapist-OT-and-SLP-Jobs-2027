@@ -1,15 +1,15 @@
 ---
 title: "Occupational Therapy Assistant (COTA) Jobs by State (2027)"
-description: "3,213 open jobs for occupational therapy assistants, by state, with the pay each posting states. Updated every day."
+description: "3,216 open jobs for occupational therapy assistants, by state, with the pay each posting states. Updated every day."
 ---
 
 # Occupational Therapy Assistant (COTA) Jobs by State (2027)
 
-**3,213 open in 50 states. Updated Dec 29, 2026.** Half of the hourly pay in the postings is between $31.80 and $39.50, with $35.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list).
+**3,216 open in 50 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $31.73 and $39.50, with $35.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Pay, state by state](https://carejobs.now/salaries/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) · [All therapy jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -22,53 +22,53 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Alabama](../states/alabama.md) | 52 |  |
 | [Alaska](../states/alaska.md) | 7 |  |
 | [Arizona](../states/arizona.md) | 61 | $31.50 to $35.75 |
-| [Arkansas](../states/arkansas.md) | 41 |  |
-| [California](../states/california.md) | 321 | $39.76 to $47.64 |
-| [Colorado](../states/colorado.md) | 105 | $32.50 to $38.50 |
+| [Arkansas](../states/arkansas.md) | 42 | $34.79 to $45.88 |
+| [California](../states/california.md) | 320 | $39.88 to $47.57 |
+| [Colorado](../states/colorado.md) | 106 | $32.50 to $38.50 |
 | [Connecticut](../states/connecticut.md) | 30 | $31.85 to $36.13 |
 | [Delaware](../states/delaware.md) | 16 | $27.64 to $32.58 |
-| [Florida](../states/florida.md) | 371 | $32.50 to $37.00 |
+| [Florida](../states/florida.md) | 370 | $32.75 to $37.00 |
 | [Georgia](../states/georgia.md) | 80 | $29.12 to $39.75 |
-| [Hawaii](../states/hawaii.md) | 75 | $33.69 to $34.94 |
+| [Hawaii](../states/hawaii.md) | 76 | $33.69 to $34.94 |
 | [Idaho](../states/idaho.md) | 11 |  |
-| [Illinois](../states/illinois.md) | 142 | $30.00 to $34.00 |
-| [Indiana](../states/indiana.md) | 102 | $29.00 to $34.00 |
+| [Illinois](../states/illinois.md) | 143 | $30.00 to $34.00 |
+| [Indiana](../states/indiana.md) | 103 | $29.00 to $34.00 |
 | [Iowa](../states/iowa.md) | 44 | $29.73 to $33.00 |
-| [Kansas](../states/kansas.md) | 71 | $31.50 to $36.50 |
+| [Kansas](../states/kansas.md) | 70 | $31.00 to $36.50 |
 | [Kentucky](../states/kentucky.md) | 89 | $34.00 to $37.61 |
 | [Louisiana](../states/louisiana.md) | 25 |  |
 | [Maine](../states/maine.md) | 10 |  |
-| [Maryland](../states/maryland.md) | 67 | $27.93 to $39.75 |
-| [Massachusetts](../states/massachusetts.md) | 80 | $33.49 to $39.12 |
-| [Michigan](../states/michigan.md) | 82 | $29.56 to $33.50 |
-| [Minnesota](../states/minnesota.md) | 62 | $29.40 to $35.00 |
+| [Maryland](../states/maryland.md) | 67 | $27.90 to $39.88 |
+| [Massachusetts](../states/massachusetts.md) | 84 | $33.49 to $39.12 |
+| [Michigan](../states/michigan.md) | 83 | $29.56 to $33.50 |
+| [Minnesota](../states/minnesota.md) | 60 | $29.48 to $35.00 |
 | [Mississippi](../states/mississippi.md) | 16 |  |
-| [Missouri](../states/missouri.md) | 81 | $29.59 to $37.63 |
-| [Montana](../states/montana.md) | 29 | $35.25 to $37.50 |
-| [Nebraska](../states/nebraska.md) | 35 | $31.08 to $31.25 |
-| [Nevada](../states/nevada.md) | 27 |  |
-| [New Hampshire](../states/new-hampshire.md) | 15 | $33.83 to $36.13 |
-| [New Jersey](../states/new-jersey.md) | 60 | $35.13 to $40.75 |
-| [New Mexico](../states/new-mexico.md) | 38 | $36.50 to $37.50 |
-| [New York](../states/new-york.md) | 208 | $31.50 to $37.50 |
-| [North Carolina](../states/north-carolina.md) | 131 | $33.00 to $36.50 |
+| [Missouri](../states/missouri.md) | 82 | $29.59 to $37.63 |
+| [Montana](../states/montana.md) | 30 | $35.25 to $37.50 |
+| [Nebraska](../states/nebraska.md) | 34 | $31.08 to $31.25 |
+| [Nevada](../states/nevada.md) | 26 |  |
+| [New Hampshire](../states/new-hampshire.md) | 16 | $33.83 to $36.13 |
+| [New Jersey](../states/new-jersey.md) | 60 | $35.02 to $40.75 |
+| [New Mexico](../states/new-mexico.md) | 39 | $36.50 to $37.50 |
+| [New York](../states/new-york.md) | 207 | $31.50 to $37.50 |
+| [North Carolina](../states/north-carolina.md) | 129 | $33.00 to $36.50 |
 | [North Dakota](../states/north-dakota.md) | 13 |  |
-| [Ohio](../states/ohio.md) | 157 | $30.00 to $36.50 |
+| [Ohio](../states/ohio.md) | 155 | $30.00 to $36.47 |
 | [Oklahoma](../states/oklahoma.md) | 57 | $33.00 to $36.50 |
-| [Oregon](../states/oregon.md) | 38 | $36.64 to $42.50 |
-| [Pennsylvania](../states/pennsylvania.md) | 130 | $31.33 to $35.50 |
+| [Oregon](../states/oregon.md) | 39 | $36.64 to $42.50 |
+| [Pennsylvania](../states/pennsylvania.md) | 129 | $31.33 to $35.50 |
 | [Rhode Island](../states/rhode-island.md) | 16 | $34.00 to $34.50 |
 | [South Carolina](../states/south-carolina.md) | 62 | $32.17 to $33.78 |
 | [South Dakota](../states/south-dakota.md) | 16 | $26.75 |
 | [Tennessee](../states/tennessee.md) | 99 | $30.41 to $33.00 |
-| [Texas](../states/texas.md) | 321 | $32.04 to $45.00 |
+| [Texas](../states/texas.md) | 323 | $31.75 to $45.00 |
 | [Utah](../states/utah.md) | 13 | $34.00 to $37.41 |
-| [Vermont](../states/vermont.md) | 16 | $34.20 to $36.38 |
-| [Virginia](../states/virginia.md) | 125 | $33.25 to $40.00 |
-| [Washington](../states/washington.md) | 66 | $37.50 to $42.00 |
-| [West Virginia](../states/west-virginia.md) | 22 | $33.49 to $41.88 |
-| [Wisconsin](../states/wisconsin.md) | 113 | $28.63 to $32.30 |
-| [Wyoming](../states/wyoming.md) | 21 | $35.25 to $40.50 |
+| [Vermont](../states/vermont.md) | 15 | $34.20 to $36.38 |
+| [Virginia](../states/virginia.md) | 122 | $33.00 to $40.00 |
+| [Washington](../states/washington.md) | 66 | $37.50 to $41.96 |
+| [West Virginia](../states/west-virginia.md) | 21 | $33.49 to $41.88 |
+| [Wisconsin](../states/wisconsin.md) | 112 | $27.47 to $32.11 |
+| [Wyoming](../states/wyoming.md) | 22 | $35.25 to $40.50 |
 
 ## Jobs
 
@@ -76,7 +76,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, Globe and 4 more, AZ |  | Dec 28 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, Globe and 4 more, AZ |  | Dec 29 |
 | UnitedHealth Group | [Occupational Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $21.83-$48.27/hr | Dec 17 |
 | Woven Care | [Certified Occupational Therapy Assistant (COTA) – Early Career](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota-early-career?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $32/hr | Nov 30 |
 | Woven Care | [Certified Occupational Therapy Assistant (COTA) – Experienced Clinician](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $33-36/hr | Nov 30 |
@@ -84,19 +84,58 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | UnitedHealth Group | [COTA Certified Occupational Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/cota-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Chattanooga, TN | $24.45 - $36.67 hourly | Nov 5 |
 | Mercy | [Cert Occupational Therapy Assistant - Full Time](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 14 |
 | Mercy | [Cert Occupational Therapy Assistant (PRN) Ardmore, OK](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-prn-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Jul 7 |
-| Virtua Health | [Occupational Therapy Assistant (COTA), Outpatient Rehab - (Per Diem) Hand treatment experience Preferred!](https://carejobs.now/jobs/virtua-health/occupational-therapy-assistant-cota-outpatient-rehab-per-diem-hand-treatment-experience?utm_source=github&utm_medium=therapy-jobs-list) | Moorestown Township, NJ |  | Dec 22, 2025 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Casper, WY](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-casper-wy?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY | $1840/wk | Dec 30 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Durham, NC](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-durham-nc?utm_source=github&utm_medium=therapy-jobs-list) | Durham, NC | $1501/wk | Dec 30 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Plymouth, MA](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-plymouth-ma?utm_source=github&utm_medium=therapy-jobs-list) | Plymouth, MA | $1724/wk | Dec 30 |
+| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $1,608-$1,947/wk | Dec 30 |
 | Advantis Medical | [Travel Occupational Therapy Assistant - Austin, TX](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-austin-tx?utm_source=github&utm_medium=therapy-jobs-list) | Austin, TX | $1493/wk | Dec 29 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Belton, MO](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-belton-mo?utm_source=github&utm_medium=therapy-jobs-list) | Belton, MO | $1753/wk | Dec 29 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Wareham, MA](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-wareham-ma?utm_source=github&utm_medium=therapy-jobs-list) | Wareham, MA | $1585/wk | Dec 29 |
+| Advantis Medical | [Travel Occupational Therapy Assistant - Worcester, MA](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-worcester-ma?utm_source=github&utm_medium=therapy-jobs-list) | Worcester, MA | $1583/wk | Dec 29 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Palo Alto, CA |  | Dec 29 |
+| Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville and Abbeville, AL |  | Dec 29 |
+| Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Waianae](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-waianae?utm_source=github&utm_medium=therapy-jobs-list) | Waianae, HI | $100000-$120000/yr | Dec 29 |
+| CGH Medical Center | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/cgh-medical-center/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Illinois | $24.87 - $37.31/hour | Dec 29 |
+| Carilion Clinic | [Occupational Therapist Assistant- Home Care](https://carejobs.now/jobs/carilion-clinic/occupational-therapist-assistant-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Roanoke, VA | $25.77 - $38.66/hour | Dec 29 |
+| Cascadia Healthcare | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/cascadia-healthcare/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Salem, Medford and 3 more, OR |  | Dec 29 |
+| Civita Care Bayview | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/civita-care-bayview/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Waterford, CT | $29.96/hr | Dec 29 |
+| CommuniCare Health Services | [Full Time Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/full-time-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Connersville and Greenfield, IN |  | Dec 29 |
+| Compassus | [Home Health Certified Occupational Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Warren, MI |  | Dec 29 |
+| Concept Rehab | [Occupational Therapy Assistant (OTA) – PRN / Okemos, MI](https://carejobs.now/jobs/concept-rehab/occupational-therapy-assistant-ota-prn-okemos-mi?utm_source=github&utm_medium=therapy-jobs-list) | Okemos, MI |  | Dec 29 |
+| Coordinated Therapy Solutions | [Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 29 |
+| DeSoto Nursing & Rehabilitation | [Occupational Therapy Assistant - Full-Time](https://carejobs.now/jobs/desoto-nursing-and-rehabilitation/occupational-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | DeSoto, TX |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (New to SNF Mentorship)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-to-snf-mentorship?utm_source=github&utm_medium=therapy-jobs-list) | Homestead and Key West, FL |  | Dec 29 |
+| FOX Rehabilitation | [Occupational Therapist Assistant - Jefferson, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-jefferson-wi?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson, WI | $21.63 - $31.25/hour | Dec 29 |
+| Humana | [Home Health Occupational Therapist Assistant](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, Fort Payne and 2 more, AL | $53,100-$105,000/yr | Dec 29 |
+| Humana | [Home Health Occupational Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Boynton, FL | $53,100-$96,300/yr | Dec 29 |
+| Ignite Medical Resorts | [Certified Occupational Therapist Assistant 3000K SIGN ON BONUS](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-3000k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Batavia, IL | $30-$34/hr | Dec 29 |
+| Ignite Medical Resorts | [Certified Occupational Therapist Assistant FULL TIME](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Huntersville, Albemarle and 1 more, NC | $27-$35/hr | Dec 29 |
+| Ignite Medical Resorts | [Certified Occupational Therapist Assistant PRN](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Batavia, McHenry and 1 more, IL | $28-$40/hr | Dec 29 |
+| Ignite Medical Resorts | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lisle, IL | $25-$35/hr | Dec 29 |
+| Independence Rehab | [COTA -ETCS & Pacific - Everett, WA](https://carejobs.now/jobs/independence-rehab/cota-etcs-pacific-everett-wa?utm_source=github&utm_medium=therapy-jobs-list) | Everett, WA | $37-$42/hr | Dec 29 |
 | Ivy Rehab | [Pediatric Occupational Therapist Assistant (COTA) - Maple Grove, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-assistant-cota-maple-grove-mn?utm_source=github&utm_medium=therapy-jobs-list) | Maple Grove, MN | $23.52-$35.28/hr | Dec 29 |
+| LifePoint Health | [Certified Occupational Therapist Assistant (COTA) PRN Lifepoint Rehabilitation at Kindred Hospital Indianapolis](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-prn-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | Paramount, Gardena and 1 more, CA |  | Dec 29 |
+| MedCare Pediatric Group | [Certified Occupational Therapy Assistant (COTA) – Pediatric Weekends](https://carejobs.now/jobs/medcare-pediatric/certified-occupational-therapy-assistant-cota-pediatric-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Houston, TX |  | Dec 29 |
+| MedCare Pediatric Group | [Home Health Occupational Therapy Assistant (COTA) – Pediatrics](https://carejobs.now/jobs/medcare-pediatric/home-health-occupational-therapy-assistant-cota-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Katy, TX | $35-40 per hour | Dec 29 |
+| MedCare Pediatric Group | [Pediatric COTA – Home Health Therapy](https://carejobs.now/jobs/medcare-pediatric/pediatric-cota-home-health-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Humble, Woodlands and 3 more, TX | $35-40 per hour | Dec 29 |
+| Memorial Healthcare System (South Florida) | [Occupational Therapy Assistant - Inpatient - FT - Days - MRHS](https://carejobs.now/jobs/memorial-healthcare-system/occupational-therapy-assistant-inpatient-ft-days-mrhs?utm_source=github&utm_medium=therapy-jobs-list) | Florida |  | Dec 29 |
+| NeuLife | [PRN Certified Occupational Therapy Assistant - Ashland, KY](https://carejobs.now/jobs/neulife/prn-certified-occupational-therapy-assistant-ashland-ky?utm_source=github&utm_medium=therapy-jobs-list) | Ashland, KY |  | Dec 29 |
+| PACS Group | [COTA, PRN](https://carejobs.now/jobs/pacs-group/cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ |  | Dec 29 |
+| PACS Group | [Certified Occupational Therapist Assistant COTA](https://carejobs.now/jobs/pacs-group/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Castro Valley, Pleasant Hill and 4 more, CA |  | Dec 29 |
+| River Bend Nursing & Rehabilitation | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/river-bend-nursing-and-rehabilitation/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Evansville, IN |  | Dec 29 |
+| Siloam Springs Nursing & Rehabilitation | [Cota Certified Occupational Therapy Assistant](https://carejobs.now/jobs/siloam-springs-nursing-and-rehabilitation/cota-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Siloam Springs, AR | $32-$35/hr | Dec 29 |
+| Spartanburg Regional Healthcare System | [Occupational Therapy Asst](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/occupational-therapy-asst?utm_source=github&utm_medium=therapy-jobs-list) | Spartanburg, SC |  | Dec 29 |
+| The Lakes Home Care | [Hiring Occupational Therapist Assistant (OTA) Home Health](https://carejobs.now/jobs/the-lakes-home-care/hiring-occupational-therapist-assistant-ota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Venice, FL |  | Dec 29 |
+| Thrive Personalized Medical Rehabilitation | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/thrive-personalized-medical-rehabilitation/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lisle, IL | $25-$35/hr | Dec 29 |
+| UnitedHealth Group | [Occupational Therapist Assistant - COTA](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Nutley Township, NJ | $25.73-$44.39/hr | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Austin, TX](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-austin-tx?utm_source=github&utm_medium=therapy-jobs-list) | Austin, TX | $1393/wk | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Belle Fourche, SD](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $2051/wk | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,608-$1,755/wk | Dec 29 |
-| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $1,608-$1,947/wk | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Clancy, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-clancy-mt?utm_source=github&utm_medium=therapy-jobs-list) | Clancy, MT | $1,608-$1,755/wk | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Santa Clara, CA](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-santa-clara-ca?utm_source=github&utm_medium=therapy-jobs-list) | Santa Clara, CA | $1932/wk | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Sheridan, WY](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-sheridan-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $1608/wk | Dec 29 |
 | Adara Home Health | [Home Health Occupational Therapy Assistant](https://carejobs.now/jobs/adara-home-health/home-health-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mora, MN | $62,000 - $77,000 per year | Dec 28 |
-| Aegis Therapies | [Occupational Therapy Assistant](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Temple City, CA |  | Dec 28 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Palo Alto, CA |  | Dec 28 |
 | CLC of Jackson | [Certified Occupational Therapist (COTA)- PRN](https://carejobs.now/jobs/clc-of-jackson/certified-occupational-therapist-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Dec 28 |
 | Concept Rehab | [Occupational Therapy Assistant (COTA) – PRN](https://carejobs.now/jobs/concept-rehab/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Charlevoix, MI |  | Dec 28 |
 | Concierge Home Care | [Home Health Certified Occupational Therapy Assistant](https://carejobs.now/jobs/concierge-home-care/home-health-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gainesville, FL | $45-$50/visit | Dec 28 |
@@ -113,7 +152,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | HMG Healthcare | [Occupational Therapy Assistant](https://carejobs.now/jobs/hmg-healthcare/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | College Station and Arlington, TX |  | Dec 28 |
 | Halcyon Home | [Home Health Certified Occupational Therapist Assistant COTA - Austin](https://carejobs.now/jobs/halcyon-home/home-health-certified-occupational-therapist-assistant-cota-austin?utm_source=github&utm_medium=therapy-jobs-list) | Austin, TX | $45-$50/hr | Dec 28 |
 | Hopebridge | [Certified Occupational Therapy Assistant (COTA) - Knoxville, TN](https://carejobs.now/jobs/hopebridge/certified-occupational-therapy-assistant-cota-knoxville-tn?utm_source=github&utm_medium=therapy-jobs-list) | Knoxville, TN | $25.58-$36.32/hr | Dec 28 |
-| Ignite Medical Resorts | [Certified Occupational Therapist Assistant Full-Time](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, Huntersville and 1 more, NC | $27-$35/hr | Dec 28 |
 | Jefferson Health | [Certified Occupational Therapy Assistant - Per Diem](https://carejobs.now/jobs/jefferson-health/certified-occupational-therapy-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Allentown, PA |  | Dec 28 |
 | LCS (Life Care Services) | [Occupational Therapist Assistant](https://carejobs.now/jobs/lcs-life-care-services/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | The Villages, FL |  | Dec 28 |
 | Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA) \*2,500 SIGN ON BONUS](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota-2-500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Sparta, TN |  | Dec 28 |
@@ -126,19 +164,17 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | PACS Group | [PRN COTA](https://carejobs.now/jobs/pacs-group/prn-cota?utm_source=github&utm_medium=therapy-jobs-list) | Westerville, OH |  | Dec 28 |
 | Premier Pediatric Therapy (previously MySpot) | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/premier-pediatric-therapy-previously-myspot/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Houston, Texarkana and 1 more, TX | $45-$50/hr | Dec 28 |
 | Premier Therapy | [Occupational Therapy Assistant (COTA) PRN - Newcomerstown, OH](https://carejobs.now/jobs/premier-therapy/occupational-therapy-assistant-cota-prn-newcomerstown-oh?utm_source=github&utm_medium=therapy-jobs-list) | Newcomerstown, OH |  | Dec 28 |
-| Sharp HealthCare | [COTA - Inpatient Rehab Unit (Adults)- Part Time- Rehab Center](https://carejobs.now/jobs/sharp-healthcare/cota-inpatient-rehab-unit-adults-part-time-rehab-center?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA |  | Dec 28 |
 | The Lakes Home Care | [Hiring Occupational Therapist Assistant (OTA) Ft Myers](https://carejobs.now/jobs/the-lakes-home-care/hiring-occupational-therapist-assistant-ota-ft-myers?utm_source=github&utm_medium=therapy-jobs-list) | Fort Myers, FL |  | Dec 28 |
 | The Orchards at Big Rapids | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/the-orchards-at-big-rapids/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Big Rapids, MI | $30.00 per hour | Dec 28 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Fremont, CA](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-fremont-ca?utm_source=github&utm_medium=therapy-jobs-list) | Fremont, CA | $1832/wk | Dec 28 |
 | Jefferson Health | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/jefferson-health/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Trexlertown, PA |  | Dec 27 |
-| PACS Group | [COTA](https://carejobs.now/jobs/pacs-group/cota?utm_source=github&utm_medium=therapy-jobs-list) | Chico, CA |  | Dec 27 |
+| PACS Group | [COTA](https://carejobs.now/jobs/pacs-group/cota?utm_source=github&utm_medium=therapy-jobs-list) | Lexington, KY |  | Dec 27 |
 | Upstream Rehabilitation | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fairview, OR |  | Dec 27 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Las Vegas, NM](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-las-vegas-nm?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NM | $1622/wk | Dec 27 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Lawton, OK](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-lawton-ok?utm_source=github&utm_medium=therapy-jobs-list) | Lawton, OK | $1489/wk | Dec 27 |
 | Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Kaneohe](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-kaneohe?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $100000-$120000/yr | Dec 26 |
 | PACS Group | [PRN Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/prn-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 26 |
 | Cortica | [Certified Occupational Therapy Assistant (COTA), Part-Time](https://carejobs.now/jobs/cortica/certified-occupational-therapy-assistant-cota-part-time?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA | $37.15 - $46.43/hour | Dec 25 |
-| Ivy Rehab | [COTA - Maple Grove, MN](https://carejobs.now/jobs/ivy-rehab/cota-maple-grove-mn?utm_source=github&utm_medium=therapy-jobs-list) | Maple Grove, MN |  | Dec 25 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Danville, CA](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-danville-ca?utm_source=github&utm_medium=therapy-jobs-list) | Danville, CA | $1,480-$1,944/wk | Dec 25 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Greeley, CO](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-greeley-co?utm_source=github&utm_medium=therapy-jobs-list) | Greeley, CO | $1783/wk | Dec 25 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Laredo, TX](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-laredo-tx?utm_source=github&utm_medium=therapy-jobs-list) | Laredo, TX | $1552/wk | Dec 25 |
@@ -155,7 +191,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Advantis Medical | [Travel Occupational Therapy Assistant - Dallas, TX](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX | $1533/wk | Dec 23 |
 | Advantis Medical | [Travel Occupational Therapy Assistant - Kalamazoo, MI](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-kalamazoo-mi?utm_source=github&utm_medium=therapy-jobs-list) | Kalamazoo, MI | $1,286-$1,573/wk | Dec 23 |
 | AdventHealth | [Occupational therapy assistant full time acute care](https://carejobs.now/jobs/adventhealth/occupational-therapy-assistant-full-time-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Tampa, FL | $21.77 - $40.48/hour | Dec 23 |
-| Always Best Care Senior Services | [Per Diem OT & COTA Oahu - Your Week, Your Visits, Home Health Salary Option](https://carejobs.now/jobs/always-best-care-senior-services/per-diem-ot-cota-oahu-your-week-your-visits-home-health-salary-option?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $100000-$120000/yr | Dec 23 |
 | BAYADA Home Health Care | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/bayada/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fairfax and Richmond, VA |  | Dec 23 |
 | BAYADA Home Health Care | [Outpatient Certified Occupational Therapy Assistant](https://carejobs.now/jobs/bayada/outpatient-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | McLean, VA | $38.00-42.00 per hour | Dec 23 |
 | Bon Secours | [Occupational Therapist Assistant - Southside Medical Center - PRN](https://carejobs.now/jobs/bon-secours/occupational-therapist-assistant-southside-medical-center-prn?utm_source=github&utm_medium=therapy-jobs-list) | Petersburg, VA | $40.00 - $40.00/hour | Dec 23 |
@@ -165,18 +200,14 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Vancouver, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-vancouver-wa?utm_source=github&utm_medium=therapy-jobs-list) | Vancouver, WA | $2011/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - West Brookfield, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-west-brookfield-ma?utm_source=github&utm_medium=therapy-jobs-list) | West Brookfield, MA | $1685/wk | Dec 23 |
 | Emerald Nursing and Rehab Lakeview | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/emerald-nursing-and-rehab-lakeview/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Grand Island, NE |  | Dec 23 |
-| Empath Health | [Occupational Therapy Assistant COTA Home Health PRN](https://carejobs.now/jobs/empath-health/occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, Venice and 3 more, FL |  | Dec 23 |
 | Erickson Senior Living | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/erickson-senior-living/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ashburn, VA | $43/hour | Dec 23 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (In House SNF in Dayton)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-snf-in-dayton?utm_source=github&utm_medium=therapy-jobs-list) | Troy, OH |  | Dec 23 |
-| Evolve Therapy Services | [Occupational Therapy Assistant (New Grad Friendly in Dayton)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grad-friendly-in-dayton?utm_source=github&utm_medium=therapy-jobs-list) | Liberty Twnship, OH |  | Dec 23 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, CT |  | Dec 23 |
 | Exalt Health Rehabilitation Hospital Sarasota | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL |  | Dec 23 |
 | Exalt Health Rehabilitation Hospital Sarasota | [Certified Occupational Therapy Assistant (COTA) - PRN](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL |  | Dec 23 |
 | Gersh Autism | [Certified Occupational Therapy Assistant (COTA) Bronx, NY](https://carejobs.now/jobs/gersh-autism/certified-occupational-therapy-assistant-cota-bronx-ny?utm_source=github&utm_medium=therapy-jobs-list) | Bronx, NY |  | Dec 23 |
 | Jet Health | [Occupational Therapist Assistant - COTA](https://carejobs.now/jobs/jet-health/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Englewood, CO | $50-$56/hr | Dec 23 |
 | Memorial Hermann Health System | [COTA, Acute Care - The Woodlands](https://carejobs.now/jobs/memorial-hermann/cota-acute-care-the-woodlands?utm_source=github&utm_medium=therapy-jobs-list) | The Woodlands, TX |  | Dec 23 |
-| PACS Group | [Certified Occupational Therapy Assistant - Full time](https://carejobs.now/jobs/pacs-group/certified-occupational-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Forest Grove, OR |  | Dec 23 |
-| PACS Group | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/pacs-group/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Marion and Willoughby, OH |  | Dec 23 |
 | PruittHealth | [COTA - ALF](https://carejobs.now/jobs/pruitthealth/cota-alf?utm_source=github&utm_medium=therapy-jobs-list) | Kennesaw, GA |  | Dec 23 |
 | PruittHealth | [COTA - Bamberg](https://carejobs.now/jobs/pruitthealth/cota-bamberg?utm_source=github&utm_medium=therapy-jobs-list) | Bamberg, SC | up to $100,000/year | Dec 23 |
 | PruittHealth | [Certified Occupational Therapy Assistant COTA Home Health](https://carejobs.now/jobs/pruitthealth/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Winder, Columbus and 2 more, GA |  | Dec 23 |
@@ -220,6 +251,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | San Ysidro Health | [PACE Certified Occupational Therapy Assistant](https://carejobs.now/jobs/san-ysidro-health/pace-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA | $34.42-$44.3/hr | Dec 22 |
 | Sanford Health | [Certified Occupational Therapy Assistant (COTA) - PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | New Hope, Albert Lea and 1 more, MN | $20.50-$38.50/hr | Dec 22 |
 | Silver Tree Nursing & Rehabilitation | [Occupational Therapy Assistant - Full-Time](https://carejobs.now/jobs/silver-tree-nursing-and-rehabilitation/occupational-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Schertz, TX |  | Dec 22 |
+| Sunnyside Presbyterian Home | [Occupational Therapy Assistant (PRN)](https://carejobs.now/jobs/sunnyside-presbyterian-home/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Martinsville, VA | $26.68-$41.36/hr | Dec 22 |
 | Therapy Spot | [Certified Occupational Therapy Assistant (COTA) - Full-Time - Mazomanie](https://carejobs.now/jobs/therapy-spot/certified-occupational-therapy-assistant-cota-full-time-mazomanie?utm_source=github&utm_medium=therapy-jobs-list) | Mazomanie, WI | $22-$28/hr | Dec 22 |
 | Therapy Spot | [Full-Time School COTA - Black Earth](https://carejobs.now/jobs/therapy-spot/full-time-school-cota-black-earth?utm_source=github&utm_medium=therapy-jobs-list) | Black Earth, WI | $22-$28/hr | Dec 22 |
 | University Health System - San Antonio | [Occupational Therapist Assistant](https://carejobs.now/jobs/university-health-system-san-antonio/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $21.46-$36.5/hr | Dec 22 |
@@ -234,45 +266,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Advantis Medical | [Travel Occupational Therapy Assistant - Raleigh, NC](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-raleigh-nc?utm_source=github&utm_medium=therapy-jobs-list) | Raleigh, NC | $1493/wk | Dec 21 |
 | Aegis Therapies | [Occupational Therapy Assistant / OTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Naples, FL |  | Dec 21 |
 | Autumnwood Care Center | [Occupational Therapy Assistant - Geriatrics](https://carejobs.now/jobs/autumnwood-care-center/occupational-therapy-assistant-geriatrics?utm_source=github&utm_medium=therapy-jobs-list) | Tiffin, OH |  | Dec 21 |
-| Avir at La Hacienda | [Occupational Therapy Assistant](https://carejobs.now/jobs/avir-at-la-hacienda/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Eagle Pass, TX |  | Dec 21 |
-| Avir at Lancaster | [COTA](https://carejobs.now/jobs/avir-at-lancaster/cota?utm_source=github&utm_medium=therapy-jobs-list) | Lancaster, TX |  | Dec 21 |
 | Baptist Health South Florida | [Certified Occupational Therapy Assistant, Acute Rehab, Bethesda West, Per Diem, 8:30A-5P](https://carejobs.now/jobs/baptist-health-south-florida/certified-occupational-therapy-assistant-acute-rehab-bethesda-west-per-diem-8-30a-5p?utm_source=github&utm_medium=therapy-jobs-list) | Boynton Beach, FL | $35.50 / hour | Dec 21 |
 | Concierge Home Care | [Certified Occupational Therapy Assistant (COTA) – PRN](https://carejobs.now/jobs/concierge-home-care/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Orlando and St. Cloud, FL | $47-$50/visit | Dec 21 |
-| Coordinated Therapy Solutions | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gardner, KS |  | Dec 21 |
+| Coordinated Therapy Solutions | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gardner and Wathena, KS |  | Dec 21 |
 | Creative Solutions in Healthcare | [Occupational Therapy Assistant - Full-Time $3,000 Sign-on Bonus](https://carejobs.now/jobs/creative-solutions-in-healthcare/occupational-therapy-assistant-full-time-3-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mineral Wells, TX |  | Dec 21 |
-| Creative Solutions in Healthcare | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/creative-solutions-in-healthcare/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Brownwood, McLean and 19 more, TX |  | Dec 21 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant Outpatient - Jamestown, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-outpatient-jamestown-nd?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND | $2571/wk | Dec 21 |
-| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 21 |
 | Haven Home Health & Hospice | [Certified Occupational Therapy Assistant COTA - Home Health](https://carejobs.now/jobs/haven-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO | $52000-$58000/yr | Dec 21 |
 | Humana | [Occupational Therapist Assistant PRN](https://carejobs.now/jobs/humana/occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Anderson, SC | $53,100-$87,500/yr | Dec 21 |
 | IU Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/iu-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, IN |  | Dec 21 |
-| Ignite Medical Resorts | [Certified Occupational Therapist Assistant 2500K SIGN ON BONUS](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-2500k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Batavia, IL | $30-$34/hr | Dec 21 |
-| Ignite Medical Resorts | [Certified Occupational Therapist Assistant PRN](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | McHenry, Hanover Park and 1 more, IL | $28-$40/hr | Dec 21 |
-| Ignite Medical Resorts | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lisle, IL | $25-$35/hr | Dec 21 |
 | Longwood | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/longwood/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Mississippi |  | Dec 21 |
 | Louisburg Healthcare & Rehab Center | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/louisburg-healthcare-and-rehab-center/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Louisburg, KS |  | Dec 21 |
-| Mineral Wells Nursing & Rehabilitation | [Occupational Therapy Assistant - Full-Time $3,000 Sign-on Bonus](https://carejobs.now/jobs/mineral-wells-nursing-and-rehabilitation/occupational-therapy-assistant-full-time-3-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mineral Wells, TX |  | Dec 21 |
-| Powder Springs Center for Nursing and Healing | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/powder-springs-center-for-nursing-and-healing/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Powder Springs, GA |  | Dec 21 |
-| Presbyterian Healthcare Services | [Occupational Therapist Assistant](https://carejobs.now/jobs/presbyterian-healthcare-services/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Clovis, NM |  | Dec 21 |
-| Providence Groups | [Occupational Therapy Assistant -- $3,000 SIGN ON BONUS](https://carejobs.now/jobs/providence-groups/occupational-therapy-assistant-3-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Shelbyville, KY |  | Dec 21 |
-| Residential Home Health and Hospice | [Home Health Certified Occupational Therapist Assistant, COTA $5,000 Bonus](https://carejobs.now/jobs/residential-home-health-and-hospice/home-health-certified-occupational-therapist-assistant-cota-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Eaton Rapids and Lansing, MI |  | Dec 21 |
-| SLP Operations | [Occupational Therapy Assistant (OTA) FT](https://carejobs.now/jobs/slp-operations/occupational-therapy-assistant-ota-ft?utm_source=github&utm_medium=therapy-jobs-list) | Stephenville, Goldthwaite and 23 more, TX |  | Dec 21 |
-| SSM Health | [Occupational Therapy Assistant - Pre-Licensure](https://carejobs.now/jobs/ssm-health/occupational-therapy-assistant-pre-licensure?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson City, MO |  | Dec 21 |
-| SSM Health | [Occupational Therapy Assistant Certified](https://carejobs.now/jobs/ssm-health/occupational-therapy-assistant-certified?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City and Shawnee, OK |  | Dec 21 |
-| Songbird Lodge | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/songbird-lodge/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Brownwood, TX |  | Dec 21 |
-| Summa Health at Home | [Occupational Therapy Assistant](https://carejobs.now/jobs/summa-health-at-home/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Akron, OH |  | Dec 21 |
-| Sunnyside Presbyterian Home | [Occupational Therapy Assistant (PRN)](https://carejobs.now/jobs/sunnyside-presbyterian-home/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Martinsville, VA | $26.68-$41.36/hr | Dec 21 |
-| Thrive Personalized Medical Rehabilitation | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/thrive-personalized-medical-rehabilitation/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lisle, IL | $25-$35/hr | Dec 21 |
-| Tift Regional Health System | [Occupational Therapy Assistant](https://carejobs.now/jobs/tift-regional-health-system/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Tifton, GA |  | Dec 21 |
-| Valley Children's Healthcare | [Certified Occupational Therapist Assistant - Full Time - Madera, CA](https://carejobs.now/jobs/valley-childrens-healthcare/certified-occupational-therapist-assistant-full-time-madera-ca?utm_source=github&utm_medium=therapy-jobs-list) | Madera, CA | $33.98 - $49.30/hour | Dec 21 |
-| Virginia Mennonite Retirement Community | [Certified Occupational Therapy Assistant - Part Time](https://carejobs.now/jobs/virginia-mennonite-retirement-community/certified-occupational-therapy-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Harrisonburg, VA |  | Dec 21 |
-| Vital Therapy | [Occupational Therapy Assistant (OTA) FT](https://carejobs.now/jobs/vital-therapy/occupational-therapy-assistant-ota-ft?utm_source=github&utm_medium=therapy-jobs-list) | Stephenville, Goldthwaite and 23 more, TX |  | Dec 21 |
-| WelbeHealth | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/welbehealth/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | San Bernardino, Los Angeles and 2 more, CA | $35.87-$51.14/hr | Dec 21 |
-| Aegis Therapies | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | North Branford, CT |  | Dec 20 |
-| Mercy | [Cert Occupational Therapy Assistant, Acute Care- FT, Days](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-acute-care-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 20 |
-| Advantis Medical | [Travel Occupational Therapy Assistant - Columbus, OH](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-columbus-oh?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, OH | $1546/wk | Dec 19 |
-| Advantis Medical | [Travel Occupational Therapy Assistant - Mt Vernon, OH](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-mt-vernon-oh?utm_source=github&utm_medium=therapy-jobs-list) | Mount Vernon, OH | $1545/wk | Dec 19 |
-| LCS (Life Care Services) | [Occupational Therapist Assistant - PRN](https://carejobs.now/jobs/lcs-life-care-services/occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | The Villages, FL |  | Dec 19 |
-| Providence | [Certified Occupational Therapy Assistant - Providence Anchorage](https://carejobs.now/jobs/providence/certified-occupational-therapy-assistant-providence-anchorage?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $31.71-$49.22/hr | Dec 19 |
-| The University of Kansas Health System | [Occupational Therapy Assistant Certified](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapy-assistant-certified?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 19 |
-| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Wenatchee, WA](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-wenatchee-wa?utm_source=github&utm_medium=therapy-jobs-list) | Wenatchee, WA | $1678/wk | Dec 19 |

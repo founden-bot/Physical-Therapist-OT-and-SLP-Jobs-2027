@@ -1,18 +1,19 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Minneapolis, MN (2027)"
-description: "22 open therapy jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
+description: "23 open therapy jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Minneapolis, MN (2027)
 
-**22 open therapy jobs in Minneapolis, MN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Minnesota: [physical therapists](https://carejobs.now/occupations/physical-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**23 open therapy jobs in Minneapolis, MN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Minnesota: [physical therapists](https://carejobs.now/occupations/physical-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Minnesota](../states/minnesota.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Hennepin Healthcare | [Physical Therapist I - Neuro](https://carejobs.now/jobs/hennepin-healthcare/physical-therapist-i-neuro?utm_source=github&utm_medium=therapy-jobs-list) | $41.26-$49.51/hr | Dec 30 |
 | Allina Health | [Occupational Therapist](https://carejobs.now/jobs/allina-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $35.61-$51.20/hr | Dec 23 |
 | Allina Health | [Physical Therapist](https://carejobs.now/jobs/allina-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $38.52-$55.89/hr | Dec 23 |
 | Allina Health | [Speech Language Pathologist](https://carejobs.now/jobs/allina-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |

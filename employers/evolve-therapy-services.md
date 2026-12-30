@@ -5,33 +5,30 @@ description: "Open therapy jobs at Evolve Therapy Services, with the pay each po
 
 # Evolve Therapy Services: therapy jobs (2027)
 
-**75 open therapy jobs at Evolve Therapy Services on this list. Updated Dec 29, 2026.** [Evolve Therapy Services on CareJobs.Now](https://carejobs.now/employers/evolve-therapy-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**71 open therapy jobs at Evolve Therapy Services on this list. Updated Dec 30, 2026.** [Evolve Therapy Services on CareJobs.Now](https://carejobs.now/employers/evolve-therapy-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 29 |
+| [Occupational Therapy Assistant (New to SNF Mentorship)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-to-snf-mentorship?utm_source=github&utm_medium=therapy-jobs-list) | Homestead and Key West, FL |  | Dec 29 |
+| [Telehealth Physical Therapist (SNF)](https://carejobs.now/jobs/evolve-therapy-services/telehealth-physical-therapist-snf?utm_source=github&utm_medium=therapy-jobs-list) | N/a, OH |  | Dec 29 |
 | [Physical Therapist Assistant (PTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Phenix City, Russellville and 2 more, AL |  | Dec 28 |
 | [Occupational Therapist (Durham SNF)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-durham-snf?utm_source=github&utm_medium=therapy-jobs-list) | Fearrington, NC |  | Dec 23 |
 | [Occupational Therapist (In House SNF in Durham)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-in-house-snf-in-durham?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, NC |  | Dec 23 |
 | [Occupational Therapist (New Grad Mentorship in Durham)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-mentorship-in-durham?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, NC |  | Dec 23 |
 | [Occupational Therapy Assistant (In House SNF in Dayton)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-snf-in-dayton?utm_source=github&utm_medium=therapy-jobs-list) | Troy, OH |  | Dec 23 |
-| [Occupational Therapy Assistant (New Grad Friendly in Dayton)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grad-friendly-in-dayton?utm_source=github&utm_medium=therapy-jobs-list) | Liberty Twnship, OH |  | Dec 23 |
 | [Occupational Therapy Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, CT |  | Dec 23 |
-| [Physical Therapist (Dunn Loring SNF)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-dunn-loring-snf?utm_source=github&utm_medium=therapy-jobs-list) | Lake Ridge, VA | $45-$58/hr | Dec 23 |
-| [Physical Therapist (In House SNF in Dunn Loring)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-in-house-snf-in-dunn-loring?utm_source=github&utm_medium=therapy-jobs-list) | Gainesville, VA | $45-$58/hr | Dec 23 |
 | [Physical Therapist (In House SNF in Rochester)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-in-house-snf-in-rochester?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, MN | $45-$70/hr | Dec 23 |
-| [Physical Therapist (New Grad Mentorship in Dunn Loring)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-new-grad-mentorship-in-dunn-loring?utm_source=github&utm_medium=therapy-jobs-list) | Ashburn, VA | $45-$58/hr | Dec 23 |
 | [Physical Therapist (Rochester SNF)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-rochester-snf?utm_source=github&utm_medium=therapy-jobs-list) | Owatonna, MN | $45-$70/hr | Dec 23 |
 | [Physical Therapist Assistant (New Grad Friendly in Rochester)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-grad-friendly-in-rochester?utm_source=github&utm_medium=therapy-jobs-list) | Owatonna, MN | $35-$45/hr | Dec 23 |
 | [Physical Therapist Assistant (Rochester SNF)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-rochester-snf?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, MN | $35-$45/hr | Dec 23 |
-| [Physical Therapist (Consistent Hours)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-consistent-hours?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, Ashtabula and 1 more, OH |  | Dec 22 |
 | [Physical Therapist Assistant (Consistent Coverage)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-consistent-coverage?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, Ashtabula and 1 more, OH |  | Dec 22 |
-| [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 21 |
 | [Occupational Therapist (Antigo SNF)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-antigo-snf?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI |  | Dec 16 |
-| [Occupational Therapist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Richmond, VA |  | Dec 16 |
+| [Occupational Therapist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Laona, WI |  | Dec 16 |
 | [Occupational Therapy Assistant (Per Diem)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Oakdale, NY |  | Dec 16 |
 | [Physical Therapist Assistant (PTA) Skilled Nursing Facility](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-skilled-nursing-facility?utm_source=github&utm_medium=therapy-jobs-list) | South Sioux City, NE |  | Dec 15 |
 | [Speech Language Pathologist (Telehealth) SNF](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-telehealth-snf?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $45-$55/hr | Dec 14 |
@@ -42,16 +39,15 @@ description: "Open therapy jobs at Evolve Therapy Services, with the pay each po
 | [Speech Language Pathologist (Per Diem)](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Owings Mills, MD |  | Dec 8 |
 | [Occupational Therapy Assistant (Weekday or Weekend Scheduling)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-weekday-or-weekend-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Ahoskie, NC |  | Dec 4 |
 | [Physical Therapist Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Oak Creek, WI |  | Dec 4 |
-| [Physical Therapist Assistant (Per Diem)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Phelps, KY |  | Dec 4 |
+| [Physical Therapist Assistant (Per Diem)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 4 |
 | [Occupational Therapist (OT)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Phelps, KY |  | Dec 3 |
-| [Speech Language Pathologist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Roseland, NJ | $45-$50/hr | Dec 3 |
 | [Occupational Therapist (OT) In House Therapy Team](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | West Haven, CT |  | Dec 1 |
 | [Speech Language Pathologist (SLP) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, Selma and 3 more, AL |  | Dec 1 |
 | [Speech Language Pathologist (Skilled Nursing) Virtual](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-skilled-nursing-virtual?utm_source=github&utm_medium=therapy-jobs-list) | N/a, CT | $50-$55/hr | Nov 25 |
 | [Occupational Therapist Assistant (OTA) Skilled Nursing Facility](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-assistant-ota-skilled-nursing-facility?utm_source=github&utm_medium=therapy-jobs-list) | City of Orange Township, NJ | $40-$42/hr | Nov 24 |
-| [Occupational Therapy Assistant (New to SNF Mentorship)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-to-snf-mentorship?utm_source=github&utm_medium=therapy-jobs-list) | Leominster, MA |  | Nov 24 |
 | [Speech Language Pathologist (SLP) Per Diem](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Central City, NE |  | Nov 24 |
 | [Occupational Therapist Assistant (OTA) In House Therapy Team](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-assistant-ota-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Westport, CT |  | Nov 20 |
+| [Occupational Therapy Assistant (Flexible Scheduling)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Roanoke Rapids, NC |  | Nov 20 |
 | [Speech Language Pathologist (SLP) In House Therapy Team](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Waterbury, CT |  | Nov 20 |
 | [Occupational Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $40-$70/hr | Nov 19 |
 | [Physical Therapist Assistant (New to SNF Mentorship)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-to-snf-mentorship?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, NE |  | Nov 17 |

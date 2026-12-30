@@ -1,39 +1,40 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Delaware (2027)"
-description: "215 open therapy jobs in Delaware, at PAM Health, FOX Rehabilitation, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "212 open therapy jobs in Delaware, at PAM Health, FOX Rehabilitation, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (46), [Dover](../cities/dover-de.md) (29), [Newark](../cities/newark-de.md) (15), [Milford](../cities/milford-de.md) (12), [Seaford](../cities/seaford-de.md) (11), [Georgetown](../cities/georgetown-de.md) (8), [Millsboro](../cities/millsboro-de.md) (8), [Hockessin](../cities/hockessin-de.md) (6), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
+By city: [Wilmington](../cities/wilmington-de.md) (44), [Dover](../cities/dover-de.md) (29), [Newark](../cities/newark-de.md) (15), [Milford](../cities/milford-de.md) (12), [Seaford](../cities/seaford-de.md) (11), [Georgetown](../cities/georgetown-de.md) (8), [Millsboro](../cities/millsboro-de.md) (8), [Hockessin](../cities/hockessin-de.md) (6), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist assistants](#physical-therapist-assistants) (30), [Occupational therapists](#occupational-therapists) (37), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (50)
+Jump to: [Physical therapists](#physical-therapists) (81), [Physical therapist assistants](#physical-therapist-assistants) (30), [Occupational therapists](#occupational-therapists) (36), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (49)
 
 ## Physical therapists
 
-**82 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.93 and $57.00, with $50.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**81 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 30 |
+| Aquacare & Fitness Forum Physical Therapy | [Physical Therapist (PT), Millville, Delaware, Bonuses Available](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/physical-therapist-pt-millville-delaware-bonuses-available?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE | $80000-$90000/yr | Dec 30 |
+| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 29 |
+| Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE |  | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Seaford, DE](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2700/wk | Dec 29 |
 | Upstream Rehabilitation | [Physical Therapist - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $75,000-$100,000/yr | Dec 28 |
 | BenchMark Physical Therapy | [Physical Therapist - Float](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $77,000-$100,000/yr | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 28 |
-| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 28 |
 | Aquacare & Fitness Forum Physical Therapy | [Orthopedic Physical Therapist (PT), Milford Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/orthopedic-physical-therapist-pt-milford-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE | $82000-$100000/yr | Dec 28 |
 | Aquacare & Fitness Forum Physical Therapy | [Orthopedic Physical Therapist (PT), Millsboro, Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/orthopedic-physical-therapist-pt-millsboro-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $82000-$100000/yr | Dec 28 |
 | Ivy Rehab | [Licensed Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $80000-$97000/yr | Dec 25 |
 | Ivy Rehab | [Part Time Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ivy-rehab/part-time-physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $37-$50/hr | Dec 25 |
-| Upstream Rehabilitation | [Physical Therapist-PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 24 |
 | BAYADA Home Health Care | [Physical Therapist, PT, Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 24 |
 | Ivy Rehab | [PRN Physical Therapist - Newark, DE](https://carejobs.now/jobs/ivy-rehab/prn-physical-therapist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $50-$60/hr | Dec 24 |
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE |  | Dec 24 |
 | BAYADA Home Health Care | [Physical Therapist](https://carejobs.now/jobs/bayada/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Magnolia and Dover, DE |  | Dec 23 |
 | FOX Rehabilitation | [Physical Therapist - Dagsboro, DE](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-dagsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Millsboro, DE](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-millsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $2197/wk | Dec 22 |
@@ -60,16 +61,15 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 | Bayhealth | [Physical Therapist](https://carejobs.now/jobs/bayhealth/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Milford and Dover, DE |  | Dec 4 |
 | Wilmington Nursing and Rehabilitation Center | [Physical Therapist PT](https://carejobs.now/jobs/wilmington-nursing-and-rehabilitation-center/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $42-$59.99/hr | Dec 4 |
 | Luna Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/luna-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newark and Wilmington, DE |  | Dec 3 |
-| Aquacare & Fitness Forum Physical Therapy | [Physical Therapist (PT), Millville, Delaware, Bonuses Available](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/physical-therapist-pt-millville-delaware-bonuses-available?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE | $80000-$90000/yr | Dec 3 |
 
 ## Physical therapist assistants
 
-**30 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.00 and $33.00, with $33.00 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**30 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.00 and $33.00, with $33.00 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Dec 28 |
-| BenchMark Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE | $25-$38/hr | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Dec 29 |
+| BenchMark Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE | $25-$38/hr | Dec 29 |
 | Aquacare & Fitness Forum Physical Therapy | [Physical Therapist Assistant (PTA) Lewes Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/physical-therapist-assistant-pta-lewes-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Lewes, DE | $27-$35/hr | Dec 28 |
 | Aquacare & Fitness Forum Physical Therapy | [Physical Therapist Assistant (PTA), Millsboro Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/physical-therapist-assistant-pta-millsboro-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $27-$35/hr | Dec 28 |
 | Aquacare & Fitness Forum Physical Therapy | [Physical Therapist Assistant (PTA), Millville Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/physical-therapist-assistant-pta-millville-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE | $27-$35/hr | Dec 28 |
@@ -100,12 +100,12 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 
 ## Occupational therapists
 
-**37 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.07 and $58.63, with $52.14 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**36 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.93 and $59.00, with $52.78 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist - FT/PT/PRN New Castle County](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ft-pt-prn-new-castle-county?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $82,640 - $123,960/year | Oct 28 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown, DE |  | Dec 28 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown, DE |  | Dec 29 |
 | ChristianaCare | [Occupational Therapist / Outpatient](https://carejobs.now/jobs/christianacare/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $36.10 - $57.76/hour | Dec 23 |
 | BAYADA Home Health Care | [Occupational Therapist (OT)- Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 21 |
 | Sunny Days | [Occupational Therapist](https://carejobs.now/jobs/sunny-days/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dover, Georgetown and 2 more, DE |  | Dec 19 |
@@ -132,14 +132,13 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 | Nationwide Healthcare Services | [Occupational Therapist (OT)](https://carejobs.now/jobs/nationwide-healthcare-services/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Hockessin and Wilmington, DE |  | Oct 29 |
 | Nationwide Healthcare Services | [Occupational Therapists](https://carejobs.now/jobs/nationwide-healthcare-services/occupational-therapists?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Oct 29 |
 | Encore Parkside | [Occupational Therapist](https://carejobs.now/jobs/encore-parkside/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $40-$55/hr | Oct 29 |
-| Therapy Spot | [Occupational Therapist](https://carejobs.now/jobs/therapy-spot/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Delmar, DE | $40-$75/hr | Oct 29 |
-| Wilmington Nursing and Rehabilitation Center | [Occupational Therapist OT](https://carejobs.now/jobs/wilmington-nursing-and-rehabilitation-center/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $43-$60/hr | Oct 26 |
 | ATI Physical Therapy | [Occupational Therapist (Hand Therapy experience required / CHT preferred)](https://carejobs.now/jobs/ati-physical-therapy/occupational-therapist-hand-therapy-experience-required-cht-preferred?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $78k - $88k/year | Oct 19 |
 | Easterseals Delaware & Maryland's Eastern Shore | [Occupational Therapist](https://carejobs.now/jobs/easterseals-delaware-and-marylands-eastern-shore/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Oct 16 |
+| Therapy Spot | [Occupational Therapist](https://carejobs.now/jobs/therapy-spot/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Delmar, DE | $40-$75/hr | Sep 30 |
 
 ## Occupational therapy assistants
 
-**16 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.64 and $32.58, with $30.42 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**16 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.64 and $32.58, with $30.42 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -162,11 +161,12 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 
 ## Speech-language pathologists
 
-**50 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.00 and $59.00, with $53.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**49 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.00 and $59.00, with $51.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist - Part-time Sussex County](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time-sussex-county?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE | $78,880 - $118,320/year | Oct 30 |
+| Pike Creek Nursing and Rehabilitation Center | [Speech Language Pathologist SLP CCC](https://carejobs.now/jobs/pike-creek-nursing-and-rehabilitation-center/speech-language-pathologist-slp-ccc?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $42-$52/hr | Dec 29 |
 | BAYADA Home Health Care | [Speech Language Pathologist, SLP, Home Health Visits](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 24 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Wilmington, DE](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2,057-$2,085/wk | Dec 22 |
 | Bayhealth | [Speech Pathologist](https://carejobs.now/jobs/bayhealth/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 21 |
@@ -185,7 +185,6 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 | ChristianaCare | [Speech Pathologist / Per Diem](https://carejobs.now/jobs/christianacare/speech-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $59.00/hour | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Wilmington and 5 more, DE |  | Dec 1 |
 | ChristianaCare | [Speech Pathologist](https://carejobs.now/jobs/christianacare/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $36.10 - $57.76/hour | Nov 30 |
-| Encore at Foulk | [Speech Language Pathologist](https://carejobs.now/jobs/encore-at-foulk/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $60/hr | Nov 24 |
 | Genesis HealthCare | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/genesis-healthcare/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE | $36-$75/hr | Nov 20 |
 | Nemours Children's Health | [Speech Language Pathologist (Casual/Per Diem)](https://carejobs.now/jobs/nemours/speech-language-pathologist-casual-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Nov 19 |
 | Nationwide Healthcare Services | [SLP](https://carejobs.now/jobs/nationwide-healthcare-services/slp?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Nov 19 |
@@ -193,7 +192,6 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 | FOX Rehabilitation | [Speech Language Pathologist - Newark, DE](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $72,000 - $105,000/year | Nov 17 |
 | Regency Healthcare and Rehabilitation Center | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/regency-healthcare-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Nov 11 |
 | Regal Heights Healthcare and Rehabilitation Center | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/regal-heights-healthcare-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Hockessin, DE |  | Nov 11 |
-| Pike Creek Nursing and Rehabilitation Center | [Speech Language Pathologist SLP](https://carejobs.now/jobs/pike-creek-nursing-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $42-$53/hr | Nov 11 |
 | FOX Rehabilitation | [Speech Language Pathologist - Dover, DE](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-dover-de?utm_source=github&utm_medium=therapy-jobs-list) | Delaware |  | Nov 11 |
 | ChristianaCare | [Speech Language Pathologist Full or Part Time / HomeHealth](https://carejobs.now/jobs/christianacare/speech-language-pathologist-full-or-part-time-homehealth?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $36.10 - $57.76/hour | Nov 10 |
 | Ivy Rehab | [Pediatric Speech Language Pathologist](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Nov 10 |
@@ -206,4 +204,5 @@ Jump to: [Physical therapists](#physical-therapists) (82), [Physical therapist a
 | Aveanna Healthcare | [Home Health Speech Therapist SLP Full Time - Harrington, DE](https://carejobs.now/jobs/aveanna-healthcare/home-health-speech-therapist-slp-full-time-harrington-de?utm_source=github&utm_medium=therapy-jobs-list) | Harrington, DE | $85000-$115000/yr | Sep 14 |
 | Aveanna Healthcare | [Home Health Speech Therapist SLP Part Time - Dover, DE](https://carejobs.now/jobs/aveanna-healthcare/home-health-speech-therapist-slp-part-time-dover-de?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $41-$55/hr | May 19 |
 | Aveanna Healthcare | [Home Health Speech Therapist SLP Part Time PRN - Newark, DE](https://carejobs.now/jobs/aveanna-healthcare/home-health-speech-therapist-slp-part-time-prn-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $41-$55/hr | May 19 |
+| Therapy Spot | [High School Speech-Language Pathologist](https://carejobs.now/jobs/therapy-spot/high-school-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown, DE | $50-$67/hr | May 18 |
 

@@ -1,23 +1,24 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Kansas City, KS (2027)"
-description: "15 open therapy jobs in Kansas City, Kansas, with the pay each posting states. Updated every day."
+description: "16 open therapy jobs in Kansas City, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Kansas City, KS (2027)
 
-**15 open therapy jobs in Kansas City, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**16 open therapy jobs in Kansas City, KS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Kansas](../states/kansas.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Creative Health Care Management | [Physical Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
+| Creative Health Care Management | [Physical Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | The University of Kansas Health System | [PRN - Physical Therapist - Inpatient Setting](https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-physical-therapist-inpatient-setting?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
 | Creative Health Care Management | [Physical Therapy Assistant PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | The University of Kansas Health System | [Occupational Therapist I - Inpatient Setting](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapist-i-inpatient-setting?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
+| Cross Country Healthcare | [Travel Physical Therapist Inpatient - Kansas City, KS](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-kansas-city-ks?utm_source=github&utm_medium=therapy-jobs-list) | $2108/wk | Dec 17 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Select Medical | [Occupational Therapist](https://carejobs.now/jobs/select-medical/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Concentra | [Physical Therapist Assistant PRN](https://carejobs.now/jobs/concentra/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |

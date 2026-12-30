@@ -1,42 +1,39 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Kansas (2027)"
-description: "581 open therapy jobs in Kansas, at Ventura MedStaff, Aegis Therapies, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "579 open therapy jobs in Kansas, at Ventura MedStaff, Aegis Therapies, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Kansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wichita](../cities/wichita-ks.md) (40), [Topeka](../cities/topeka-ks.md) (38), [Overland Park](../cities/overland-park-ks.md) (20), [Kansas City](../cities/kansas-city-ks.md) (15), [Salina](../cities/salina-ks.md) (11), [Hutchinson](../cities/hutchinson-ks.md) (8), [Pittsburg](../cities/pittsburg-ks.md) (7), [Lawrence](../cities/lawrence-ks.md) (6), [Leavenworth](../cities/leavenworth-ks.md) (6), [Garden City](../cities/garden-city-ks.md) (5), [Hillsboro](../cities/hillsboro-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (40), [Topeka](../cities/topeka-ks.md) (37), [Overland Park](../cities/overland-park-ks.md) (20), [Kansas City](../cities/kansas-city-ks.md) (16), [Salina](../cities/salina-ks.md) (11), [Hutchinson](../cities/hutchinson-ks.md) (8), [Pittsburg](../cities/pittsburg-ks.md) (7), [Lawrence](../cities/lawrence-ks.md) (6), [Leavenworth](../cities/leavenworth-ks.md) (6), [Hillsboro](../cities/hillsboro-ks.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist assistants](#physical-therapist-assistants) (101), [Occupational therapists](#occupational-therapists) (129), [Occupational therapy assistants](#occupational-therapy-assistants) (71), [Speech-language pathologists](#speech-language-pathologists) (76)
+Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist assistants](#physical-therapist-assistants) (101), [Occupational therapists](#occupational-therapists) (128), [Occupational therapy assistants](#occupational-therapy-assistants) (70), [Speech-language pathologists](#speech-language-pathologists) (76)
 
 ## Physical therapists
 
-**204 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.14 and $54.25, with $47.76 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**204 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.14 and $54.25, with $47.76 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT), Outpatient](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS |  | Oct 21 |
-| LifePoint Health | [Physical Therapist (PT), Med/Surg](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-med-surg?utm_source=github&utm_medium=therapy-jobs-list) | Dodge City, KS |  | Oct 2 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lenexa East, Wichita and 5 more, KS |  | Dec 30 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Andover, Wichita and 1 more, KS |  | Dec 29 |
+| Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, Lansing and 1 more, KS |  | Dec 29 |
+| Creative Health Care Management | [Physical Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Dec 29 |
+| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Clay Center and Sterling, KS |  | Dec 29 |
 | Upstream Rehabilitation | [Physical Therapist - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Lawrence, Wichita and 1 more, KS | $75,000-$100,000/yr | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lenexa East, Wichita and 5 more, KS |  | Dec 28 |
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Andover, Wichita and 1 more, KS |  | Dec 28 |
 | VitalCaring | [Physical Therapist PT](https://carejobs.now/jobs/vitalcaring/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 28 |
 | Advantis Medical | [Travel Physical Therapist - Topeka, KS](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-topeka-ks?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS | $1,833-$2,125/wk | Dec 28 |
-| Creative Health Care Management | [Physical Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Clay Center and Sterling, KS |  | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clay Center, Topeka and 1 more, KS |  | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Leavenworth and Overland Park, KS |  | Dec 28 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Dec 26 |
 | PACS Group | [PRN Physical Therapist](https://carejobs.now/jobs/pacs-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 26 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Hays, KS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-hays-ks?utm_source=github&utm_medium=therapy-jobs-list) | Hays, KS | $2627/wk | Dec 26 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Atchison, KS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-atchison-ks?utm_source=github&utm_medium=therapy-jobs-list) | Atchison, KS | $2573/wk | Dec 25 |
-| Upstream Rehabilitation | [Physical Therapist-PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, Lansing and 1 more, KS |  | Dec 24 |
 | ARMStaffing | [Travel PT Physical Therapist - Wichita, KS - $2019 Est. Wkly - Wichita, KS](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-wichita-ks-2019-est-wkly-wichita-ks?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS | $2019/wk | Dec 24 |
 | Phoenix Home Care and Hospice | [Physical Therapist](https://carejobs.now/jobs/phoenix-home-care-and-hospice/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS | $85,000-$120,000/yr | Dec 24 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Wichita, KS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-wichita-ks?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS | $2007/wk | Dec 24 |
@@ -63,21 +60,22 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 | Select Medical | [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park and Wichita, KS |  | Dec 17 |
 | PT Solutions | [Physical Therapist - Outpatient](https://carejobs.now/jobs/pt-solutions/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Shawnee, Overland Park and 2 more, KS |  | Dec 17 |
 | Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Prairie Village, Lawrence and 1 more, KS |  | Dec 17 |
+| Cross Country Healthcare | [Travel Physical Therapist Inpatient - Kansas City, KS](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-kansas-city-ks?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS | $2108/wk | Dec 17 |
 
 ## Physical therapist assistants
 
-**101 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.25 and $34.31, with $32.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**101 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.25 and $34.31, with $32.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Wichita and Kansas City, KS |  | Dec 28 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mission, KS |  | Dec 28 |
-| Ignite Medical Resorts | [Physical Therapist Assistant Full Time](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS | $25-$35/hr | Dec 28 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Prairie Village, St. Paul and 1 more, KS |  | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mission, KS |  | Dec 29 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Wichita and Kansas City, KS |  | Dec 29 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant $5,000 Sign On Bonus](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 29 |
+| Ignite Medical Resorts | [Physical Therapist Assistant FULL TIME](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS | $25-$35/hr | Dec 29 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Parsons, Prairie Village and 2 more, KS |  | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, Salina and 3 more, KS |  | Dec 28 |
 | Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 28 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Mulvane, KS](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-mulvane-ks?utm_source=github&utm_medium=therapy-jobs-list) | Mulvane, KS | $1,253-$1,582/wk | Dec 23 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant $5,000 Sign On Bonus](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 23 |
 | Creative Health Care Management | [Physical Therapy Assistant PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City and Topeka, KS |  | Dec 21 |
 | PACS Group | [Physical Therapist Assistant](https://carejobs.now/jobs/pacs-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 21 |
 | Upstream Rehabilitation | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS | $30 - $35 per hr | Dec 18 |
@@ -90,7 +88,7 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 | Enhabit Home Health & Hospice | [Physical Therapy Assistant (PTA) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Lenexa, KS |  | Dec 16 |
 | Stormont Vail Health | [Certified Physical Therapy Assistant - Physical Therapy Kanza - PRN](https://carejobs.now/jobs/stormont-vail-health/certified-physical-therapy-assistant-physical-therapy-kanza-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 15 |
 | Prime Healthcare | [Physical Therapy Assistant](https://carejobs.now/jobs/prime-healthcare/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Dec 12 |
-| Via Christi Village Pittsburg | [Physical Therapy Assistant (PTA) PRN](https://carejobs.now/jobs/via-christi-village-pittsburg/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Dec 11 |
+| Via Christi Village Pittsburg | [Physical Therapy Assistant](https://carejobs.now/jobs/via-christi-village-pittsburg/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Dec 11 |
 | EmpowerMe Wellness | [Licensed Physical Therapist Assistant (PTA) PRN or Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta-prn-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 10 |
 | HMG Healthcare | [Licensed Physical Therapy Assistant/PTA (PRN)](https://carejobs.now/jobs/hmg-healthcare/licensed-physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 10 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Hutchinson, KS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-hutchinson-ks?utm_source=github&utm_medium=therapy-jobs-list) | Hutchinson, KS | $1377/wk | Dec 10 |
@@ -113,17 +111,17 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 
 ## Occupational therapists
 
-**129 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.14 and $53.40, with $48.28 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**128 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.14 and $53.40, with $48.28 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Garden City and Salina, KS |  | Dec 16 |
-| LifePoint Health | [Occupational Therapist (OT), Acute Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-acute-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Hays, KS |  | Sep 8 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 28 |
+| The University of Kansas Health System | [Occupational Therapist- Pelvic Health](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 30 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Andover, Overland Park and 1 more, KS |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Garden City and Salina, KS |  | Dec 29 |
 | Aegis Therapies | [Occupational Therapist / OTR - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr-prn?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, St. Paul and 1 more, KS |  | Dec 28 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Garden City, KS](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-garden-city-ks?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS | $2372/wk | Dec 26 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Wichita, KS](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-wichita-ks?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS | $2,005-$2,227/wk | Dec 26 |
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Andover, Overland Park and 1 more, KS |  | Dec 23 |
 | Ascension | [Occupational Therapist Inpatient](https://carejobs.now/jobs/ascension/occupational-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Derby, Wichita and 1 more, KS |  | Dec 22 |
 | Aegis Therapies | [Occupational Therapist / OTR](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr?utm_source=github&utm_medium=therapy-jobs-list) | Salina, Olathe and 1 more, KS |  | Dec 22 |
 | Aegis Therapies | [Occupational Therapist](https://carejobs.now/jobs/aegis-therapies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 22 |
@@ -136,7 +134,6 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 | PACS Group | [Full-Time Occupational Therapist](https://carejobs.now/jobs/pacs-group/full-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 21 |
 | ARMStaffing | [Travel OT Occupational Therapist - Garden City, KS - $2343 Est. Wkly - Garden City, KS](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-garden-city-ks-2343-est-wkly-garden-city-ks?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS | $2343.93/wk | Dec 20 |
 | The University of Kansas Health System | [Occupational Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 19 |
-| The University of Kansas Health System | [Occupational Therapist- Pelvic Health](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 19 |
 | The University of Kansas Health System | [Occupational Therapist I - Inpatient Setting](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapist-i-inpatient-setting?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Dec 18 |
 | Interim HealthCare of Wichita | [Occupational Therapist (OT)](https://carejobs.now/jobs/interim-healthcare-of-wichita/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Salina and Pratt, KS |  | Dec 17 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oberlin, Kansas City and 17 more, KS |  | Dec 17 |
@@ -161,18 +158,18 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 
 ## Occupational therapy assistants
 
-**71 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.50 and $36.50, with $33.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**70 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.00 and $36.50, with $32.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, Wichita and 1 more, KS |  | Dec 29 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Norton, KS |  | Dec 29 |
 | Creative Health Care Management | [Occupational Therapy Assistant PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 28 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 28 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, Wichita and 1 more, KS |  | Dec 28 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Norton, KS |  | Dec 28 |
 | PACS Group | [PRN Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/prn-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 26 |
 | Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA) $5,000 Sign-On Bonus](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS |  | Dec 22 |
 | Care Options for Kids | [School-Based Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/care-options-for-kids/school-based-certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Leavenworth, KS | $60320.00 - $70720.00 / year | Dec 22 |
-| Coordinated Therapy Solutions | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gardner, KS |  | Dec 21 |
+| Coordinated Therapy Solutions | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gardner and Wathena, KS |  | Dec 21 |
 | Louisburg Healthcare & Rehab Center | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/louisburg-healthcare-and-rehab-center/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Louisburg, KS |  | Dec 21 |
 | The University of Kansas Health System | [Occupational Therapy Assistant Certified](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapy-assistant-certified?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 19 |
 | Legacy Healthcare Services | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/legacy-healthcare-services/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS | $25-$41/hr | Dec 17 |
@@ -184,7 +181,6 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 | Key Rehabilitation | [Occupational Therapist Assistant (OTA)](https://carejobs.now/jobs/key-rehabilitation/occupational-therapist-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Liberal, Hillsboro and 4 more, KS |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 16 |
-| Ignite Medical Resorts | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS | $29-$38/hr | Dec 15 |
 | RehabVisions | [OTA - Occupational Therapist Assistant](https://carejobs.now/jobs/rehabvisions/ota-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Marion, KS |  | Dec 11 |
 | Interim HealthCare - Topeka KS | [Occupational Therapist Assistant (OTA) / Home Health](https://carejobs.now/jobs/interim-healthcare-topeka-ks/occupational-therapist-assistant-ota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS | $62500/yr | Dec 10 |
 | EmpowerMe Wellness | [Licensed Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Leawood, KS |  | Dec 10 |
@@ -194,27 +190,27 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Hillsboro, KS](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-hillsboro-ks?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, KS | $1755/wk | Dec 9 |
 | Key Rehabilitation | [Occupational Therapist Assistant (OTA) - Part-time - Sign-on Bonus available](https://carejobs.now/jobs/key-rehabilitation/occupational-therapist-assistant-ota-part-time-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Basehor, KS |  | Dec 8 |
 | Key Rehabilitation | [Occupational Therapist Assistant](https://carejobs.now/jobs/key-rehabilitation/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Westmoreland, Coffeyville and 1 more, KS |  | Dec 5 |
+| Ignite Medical Resorts | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS | $24-$38/hr | Dec 2 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, Lenexa and 1 more, KS |  | Dec 1 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Hutchinson, KS](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-hutchinson-ks?utm_source=github&utm_medium=therapy-jobs-list) | Hutchinson, KS | $1377/wk | Dec 1 |
 | Creative Health Care Management | [Occupational Therapy Assistant Full-Time, Part-Time, or PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapy-assistant-full-time-part-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Nov 25 |
 | The Healthcare Resort of Topeka | [Occupational Therapy Assistant](https://carejobs.now/jobs/the-healthcare-resort-of-topeka/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Nov 24 |
 | Overland Park Respiratory & Rehab Center | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/overland-park-respiratory-and-rehab-center/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS | $31-$34/hr | Nov 11 |
 | Lexington Park Health & Rehab | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/lexington-park-health-and-rehab/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Nov 11 |
-| Heritage Gardens Healthcare & Rehabilitation | [Occupational Therapy Assistant (OTA) FT](https://carejobs.now/jobs/heritage-gardens-healthcare-and-rehabilitation/occupational-therapy-assistant-ota-ft?utm_source=github&utm_medium=therapy-jobs-list) | Oskaloosa, KS |  | Nov 11 |
-| Flint Hills Care & Rehab Center | [Occupational Therapy Assistant (OTA) PRN](https://carejobs.now/jobs/flint-hills-care-and-rehab-center/occupational-therapy-assistant-ota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Emporia, KS |  | Nov 11 |
+| Heritage Gardens Healthcare & Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/heritage-gardens-healthcare-and-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Oskaloosa, KS |  | Nov 11 |
+| Flint Hills Care & Rehab Center | [Occupational Therapy Assistant](https://carejobs.now/jobs/flint-hills-care-and-rehab-center/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Emporia, KS |  | Nov 11 |
 | Coordinated Therapy Solutions | [Certified Occupational Therapy Assistant COTA](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Richmond, Minneapolis and 1 more, KS |  | Nov 11 |
-| Coordinated Therapy Solutions | [Certified Occupational Therapy Assistant (OTA) FT](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant-ota-ft?utm_source=github&utm_medium=therapy-jobs-list) | Wathena, KS |  | Nov 11 |
-| The Gardens at Aldersgate | [Occupational Therapy Assistant (OTA) PRN](https://carejobs.now/jobs/the-gardens-at-aldersgate/occupational-therapy-assistant-ota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS | $35-$40/hr | Nov 11 |
+| The Gardens at Aldersgate | [Occupational Therapy Assistant](https://carejobs.now/jobs/the-gardens-at-aldersgate/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS | $35-$40/hr | Nov 11 |
+| SpringView Manor Healthcare & Rehab Center | [Occupational Therapy Assistant](https://carejobs.now/jobs/springview-manor-healthcare-and-rehab-center/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Conway Springs, KS |  | Nov 11 |
 
 ## Speech-language pathologists
 
-**76 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.00 and $50.16, with $45.57 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**76 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.00 and $50.16, with $45.57 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Speech Pathologist (SLP), Acute rehabilitation](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-acute-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS |  | Oct 3, 2025 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 29 |
 | Ascension | [Speech Language Pathologist](https://carejobs.now/jobs/ascension/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 28 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 28 |
 | HMG Healthcare | [Speech Therapist/CCC-SLP (PRN)](https://carejobs.now/jobs/hmg-healthcare/speech-therapist-ccc-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Salina, KS |  | Dec 28 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Salina, KS |  | Dec 28 |
 | Angels Care Home Health | [Speech Language Pathologist - Pittsburg, KS](https://carejobs.now/jobs/angels-care-home-health/speech-language-pathologist-pittsburg-ks?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Dec 21 |
@@ -241,13 +237,13 @@ Jump to: [Physical therapists](#physical-therapists) (204), [Physical therapist 
 | Prime Healthcare | [Speech Language Pathologist](https://carejobs.now/jobs/prime-healthcare/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Leavenworth and Kansas City, KS |  | Nov 24 |
 | Creative Health Care Management | [Speech Language Pathologist Full-Time, Part-Time, or PRN](https://carejobs.now/jobs/creative-health-care-management/speech-language-pathologist-full-time-part-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Nov 17 |
 | Lexington Park Health & Rehab | [Speech Pathologist](https://carejobs.now/jobs/lexington-park-health-and-rehab/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Nov 11 |
-| Flint Hills Care & Rehab Center | [Speech Language Pathologist (SLP) FT or PT](https://carejobs.now/jobs/flint-hills-care-and-rehab-center/speech-language-pathologist-slp-ft-or-pt?utm_source=github&utm_medium=therapy-jobs-list) | Emporia, KS |  | Nov 11 |
+| Flint Hills Care & Rehab Center | [Speech Language Pathologist](https://carejobs.now/jobs/flint-hills-care-and-rehab-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Emporia, KS |  | Nov 11 |
 | Coordinated Therapy Solutions | [Speech Language Pathologist SLP](https://carejobs.now/jobs/coordinated-therapy-solutions/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Salina, Richmond and 2 more, KS |  | Nov 11 |
 | Stoneybrook Assisted Living | [Speech Pathologist (Per Diem)](https://carejobs.now/jobs/stoneybrook-assisted-living/speech-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Manhattan, KS |  | Nov 11 |
 | Rolling Hills Health & Rehab (Topeka, KS) | [Speech Pathologist](https://carejobs.now/jobs/rolling-hills-health-and-rehab-topeka-ks/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Nov 11 |
-| Via Christi Village Pittsburg | [Speech Language Pathologist (SLP) FT](https://carejobs.now/jobs/via-christi-village-pittsburg/speech-language-pathologist-slp-ft?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Nov 11 |
+| Via Christi Village Pittsburg | [Speech Language Pathologist](https://carejobs.now/jobs/via-christi-village-pittsburg/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Nov 11 |
 | Twin Oaks Health & Rehab | [Speech-Language Pathologist](https://carejobs.now/jobs/twin-oaks-health-and-rehab/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lansing, KS |  | Nov 11 |
-| Wathena Healthcare & Rehab Center | [Speech Language Pathologist (SLP) FT or PT](https://carejobs.now/jobs/wathena-healthcare-and-rehab-center/speech-language-pathologist-slp-ft-or-pt?utm_source=github&utm_medium=therapy-jobs-list) | Wathena, KS |  | Nov 11 |
+| Wathena Healthcare & Rehab Center | [Speech Language Pathologist](https://carejobs.now/jobs/wathena-healthcare-and-rehab-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wathena, KS |  | Nov 11 |
 | Pioneer Ridge Health & Rehab | [Speech Language Pathologist](https://carejobs.now/jobs/pioneer-ridge-health-and-rehab/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lawrence, KS |  | Nov 11 |
 | FOX Rehabilitation | [Speech Language Pathologist - Lenexa, KS](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-lenexa-ks?utm_source=github&utm_medium=therapy-jobs-list) | Kansas |  | Nov 11 |
 | Ascension | [Speech Language Pathologist Outpatient](https://carejobs.now/jobs/ascension/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Manhattan, KS | $34.76-$53.66/hr | Oct 30 |

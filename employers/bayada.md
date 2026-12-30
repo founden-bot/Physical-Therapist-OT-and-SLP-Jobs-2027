@@ -5,17 +5,19 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 
 # BAYADA Home Health Care: therapy jobs (2027)
 
-**69 open therapy jobs at BAYADA Home Health Care on this list. Updated Dec 29, 2026.** [BAYADA Home Health Care on CareJobs.Now](https://carejobs.now/employers/bayada?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**68 open therapy jobs at BAYADA Home Health Care on this list. Updated Dec 30, 2026.** [BAYADA Home Health Care on CareJobs.Now](https://carejobs.now/employers/bayada?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Occupational Therapist](https://carejobs.now/jobs/bayada/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bayonne, Toms River Township and 5 more, NJ |  | Dec 29 |
+| [Occupational Therapist- Visits](https://carejobs.now/jobs/bayada/occupational-therapist-visits?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista and Prescott, AZ |  | Dec 29 |
+| [PT Physical Therapist](https://carejobs.now/jobs/bayada/pt-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newport News and Alexandria, VA |  | Dec 29 |
 | [Occupational Therapist, (OT) - Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Red Rock, AZ |  | Dec 28 |
 | [Physical Therapist, PT - Home Health](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Mesa and Vail, AZ |  | Dec 28 |
-| [Occupational Therapist](https://carejobs.now/jobs/bayada/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Toms River Township, Freehold and 4 more, NJ |  | Dec 24 |
 | [Outpatient Physical Therapy Assistant, Senior Living Visits](https://carejobs.now/jobs/bayada/outpatient-physical-therapy-assistant-senior-living-visits?utm_source=github&utm_medium=therapy-jobs-list) | Rockville and Frederick, MD |  | Dec 24 |
 | [Physical Therapist, PT, Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 24 |
 | [Speech Language Pathologist, (SLP) - Senior Living](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Durham, NC |  | Dec 24 |
@@ -29,12 +31,10 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 | [New Grad Physical Therapist, Home Health](https://carejobs.now/jobs/bayada/new-grad-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Springfield and Joplin, MO |  | Dec 23 |
 | [OT Occupational Therapist](https://carejobs.now/jobs/bayada/ot-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Ruckersville, VA |  | Dec 23 |
 | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Denver, CO |  | Dec 23 |
-| [Occupational Therapist- Visits](https://carejobs.now/jobs/bayada/occupational-therapist-visits?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista and Prescott, AZ |  | Dec 23 |
 | [Outpatient Certified Occupational Therapy Assistant](https://carejobs.now/jobs/bayada/outpatient-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | McLean, VA | $38.00-42.00 per hour | Dec 23 |
 | [Outpatient Occupational Therapist](https://carejobs.now/jobs/bayada/outpatient-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fairfax and Henrico, VA | $48-$53/hr | Dec 23 |
 | [Outpatient Physical Therapist](https://carejobs.now/jobs/bayada/outpatient-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Annandale, McLean and 3 more, VA | $48-$55/hr | Dec 23 |
 | [Outpatient Physical Therapy Assistant](https://carejobs.now/jobs/bayada/outpatient-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Herndon, VA | $38.00-42.00 per hour | Dec 23 |
-| [PT Physical Therapist](https://carejobs.now/jobs/bayada/pt-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, VA | $120,000 - $140,000/year | Dec 23 |
 | [Physical Therapist](https://carejobs.now/jobs/bayada/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista and Benson, AZ |  | Dec 23 |
 | [Physical Therapist, Full Time, Home Health](https://carejobs.now/jobs/bayada/physical-therapist-full-time-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Dec 23 |
 | [Physical Therapist- Home Health](https://carejobs.now/jobs/bayada/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Prescott, AZ |  | Dec 23 |
@@ -77,7 +77,6 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 | [Outpatient Occupational Therapist, OT, Senior Living](https://carejobs.now/jobs/bayada/outpatient-occupational-therapist-ot-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE |  | Dec 11 |
 | [Physical Therapy Assistant, PTA - Home Visits](https://carejobs.now/jobs/bayada/physical-therapy-assistant-pta-home-visits?utm_source=github&utm_medium=therapy-jobs-list) | Lowell, MA |  | Dec 11 |
 | [Speech Language Pathologist, SLP - Home Health](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, MA |  | Dec 11 |
-| [Physical Therapy Assistant, Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapy-assistant-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Lusby, MD |  | Dec 7 |
 | [Pediatric Speech Therapist](https://carejobs.now/jobs/bayada/pediatric-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Smyrna, DE |  | Dec 2 |
 | [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown and Greenville, DE |  | Dec 2 |
 | [Certified Occupational Therapy Assistant, COTA - Home Health Visits](https://carejobs.now/jobs/bayada/certified-occupational-therapy-assistant-cota-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Windsor, CO |  | Nov 27 |

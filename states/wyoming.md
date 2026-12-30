@@ -1,27 +1,27 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Wyoming (2027)"
-description: "141 open therapy jobs in Wyoming, at Ventura MedStaff, Enhabit Home Health & Hospice, Home&Care and others, with the pay each posting states. Updated every day."
+description: "142 open therapy jobs in Wyoming, at Ventura MedStaff, Enhabit Home Health & Hospice, Home&Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Wyoming (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Casper](../cities/casper-wy.md) (38), [Cheyenne](../cities/cheyenne-wy.md) (24), [Sheridan](../cities/sheridan-wy.md) (13), [Gillette](../cities/gillette-wy.md) (11), [Lander](../cities/lander-wy.md) (10), [Worland](../cities/worland-wy.md) (7), [Torrington](../cities/torrington-wy.md) (6), [Cody](../cities/cody-wy.md) (5), [Laramie](../cities/laramie-wy.md) (5), [Rock Springs](../cities/rock-springs-wy.md) (5), [Sundance](../cities/sundance-wy.md) (5)
+By city: [Casper](../cities/casper-wy.md) (39), [Cheyenne](../cities/cheyenne-wy.md) (24), [Sheridan](../cities/sheridan-wy.md) (13), [Gillette](../cities/gillette-wy.md) (11), [Lander](../cities/lander-wy.md) (10), [Worland](../cities/worland-wy.md) (7), [Torrington](../cities/torrington-wy.md) (6), [Cody](../cities/cody-wy.md) (5), [Laramie](../cities/laramie-wy.md) (5), [Rock Springs](../cities/rock-springs-wy.md) (5), [Sundance](../cities/sundance-wy.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist assistants](#physical-therapist-assistants) (29), [Occupational therapists](#occupational-therapists) (27), [Occupational therapy assistants](#occupational-therapy-assistants) (21), [Speech-language pathologists](#speech-language-pathologists) (17)
+Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist assistants](#physical-therapist-assistants) (29), [Occupational therapists](#occupational-therapists) (27), [Occupational therapy assistants](#occupational-therapy-assistants) (22), [Speech-language pathologists](#speech-language-pathologists) (17)
 
 ## Physical therapists
 
-**47 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.36 and $49.88, with $49.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
+**47 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.36 and $49.88, with $49.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan and Cheyenne, WY |  | Dec 28 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan and Cheyenne, WY |  | Dec 29 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Gillette, WY |  | Dec 28 |
 | Brookside Health Group | [Physical Therapist](https://carejobs.now/jobs/brookside-health-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY | $46-$52/hr | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Casper, WY](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-casper-wy?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY | $1,945-$2,167/wk | Dec 25 |
@@ -64,10 +64,11 @@ Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist a
 
 ## Physical therapist assistants
 
-**29 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.50 and $37.38, with $34.25 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
+**29 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.50 and $37.38, with $34.25 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Banner Health | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/banner-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Worland, WY |  | Dec 29 |
 | Brookside Health Group | [Physical Therapy Assistant](https://carejobs.now/jobs/brookside-health-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY | $25-$35/hr | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Douglas, WY](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-douglas-wy?utm_source=github&utm_medium=therapy-jobs-list) | Douglas, WY | $1811/wk | Dec 25 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Torrington, WY](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-torrington-wy?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, WY | $1755/wk | Dec 25 |
@@ -83,7 +84,6 @@ Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist a
 | Home&Care | [PTA](https://carejobs.now/jobs/home-and-care/pta?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY | $40/hr | Nov 16 |
 | Worland Health and Rehabilitation | [Physical Therapy Assistant](https://carejobs.now/jobs/worland-health-and-rehabilitation/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Worland, WY |  | Nov 11 |
 | Home&Care | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/home-and-care/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $33-$40/hr | Nov 11 |
-| Banner Health | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/banner-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Worland, WY |  | Nov 2 |
 | Banner Health | [Physical Therapy Assistant](https://carejobs.now/jobs/banner-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, WY |  | Nov 2 |
 | Evolve Therapy Services | [Physical Therapist Assistant (Flexible Scheduling) North Platte](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-flexible-scheduling-north-platte?utm_source=github&utm_medium=therapy-jobs-list) | Bar Nunn, WY | $29-$35/hr | Oct 19 |
 | Polaris Rehabilitation and Care Center | [Physical Therapy Assistant](https://carejobs.now/jobs/polaris-rehabilitation-and-care-center/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY |  | Oct 15 |
@@ -97,11 +97,11 @@ Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist a
 
 ## Occupational therapists
 
-**27 open in Wyoming. Updated Dec 29, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
+**27 open in Wyoming. Updated Dec 30, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Casper and Sheridan, WY |  | Dec 23 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Casper and Sheridan, WY |  | Dec 29 |
 | Banner Health | [Occupational Therapist](https://carejobs.now/jobs/banner-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, WY |  | Dec 23 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Laramie, Casper and 4 more, WY |  | Dec 17 |
 | Ernest Health | [Occupational Therapist - Per Diem](https://carejobs.now/jobs/ernest-health/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Dec 16 |
@@ -130,12 +130,13 @@ Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist a
 
 ## Occupational therapy assistants
 
-**21 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.25 and $40.50, with $40.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
+**22 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.25 and $40.50, with $40.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Occupational Therapy Assistant - Casper, WY](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-casper-wy?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY | $1840/wk | Dec 30 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Dec 29 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Sheridan, WY](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-sheridan-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $1608/wk | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Dec 28 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Laramie, Casper and 3 more, WY |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, Casper and 2 more, WY |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Dec 16 |
@@ -158,10 +159,11 @@ Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist a
 
 ## Speech-language pathologists
 
-**17 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.42 and $49.38, with $46.46 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
+**17 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.42 and $49.38, with $46.46 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/wyoming?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Sheridan, WY](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-sheridan-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $2467/wk | Dec 29 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Rawlins, Thermopolis and 1 more, WY |  | Dec 17 |
 | Ernest Health | [Speech Language Pathologist - Per Diem](https://carejobs.now/jobs/ernest-health/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Dec 16 |
@@ -171,12 +173,11 @@ Jump to: [Physical therapists](#physical-therapists) (47), [Physical therapist a
 | Cross Country Healthcare | [Travel Speech Language Pathologist Outpatient - Sheridan, WY](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-sheridan-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $2107/wk | Nov 23 |
 | Advantis Medical | [Travel Speech Language Pathologist - Sheridan, WY](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-sheridan-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY | $2363/wk | Nov 23 |
 | Home&Care | [Speech Therapist (ST)](https://carejobs.now/jobs/home-and-care/speech-therapist-st?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY | $55/hr | Nov 11 |
-| Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY |  | Nov 5 |
 | Casper Mountain Rehabilitation and Care Center | [Full Time SLP](https://carejobs.now/jobs/casper-mountain-rehabilitation-and-care-center/full-time-slp?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Nov 2 |
 | Banner Health | [Speech Pathologist PRN](https://carejobs.now/jobs/banner-health/speech-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Casper, WY |  | Jul 29 |
 | Memorial Hospital of Sweetwater County | [SLP Lab T-Gist/Rpsgt](https://carejobs.now/jobs/memorial-hospital-of-sweetwater-county/slp-lab-t-gist-rpsgt?utm_source=github&utm_medium=therapy-jobs-list) | Rock Springs, WY |  | Jun 23 |
 | Sheridan Memorial Hospital | [Speech Therapist](https://carejobs.now/jobs/sheridan-memorial-hospital/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan, WY |  | Jun 5 |
 | EmpowerMe Wellness | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/empowerme-wellness/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY |  | Mar 15 |
-| Cody Regional Health | [Speech Therapist (PT w/Full Benefits)](https://carejobs.now/jobs/cody-regional-health/speech-therapist-pt-w-full-benefits?utm_source=github&utm_medium=therapy-jobs-list) | Cody, WY | $39.49-$51.34/hr | Sep 9, 2025 |
-| Cody Regional Health | [Speech Therapist (PRN)](https://carejobs.now/jobs/cody-regional-health/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cody, WY | $39.49-$51.34/hr | Jul 16, 2025 |
+| Cody Regional Health | [Speech Language Pathologist (PT w/Full Benefits)](https://carejobs.now/jobs/cody-regional-health/speech-language-pathologist-pt-w-full-benefits?utm_source=github&utm_medium=therapy-jobs-list) | Cody, WY | $39.49-$51.34/hr | Sep 9, 2025 |
+| Cody Regional Health | [Speech Language Pathologist (PRN)](https://carejobs.now/jobs/cody-regional-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cody, WY | $39.49-$51.34/hr | Jul 16, 2025 |
 

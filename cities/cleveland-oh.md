@@ -5,15 +5,15 @@ description: "8 open therapy jobs in Cleveland, Ohio, with the pay each posting 
 
 # Physical Therapist, OT and SLP Jobs in Cleveland, OH (2027)
 
-**8 open therapy jobs in Cleveland, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Ohio: [physical therapists](https://carejobs.now/occupations/physical-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/ohio?utm_source=github&utm_medium=therapy-jobs-list).
+**8 open therapy jobs in Cleveland, OH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Ohio: [physical therapists](https://carejobs.now/occupations/physical-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/ohio?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Ohio](../states/ohio.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Sterling Therapy Providers | [Occupational Therapist (OT)](https://carejobs.now/jobs/sterling-therapy-providers/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | $44-$60/hr | Dec 28 |
 | BAYADA Home Health Care | [Physical Therapist, PT, Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
 | Cleveland Clinic | [Physical Therapist - Outpatient - Neuro](https://carejobs.now/jobs/cleveland-clinic/physical-therapist-outpatient-neuro?utm_source=github&utm_medium=therapy-jobs-list) | $83,512.00/year | Dec 24 |

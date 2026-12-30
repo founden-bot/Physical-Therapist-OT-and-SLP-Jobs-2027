@@ -1,46 +1,50 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Wisconsin (2027)"
-description: "849 open therapy jobs in Wisconsin, at Aegis Therapies, Dove Healthcare, Compassus and others, with the pay each posting states. Updated every day."
+description: "845 open therapy jobs in Wisconsin, at Aegis Therapies, Dove Healthcare, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Wisconsin (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Madison](../cities/madison-wi.md) (17), [Milwaukee](../cities/milwaukee-wi.md) (16), [Wausau](../cities/wausau-wi.md) (11), [Eau Claire](../cities/eau-claire-wi.md) (9), [Kenosha](../cities/kenosha-wi.md) (5), [Oak Creek](../cities/oak-creek-wi.md) (5), [Rice Lake](../cities/rice-lake-wi.md) (5)
+By city: [Madison](../cities/madison-wi.md) (14), [Milwaukee](../cities/milwaukee-wi.md) (14), [Wausau](../cities/wausau-wi.md) (11), [Eau Claire](../cities/eau-claire-wi.md) (10), [Fitchburg](../cities/fitchburg-wi.md) (7), [Rice Lake](../cities/rice-lake-wi.md) (7), [Oak Creek](../cities/oak-creek-wi.md) (6)
 
-Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist assistants](#physical-therapist-assistants) (107), [Occupational therapists](#occupational-therapists) (203), [Occupational therapy assistants](#occupational-therapy-assistants) (113), [Speech-language pathologists](#speech-language-pathologists) (143)
+Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist assistants](#physical-therapist-assistants) (108), [Occupational therapists](#occupational-therapists) (199), [Occupational therapy assistants](#occupational-therapy-assistants) (112), [Speech-language pathologists](#speech-language-pathologists) (143)
 
 ## Physical therapists
 
-**283 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.50 and $52.00, with $51.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
+**283 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.50 and $52.38, with $51.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, WI |  | Dec 24 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, WI |  | Dec 29 |
+| Mayo Clinic | [Physical Therapist](https://carejobs.now/jobs/mayo-clinic/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bloomer and Rice Lake, WI | $64,100-$128,253/yr | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg and Howard, WI |  | Dec 29 |
+| Aegis Therapies | [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middleton, Plymouth and 2 more, WI |  | Dec 29 |
+| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, Sparta and 1 more, WI |  | Dec 29 |
+| Sanford Health | [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marshfield, WI |  | Dec 29 |
+| SSM Health | [Physical Therapist](https://carejobs.now/jobs/ssm-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waunakee, Monroe and 3 more, WI |  | Dec 29 |
+| SSM Health | [Physical Therapist, Continuum of Care](https://carejobs.now/jobs/ssm-health/physical-therapist-continuum-of-care?utm_source=github&utm_medium=therapy-jobs-list) | Reedsburg, WI |  | Dec 29 |
 | Ascension | [Physical Therapist](https://carejobs.now/jobs/ascension/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, Oshkosh and 1 more, WI |  | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, Sparta and 1 more, WI |  | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Salem and Plymouth, WI |  | Dec 28 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Antigo, Eagle River and 2 more, WI |  | Dec 28 |
 | ClearSky Health | [Physical Therapist - PRN](https://carejobs.now/jobs/clearsky-health/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kenosha and Cleveland, WI | $60-$65/hr | Dec 28 |
 | Mercyhealth | [Physical Therapist, Inpatient - Days](https://carejobs.now/jobs/mercyhealth/physical-therapist-inpatient-days?utm_source=github&utm_medium=therapy-jobs-list) | Janesville, WI | $38.80 - $58.20/hour | Dec 28 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Howard, WI |  | Dec 26 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Eau Claire, WI](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-eau-claire-wi?utm_source=github&utm_medium=therapy-jobs-list) | Eau Claire, WI | $2214.66/wk | Dec 23 |
-| Aegis Therapies | [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middleton, Plymouth and 2 more, WI |  | Dec 23 |
+| Advocate Health | [Physical Therapist (PT) - Outpatient Orthopedics](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Hartford, WI | $41.1-$61.65/hr | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Eau Claire, WI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-eau-claire-wi?utm_source=github&utm_medium=therapy-jobs-list) | Eau Claire, WI | $2247/wk | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Webster, WI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-webster-wi?utm_source=github&utm_medium=therapy-jobs-list) | Webster, WI | $2727/wk | Dec 23 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Webster, WI](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-webster-wi?utm_source=github&utm_medium=therapy-jobs-list) | Webster, WI | $2700.66/wk | Dec 22 |
 | Beloit Health System | [Physical Therapist](https://carejobs.now/jobs/beloit-health-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Beloit, WI | $41.5-$62.25/hr | Dec 22 |
-| SSM Health | [Physical Therapist](https://carejobs.now/jobs/ssm-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Monroe, Fond du Lac and 2 more, WI |  | Dec 22 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Milwaukee, WI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-milwaukee-wi?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $1931/wk | Dec 22 |
 | Advantis Medical | [Travel Physical Therapist - Sturgeon Bay, WI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-sturgeon-bay-wi?utm_source=github&utm_medium=therapy-jobs-list) | Sturgeon Bay, WI | $2262/wk | Dec 21 |
 | Advocate Health | [Physical Therapist (PT) - Outpatient (Pediatric)](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, WI | $41.1-$61.65/hr | Dec 21 |
 | Advocate Health | [Physical Therapist (PT) - Outpatient (Pelvic Health)](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, Milwaukee and 3 more, WI | $41.1-$61.65/hr | Dec 21 |
-| Advocate Health | [Physical Therapist (PT) - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Kenosha, Wautoma and 6 more, WI | $41.1-$61.65/hr | Dec 18 |
+| Aegis Therapies | [Physical Therapist - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Prescott, WI |  | Dec 18 |
 | Froedtert South | [Physical Therapist - Inpatient](https://carejobs.now/jobs/froedtert-south/physical-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Pleasant Prairie, WI | up to $55.00/hr | Dec 18 |
 | ThedaCare | [Physical Therapist - Neurology](https://carejobs.now/jobs/thedacare/physical-therapist-neurology?utm_source=github&utm_medium=therapy-jobs-list) | Neenah, WI |  | Dec 18 |
 | ThedaCare | [Physical Therapist - Outpatient Orthopedics](https://carejobs.now/jobs/thedacare/physical-therapist-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Oshkosh, WI |  | Dec 18 |
@@ -57,19 +61,16 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Madison, WI |  | Dec 16 |
 | ATI Physical Therapy | [PRN - Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wauwatosa, West Milwaukee and 1 more, WI |  | Dec 16 |
 | Advantis Medical | [Travel Physical Therapist - Madison, WI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-madison-wi?utm_source=github&utm_medium=therapy-jobs-list) | Madison, WI | $2141/wk | Dec 16 |
-| Ernest Health | [Physical Therapist - Full Time](https://carejobs.now/jobs/ernest-health/physical-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Green Bay, WI |  | Dec 16 |
-| ThedaCare | [Physical Therapist - Sign on Bonus Eligible!!!!!](https://carejobs.now/jobs/thedacare/physical-therapist-sign-on-bonus-eligible?utm_source=github&utm_medium=therapy-jobs-list) | Wild Rose, Berlin and 1 more, WI |  | Dec 16 |
-| Compassus | [Physical Therapist Home Health - PRN](https://carejobs.now/jobs/compassus/physical-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Dec 15 |
-| EmpowerMe Wellness | [Licensed Physical Therapist (PT)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Mount Pleasant, WI |  | Dec 15 |
 
 ## Physical therapist assistants
 
-**107 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.47 and $34.75, with $32.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
+**108 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.38 and $34.50, with $32.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Barron and Owen, WI |  | Dec 28 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA - Part-time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Spring Green, WI |  | Dec 28 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Barron and Owen, WI |  | Dec 29 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Spring Green, WI |  | Dec 29 |
+| FOX Rehabilitation | [Physical Therapist Assistant - Stoughton, WI](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-stoughton-wi?utm_source=github&utm_medium=therapy-jobs-list) | Stoughton, WI | $21.63 - $31.25/hour | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Owen and Fort Atkinson, WI |  | Dec 28 |
 | Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Burlington and Fort Atkinson, WI |  | Dec 28 |
 | Dove Healthcare | [Physical Therapist Assistant (PTA) - Spooner, WI](https://carejobs.now/jobs/dove-healthcare/physical-therapist-assistant-pta-spooner-wi?utm_source=github&utm_medium=therapy-jobs-list) | Spooner, WI |  | Dec 22 |
@@ -107,19 +108,21 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | Bedrock Healthcare | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/bedrock-healthcare/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Beaver Dam, WI |  | Nov 11 |
 | Bedrock Healthcare | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/bedrock-healthcare/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Beaver Dam, WI |  | Nov 11 |
 | North Ridge Health and Rehabilitation Center | [PTA Physical Therapy Assistant](https://carejobs.now/jobs/north-ridge-health-and-rehabilitation-center/pta-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Manitowoc, WI |  | Nov 11 |
-| Advocate Health | [Physical Therapy Assistant (PTA) - Inpatient](https://carejobs.now/jobs/advocate-health/physical-therapy-assistant-pta-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Two Rivers, WI | $25.3-$37.95/hr | Nov 11 |
 
 ## Occupational therapists
 
-**203 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.25 and $50.85, with $47.51 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
+**199 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.25 and $50.85, with $47.51 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 28 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT) PRN, Inpatient Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn-inpatient-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Oak Creek, Waukesha and 1 more, WI |  | Dec 29 |
+| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brookfield, Appleton and 1 more, WI |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg and Howard, WI |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg and Howard, WI |  | Dec 29 |
 | Compassus | [Home Health Occupational Therapist - FT or PT](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-ft-or-pt?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI |  | Dec 23 |
 | Compassus | [Occupational Therapist, Home Health - FT or PT](https://carejobs.now/jobs/compassus/occupational-therapist-home-health-ft-or-pt?utm_source=github&utm_medium=therapy-jobs-list) | Plover, WI |  | Dec 23 |
 | Compassus | [Occupational Therapist Home Health - Northern Milwaukee County](https://carejobs.now/jobs/compassus/occupational-therapist-home-health-northern-milwaukee-county?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Dec 23 |
-| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Appleton, Milwaukee and 1 more, WI |  | Dec 23 |
 | Sanford Health | [Occupational Therapist / PRN](https://carejobs.now/jobs/sanford-health/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Weston, WI | $32.50-$52/hr | Dec 23 |
 | SSM Health | [Occupational Therapist, Continuum of Care](https://carejobs.now/jobs/ssm-health/occupational-therapist-continuum-of-care?utm_source=github&utm_medium=therapy-jobs-list) | Wisconsin |  | Dec 23 |
 | Aegis Therapies | [Occupational Therapist / OTR](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr?utm_source=github&utm_medium=therapy-jobs-list) | Richland Center, Ladysmith and 1 more, WI |  | Dec 22 |
@@ -130,18 +133,14 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | American Medical Associates | [Occupational Therapist](https://carejobs.now/jobs/american-medical-associates/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Chippewa Falls and Osseo, WI | $35-$52/hr | Dec 21 |
 | Advocate Health | [Occupational Therapist (OT) - Outpatient](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $38.2-$57.3/hr | Dec 18 |
 | Froedtert South | [Occupational Therapist Inpatient](https://carejobs.now/jobs/froedtert-south/occupational-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Pleasant Prairie, WI | $38.00-$58.00 per hour | Dec 18 |
-| SSM Health | [Occupational Therapist](https://carejobs.now/jobs/ssm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Madison, Baraboo and 2 more, WI |  | Dec 18 |
-| LifePoint Health | [Occupational Therapist (OT) PRN, Inpatient Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn-inpatient-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Waukesha and Madison, WI |  | Dec 17 |
 | PAM Health | [Occupational Therapist (OT) 13-Week Assignment $70/HR / Wausau Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-13-week-assignment-70-hr-wausau-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI | $70 per hour | Dec 17 |
 | Dove Healthcare | [Occupational Therapist - Chippewa Falls, WI](https://carejobs.now/jobs/dove-healthcare/occupational-therapist-chippewa-falls-wi?utm_source=github&utm_medium=therapy-jobs-list) | Chippewa Falls, WI |  | Dec 17 |
 | Heritage Lakeside | [Part-time Occupational Therapist](https://carejobs.now/jobs/heritage-lakeside/part-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rice Lake, WI |  | Dec 17 |
 | Heritage Lakeside | [PRN Occupational Therapist](https://carejobs.now/jobs/heritage-lakeside/prn-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rice Lake, WI |  | Dec 17 |
 | UW Health | [Occupational Therapist - Vision Rehab](https://carejobs.now/jobs/uw-health/occupational-therapist-vision-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Madison, WI | $38-$57.01/hr | Dec 17 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Howard, WI |  | Dec 16 |
 | Select Medical | [Occupational Therapist- Per Diem](https://carejobs.now/jobs/select-medical/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Dec 16 |
 | Evolve Therapy Services | [Occupational Therapist (Antigo SNF)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-antigo-snf?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI |  | Dec 16 |
 | Evolve Therapy Services | [Occupational Therapist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Laona, WI |  | Dec 16 |
-| LifePoint Health | [Occupational Therapist (OT), PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Howard, WI |  | Dec 15 |
 | Advocate Health | [Occupational Therapist (OT) - Acute - PRN](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-acute-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Allis, WI | $38.2-$57.3/hr | Dec 15 |
 | Summit BHC | [Occupational Therapist](https://carejobs.now/jobs/summit-bhc/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Green Bay, WI |  | Dec 15 |
 | UW Health | [Occupational Therapist](https://carejobs.now/jobs/uw-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Madison, WI | $38-$57.01/hr | Dec 14 |
@@ -155,21 +154,23 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | Jukebox Health | [Contracted In-Home Occupational Therapist](https://carejobs.now/jobs/jukebox-health/contracted-in-home-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waukesha, WI |  | Dec 9 |
 | TRS Healthcare | [Travel Occupational Therapist - Clinic/Outpatient - Fond du Lac, WI](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-clinic-outpatient-fond-du-lac-wi?utm_source=github&utm_medium=therapy-jobs-list) | Fond du Lac, WI | $2271.9/wk | Dec 9 |
 | Ascension | [Occupational Therapist- Behavioral Health](https://carejobs.now/jobs/ascension/occupational-therapist-behavioral-health?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $38.62-$56.48/hr | Dec 9 |
+| Ascension | [Occupational Therapist Travel](https://carejobs.now/jobs/ascension/occupational-therapist-travel?utm_source=github&utm_medium=therapy-jobs-list) | Appleton, WI | $42.34-$66.25/hr | Dec 8 |
 
 ## Occupational therapy assistants
 
-**113 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.63 and $32.30, with $31.15 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
+**112 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.47 and $32.11, with $31.02 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sparta, Frederic and 2 more, WI |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Lake Geneva, WI |  | Dec 29 |
+| FOX Rehabilitation | [Occupational Therapist Assistant - Jefferson, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-jefferson-wi?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson, WI | $21.63 - $31.25/hour | Dec 29 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Kenosha, WI |  | Dec 23 |
 | Sanford Health | [Certified Occupational Therapy Assistant (COTA) - PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Eau Claire, WI | $20.50-$38.50/hr | Dec 22 |
 | Therapy Spot | [Certified Occupational Therapy Assistant (COTA) - Full-Time - Mazomanie](https://carejobs.now/jobs/therapy-spot/certified-occupational-therapy-assistant-cota-full-time-mazomanie?utm_source=github&utm_medium=therapy-jobs-list) | Mazomanie, WI | $22-$28/hr | Dec 22 |
 | Therapy Spot | [Full-Time School COTA - Black Earth](https://carejobs.now/jobs/therapy-spot/full-time-school-cota-black-earth?utm_source=github&utm_medium=therapy-jobs-list) | Black Earth, WI | $22-$28/hr | Dec 22 |
 | Aegis Therapies | [Occupational Therapy Assistant / OTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Boscobel and Spring Valley, WI |  | Dec 21 |
-| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Lake Geneva, WI |  | Dec 21 |
 | Aegis Therapies | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Middleton, WI |  | Dec 20 |
-| Aegis Therapies | [Occupational Therapy Assistant /COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sparta, Frederic and 2 more, WI |  | Dec 18 |
 | Concept Rehab | [Occupational Therapy Assistant (OTA) – PRN](https://carejobs.now/jobs/concept-rehab/occupational-therapy-assistant-ota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cedarburg, WI |  | Dec 17 |
 | EmpowerMe Wellness | [Licensed Certified Occupational Therapy Assistant (COTA) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-certified-occupational-therapy-assistant-cota-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Verona, WI |  | Dec 16 |
 | Ascension | [Occupational Therapy Assistant](https://carejobs.now/jobs/ascension/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Oshkosh, WI | $23.84-$36.93/hr | Dec 14 |
@@ -188,7 +189,7 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | Compassus | [Certified Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/compassus/certified-occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Nov 18 |
 | Advantis Medical | [Travel Occupational Therapy Assistant - Ladysmith, WI](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-ladysmith-wi?utm_source=github&utm_medium=therapy-jobs-list) | Ladysmith, WI | $1894/wk | Nov 18 |
 | Aspirus Health | [Occupational Therapy Assistant - Therapy](https://carejobs.now/jobs/aspirus/occupational-therapy-assistant-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Medford and Stanley, WI |  | Nov 18 |
-| FOX Rehabilitation | [Occupational Therapist Assistant - Greater Kenosha, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-greater-kenosha-wi?utm_source=github&utm_medium=therapy-jobs-list) | Wisconsin | $21.63 - $31.25/hour | Nov 13 |
+| FOX Rehabilitation | [Occupational Therapist Assistant - Greater Kenosha, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-greater-kenosha-wi?utm_source=github&utm_medium=therapy-jobs-list) | Stoughton, WI | $21.63 - $31.25/hour | Nov 17 |
 | Eastview Health and Rehabilitation Center | [Occupational Therapist Assistant COTA](https://carejobs.now/jobs/eastview-health-and-rehabilitation-center/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Antigo, WI |  | Nov 11 |
 | Suring Health and Rehabilitation Center | [COTA Occupational Therapy Assistant](https://carejobs.now/jobs/suring-health-and-rehabilitation-center/cota-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Suring, WI |  | Nov 11 |
 | Rock River Nursing & Rehab | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/rock-river-nursing-and-rehab/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Fort Atkinson, WI | $16-$18/hr | Nov 11 |
@@ -201,14 +202,16 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) - FT / Wausau Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-ft-wausau-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI |  | Nov 4 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) - PRN / Wausau Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-wausau-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Wausau, WI |  | Nov 4 |
 | Watertown Health Care Center | [Occupational Therapy Assistant (OTA)](https://carejobs.now/jobs/watertown-health-care-center/occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Watertown, WI |  | Oct 29 |
-| Madison Health and Rehabilitation Center | [Certified Occupational Therapy Assistant COTA](https://carejobs.now/jobs/madison-health-and-rehabilitation-center/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Madison, WI |  | Oct 29 |
 
 ## Speech-language pathologists
 
-**143 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.75 and $56.50, with $50.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
+**143 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $47.75 and $56.50, with $50.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Compassus | [Home Health Speech Language Pathologist - PPV](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Marshfield and Sturgeon Bay, WI |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 29 |
+| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 29 |
 | Compassus | [Home Health Speech Language Pathologist - PPV PRN](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv-prn?utm_source=github&utm_medium=therapy-jobs-list) | Chippewa Falls, WI |  | Dec 28 |
 | Ascension | [Speech Language Pathologist](https://carejobs.now/jobs/ascension/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee and Appleton, WI |  | Dec 28 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Sparta, La Crosse and 4 more, WI |  | Dec 28 |
@@ -239,14 +242,11 @@ Jump to: [Physical therapists](#physical-therapists) (283), [Physical therapist 
 | Symbria | [Speech Language Pathologist - SLP - Part Time - Menomonee Falls Lindengrove](https://carejobs.now/jobs/symbria/speech-language-pathologist-slp-part-time-menomonee-falls-lindengrove?utm_source=github&utm_medium=therapy-jobs-list) | Menomonee Falls, WI |  | Dec 8 |
 | Children's Wisconsin | [Outpatient Speech Language Pathologist - Part-time](https://carejobs.now/jobs/childrens-wisconsin/outpatient-speech-language-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Dec 8 |
 | Aveanna Healthcare | [Speech Therapist ST Part Time PRN - De Forest, WI](https://carejobs.now/jobs/aveanna-healthcare/speech-therapist-st-part-time-prn-de-forest-wi?utm_source=github&utm_medium=therapy-jobs-list) | DeForest, WI | $45-$55/hr | Dec 7 |
+| Sanford Health | [Speech Language Pathologist ( SLP ) - FT](https://carejobs.now/jobs/sanford-health/speech-language-pathologist-slp-ft?utm_source=github&utm_medium=therapy-jobs-list) | Eau Claire and Rice Lake, WI | $35.00 - $52.00/hour | Dec 3 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Rice Lake, WI](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-rice-lake-wi?utm_source=github&utm_medium=therapy-jobs-list) | Rice Lake, WI | $2867/wk | Dec 3 |
 | Bedrock Healthcare | [Speech Therapist](https://carejobs.now/jobs/bedrock-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Abbotsford, WI |  | Dec 2 |
 | Burlington Health and Rehabilitation Center | [SLP Speech Therapy](https://carejobs.now/jobs/burlington-health-and-rehabilitation-center/slp-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, WI | $45-$56/hr | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wyocena, Oshkosh and 13 more, WI |  | Dec 1 |
 | Aveanna Healthcare | [Home Health Speech Therapist SLP PRN Part Time - Eau Claire, WI](https://carejobs.now/jobs/aveanna-healthcare/home-health-speech-therapist-slp-prn-part-time-eau-claire-wi?utm_source=github&utm_medium=therapy-jobs-list) | Eau Claire, WI | $45-$55/hr | Nov 30 |
 | Advocate Health | [Speech Therapist (SLP) - Inpatient PRN](https://carejobs.now/jobs/advocate-health/speech-therapist-slp-inpatient-prn?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $38.2-$57.3/hr | Nov 24 |
-| Beloit Health System | [Speech-Language Pathologist - Per Diem](https://carejobs.now/jobs/beloit-health-system/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Beloit, WI | $34.6-$55.36/hr | Nov 24 |
-| Compassus | [Home Health Speech Language Pathologist - PPV](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Sturgeon Bay, WI |  | Nov 23 |
-| Advantis Medical | [Travel Speech Language Pathologist - Darlington, WI](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-darlington-wi?utm_source=github&utm_medium=therapy-jobs-list) | Darlington, WI | $2235/wk | Nov 18 |
-| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Ashland, WI](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-ashland-wi?utm_source=github&utm_medium=therapy-jobs-list) | Ashland, WI | $2537/wk | Nov 17 |
 

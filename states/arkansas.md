@@ -1,23 +1,23 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Arkansas (2027)"
-description: "379 open therapy jobs in Arkansas, at UnitedHealth Group, LifePoint Health, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "380 open therapy jobs in Arkansas, at UnitedHealth Group, Advantis Medical, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Arkansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (29), [Springdale](../cities/springdale-ar.md) (15), [Fort Smith](../cities/fort-smith-ar.md) (14), [Hot Springs](../cities/hot-springs-ar.md) (14), [Batesville](../cities/batesville-ar.md) (12), [Jonesboro](../cities/jonesboro-ar.md) (11), [Fayetteville](../cities/fayetteville-ar.md) (9), [Rogers](../cities/rogers-ar.md) (9), [West Memphis](../cities/west-memphis-ar.md) (7), [Bentonville](../cities/bentonville-ar.md) (6), [Conway](../cities/conway-ar.md) (6), [Searcy](../cities/searcy-ar.md) (6), [Siloam Springs](../cities/siloam-springs-ar.md) (6), [Mountain Home](../cities/mountain-home-ar.md) (5), [Sherwood](../cities/sherwood-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (31), [Fort Smith](../cities/fort-smith-ar.md) (14), [Springdale](../cities/springdale-ar.md) (14), [Batesville](../cities/batesville-ar.md) (13), [Hot Springs](../cities/hot-springs-ar.md) (12), [Fayetteville](../cities/fayetteville-ar.md) (10), [Jonesboro](../cities/jonesboro-ar.md) (10), [Rogers](../cities/rogers-ar.md) (9), [West Memphis](../cities/west-memphis-ar.md) (8), [Searcy](../cities/searcy-ar.md) (7), [Siloam Springs](../cities/siloam-springs-ar.md) (7), [Bentonville](../cities/bentonville-ar.md) (6), [Conway](../cities/conway-ar.md) (6), [Mountain Home](../cities/mountain-home-ar.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist assistants](#physical-therapist-assistants) (76), [Occupational therapists](#occupational-therapists) (71), [Occupational therapy assistants](#occupational-therapy-assistants) (41), [Speech-language pathologists](#speech-language-pathologists) (68)
+Jump to: [Physical therapists](#physical-therapists) (122), [Physical therapist assistants](#physical-therapist-assistants) (77), [Occupational therapists](#occupational-therapists) (70), [Occupational therapy assistants](#occupational-therapy-assistants) (42), [Speech-language pathologists](#speech-language-pathologists) (69)
 
 ## Physical therapists
 
-**123 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.00 and $56.91, with $46.08 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**122 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.00 and $56.91, with $46.08 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,25 +25,22 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Mercy | [Physical Therapist](https://carejobs.now/jobs/mercy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Paris, Waldron and 1 more, AR |  | Nov 20 |
 | Mercy | [Physical Therapist (Fort Smith & Surrounding Areas)](https://carejobs.now/jobs/mercy/physical-therapist-fort-smith-surrounding-areas?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, AR |  | Nov 19 |
 | Mercy | [Physical Therapist Home Health- Fort Smith](https://carejobs.now/jobs/mercy/physical-therapist-home-health-fort-smith?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, AR |  | Nov 5 |
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Fort Smith and 2 more, AR |  | Dec 24 |
-| UnitedHealth Group | [Physical Therapist, Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Forrest City, AR |  | Dec 22 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, Little Rock and 2 more, AR |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Forrest City, AR |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ash Flat, AR |  | Aug 30 |
 | UnitedHealth Group | [Physical Therapist - New Grads Welcome! - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-new-grads-welcome-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Horseshoe Bend, AR | $34.23 to $61.15 per hour | May 15 |
 | UnitedHealth Group | [Physical Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Fordyce, AR | $39.45-$72.32/hr | Dec 24 |
 | UnitedHealth Group | [Physical Therapist - Home Health - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Calico Rock, AR |  | Nov 13 |
+| UnitedHealth Group | [Physical Therapist - Home Health - Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, AR |  | Nov 12 |
 | UnitedHealth Group | [Physical Therapist PT Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, AR | $25.20-$59.17/hr | Oct 6 |
 | UnitedHealth Group | [Physical Therapist - Option of 4 day work week!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-option-of-4-day-work-week?utm_source=github&utm_medium=therapy-jobs-list) | Helena-West Helena, AR |  | Sep 22 |
-| UnitedHealth Group | [Physical Therapist - Home Health - Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, AR |  | Nov 12 |
-| LifePoint Health | [Physical Therapist (PT), Lifepoint Rehabilitation at Jefferson Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-jefferson-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Pine Bluff, AR |  | Dec 9 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at St. Mary's Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-st-mary-s-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Sep 16 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-national-park-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Sep 16 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
+| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Forrest City and 1 more, AR | $57,600-$166,400/yr | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Hot Springs, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-hot-springs-ar?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR | $2,121-$2,541/wk | Dec 26 |
 | Baptist Health (Arkansas) | [Physical Therapist I](https://carejobs.now/jobs/baptist-health-arkansas/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | North Little Rock, Little Rock and 1 more, AR |  | Dec 24 |
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Forrest City and 1 more, AR | $57,600-$166,400/yr | Dec 24 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Batesville, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-batesville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR | $2287/wk | Dec 24 |
 | SERC Physical Therapy | [Physical Therapist - Fayetteville East, AR - Float](https://carejobs.now/jobs/serc-physical-therapy/physical-therapist-fayetteville-east-ar-float?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR | $75,000 - $95,000/year | Dec 23 |
 | Upstream Rehabilitation | [Physical Therapist - Fayetteville East, AR - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-fayetteville-east-ar-float?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR | $75,000 - $95,000/year | Dec 23 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 23 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Batesville, AR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-batesville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR | $2222/wk | Dec 23 |
 | Johnson Regional Medical Center | [Physical Therapist - FT](https://carejobs.now/jobs/johnson-regional-medical-center/physical-therapist-ft?utm_source=github&utm_medium=therapy-jobs-list) | Clarksville, AR |  | Dec 21 |
@@ -52,7 +49,6 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Upstream Rehabilitation | [Physical Therapist - MANA Medical Associates](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-mana-medical-associates?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR | $76,000 - $90,000/year | Dec 18 |
 | Integrity Rehab Group | [Physical Therapist - MANA Medical Associates](https://carejobs.now/jobs/integrity-rehab-group/physical-therapist-mana-medical-associates?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR | $76,000 - $90,000/year | Dec 18 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Hope, AR](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-hope-ar?utm_source=github&utm_medium=therapy-jobs-list) | Hope, AR | $2661.78/wk | Dec 18 |
-| Aegis Therapies | [Physical Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Dec 18 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Hope, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-hope-ar?utm_source=github&utm_medium=therapy-jobs-list) | Hope, AR | $2607/wk | Dec 18 |
 | Carpenter Health Network | [Physical Therapist](https://carejobs.now/jobs/carpenter-health-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, Eureka Springs and 9 more, AR |  | Dec 17 |
@@ -69,22 +65,26 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, AR |  | Dec 16 |
 | Conway Regional Health System | [Physical Therapist - Scherman Heights Ortho](https://carejobs.now/jobs/conway-regional-health-system/physical-therapist-scherman-heights-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Conway, AR |  | Dec 15 |
 | Advantis Medical | [Travel Physical Therapist - Fayetteville, AR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-fayetteville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR | $1966/wk | Dec 15 |
+| EmpowerMe Wellness | [Licensed Physical Therapist (PT)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Maumelle, AR |  | Dec 15 |
+| BrightSpring Health Services | [Physical Therapist/ PT- Outpatient Senior Living](https://carejobs.now/jobs/brightspring-health-services/physical-therapist-pt-outpatient-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 15 |
+| BrightSpring Health Services | [PT / Physical Therapist - Home Health](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Searcy, Little Rock and 2 more, AR |  | Dec 15 |
+| BrightSpring Health Services | [PT / Physical Therapist - Home Health - $15k Sign On](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health-15k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR |  | Dec 15 |
 
 ## Physical therapist assistants
 
-**76 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.50 and $34.94, with $32.55 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**77 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.51 and $34.58, with $33.03 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Siloam Springs Nursing & Rehabilitation | [PTA Physical Therapist Assistant](https://carejobs.now/jobs/siloam-springs-nursing-and-rehabilitation/pta-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Siloam Springs, AR | $32-$35/hr | Dec 29 |
+| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith and Bryant, AR |  | Dec 29 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Batesville, AR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-batesville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR | $1643/wk | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Little Rock, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-little-rock-ar?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR | $1608/wk | Dec 25 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Pine Bluff, AR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-pine-bluff-ar?utm_source=github&utm_medium=therapy-jobs-list) | Pine Bluff, AR | $1643/wk | Dec 24 |
 | Advantis Medical | [Travel Physical Therapy Assistant - West Memphis, AR](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-west-memphis-ar?utm_source=github&utm_medium=therapy-jobs-list) | West Memphis, AR | $1643/wk | Dec 24 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - West Memphis, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-west-memphis-ar?utm_source=github&utm_medium=therapy-jobs-list) | West Memphis, AR | $1636/wk | Dec 24 |
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Texarkana and 2 more, AR | $57,600-$105,000/yr | Dec 23 |
-| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR |  | Dec 21 |
+| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Melbourne, Little Rock and 2 more, AR | $57,600-$105,000/yr | Dec 23 |
 | The Springs of Searcy | [PRN Physical Therapist Assistant](https://carejobs.now/jobs/the-springs-of-searcy/prn-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Searcy, AR |  | Dec 18 |
-| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith and Bryant, AR |  | Dec 18 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Fairfield Bay, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-fairfield-bay-ar?utm_source=github&utm_medium=therapy-jobs-list) | Fairfield Bay, AR | $1636/wk | Dec 18 |
 | Carpenter Health Network | [Physical Therapist Assistant](https://carejobs.now/jobs/carpenter-health-network/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Searcy and Little Rock, AR |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bella Vista, Lonoke and 13 more, AR |  | Dec 17 |
@@ -111,20 +111,21 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | FOX Rehabilitation | [Physical Therapist Assistant - Little Rock, AR](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-little-rock-ar?utm_source=github&utm_medium=therapy-jobs-list) | Arkansas |  | Nov 13 |
 | UnitedHealth Group | [Physical Therapist Assistant (Licensed)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-licensed?utm_source=github&utm_medium=therapy-jobs-list) | Searcy and Cabot, AR |  | Nov 12 |
 | The Springs of Avalon | [PRN PTA](https://carejobs.now/jobs/the-springs-of-avalon/prn-pta?utm_source=github&utm_medium=therapy-jobs-list) | West Memphis, AR |  | Nov 2 |
+| Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR |  | Oct 28 |
 | Cynergy Rehab Group | [Physical Therapist Assistant - Blytheville, AR](https://carejobs.now/jobs/cynergy-rehab-group/physical-therapist-assistant-blytheville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Blytheville, AR |  | Oct 27 |
 | The Springs of Red Oak (2) | [Full Time PTA - Physical Therapy Assistant](https://carejobs.now/jobs/the-springs-of-red-oak-2/full-time-pta-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Oct 16 |
 | Baptist Health (Arkansas) | [Home Health PT Assistant II (PTA)](https://carejobs.now/jobs/baptist-health-arkansas/home-health-pt-assistant-ii-pta?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Oct 15 |
 | LifePoint Health | [Physical Therapy Assistant (PTA) PRN Lifepoint Rehabilitation at Saline Memorial Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn-lifepoint-rehabilitation-at-saline-memorial-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Benton, AR |  | Oct 13 |
-| Siloam Springs Nursing & Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/siloam-springs-nursing-and-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Siloam Springs, AR |  | Oct 10 |
 
 ## Occupational therapists
 
-**71 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $51.76 and $56.50, with $53.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**70 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $51.76 and $54.81, with $53.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, Sherwood and 1 more, AR |  | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Rogers and Fort Smith, AR |  | Dec 29 |
 | LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-national-park-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Dec 28 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sherwood and Jonesboro, AR |  | Dec 28 |
 | The Springs of John Barrow | [Occupational Therapist](https://carejobs.now/jobs/the-springs-of-john-barrow/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, Searcy and 1 more, AR |  | Dec 28 |
 | Baptist Health (Arkansas) | [Occupational Therapist I](https://carejobs.now/jobs/baptist-health-arkansas/occupational-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, North Little Rock and 1 more, AR |  | Dec 24 |
@@ -133,7 +134,6 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Mercy | [Occupational Therapist](https://carejobs.now/jobs/mercy/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lonoke, Hot Springs Village and 9 more, AR |  | Dec 17 |
 | ARMStaffing | [Travel OT Occupational Therapist - Batesville, AR - $2159 Est. Wkly - Batesville, AR](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-batesville-ar-2159-est-wkly-batesville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR | $2159/wk | Dec 17 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Rogers and Fort Smith, AR |  | Dec 16 |
 | EmpowerMe Wellness | [Licensed Occupational Therapist (OT)](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Maumelle, AR |  | Dec 16 |
 | Select Medical | [Occupational Therapist- Per Diem](https://carejobs.now/jobs/select-medical/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springdale, AR |  | Dec 16 |
 | Baptist Health (Arkansas) | [Occupational Therapist Agency](https://carejobs.now/jobs/baptist-health-arkansas/occupational-therapist-agency?utm_source=github&utm_medium=therapy-jobs-list) | Conway, AR |  | Dec 16 |
@@ -146,7 +146,6 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Encompass Health | [Occupational Therapy Team Leader](https://carejobs.now/jobs/encompass-health/occupational-therapy-team-leader?utm_source=github&utm_medium=therapy-jobs-list) | Sherwood, AR |  | Dec 1 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 1 |
 | Springs of Fort Smith | [Occupational Therapist](https://carejobs.now/jobs/springs-of-fort-smith/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, AR |  | Nov 23 |
-| Restore Therapy Services | [Occupational Therapist (Full Time - OT) - Springdale Health & Rehab](https://carejobs.now/jobs/restore-therapy-services/occupational-therapist-full-time-ot-springdale-health-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Springdale, AR |  | Nov 19 |
 | Restore Therapy Services | [Occupational Therapist (Part Time - OT) - Springdale Health & Rehab](https://carejobs.now/jobs/restore-therapy-services/occupational-therapist-part-time-ot-springdale-health-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Springdale, AR |  | Nov 19 |
 | No Limits Pediatric Therapies | [Occupational Therapist - Bentonville, AR](https://carejobs.now/jobs/no-limits-pediatric-therapies/occupational-therapist-bentonville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Bentonville, AR | $45-$62/hr | Nov 13 |
 | Cynergy Rehab Group | [Occupational Therapist: NorthwestArkansas - Rogers, AR](https://carejobs.now/jobs/cynergy-rehab-group/occupational-therapist-northwestarkansas-rogers-ar?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Nov 13 |
@@ -162,14 +161,16 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Baptist Memorial Health Care | [Therapist-Occupational I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-i?utm_source=github&utm_medium=therapy-jobs-list) | Jonesboro, AR |  | Nov 5 |
 | No Limits Pediatric Therapies | [Occupational Therapist (OTR) – PRN - Bentonville, AR](https://carejobs.now/jobs/no-limits-pediatric-therapies/occupational-therapist-otr-prn-bentonville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Bentonville, AR | $55-$75/hr | Nov 1 |
 | CommonSpirit Health | [Occupational Therapist](https://carejobs.now/jobs/commonspirit-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sherwood, Little Rock and 1 more, AR |  | Oct 31 |
-| Therapy Spot | [Occupational Therapist](https://carejobs.now/jobs/therapy-spot/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sherwood, AR | $40-$75/hr | Oct 29 |
+| The Springs of Broadway | [Occupational Therapist](https://carejobs.now/jobs/the-springs-of-broadway/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Memphis, AR |  | Oct 28 |
+| Baptist Health (Arkansas) | [Home Health Occupational Therapist](https://carejobs.now/jobs/baptist-health-arkansas/home-health-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Arkadelphia, AR |  | Oct 26 |
 
 ## Occupational therapy assistants
 
-**41 open in Arkansas. Updated Dec 29, 2026.** The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**42 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.79 and $45.88, with $40.11 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Siloam Springs Nursing & Rehabilitation | [Cota Certified Occupational Therapy Assistant](https://carejobs.now/jobs/siloam-springs-nursing-and-rehabilitation/cota-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Siloam Springs, AR | $32-$35/hr | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Jonesboro, Sherwood and 1 more, AR |  | Dec 28 |
 | The Springs of Searcy | [PRN Occupational Therapist Assistant](https://carejobs.now/jobs/the-springs-of-searcy/prn-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Searcy, AR |  | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lonoke, Hot Springs and 7 more, AR |  | Dec 17 |
@@ -212,16 +213,16 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 
 ## Speech-language pathologists
 
-**68 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $50.93 and $57.86, with $53.75 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**69 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $50.93 and $57.86, with $53.75 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Language Pathologist (SLP) - Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Texarkana, AR | $45.00 to $62.50 per hour | Sep 28 |
 | UnitedHealth Group | [Speech Language Pathologist / Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Crossett, AR | $45.00 to $51.20 per hour | Sep 28 |
-| LifePoint Health | [Speech-Language Pathologist (SLP), PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 28 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
+| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Newport, AR](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-newport-ar?utm_source=github&utm_medium=therapy-jobs-list) | Newport, AR | $1889/wk | Dec 25 |
 | Humana | [Speech Language Pathologist](https://carejobs.now/jobs/humana/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Waldron, AR | $76,900-$152,800/yr | Dec 21 |
-| Advantis Medical | [Travel Speech Language Pathologist - Newport, AR](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-newport-ar?utm_source=github&utm_medium=therapy-jobs-list) | Newport, AR | $1,975-$2,003/wk | Dec 17 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lonoke, Piggott and 16 more, AR |  | Dec 17 |
 | BrightSpring Health Services | [SLP / Speech Language Pathologist - Home Health](https://carejobs.now/jobs/brightspring-health-services/slp-speech-language-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Batesville and De Queen, AR |  | Dec 17 |
 | Miracle Kids Success Academy | [Speech Language Pathologist - Floater - Jonesboro, AR](https://carejobs.now/jobs/miracle-kids-success-academy/speech-language-pathologist-floater-jonesboro-ar?utm_source=github&utm_medium=therapy-jobs-list) | Jonesboro, AR |  | Dec 17 |
@@ -238,6 +239,7 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Mountain Home, AR](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-mountain-home-ar?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, AR | $2367/wk | Dec 8 |
 | Springs Pine Bluff | [Speech Language Pathologist](https://carejobs.now/jobs/springs-pine-bluff/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Pine Bluff, AR |  | Dec 1 |
 | University of Arkansas for Medical Sciences | [Speech Language Pathologist PRN - Inpatient Adults](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/speech-language-pathologist-prn-inpatient-adults?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR | $60/hour | Nov 26 |
+| Advantis Medical | [Travel Speech Language Pathologist - Newport, AR](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-newport-ar?utm_source=github&utm_medium=therapy-jobs-list) | Newport, AR | $2003/wk | Nov 24 |
 | Mercy | [Speech Therapist (Non-Exempt)](https://carejobs.now/jobs/mercy/speech-therapist-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Nov 23 |
 | FOX Rehabilitation | [Speech Language Pathologist – Little Rock, AR](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-little-rock-ar?utm_source=github&utm_medium=therapy-jobs-list) | Arkansas |  | Nov 18 |
 | No Limits Pediatric Therapies | [Updated SLP - Bentonville, AR](https://carejobs.now/jobs/no-limits-pediatric-therapies/updated-slp-bentonville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Bentonville, AR | $45-$62/hr | Nov 17 |
@@ -257,5 +259,4 @@ Jump to: [Physical therapists](#physical-therapists) (123), [Physical therapist 
 | The Springs of Harrison | [Speech Language Pathologist, Full-Time](https://carejobs.now/jobs/the-springs-of-harrison/speech-language-pathologist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Harrison, AR |  | Oct 8 |
 | Creekside at The Springs | [Speech Language Pathologist, PRN SLP](https://carejobs.now/jobs/creekside-at-the-springs/speech-language-pathologist-prn-slp?utm_source=github&utm_medium=therapy-jobs-list) | Yellville, AR |  | Oct 7 |
 | The Springs of Batesville | [Speech Language Pathologist, PRN](https://carejobs.now/jobs/the-springs-of-batesville/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR |  | Oct 7 |
-| Springs Texarkana | [SLP Speech Language Pathologist](https://carejobs.now/jobs/springs-texarkana/slp-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Texarkana, AR |  | Oct 6 |
 

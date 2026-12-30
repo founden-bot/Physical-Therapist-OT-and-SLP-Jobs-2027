@@ -1,24 +1,24 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Omaha, NE (2027)"
-description: "43 open therapy jobs in Omaha, Nebraska, with the pay each posting states. Updated every day."
+description: "44 open therapy jobs in Omaha, Nebraska, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Omaha, NE (2027)
 
-**43 open therapy jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Nebraska: [physical therapists](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**44 open therapy jobs in Omaha, NE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nebraska: [physical therapists](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nebraska](../states/nebraska.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Fairway Landings Senior Living | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/fairway-landings-senior-living/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Fairway Landings Senior Living | [Physical Therapist](https://carejobs.now/jobs/fairway-landings-senior-living/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Fairway Landings Senior Living | [Virtual Speech Therapist](https://carejobs.now/jobs/fairway-landings-senior-living/virtual-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Hillcrest Health & Living | [Weekend Physical Therapist (2 days/month minimum)](https://carejobs.now/jobs/hillcrest-health-and-living/weekend-physical-therapist-2-days-month-minimum?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | Angels Care Home Health | [Physical Therapist - Omaha, NE](https://carejobs.now/jobs/angels-care-home-health/physical-therapist-omaha-ne?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
 | Vetter Senior Living | [Physical Therapist Assistant - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
 | Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
@@ -44,6 +44,7 @@ description: "43 open therapy jobs in Omaha, Nebraska, with the pay each posting
 | Think Whole Person Healthcare | [Physical Therapist / Full-Time](https://carejobs.now/jobs/think-whole-person-healthcare/physical-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 18 |
 | Boys Town | [Bilingual Speech-Language Pathologist (Research)](https://carejobs.now/jobs/boys-town/bilingual-speech-language-pathologist-research?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 17 |
 | Nebraska Medicine | [Physical Therapy Assistant - Casual/PRN](https://carejobs.now/jobs/nebraska-medicine/physical-therapy-assistant-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 13 |
+| Adept Rehab and Nursing of Midtown | [Physical Therapist](https://carejobs.now/jobs/adept-rehab-and-nursing-of-midtown/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | Fairway Landings Senior Living | [Physical Therapist (PT)](https://carejobs.now/jobs/fairway-landings-senior-living/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | UnitedHealth Group | [OT Assistant - Part Time](https://carejobs.now/jobs/unitedhealth-group/ot-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | $24.45 - $36.67 hourly | Nov 6 |
 | CommonSpirit Health | [Speech Language Pathologist](https://carejobs.now/jobs/commonspirit-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $34-$77.42/hr | Oct 28 |
@@ -53,6 +54,6 @@ description: "43 open therapy jobs in Omaha, Nebraska, with the pay each posting
 | Sanford Health | [Occupational Therapist - Skilled Nursing - Home Health](https://carejobs.now/jobs/sanford-health/occupational-therapist-skilled-nursing-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $32.50 - $52.00/hour | Oct 15 |
 | Vetter Senior Living | [Home Health Speech Therapist](https://carejobs.now/jobs/vetter-senior-living/home-health-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 14 |
 | Boys Town | [Staff Speech Language Pathologist (Clinical)](https://carejobs.now/jobs/boys-town/staff-speech-language-pathologist-clinical?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 7 |
-| Nebraska Methodist Health System | [Speech Language Pathologist - Weekend PRN/Casual - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/speech-language-pathologist-weekend-prn-casual-days?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 28 |
+| Nebraska Methodist Health System | [Speech Language Pathologist - Weekend PRN/Casual - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/speech-language-pathologist-weekend-prn-casual-days?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 6 |
 | Nebraska Medicine | [Inpatient Physical Therapy Assistant - casual/PRN](https://carejobs.now/jobs/nebraska-medicine/inpatient-physical-therapy-assistant-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 3 |
 | Avera Health | [Occupational Therapist (OT) OR Physical Therapist (PT) / Outpatient Lymphedema](https://carejobs.now/jobs/avera-health/occupational-therapist-ot-or-physical-therapist-pt-outpatient-lymphedema?utm_source=github&utm_medium=therapy-jobs-list) | $30.75 - $53.75/hour | Aug 20 |

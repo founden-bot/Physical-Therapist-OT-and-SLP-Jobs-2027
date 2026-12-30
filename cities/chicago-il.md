@@ -1,20 +1,19 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Chicago, IL (2027)"
-description: "16 open therapy jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "15 open therapy jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Chicago, IL (2027)
 
-**16 open therapy jobs in Chicago, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Illinois: [physical therapists](https://carejobs.now/occupations/physical-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/illinois?utm_source=github&utm_medium=therapy-jobs-list).
+**15 open therapy jobs in Chicago, IL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Illinois: [physical therapists](https://carejobs.now/occupations/physical-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/illinois?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Illinois](../states/illinois.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | InHome Therapy | [Occupational Therapist, OT](https://carejobs.now/jobs/inhome-therapy/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
-| InHome Therapy | [Speech Language Pathologist, SLP](https://carejobs.now/jobs/inhome-therapy/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Lumiere Children's Therapy | [Occupational Therapy Assistant OTA](https://carejobs.now/jobs/lumiere-childrens-therapy/occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Shirley Ryan AbilityLab | [Physical Therapist - Adults- DayRehab](https://carejobs.now/jobs/shirley-ryan-abilitylab/physical-therapist-adults-dayrehab?utm_source=github&utm_medium=therapy-jobs-list) | $82,800.00/year | Dec 28 |
 | Addus HomeCare | [Physical Therapist](https://carejobs.now/jobs/addus-homecare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |

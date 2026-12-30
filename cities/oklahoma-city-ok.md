@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Oklahoma City, OK (2027)"
-description: "52 open therapy jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "56 open therapy jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Oklahoma City, OK (2027)
 
-**52 open therapy jobs in Oklahoma City, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**56 open therapy jobs in Oklahoma City, OK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All therapy jobs](../README.md)
 
@@ -24,6 +24,10 @@ description: "52 open therapy jobs in Oklahoma City, Oklahoma, with the pay each
 | Mercy | [Physical Therapy Assistant- Outpatient PRN (Crimson Spire)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-outpatient-prn-crimson-spire?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 14 |
 | Mercy | [Pelvic Floor Physical Therapist - Outpatient (Crimson Spire)](https://carejobs.now/jobs/mercy/pelvic-floor-physical-therapist-outpatient-crimson-spire?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 11 |
 | ARMStaffing | [Travel OT Occupational Therapist - Oklahoma City, OK - $2859 Est. Wkly - Oklahoma City, OK](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-oklahoma-city-ok-2859-est-wkly-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2859/wk | Dec 29 |
+| INTEGRIS Health | [Physical Therapist / PT](https://carejobs.now/jobs/integris-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) Mercy Rehab North](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-mercy-rehab-north?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2764.38/wk | Dec 29 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2807/wk | Dec 29 |
 | Advantis Medical | [Travel Occupational Therapist - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2,206-$2,943/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2,198-$2,961/wk | Dec 28 |
 | Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
@@ -34,7 +38,6 @@ description: "52 open therapy jobs in Oklahoma City, Oklahoma, with the pay each
 | TRS Healthcare | [Travel Occupational Therapist - Clinic/Outpatient - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-clinic-outpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2,956-$3,782/wk | Dec 23 |
 | Ignite Medical Resorts | [Certified Occupational Therapy Assistant Part Time](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapy-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | $35-$40/hr | Dec 22 |
 | SSM Health | [Occupational Therapy Assistant Certified](https://carejobs.now/jobs/ssm-health/occupational-therapy-assistant-certified?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
-| SSM Health | [Occupational Therapist](https://carejobs.now/jobs/ssm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist SNF - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-snf-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $1400/wk | Dec 17 |
 | Legacy Healthcare Services | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/legacy-healthcare-services/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | $25-$41/hr | Dec 17 |
 | Legacy Healthcare Services | [Physical Therapist (PT)](https://carejobs.now/jobs/legacy-healthcare-services/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
@@ -51,6 +54,7 @@ description: "52 open therapy jobs in Oklahoma City, Oklahoma, with the pay each
 | INTEGRIS Health | [Occupational Therapist - Acute/Inpatient Therapy Float Pool](https://carejobs.now/jobs/integris-health/occupational-therapist-acute-inpatient-therapy-float-pool?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 11 |
 | Select Medical | [Speech Language Pathologist](https://carejobs.now/jobs/select-medical/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |
 | Upstream Rehabilitation | [Physical Therapist Assistant - Float OKC](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant-float-okc?utm_source=github&utm_medium=therapy-jobs-list) | $27.00 - $36.00/hour | Dec 8 |
+| SSM Health | [Occupational Therapist](https://carejobs.now/jobs/ssm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 5 |
 | Advantis Medical | [Travel Speech Language Pathologist - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2443/wk | Dec 4 |
 | Select Medical | [Certified Occupational Therapist Assistant (COTA) - PRN](https://carejobs.now/jobs/select-medical/certified-occupational-therapist-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | $33-$40/hr | Dec 3 |
 | Select Medical | [Occupational Therapist-Full-time](https://carejobs.now/jobs/select-medical/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |

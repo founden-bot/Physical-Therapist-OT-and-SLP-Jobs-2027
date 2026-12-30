@@ -5,14 +5,15 @@ description: "Open therapy jobs at Cornerstone Rehab, with the pay each posting 
 
 # Cornerstone Rehab: therapy jobs (2027)
 
-**7 open therapy jobs at Cornerstone Rehab on this list. Updated Dec 29, 2026.** [Cornerstone Rehab on CareJobs.Now](https://carejobs.now/employers/cornerstone-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Cornerstone Rehab on this list. Updated Dec 30, 2026.** [Cornerstone Rehab on CareJobs.Now](https://carejobs.now/employers/cornerstone-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Physical Therapist, PT - Somerset, KY](https://carejobs.now/jobs/cornerstone-rehab/physical-therapist-pt-somerset-ky?utm_source=github&utm_medium=therapy-jobs-list) | Somerset, KY |  | Dec 29 |
 | [Physical Therapist, PT – PRN - Hudson, OH](https://carejobs.now/jobs/cornerstone-rehab/physical-therapist-pt-prn-hudson-oh?utm_source=github&utm_medium=therapy-jobs-list) | Hudson, OH |  | Dec 28 |
 | [Physical Therapy Assistant, PTA, LPTA – PRN - Bowling Green, KY](https://carejobs.now/jobs/cornerstone-rehab/physical-therapy-assistant-pta-lpta-prn-bowling-green-ky?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY |  | Dec 28 |
 | [Physical Therapist, PT – PRN - Corbin, KY](https://carejobs.now/jobs/cornerstone-rehab/physical-therapist-pt-prn-corbin-ky?utm_source=github&utm_medium=therapy-jobs-list) | Corbin, KY |  | Dec 23 |

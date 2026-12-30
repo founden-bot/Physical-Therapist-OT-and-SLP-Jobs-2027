@@ -5,14 +5,15 @@ description: "Open therapy jobs at Sanford Health, with the pay each posting sta
 
 # Sanford Health: therapy jobs (2027)
 
-**42 open therapy jobs at Sanford Health on this list. Updated Dec 29, 2026.** [Sanford Health on CareJobs.Now](https://carejobs.now/employers/sanford-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**44 open therapy jobs at Sanford Health on this list. Updated Dec 30, 2026.** [Sanford Health on CareJobs.Now](https://carejobs.now/employers/sanford-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Thief River Falls, Bemidji and 2 more, MN |  | Dec 29 |
 | [Physical Therapist - Home Health and Skilled Nursing - FT](https://carejobs.now/jobs/sanford-health/physical-therapist-home-health-and-skilled-nursing-ft?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $37.50 - $62.00/hour | Dec 24 |
 | [Physical Therapist Assistant - Home Health and Skilled Nursing - FT](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-home-health-and-skilled-nursing-ft?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $24.00 - $38.50/hour | Dec 24 |
 | [Occupational Therapist / Full-Time](https://carejobs.now/jobs/sanford-health/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Waukon and St. Ansgar, IA |  | Dec 23 |
@@ -30,6 +31,7 @@ description: "Open therapy jobs at Sanford Health, with the pay each posting sta
 | [Physical Therapist - Skilled Nursing - Home Health - Full Time](https://carejobs.now/jobs/sanford-health/physical-therapist-skilled-nursing-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Syracuse, Auburn and 3 more, NE | $37.50 - $62.00/hour | Dec 8 |
 | [Physical Therapist Assistant - Skilled Nursing - Full Time](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-skilled-nursing-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Inver Grove Heights and Stillwater, MN | $26.00 - $38.50/hour | Dec 8 |
 | [Speech Therapist - Aberdeen Medical Center / PRN](https://carejobs.now/jobs/sanford-health/speech-therapist-aberdeen-medical-center-prn?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, SD | $36.00 - $46.50/hour | Dec 7 |
+| [Speech Language Pathologist ( SLP ) - FT](https://carejobs.now/jobs/sanford-health/speech-language-pathologist-slp-ft?utm_source=github&utm_medium=therapy-jobs-list) | Eau Claire and Rice Lake, WI | $35.00 - $52.00/hour | Dec 3 |
 | [Occupational Therapist](https://carejobs.now/jobs/sanford-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $31.00 - $46.50/hour | Nov 23 |
 | [Physical Therapist - Outpatient Neuro](https://carejobs.now/jobs/sanford-health/physical-therapist-outpatient-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $33-$52/hr | Nov 20 |
 | [Certified Occupational Therapy Assistant - Bagley Medical Center](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-bagley-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Bagley, MN | $20.50 - $33.00/hour | Nov 17 |
@@ -37,7 +39,7 @@ description: "Open therapy jobs at Sanford Health, with the pay each posting sta
 | [Physical Therapist - Full Time](https://carejobs.now/jobs/sanford-health/physical-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Beatrice, NE |  | Nov 12 |
 | [Physical Therapist Assistant - Long Term Care - PRN](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-long-term-care-prn?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $24.00 - $38.50/hour | Nov 12 |
 | [Physical Therapist Assistant- Bagley Medical Center](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-bagley-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Bagley, MN | $20.50 - $33.00/hour | Nov 6 |
-| [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wahpeton, Dickinson and 3 more, ND |  | Nov 3 |
+| [Physical Therapist Assistant - Full Time](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | St. Ansgar and Estherville, IA |  | Nov 4 |
 | [Speech Therapist - Inpatient](https://carejobs.now/jobs/sanford-health/speech-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $32.00 - $46.50/hour | Nov 2 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Bemidji, MN | $23.39 - $31.34/hour | Oct 22 |
 | [Certified Occupational Therapy Assistant (COTA) - Home Health](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE | $24.00 - $38.50/hour | Oct 19 |

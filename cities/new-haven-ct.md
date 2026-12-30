@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in New Haven, CT (2027)"
-description: "15 open therapy jobs in New Haven, Connecticut, with the pay each posting states. Updated every day."
+description: "14 open therapy jobs in New Haven, Connecticut, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in New Haven, CT (2027)
 
-**15 open therapy jobs in New Haven, CT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**14 open therapy jobs in New Haven, CT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Connecticut](../states/connecticut.md) · [All therapy jobs](../README.md)
 
@@ -26,5 +26,4 @@ description: "15 open therapy jobs in New Haven, Connecticut, with the pay each 
 | Advanced Center for Nursing and Rehabilitation | [Physical Therapy Assistant, FT or PTE](https://carejobs.now/jobs/advanced-center-for-nursing-and-rehabilitation/physical-therapy-assistant-ft-or-pte?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 29 |
 | UniversaCare | [Occupational Therapist](https://carejobs.now/jobs/universacare/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 29 |
 | Evolve Therapy Services | [Speech Language Pathologist (In House Therapy Team) PRN](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-in-house-therapy-team-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
-| AW Holdings | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/aw-holdings/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 20 |
 | Yale New Haven Health | [COTA - Certified Occupational Therapy Assistant](https://carejobs.now/jobs/yale-new-haven-health/cota-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $20.92-$42.68/hr | Jul 27 |

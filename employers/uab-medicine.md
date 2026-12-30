@@ -5,9 +5,9 @@ description: "Open therapy jobs at UAB Medicine, with the pay each posting state
 
 # UAB Medicine: therapy jobs (2027)
 
-**9 open therapy jobs at UAB Medicine on this list. Updated Dec 29, 2026.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**9 open therapy jobs at UAB Medicine on this list. Updated Dec 30, 2026.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 

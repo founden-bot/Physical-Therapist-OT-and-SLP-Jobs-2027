@@ -7,17 +7,17 @@ description: "557 open therapy jobs in Oklahoma, at Mercy, Cross Country Healthc
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (52), [Tulsa](../cities/tulsa-ok.md) (26), [Ada](../cities/ada-ok.md) (13), [Ardmore](../cities/ardmore-ok.md) (13), [Lawton](../cities/lawton-ok.md) (11), [Norman](../cities/norman-ok.md) (11), [Broken Arrow](../cities/broken-arrow-ok.md) (10), [Bartlesville](../cities/bartlesville-ok.md) (9), [Ponca City](../cities/ponca-city-ok.md) (9), [Shawnee](../cities/shawnee-ok.md) (9), [Edmond](../cities/edmond-ok.md) (8), [Muskogee](../cities/muskogee-ok.md) (7), [Owasso](../cities/owasso-ok.md) (7), [Claremore](../cities/claremore-ok.md) (6), [Stillwater](../cities/stillwater-ok.md) (6), [Stroud](../cities/stroud-ok.md) (5)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (56), [Tulsa](../cities/tulsa-ok.md) (25), [Ardmore](../cities/ardmore-ok.md) (13), [Norman](../cities/norman-ok.md) (12), [Ada](../cities/ada-ok.md) (11), [Lawton](../cities/lawton-ok.md) (11), [Bartlesville](../cities/bartlesville-ok.md) (10), [Broken Arrow](../cities/broken-arrow-ok.md) (10), [Edmond](../cities/edmond-ok.md) (9), [Shawnee](../cities/shawnee-ok.md) (9), [Ponca City](../cities/ponca-city-ok.md) (8), [Claremore](../cities/claremore-ok.md) (7), [Owasso](../cities/owasso-ok.md) (7), [Muskogee](../cities/muskogee-ok.md) (5), [Stillwater](../cities/stillwater-ok.md) (5), [Stroud](../cities/stroud-ok.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist assistants](#physical-therapist-assistants) (112), [Occupational therapists](#occupational-therapists) (118), [Occupational therapy assistants](#occupational-therapy-assistants) (57), [Speech-language pathologists](#speech-language-pathologists) (94)
+Jump to: [Physical therapists](#physical-therapists) (178), [Physical therapist assistants](#physical-therapist-assistants) (112), [Occupational therapists](#occupational-therapists) (117), [Occupational therapy assistants](#occupational-therapy-assistants) (57), [Speech-language pathologists](#speech-language-pathologists) (93)
 
 ## Physical therapists
 
-**176 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.59 and $52.19, with $46.87 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**178 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.59 and $52.19, with $46.87 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -30,22 +30,26 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | Mercy | [Pelvic Health Physical Therapist - Outpatient, Full Time Sign On (Love's)](https://carejobs.now/jobs/mercy/pelvic-health-physical-therapist-outpatient-full-time-sign-on-love-s?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 14 |
 | Mercy | [Pelvic Floor Physical Therapist - Outpatient (Crimson Spire)](https://carejobs.now/jobs/mercy/pelvic-floor-physical-therapist-outpatient-crimson-spire?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 11 |
 | Mercy | [Physical Therapist (Outpatient Therapy - Ardmore, OK) $20K SIGN ON BONUS!!](https://carejobs.now/jobs/mercy/physical-therapist-outpatient-therapy-ardmore-ok-20k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Jul 24 |
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, Stroud and 2 more, OK |  | Dec 24 |
-| UnitedHealth Group | [Physical Therapist, Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Woodward, OK |  | Dec 22 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, Norman and 5 more, OK |  | Dec 28 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, Stroud and 2 more, OK |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Woodward, OK |  | Oct 24 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Claremore, Norman and 5 more, OK |  | Dec 30 |
+| INTEGRIS Health | [Physical Therapist / PT](https://carejobs.now/jobs/integris-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, Edmond and 5 more, OK |  | Dec 29 |
+| Upstream Rehabilitation | [Physical Therapist - Outpatient](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Purcell and Pryor, OK | $78,000-$95,000/yr | Dec 29 |
+| LifePoint Health | [Physical Therapist (PT) Mercy Rehab North](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-mercy-rehab-north?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2764.38/wk | Dec 29 |
+| Elara Caring | [Physical Therapist](https://carejobs.now/jobs/elara-caring/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, Purcell and 2 more, OK |  | Dec 29 |
+| SSM Health | [Physical Therapist](https://carejobs.now/jobs/ssm-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seminole, Shawnee and 2 more, OK |  | Dec 29 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2807/wk | Dec 29 |
 | VitalCaring | [Physical Therapist PT](https://carejobs.now/jobs/vitalcaring/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, Woodward and 1 more, OK |  | Dec 28 |
 | Ascension | [Physical Therapist](https://carejobs.now/jobs/ascension/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, Broken Arrow and 1 more, OK |  | Dec 28 |
-| Aegis Therapies | [Physical Therapist / PT - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Blackwell, Stillwater and 1 more, OK |  | Dec 28 |
 | UnitedHealth Group | [Physical Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, OK | $39.45-$72.32/hr | Dec 24 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK | $2071/wk | Dec 23 |
 | State of OK JD McCarty Center | [Pediatric Physical Therapist](https://carejobs.now/jobs/state-of-ok-jd-mccarty-center/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Norman, OK | $70000/yr | Dec 23 |
 | Stillwater Medical | [Physical Therapist, Outpatient](https://carejobs.now/jobs/stillwater-medical/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Stillwater, OK |  | Dec 23 |
 | UnitedHealth Group | [Physical Therapist PRN](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Claremore, OK | $28-$65.74/hr | Dec 23 |
 | Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) | OKC West, OK |  | Dec 22 |
-| SSM Health | [Physical Therapist](https://carejobs.now/jobs/ssm-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seminole, Shawnee and 2 more, OK |  | Dec 22 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Tulsa, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK | $2,207-$2,327/wk | Dec 22 |
 | Angels Care Home Health | [Physical Therapist - Tahlequah, OK](https://carejobs.now/jobs/angels-care-home-health/physical-therapist-tahlequah-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tahlequah, OK |  | Dec 21 |
-| Elara Caring | [Physical Therapist](https://carejobs.now/jobs/elara-caring/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, Purcell and 2 more, OK |  | Dec 21 |
 | ARMStaffing | [Travel PT Physical Therapist - Pryor, OK - $1959 Est. Wkly - Pryor, OK](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-pryor-ok-1959-est-wkly-pryor-ok?utm_source=github&utm_medium=therapy-jobs-list) | Pryor, OK | $1959/wk | Dec 19 |
 | Aegis Therapies | [Physical Therapist / PT - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 18 |
 | LifePoint Health | [Physical Therapist (PT) PRN Mercy Rehab North](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-mercy-rehab-north?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 17 |
@@ -65,23 +69,19 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, Sallisaw and 1 more, OK |  | Dec 16 |
 | Angels Care Home Health | [Physical Therapist - Broken Arrow, OK](https://carejobs.now/jobs/angels-care-home-health/physical-therapist-broken-arrow-ok?utm_source=github&utm_medium=therapy-jobs-list) | Broken Arrow, OK |  | Dec 15 |
-| Angels Care Home Health | [Physical Therapist - Ponca City, OK](https://carejobs.now/jobs/angels-care-home-health/physical-therapist-ponca-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 15 |
-| Ascension | [Physical Therapist Outpatient](https://carejobs.now/jobs/ascension/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Dec 14 |
-| Elara Caring | [Physical Therapist PRN](https://carejobs.now/jobs/elara-caring/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Enid and Randlett, OK |  | Dec 14 |
-| Mercy | [Outpatient Physical Therapist - Full Time (I-35/Edmond)](https://carejobs.now/jobs/mercy/outpatient-physical-therapist-full-time-i-35-edmond?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma |  | Dec 14 |
 
 ## Physical therapist assistants
 
-**112 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.47 and $34.63, with $31.50 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**112 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.47 and $34.63, with $31.50 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Physical Therapy Assistant (PRN) Ardmore](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Nov 13 |
 | Mercy | [Physical Therapy Assistant - FT Outpatient Therapy (Ardmore, OK)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-ft-outpatient-therapy-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Nov 9 |
 | Mercy | [Physical Therapy Assistant- Outpatient PRN (Crimson Spire)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-outpatient-prn-crimson-spire?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 14 |
-| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Claremore and Stroud, OK |  | Dec 18 |
+| UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Claremore and Stroud, OK |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist Assistant - 5K Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-5k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $25.20 - $37.80 hourly | Nov 5 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Moore, Ada and 2 more, OK |  | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Norman, Moore and 2 more, OK |  | Dec 29 |
 | Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | Compassus | [Physical Therapist Assistant PTA Home Health](https://carejobs.now/jobs/compassus/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Dec 23 |
 | ARMStaffing | [Travel PTA Physical Therapist Assistant - Lawton, OK - $1312 Est. Wkly - Lawton, OK](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-lawton-ok-1312-est-wkly-lawton-ok?utm_source=github&utm_medium=therapy-jobs-list) | Lawton, OK | $1312.8/wk | Dec 23 |
@@ -123,7 +123,7 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 
 ## Occupational therapists
 
-**118 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $54.86 and $63.00, with $56.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**117 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $54.86 and $63.00, with $56.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -133,16 +133,17 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | Mercy | [Acute Therapy - Occupational Therapist (Flex)](https://carejobs.now/jobs/mercy/acute-therapy-occupational-therapist-flex?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 21 |
 | Mercy | [Occupational Therapist - Full Time Acute Care Sign On](https://carejobs.now/jobs/mercy/occupational-therapist-full-time-acute-care-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 21 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, Oklahoma City and 1 more, OK |  | Dec 28 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Owasso and Broken Arrow, OK |  | Dec 29 |
+| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Dec 29 |
+| Ignite Medical Resorts | [Occupational Therapist PRN](https://carejobs.now/jobs/ignite-medical-resorts/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Norman, OK | $45-$60/hr | Dec 29 |
 | ARMStaffing | [Travel OT Occupational Therapist - Oklahoma City, OK - $2859 Est. Wkly - Oklahoma City, OK](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-oklahoma-city-ok-2859-est-wkly-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2859/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2,198-$2,961/wk | Dec 28 |
 | Advantis Medical | [Travel Occupational Therapist - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2,206-$2,943/wk | Dec 28 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2,186-$2,913/wk | Dec 28 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Owasso and Broken Arrow, OK |  | Dec 28 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Ada, OK](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1,277-$2,367/wk | Dec 26 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Ardmore, OK](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK | $2121/wk | Dec 26 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2,127-$3,007/wk | Dec 26 |
 | LifePoint Health | [Occupational Therapist (OT) Mercy Rehab North](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-mercy-rehab-north?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 23 |
-| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Dec 23 |
 | TRS Healthcare | [Travel Occupational Therapist - Clinic/Outpatient - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-clinic-outpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2,956-$3,782/wk | Dec 23 |
 | SSM Health | [Occupational Therapist, Continuum of Care](https://carejobs.now/jobs/ssm-health/occupational-therapist-continuum-of-care?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 23 |
 | Aegis Therapies | [Occupational Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Shawnee, OK |  | Dec 22 |
@@ -151,7 +152,6 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | ARMStaffing | [Travel OT Occupational Therapist - Waurika, OK - $2319 Est. Wkly - Waurika, OK](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-waurika-ok-2319-est-wkly-waurika-ok?utm_source=github&utm_medium=therapy-jobs-list) | Waurika, OK | $2319/wk | Dec 20 |
 | Aegis Therapies | [Occupational Therapist / OT - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Guthrie and Blackwell, OK |  | Dec 18 |
 | ARMStaffing | [Travel OT Occupational Therapist - Duncan, OK - $2259 Est. Wkly - Duncan, OK](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-duncan-ok-2259-est-wkly-duncan-ok?utm_source=github&utm_medium=therapy-jobs-list) | Duncan, OK | $2259/wk | Dec 18 |
-| SSM Health | [Occupational Therapist](https://carejobs.now/jobs/ssm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, Shawnee and 1 more, OK |  | Dec 18 |
 | Jackson County Memorial Hospital Authority | [Occupational Therapist](https://carejobs.now/jobs/jackson-county-memorial-hospital-authority/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Altus, OK |  | Dec 17 |
 | INTEGRIS Health | [Occupational Therapist](https://carejobs.now/jobs/integris-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma |  | Dec 17 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Stroud, Wewoka and 7 more, OK |  | Dec 17 |
@@ -166,21 +166,21 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | PT Solutions | [PRN Occupational Therapist - Acute Care](https://carejobs.now/jobs/pt-solutions/prn-occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Claremore and Pryor, OK | $45-$65/hr | Dec 12 |
 | INTEGRIS Health | [Occupational Therapist - Acute/Inpatient Therapy Float Pool](https://carejobs.now/jobs/integris-health/occupational-therapist-acute-inpatient-therapy-float-pool?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Ardmore, OK](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK | $2185.5/wk | Dec 11 |
+| SSM Health | [Occupational Therapist](https://carejobs.now/jobs/ssm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, Shawnee and 1 more, OK |  | Dec 5 |
 | Shanadoa Home Health | [Occupational Therapist - PRN](https://carejobs.now/jobs/shanadoa-home-health/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK | $60-$85/hr | Dec 3 |
 | Select Medical | [Occupational Therapist-Full-time](https://carejobs.now/jobs/select-medical/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 3 |
 | INTEGRIS Health | [Occupational Therapist / OT](https://carejobs.now/jobs/integris-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Edmond, Oklahoma City and 2 more, OK |  | Dec 2 |
-| Ignite Medical Resorts | [Occupational Therapist PRN](https://carejobs.now/jobs/ignite-medical-resorts/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Norman, OK | $45-$60/hr | Dec 2 |
 | Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Claremore, OK |  | Dec 1 |
 
 ## Occupational therapy assistants
 
-**57 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.00 and $36.50, with $35.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**57 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.00 and $36.50, with $35.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Cert Occupational Therapy Assistant (PRN) Ardmore, OK](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-prn-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Jul 7 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Blackwell, Shawnee and 1 more, OK |  | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Owasso and Broken Arrow, OK |  | Dec 28 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Blackwell, Shawnee and 1 more, OK |  | Dec 28 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Lawton, OK](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-lawton-ok?utm_source=github&utm_medium=therapy-jobs-list) | Lawton, OK | $1489/wk | Dec 27 |
 | Ignite Medical Resorts | [Certified Occupational Therapy Assistant Part Time](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapy-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $35-$40/hr | Dec 22 |
 | LifePoint Health | [Certified Occupational Therapist Assistant, (COTA) Lifepoint Rehabilitation at Cornerstone Specialty Hospitals](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-lifepoint-rehabilitation-at-cornerstone?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, OK |  | Dec 22 |
@@ -222,17 +222,15 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 
 ## Speech-language pathologists
 
-**94 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $50.00 and $63.13, with $55.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**93 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $51.88 and $63.13, with $55.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Speech Therapist (Part-time) Ardmore, OK](https://carejobs.now/jobs/mercy/speech-therapist-part-time-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Dec 2 |
 | Mercy | [Speech Therapist (PRN) Ardmore](https://carejobs.now/jobs/mercy/speech-therapist-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Aug 4 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 23 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Mercy Hospital Ada](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-mercy-hospital-ada?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK |  | Nov 19 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Cornerstone Specialty Hospitals](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-cornerstone-specialty-hospitals?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, OK |  | Nov 11 |
+| Ascension | [Speech Language Pathologist Acute](https://carejobs.now/jobs/ascension/speech-language-pathologist-acute?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK | $36.69-$59.30/hr | Dec 29 |
 | Ascension | [Speech Language Pathologist](https://carejobs.now/jobs/ascension/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK |  | Dec 28 |
-| Ignite Medical Resorts | [Speech Language Pathologist PRN](https://carejobs.now/jobs/ignite-medical-resorts/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK | $45-$55/hr | Dec 24 |
 | VitalCaring | [HH Speech Therapist SLP](https://carejobs.now/jobs/vitalcaring/hh-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Woodward and Clinton, OK |  | Dec 22 |
 | Angels Care Home Health | [Speech Language Pathologist - Tahlequah, OK](https://carejobs.now/jobs/angels-care-home-health/speech-language-pathologist-tahlequah-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tahlequah, OK |  | Dec 21 |
 | Aegis Therapies | [Speech Language Pathologist CCC - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-ccc-prn?utm_source=github&utm_medium=therapy-jobs-list) | Shawnee and Ponca City, OK |  | Dec 18 |
@@ -241,7 +239,7 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Ada, OK - $2339 Est. Wkly - Ada, OK](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-ada-ok-2339-est-wkly-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $2339/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist Outpatient - Ada, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $2286/wk | Dec 17 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, Seminole and 10 more, OK |  | Dec 17 |
-| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Ada, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1,670-$1,882/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Ada, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1882/wk | Dec 17 |
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grove and Stroud, OK |  | Dec 17 |
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) PRN or Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-prn-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, OK |  | Dec 16 |
@@ -251,21 +249,22 @@ Jump to: [Physical therapists](#physical-therapists) (176), [Physical therapist 
 | Angels Care Home Health | [Speech Language Pathologist - Ponca City, OK](https://carejobs.now/jobs/angels-care-home-health/speech-language-pathologist-ponca-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 15 |
 | One Therapy Network | [Afternoon Pediatric Speech-Language Pathologist](https://carejobs.now/jobs/one-therapy-network/afternoon-pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $31-$36 per billable hour | Dec 15 |
 | Therapitas | [Afternoon Pediatric Speech-Language Pathologist](https://carejobs.now/jobs/therapitas/afternoon-pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $32-$36 per billable hour | Dec 15 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Ada, OK](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1,812-$2,072/wk | Dec 15 |
 | Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Boswell and Weatherford, OK |  | Dec 14 |
 | INTEGRIS Health | [Speech Pathologist - Physical Medicine](https://carejobs.now/jobs/integris-health/speech-pathologist-physical-medicine?utm_source=github&utm_medium=therapy-jobs-list) | Edmond, OK |  | Dec 11 |
 | Stillwater Medical | [Speech Therapist, Home Health](https://carejobs.now/jobs/stillwater-medical/speech-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Stillwater, OK |  | Dec 11 |
-| Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Muskogee, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-muskogee-ok?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, OK | $2393/wk | Dec 10 |
 | SSM Health | [Speech Language Pathologist](https://carejobs.now/jobs/ssm-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Shawnee, OK |  | Dec 10 |
 | PT Solutions | [PRN Speech-Language Pathologist - Acute Care](https://carejobs.now/jobs/pt-solutions/prn-speech-language-pathologist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Owasso and Claremore, OK | $45-$75/hr | Dec 9 |
 | Select Medical | [Speech Language Pathologist](https://carejobs.now/jobs/select-medical/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 8 |
 | Advantis Medical | [Travel Speech Language Pathologist - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2443/wk | Dec 4 |
 | RehabVisions | [Speech Language Pathologist](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | McAlester, Eufaula and 1 more, OK |  | Dec 4 |
 | Shanadoa Home Health | [Speech Therapist - PRN](https://carejobs.now/jobs/shanadoa-home-health/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Pawhuska, OK | $60-$85/hr | Dec 3 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Ada, OK](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-ada-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1812/wk | Dec 3 |
+| Ignite Medical Resorts | [Speech Language Pathologist PRN](https://carejobs.now/jobs/ignite-medical-resorts/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK | $45-$60/hr | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lawton, Norman and 3 more, OK |  | Dec 1 |
 | Ignite Medical Resorts | [Speech Language Pathologist Part Time/PRN](https://carejobs.now/jobs/ignite-medical-resorts/speech-language-pathologist-part-time-prn?utm_source=github&utm_medium=therapy-jobs-list) | Norman, OK | $48-$60/hr | Dec 1 |
 | Universal Health Services | [Speech Language Pathologist-Clinical Year-FT-Acute Care](https://carejobs.now/jobs/universal-health-services/speech-language-pathologist-clinical-year-ft-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Enid, OK |  | Nov 30 |
 | E-Therapy | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/e-therapy/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma |  | Nov 25 |
 | Quest Pediatric Therapy | [SLP -OKC FT and PT](https://carejobs.now/jobs/quest-pediatric-therapy/slp-okc-ft-and-pt?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Nov 23 |
 | PAM Health | [Speech Language Pathologist (SLP) - PRN Days / Tulsa LTACH](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-days-tulsa-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Nov 21 |
+| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Mercy Hospital Ada](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-mercy-hospital-ada?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK |  | Nov 19 |
 

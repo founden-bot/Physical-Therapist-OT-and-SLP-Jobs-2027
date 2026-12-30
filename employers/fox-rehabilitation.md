@@ -5,14 +5,18 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 
 # FOX Rehabilitation: therapy jobs (2027)
 
-**140 open therapy jobs at FOX Rehabilitation on this list. Updated Dec 29, 2026.** [FOX Rehabilitation on CareJobs.Now](https://carejobs.now/employers/fox-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**140 open therapy jobs at FOX Rehabilitation on this list. Updated Dec 30, 2026.** [FOX Rehabilitation on CareJobs.Now](https://carejobs.now/employers/fox-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Occupational Therapist - Crofton, MD](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-crofton-md?utm_source=github&utm_medium=therapy-jobs-list) | Greater Odenton, MD |  | Dec 29 |
+| [Occupational Therapist - San Mateo, CA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-san-mateo-ca?utm_source=github&utm_medium=therapy-jobs-list) | San Mateo, CA |  | Dec 29 |
+| [Occupational Therapist Assistant - Jefferson, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-jefferson-wi?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson, WI | $21.63 - $31.25/hour | Dec 29 |
+| [Physical Therapist Assistant - Stoughton, WI](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-stoughton-wi?utm_source=github&utm_medium=therapy-jobs-list) | Stoughton, WI | $21.63 - $31.25/hour | Dec 29 |
 | [COTA - Akron, OH](https://carejobs.now/jobs/fox-rehabilitation/cota-akron-oh?utm_source=github&utm_medium=therapy-jobs-list) | Akron, OH | $21.63 - $33.65/hour | Dec 28 |
 | [Occupational Therapist - Norwalk, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-norwalk-ct?utm_source=github&utm_medium=therapy-jobs-list) | Connecticut and Norwalk, CT |  | Dec 28 |
 | [Occupational Therapy Assistant - Newport, DE](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-newport-de?utm_source=github&utm_medium=therapy-jobs-list) | Newport, DE | $21.63 - $33.65/hour | Dec 28 |
@@ -22,7 +26,6 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Physical Therapist - Purcellville, VA](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-purcellville-va?utm_source=github&utm_medium=therapy-jobs-list) | Purcellville, VA |  | Dec 27 |
 | [Physical Therapist (New Grad Mentor Program) -Greater Odenton, MD](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-new-grad-mentor-program-greater-odenton-md?utm_source=github&utm_medium=therapy-jobs-list) | Greater Odenton, MD |  | Dec 24 |
 | [Physical Therapist - Salisbury, MD](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-salisbury-md?utm_source=github&utm_medium=therapy-jobs-list) | Salisbury, MD |  | Dec 24 |
-| [Occupational Therapist - Fairfield, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-fairfield-ct?utm_source=github&utm_medium=therapy-jobs-list) | Connecticut, CT |  | Dec 23 |
 | [Physical Therapist - Dagsboro, DE](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-dagsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 23 |
 | [Physical Therapist - Monroe, NY](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-monroe-ny?utm_source=github&utm_medium=therapy-jobs-list) | Monroe, NY |  | Dec 23 |
 | [Physical Therapist - Westborough, MA](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-westborough-ma?utm_source=github&utm_medium=therapy-jobs-list) | Massachusetts, MA |  | Dec 23 |
@@ -60,7 +63,6 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Speech Language Pathologist - Pennsburg, PA](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-pennsburg-pa?utm_source=github&utm_medium=therapy-jobs-list) | Pennsburg, PA |  | Dec 15 |
 | [Occupational Therapist - Brunswick, ME](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-brunswick-me?utm_source=github&utm_medium=therapy-jobs-list) | Brunswick, ME |  | Dec 13 |
 | [Speech Language Pathologist - Woodbridge, VA](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-woodbridge-va?utm_source=github&utm_medium=therapy-jobs-list) | Woodbridge, VA | $72,000 - $103,000/year | Dec 12 |
-| [Physical Therapist Assistant - Tinley Park, IL](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-tinley-park-il?utm_source=github&utm_medium=therapy-jobs-list) | Tinley Park, IL | $21.63 - $31.25/hour | Dec 11 |
 | [Speech Language Pathologist - Lincroft, NJ](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-lincroft-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lincroft, NJ | $74,000 - $106,000/year | Dec 11 |
 | [Speech Language Pathologist - Mequon, WI](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-mequon-wi?utm_source=github&utm_medium=therapy-jobs-list) | Mequon, WI | $70,000 - $97,000/year | Dec 10 |
 | [Speech Language Pathologist - Port Washington, WI](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-port-washington-wi?utm_source=github&utm_medium=therapy-jobs-list) | Port Washington, WI | $70,000 - $97,000/year | Dec 10 |
@@ -68,9 +70,7 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Speech Language Pathologist (PRN) - Yonkers, NY](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-prn-yonkers-ny?utm_source=github&utm_medium=therapy-jobs-list) | Yonkers, NY | $75,000 - $106,000/year | Dec 9 |
 | [Speech Language Pathologist- Staten Island, NY](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-staten-island-ny?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY | $75,000 - $106,000/year | Dec 9 |
 | [Physical Therapist Assistant - Greater Stoughton, WI](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-greater-stoughton-wi?utm_source=github&utm_medium=therapy-jobs-list) | Greater Stoughton, WI | $21.63 - $31.25/hour | Dec 8 |
-| [Physical Therapist- Waterloo, IA](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-waterloo-ia?utm_source=github&utm_medium=therapy-jobs-list) | Waterloo, IA | $75,000 - $103,000/year | Dec 8 |
 | [Speech Language Pathologist- Middle River, MD](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-middle-river-md?utm_source=github&utm_medium=therapy-jobs-list) | Middle River, MD | $71,000 - $106,000/year | Dec 4 |
-| [Occupational Therapist Assistant (New Grads Apply) - Greater Greenbriar, VA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-new-grads-apply-greater-greenbriar-va?utm_source=github&utm_medium=therapy-jobs-list) | Fairfax, VA | $21.63 - $31.25/hour | Dec 2 |
 | [Occupational Therapy Assistant - Carson City, NV](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-carson-city-nv?utm_source=github&utm_medium=therapy-jobs-list) | Carson City, NV | $24.04 - $36.06/hour | Dec 2 |
 | [Speech Language Pathologist - Manchester, CT](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-manchester-ct?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, CT | $75,000 - $110,000/year | Dec 2 |
 | [Occupational Therapist - Newark, DE](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $73,000 - $108,000/year | Dec 1 |
@@ -90,24 +90,27 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Occupational Therapist - Darien, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-darien-ct?utm_source=github&utm_medium=therapy-jobs-list) | Connecticut | $79,000 - $116,000/year | Nov 20 |
 | [Occupational Therapy Assistant - Southaven, MS](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-southaven-ms?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS | $21.63 - $31.25/hour | Nov 20 |
 | [Physical Therapist Assistant - Waterloo, IA](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-waterloo-ia?utm_source=github&utm_medium=therapy-jobs-list) | Iowa | $21.63 - $31.25/hour | Nov 20 |
-| [Physical Therapy Assistant - Valley Cottage, NY](https://carejobs.now/jobs/fox-rehabilitation/physical-therapy-assistant-valley-cottage-ny?utm_source=github&utm_medium=therapy-jobs-list) | New York | $24.04 - $36.06/hour | Nov 20 |
+| [Occupational Therapy Assistant - Yonkers, NY](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-yonkers-ny?utm_source=github&utm_medium=therapy-jobs-list) | Yonkers, NY | $24.04 - $36.06/hour | Nov 19 |
 | [Occupational Therapy Assistant - Council Bluffs, IA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-council-bluffs-ia?utm_source=github&utm_medium=therapy-jobs-list) | Iowa | $21.63 - $31.25/hour | Nov 18 |
-| [Occupational Therapy Assistant - Yonkers, NY](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-yonkers-ny?utm_source=github&utm_medium=therapy-jobs-list) | New York | $24.04 - $36.06/hour | Nov 18 |
 | [Physical Therapist Assistant - Greater Savage, MN](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-greater-savage-mn?utm_source=github&utm_medium=therapy-jobs-list) | Minnesota | $21.63 - $31.25/hour | Nov 18 |
 | [Physical Therapist Assistant - Las Vegas, NV](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-las-vegas-nv?utm_source=github&utm_medium=therapy-jobs-list) | Nevada | $24.04 - $36.06/hour | Nov 18 |
 | [Speech Language Pathologist – Little Rock, AR](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-little-rock-ar?utm_source=github&utm_medium=therapy-jobs-list) | Arkansas |  | Nov 18 |
+| [Occupational Therapist - Birmingham, AL](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-birmingham-al?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL |  | Nov 17 |
+| [Occupational Therapist - Carson City, NV](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-carson-city-nv?utm_source=github&utm_medium=therapy-jobs-list) | Carson City, NV | $84,000 - $116,000/year | Nov 17 |
+| [Occupational Therapist - Greenwich, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-greenwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $79,000 - $116,000/year | Nov 17 |
 | [Occupational Therapist Assistant - Greater Abingdon, MD](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-greater-abingdon-md?utm_source=github&utm_medium=therapy-jobs-list) | Greater Abingdon, MD | $21.63 - $31.25/hour | Nov 17 |
+| [Occupational Therapist Assistant - Greater Kenosha, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-greater-kenosha-wi?utm_source=github&utm_medium=therapy-jobs-list) | Stoughton, WI | $21.63 - $31.25/hour | Nov 17 |
 | [Occupational Therapist – Baton Rouge, LA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-baton-rouge-la?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 17 |
 | [Physical Therapist Assistant - Dover, NH](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-dover-nh?utm_source=github&utm_medium=therapy-jobs-list) | New Hampshire | $21.63 - $33.65/hour | Nov 17 |
 | [Physical Therapist Assistant - Gresham, OR](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-gresham-or?utm_source=github&utm_medium=therapy-jobs-list) | Gresham, OR | $21.63 - $33.65/hour | Nov 17 |
 | [Physical Therapist Assistant - Sioux City, IA](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-sioux-city-ia?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $21.63 - $31.25/hour | Nov 17 |
 | [Physical Therapist Assistant - West Bend, WI](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-west-bend-wi?utm_source=github&utm_medium=therapy-jobs-list) | West Bend, WI | $21.63 - $31.25/hour | Nov 17 |
 | [Speech Language Pathologist (SIGN ON!) - Londonderry, NH](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-sign-on-londonderry-nh?utm_source=github&utm_medium=therapy-jobs-list) | Londonderry, NH | $74,000 - $106,000/year | Nov 17 |
+| [Speech Language Pathologist - Mobile, AL](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-mobile-al?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $64,000 - $95,000/year | Nov 17 |
 | [Speech Language Pathologist - Newark, DE](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $72,000 - $105,000/year | Nov 17 |
 | [Certified Occupational Therapy Assistant - Mechanicsburg, PA](https://carejobs.now/jobs/fox-rehabilitation/certified-occupational-therapy-assistant-mechanicsburg-pa?utm_source=github&utm_medium=therapy-jobs-list) | Pennsylvania | $21.63 - $33.65/hour | Nov 13 |
 | [Occupational Therapist (SIGN ON!) - Peterborough, NH](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-sign-on-peterborough-nh?utm_source=github&utm_medium=therapy-jobs-list) | New Hampshire |  | Nov 13 |
 | [Occupational Therapist - Bear, DE](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-bear-de?utm_source=github&utm_medium=therapy-jobs-list) | Delaware |  | Nov 13 |
-| [Occupational Therapist Assistant - Greater Kenosha, WI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-greater-kenosha-wi?utm_source=github&utm_medium=therapy-jobs-list) | Wisconsin | $21.63 - $31.25/hour | Nov 13 |
 | [Occupational Therapist Assistant - New Castle, DE](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-new-castle-de?utm_source=github&utm_medium=therapy-jobs-list) | Delaware | $21.63 - $33.65/hour | Nov 13 |
 | [Occupational Therapist Assistant- Salisbury, MD](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-salisbury-md?utm_source=github&utm_medium=therapy-jobs-list) | Maryland | $21.63 - $31.25/hour | Nov 13 |
 | [Occupational Therapy Assistant - Burlington, MA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-burlington-ma?utm_source=github&utm_medium=therapy-jobs-list) | Massachusetts | $21.63 - $31.25/hour | Nov 13 |
@@ -122,8 +125,6 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Physical Therapist Assistants - Grinnell, IA](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistants-grinnell-ia?utm_source=github&utm_medium=therapy-jobs-list) | Iowa |  | Nov 13 |
 | [Speech Language Pathologist - Rocky Hill, CT](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-rocky-hill-ct?utm_source=github&utm_medium=therapy-jobs-list) | Connecticut | $70,000 - $110,000/year | Nov 13 |
 | [Occupational Therapist - Albuquerque, NM](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | New Mexico |  | Nov 11 |
-| [Occupational Therapist - Carson City, NV](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-carson-city-nv?utm_source=github&utm_medium=therapy-jobs-list) | Nevada | $80,000 - $115,000/year | Nov 11 |
-| [Occupational Therapist - Clear Lake, IA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-clear-lake-ia?utm_source=github&utm_medium=therapy-jobs-list) | Iowa |  | Nov 11 |
 | [Occupational Therapist - Dover, DE](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-dover-de?utm_source=github&utm_medium=therapy-jobs-list) | Delaware |  | Nov 11 |
 | [Occupational Therapist – Las Vegas, NV](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-las-vegas-nv?utm_source=github&utm_medium=therapy-jobs-list) | Nevada | $80,000 - $115,000/year | Nov 11 |
 | [Occupational Therapist – Little Rock, AR](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-little-rock-ar?utm_source=github&utm_medium=therapy-jobs-list) | Arkansas |  | Nov 11 |
@@ -141,7 +142,6 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Speech Language Pathologist - Las Vegas, NV](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-las-vegas-nv?utm_source=github&utm_medium=therapy-jobs-list) | Nevada | $80,000 - $115,000/year | Nov 11 |
 | [Speech Language Pathologist - Lenexa, KS](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-lenexa-ks?utm_source=github&utm_medium=therapy-jobs-list) | Kansas |  | Nov 11 |
 | [Speech Language Pathologist - Madison, AL](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-madison-al?utm_source=github&utm_medium=therapy-jobs-list) | Alabama |  | Nov 11 |
-| [Speech Language Pathologist - Mobile, AL](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-mobile-al?utm_source=github&utm_medium=therapy-jobs-list) | Alabama |  | Nov 11 |
 | [Speech Language Pathologist - Peterborough, NH](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-peterborough-nh?utm_source=github&utm_medium=therapy-jobs-list) | New Hampshire |  | Nov 11 |
 | [Speech Language Pathologist - Saco, ME](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-saco-me?utm_source=github&utm_medium=therapy-jobs-list) | Maine |  | Nov 11 |
 | [Speech Language Pathologist - Tupelo, MS](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-tupelo-ms?utm_source=github&utm_medium=therapy-jobs-list) | Mississippi |  | Nov 11 |

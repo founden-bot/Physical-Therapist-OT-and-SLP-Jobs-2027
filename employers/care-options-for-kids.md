@@ -5,9 +5,9 @@ description: "Open therapy jobs at Care Options for Kids, with the pay each post
 
 # Care Options for Kids: therapy jobs (2027)
 
-**9 open therapy jobs at Care Options for Kids on this list. Updated Dec 29, 2026.** [Care Options for Kids on CareJobs.Now](https://carejobs.now/employers/care-options-for-kids?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Care Options for Kids on this list. Updated Dec 30, 2026.** [Care Options for Kids on CareJobs.Now](https://carejobs.now/employers/care-options-for-kids?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -21,4 +21,5 @@ description: "Open therapy jobs at Care Options for Kids, with the pay each post
 | [School-Based Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/care-options-for-kids/school-based-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Golden, CO | $42-$60/hr | Dec 22 |
 | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Scottsdale, Mesa and 8 more, AZ |  | Dec 17 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/care-options-for-kids/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Pueblo, Arvada and 4 more, CO |  | Dec 15 |
+| [Physical Therapist (PT)](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas and Henderson, NV |  | Dec 3 |
 | [School Physical Therapist](https://carejobs.now/jobs/care-options-for-kids/school-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Caldwell, ID | $53-$70/hr | Nov 12 |

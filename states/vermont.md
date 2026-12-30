@@ -1,32 +1,31 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Vermont (2027)"
-description: "172 open therapy jobs in Vermont, at Rutland Center for Living and Rehabilitation, Cross Country Healthcare, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "171 open therapy jobs in Vermont, at Rutland Center for Living and Rehabilitation, Cross Country Healthcare, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Vermont (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rutland](../cities/rutland-vt.md) (21), [Springfield](../cities/springfield-vt.md) (18), [Burlington](../cities/burlington-vt.md) (12), [Newport](../cities/newport-vt.md) (11), [Bennington](../cities/bennington-vt.md) (10), [Barre](../cities/barre-vt.md) (9), [White River Junction](../cities/white-river-junction-vt.md) (9), [Middlebury](../cities/middlebury-vt.md) (8), [Windsor](../cities/windsor-vt.md) (8), [Berlin](../cities/berlin-vt.md) (6), [Brattleboro](../cities/brattleboro-vt.md) (6), [St. Albans](../cities/st-albans-vt.md) (6)
+By city: [Rutland](../cities/rutland-vt.md) (21), [Springfield](../cities/springfield-vt.md) (18), [Burlington](../cities/burlington-vt.md) (12), [Bennington](../cities/bennington-vt.md) (10), [Newport](../cities/newport-vt.md) (10), [Barre](../cities/barre-vt.md) (9), [White River Junction](../cities/white-river-junction-vt.md) (9), [Middlebury](../cities/middlebury-vt.md) (8), [Windsor](../cities/windsor-vt.md) (8), [Berlin](../cities/berlin-vt.md) (6), [Brattleboro](../cities/brattleboro-vt.md) (6), [St. Albans](../cities/st-albans-vt.md) (6)
 
-Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist assistants](#physical-therapist-assistants) (24), [Occupational therapists](#occupational-therapists) (34), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (26)
+Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist assistants](#physical-therapist-assistants) (24), [Occupational therapists](#occupational-therapists) (34), [Occupational therapy assistants](#occupational-therapy-assistants) (15), [Speech-language pathologists](#speech-language-pathologists) (26)
 
 ## Physical therapists
 
-**72 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.34 and $50.54, with $48.73 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/vermont?utm_source=github&utm_medium=therapy-jobs-list).
+**72 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.34 and $50.54, with $48.73 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/vermont?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Northfield, VT |  | Dec 28 |
+| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Northfield, VT |  | Dec 29 |
 | BAYADA Home Health Care | [Physical Therapist- Home Health](https://carejobs.now/jobs/bayada/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Richford, South Burlington and 4 more, VT |  | Dec 23 |
 | ARMStaffing | [Travel PT Physical Therapist - Springfield, VT - $1582 Est. Wkly - Springfield, VT](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-springfield-vt-1582-est-wkly-springfield-vt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $1582/wk | Dec 22 |
 | Fusion Physical Therapy Partners | [Physical Therapist](https://carejobs.now/jobs/fusion-physical-therapy-partners/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | White River Junction, VT |  | Dec 21 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - Springfield, VT](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-springfield-vt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $1579.62/wk | Dec 21 |
-| Allaire Health Services | [Physical Therapist](https://carejobs.now/jobs/allaire-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT |  | Dec 21 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Springfield, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-springfield-vt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $1503/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Physical Therapist Inpatient - Springfield, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-springfield-vt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $2468/wk | Dec 17 |
 | BAYADA Home Health Care | [Senior Living Physical Therapist](https://carejobs.now/jobs/bayada/senior-living-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Williston, Montpelier and 1 more, VT |  | Dec 16 |
@@ -49,6 +48,7 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | Central Vermont Medical Center | [Physical Therapist- Per Diem](https://carejobs.now/jobs/central-vermont-medical-center/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Berlin, VT | $39.95 - $59.93/hour | Nov 9 |
 | UVM Health | [Physical Therapist](https://carejobs.now/jobs/uvm-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Colchester, VT | $39.95 - $59.93/hour | Nov 4 |
 | Elderwood | [PT - Physical Therapist](https://carejobs.now/jobs/elderwood/pt-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $34.98-$58/hr | Oct 30 |
+| Allaire Health Services | [Physical Therapist](https://carejobs.now/jobs/allaire-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT |  | Oct 29 |
 | Berlin Health & Rehabilitation Center | [Physical Therapist (PT)](https://carejobs.now/jobs/berlin-health-and-rehabilitation-center/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Barre, VT | $42-$52/hr | Oct 29 |
 | Premier Rehab & Healthcare at Burlington | [Physical Therapist (PT)](https://carejobs.now/jobs/premier-rehab-and-healthcare-at-burlington/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $42-$52/hr | Oct 29 |
 | Marathon Health | [Physical Therapist - BETA Technologies, South Burlington, VT](https://carejobs.now/jobs/marathon-health/physical-therapist-beta-technologies-south-burlington-vt?utm_source=github&utm_medium=therapy-jobs-list) | South Burlington, VT | $90,000 - $125,000/yr | Oct 21 |
@@ -57,18 +57,18 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | Springfield Hospital | [Inpatient Physical Therapist (Rehabilitation) - FT/80](https://carejobs.now/jobs/springfield-hospital/inpatient-physical-therapist-rehabilitation-ft-80?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $38.8-$53/hr | Oct 16 |
 | Allaire Health Services | [Physical Therapist Per Diem in Rutland](https://carejobs.now/jobs/allaire-health-services/physical-therapist-per-diem-in-rutland?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $55-$65/hr | Oct 15 |
 | Rutland Center for Living and Rehabilitation | [Physical Therapist PT](https://carejobs.now/jobs/rutland-center-for-living-and-rehabilitation/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT | $55-$65/hr | Oct 14 |
-| Brattleboro Memorial Hospital | [Physical Therapist](https://carejobs.now/jobs/brattleboro-memorial-hospital/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $41.62-$60.61/hr | Oct 13 |
+| Brattleboro Memorial Hospital | [Physical Therapist / Full Time / Brattleboro Memorial Hospital](https://carejobs.now/jobs/brattleboro-memorial-hospital/physical-therapist-full-time-brattleboro-memorial-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $41.62-$60.61/hr | Oct 13 |
 | Rutland Center for Living and Rehabilitation | [Physical Therapist (PT) in Rutland](https://carejobs.now/jobs/rutland-center-for-living-and-rehabilitation/physical-therapist-pt-in-rutland?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $55-$65/hr | Oct 13 |
 | Evolve Therapy Services | [Physical Therapist (PT) In House (FT PT or PRN)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-pt-in-house-ft-pt-or-prn?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $42-$70/hr | Oct 12 |
 | MissionCare at Bennington | [Physical Therapist](https://carejobs.now/jobs/missioncare-at-bennington/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bennington, VT | $55-$65/hr | Oct 12 |
 
 ## Physical therapist assistants
 
-**24 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.00 and $41.14, with $37.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/vermont?utm_source=github&utm_medium=therapy-jobs-list).
+**24 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $41.14, with $37.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/vermont?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Northfield, VT |  | Dec 28 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Northfield, VT |  | Dec 29 |
 | BAYADA Home Health Care | [Physical Therapy Assistant, Home Health](https://carejobs.now/jobs/bayada/physical-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Rutland and Springfield, VT |  | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist SNF - Newport, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-snf-newport-vt?utm_source=github&utm_medium=therapy-jobs-list) | Newport, VT | $1761/wk | Dec 18 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Newport, VT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-newport-vt?utm_source=github&utm_medium=therapy-jobs-list) | Newport, VT | $1867/wk | Dec 18 |
@@ -82,7 +82,7 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 | Allaire Health Services | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/allaire-health-services/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Bennington, VT |  | Oct 29 |
 | Springfield Center for Living and Rehabilitation | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/springfield-center-for-living-and-rehabilitation/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, VT |  | Oct 29 |
 | Premier Rehab & Healthcare at Burlington | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/premier-rehab-and-healthcare-at-burlington/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $32-$38/hr | Oct 29 |
-| Brattleboro Memorial Hospital | [Physical Therapist Assistant](https://carejobs.now/jobs/brattleboro-memorial-hospital/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $33.5-$48.78/hr | Oct 13 |
+| Brattleboro Memorial Hospital | [Physical Therapy Assistant / Full Time / Brattleboro Memorial Hospital](https://carejobs.now/jobs/brattleboro-memorial-hospital/physical-therapy-assistant-full-time-brattleboro-memorial-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $33.5-$48.78/hr | Oct 13 |
 | Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF (3k SO)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf-3k-so?utm_source=github&utm_medium=therapy-jobs-list) | Brattleboro, VT | $30-$40/hr | Oct 10 |
 | Rutland Center for Living and Rehabilitation | [Physical Therapist Assistant PTA Per Diem](https://carejobs.now/jobs/rutland-center-for-living-and-rehabilitation/physical-therapist-assistant-pta-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT | $35-$45/hr | Oct 7 |
 | Rutland Center for Living and Rehabilitation | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/rutland-center-for-living-and-rehabilitation/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT |  | Oct 4 |
@@ -95,13 +95,13 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 
 ## Occupational therapists
 
-**34 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.63 and $50.00, with $49.94 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapist/vermont?utm_source=github&utm_medium=therapy-jobs-list).
+**34 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.63 and $50.00, with $49.94 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapist/vermont?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel Occupational Therapist SNF - Rutland, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-rutland-vt?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT | $2241/wk | Dec 29 |
 | UVM Health | [Occupational Therapist](https://carejobs.now/jobs/uvm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $39.95 - $59.93/hour | Dec 28 |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | White River Junction, Williston and 1 more, VT |  | Dec 23 |
-| Cross Country Healthcare | [Travel Occupational Therapist SNF - Rutland, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-rutland-vt?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT | $2241/wk | Dec 21 |
 | BAYADA Home Health Care | [Senior Living Occupational Therapist](https://carejobs.now/jobs/bayada/senior-living-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | East Montpelier and Middlebury, VT |  | Dec 16 |
 | Barre Gardens Nursing and Rehab | [Occupational Therapist (OT) – PRN](https://carejobs.now/jobs/barre-gardens-nursing-and-rehab/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Barre, VT |  | Dec 15 |
 | ARMStaffing | [Travel OT Occupational Therapist - White River Junction, VT - $1959 Est. Wkly - White River Junction, VT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-white-river-junction-vt-1959-est-wkly-white-river?utm_source=github&utm_medium=therapy-jobs-list) | White River Junction, VT | $1959.8/wk | Dec 10 |
@@ -136,13 +136,12 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 
 ## Occupational therapy assistants
 
-**16 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.20 and $36.38, with $35.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/vermont?utm_source=github&utm_medium=therapy-jobs-list).
+**15 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.20 and $36.38, with $35.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/vermont?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Rutland, VT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-rutland-vt?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT | $1622/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Newport, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-newport-vt?utm_source=github&utm_medium=therapy-jobs-list) | Newport, VT | $1729/wk | Dec 18 |
-| Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Newport, VT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-newport-vt?utm_source=github&utm_medium=therapy-jobs-list) | Newport, VT | $1867/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Rutland, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-rutland-vt?utm_source=github&utm_medium=therapy-jobs-list) | Rutland, VT | $1475/wk | Dec 7 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Newport and Rutland, VT |  | Dec 1 |
 | UVM Health | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/uvm-health/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $25.44 - $38.16/hour | Nov 25 |
@@ -159,7 +158,7 @@ Jump to: [Physical therapists](#physical-therapists) (72), [Physical therapist a
 
 ## Speech-language pathologists
 
-**26 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.50 and $52.69, with $48.38 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/vermont?utm_source=github&utm_medium=therapy-jobs-list).
+**26 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $47.50 and $52.69, with $48.38 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/vermont?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
