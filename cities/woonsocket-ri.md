@@ -5,17 +5,17 @@ description: "6 open therapy jobs in Woonsocket, Rhode Island, with the pay each
 
 # Physical Therapist, OT and SLP Jobs in Woonsocket, RI (2027)
 
-**6 open therapy jobs in Woonsocket, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [physical therapists](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**6 open therapy jobs in Woonsocket, RI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [physical therapists](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| AHS Staffing | [Physical Therapist - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Prime Healthcare | [Occupational Therapist](https://carejobs.now/jobs/prime-healthcare/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | Prime Healthcare | [Physical Therapist](https://carejobs.now/jobs/prime-healthcare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Autism Care Partners | [Pediatric Speech-Language Pathologist (Part-time)](https://carejobs.now/jobs/autism-care-partners/pediatric-speech-language-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | $50/hr | Dec 9 |
 | AdviniaCare Oakland Grove | [Occupational Therapist](https://carejobs.now/jobs/adviniacare-oakland-grove/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | AdviniaCare Oakland Grove | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/adviniacare-oakland-grove/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
-| Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF (Webster)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf-webster?utm_source=github&utm_medium=therapy-jobs-list) | $36-$38/hr | Sep 22 |

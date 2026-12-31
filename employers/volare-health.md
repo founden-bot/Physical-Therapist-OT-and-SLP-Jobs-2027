@@ -5,9 +5,9 @@ description: "Open therapy jobs at Volare Health, with the pay each posting stat
 
 # Volare Health: therapy jobs (2027)
 
-**11 open therapy jobs at Volare Health on this list. Updated Dec 30, 2026.** [Volare Health on CareJobs.Now](https://carejobs.now/employers/volare-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**9 open therapy jobs at Volare Health on this list. Updated Dec 31, 2026.** [Volare Health on CareJobs.Now](https://carejobs.now/employers/volare-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -17,8 +17,6 @@ description: "Open therapy jobs at Volare Health, with the pay each posting stat
 | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/volare-health/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Medford, OR | $35 - $45/hour | Dec 4 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/volare-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Roseburg and 1 more, OR | $33-$46/hr | Dec 4 |
 | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/volare-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 4 |
-| [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/volare-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, Woodburn and 3 more, OR | $33-$45/hr | Dec 4 |
-| [Physical Therapy Assistant (PTA) PRN](https://carejobs.now/jobs/volare-health/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Woodburn and Keizer, OR | $35/HR | Dec 4 |
 | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/volare-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 4 |
 | [PRN Occupational Therapist (OT)](https://carejobs.now/jobs/volare-health/prn-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Slidell and Lake Providence, LA |  | Nov 5 |
 | [PRN Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/volare-health/prn-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Slidell, LA | $33-$45/HR | Nov 5 |

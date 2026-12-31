@@ -5,9 +5,9 @@ description: "Open therapy jobs at Elite Home Health and Hospice, with the pay e
 
 # Elite Home Health and Hospice: therapy jobs (2027)
 
-**7 open therapy jobs at Elite Home Health and Hospice on this list. Updated Dec 30, 2026.** [Elite Home Health and Hospice on CareJobs.Now](https://carejobs.now/employers/elite-home-health-and-hospice?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**7 open therapy jobs at Elite Home Health and Hospice on this list. Updated Dec 31, 2026.** [Elite Home Health and Hospice on CareJobs.Now](https://carejobs.now/employers/elite-home-health-and-hospice?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 

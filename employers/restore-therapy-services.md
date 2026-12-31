@@ -5,9 +5,9 @@ description: "Open therapy jobs at Restore Therapy Services, with the pay each p
 
 # Restore Therapy Services: therapy jobs (2027)
 
-**8 open therapy jobs at Restore Therapy Services on this list. Updated Dec 30, 2026.** [Restore Therapy Services on CareJobs.Now](https://carejobs.now/employers/restore-therapy-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Restore Therapy Services on this list. Updated Dec 31, 2026.** [Restore Therapy Services on CareJobs.Now](https://carejobs.now/employers/restore-therapy-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 

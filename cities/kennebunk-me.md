@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Kennebunk, ME (2027)"
-description: "8 open therapy jobs in Kennebunk, Maine, with the pay each posting states. Updated every day."
+description: "6 open therapy jobs in Kennebunk, Maine, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Kennebunk, ME (2027)
 
-**8 open therapy jobs in Kennebunk, ME, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Maine: [physical therapists](https://carejobs.now/occupations/physical-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**6 open therapy jobs in Kennebunk, ME, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Maine: [physical therapists](https://carejobs.now/occupations/physical-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/maine?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Maine](../states/maine.md) · [All therapy jobs](../README.md)
 
@@ -19,5 +19,3 @@ description: "8 open therapy jobs in Kennebunk, Maine, with the pay each posting
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Kennebunk, ME](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-kennebunk-me?utm_source=github&utm_medium=therapy-jobs-list) | $2043/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Kennebunk, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-kennebunk-me?utm_source=github&utm_medium=therapy-jobs-list) | $2338/wk | Dec 17 |
 | Select Medical | [Speech Language Pathologist - Pediatrics](https://carejobs.now/jobs/select-medical/speech-language-pathologist-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |
-| FOX Rehabilitation | [Physical Therapist (SIGN ON!) - Kennebunk, ME](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-sign-on-kennebunk-me?utm_source=github&utm_medium=therapy-jobs-list) | $78,000 - $110,000/year | Nov 30 |
-| Elara Caring | [Speech Language Pathologist SLP](https://carejobs.now/jobs/elara-caring/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 23 |

@@ -1,38 +1,55 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Mississippi (2027)"
-description: "217 open therapy jobs in Mississippi, at Baptist Memorial Health Care, Upstream Rehabilitation, FOX Rehabilitation and others, with the pay each posting states. Updated every day."
+description: "274 open therapy jobs in Mississippi, at iDEAL Hire, Upstream Rehabilitation, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Gulfport](../cities/gulfport-ms.md) (20), [Meridian](../cities/meridian-ms.md) (13), [Hattiesburg](../cities/hattiesburg-ms.md) (12), [Jackson](../cities/jackson-ms.md) (11), [Southaven](../cities/southaven-ms.md) (9), [Vicksburg](../cities/vicksburg-ms.md) (9), [Biloxi](../cities/biloxi-ms.md) (8), [Batesville](../cities/batesville-ms.md) (7), [Madison](../cities/madison-ms.md) (7), [Ocean Springs](../cities/ocean-springs-ms.md) (7), [Clarksdale](../cities/clarksdale-ms.md) (6), [Columbus](../cities/columbus-ms.md) (5), [Pascagoula](../cities/pascagoula-ms.md) (5), [Tupelo](../cities/tupelo-ms.md) (5)
+By city: [Gulfport](../cities/gulfport-ms.md) (19), [Southaven](../cities/southaven-ms.md) (14), [Batesville](../cities/batesville-ms.md) (13), [Meridian](../cities/meridian-ms.md) (12), [Hattiesburg](../cities/hattiesburg-ms.md) (11), [Jackson](../cities/jackson-ms.md) (9), [Ocean Springs](../cities/ocean-springs-ms.md) (9), [Vicksburg](../cities/vicksburg-ms.md) (8), [Biloxi](../cities/biloxi-ms.md) (6), [Clarksdale](../cities/clarksdale-ms.md) (6), [Tupelo](../cities/tupelo-ms.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist assistants](#physical-therapist-assistants) (39), [Occupational therapists](#occupational-therapists) (39), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (32)
+Jump to: [Physical therapists](#physical-therapists) (128), [Physical therapist assistants](#physical-therapist-assistants) (49), [Occupational therapists](#occupational-therapists) (44), [Occupational therapy assistants](#occupational-therapy-assistants) (20), [Speech-language pathologists](#speech-language-pathologists) (33)
 
 ## Physical therapists
 
-**91 open in Mississippi. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**128 open in Mississippi. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko and Gulfport, MS |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS |  | Dec 18 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, Vicksburg and 7 more, MS |  | Dec 30 |
-| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Biloxi, MS |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Vicksburg, MS |  | Dec 29 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, Vicksburg and 7 more, MS |  | Dec 31 |
+| Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS | $1,550-$3,395/wk | Dec 31 |
+| iDEAL Hire | [Physical Therapist - Cambridge, MS](https://carejobs.now/jobs/ideal-hire/physical-therapist-cambridge-ms?utm_source=github&utm_medium=therapy-jobs-list) | Cambridge, MS | $2240/wk | Dec 31 |
+| iDEAL Hire | [Physical Therapist - North Andover, MS](https://carejobs.now/jobs/ideal-hire/physical-therapist-north-andover-ms?utm_source=github&utm_medium=therapy-jobs-list) | North Andover, MS | $2240/wk | Dec 31 |
+| AHS Staffing | [Physical Therapist - 50775](https://carejobs.now/jobs/ahs-staffing/physical-therapist-50775?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS |  | Dec 30 |
+| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Biloxi, MS |  | Dec 30 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 30 |
+| Results Physiotherapy | [Physical Therapist](https://carejobs.now/jobs/results-physiotherapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Olive Branch, MS |  | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) | Mississippi |  | Dec 30 |
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Batesville and Southaven, MS |  | Dec 30 |
+| Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Vicksburg, MS |  | Dec 30 |
+| Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko, MS |  | Dec 30 |
+| Concentric Healthcare Solutions | [Perm Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/perm-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clarksdale, MS |  | Dec 30 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS | $997-$3,314/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS | $1,570-$3,348/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Southaven and Batesville, MS | $1,711-$2,899/wk | Dec 30 |
+| Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS | $49.55-$80.65/hr | Dec 30 |
+| iDEAL Hire | [Physical Therapist - Reading, MS](https://carejobs.now/jobs/ideal-hire/physical-therapist-reading-ms?utm_source=github&utm_medium=therapy-jobs-list) | Reading, MS | $2240/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapist - Batesville, MS](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $2418/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapist - Southaven, MS](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-southaven-ms?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS | $2400/wk | Dec 30 |
 | Creative Health Care Management | [Physical Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, MS |  | Dec 29 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS |  | Dec 29 |
+| CompHealth | [A Facility in Mississippi Is Looking for a Traveling Physical Therapist - Southaven, MS](https://carejobs.now/jobs/comphealth/a-facility-in-mississippi-is-looking-for-a-traveling-physical-therapist-southaven-ms?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS | $1786-$2065/wk | Dec 29 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, MS | $57,600-$166,400/yr | Dec 29 |
 | Humana | [Home Health Physical Therapist-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Columbus and Tupelo, MS | $83,700-$153,600/yr | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Pascagoula, MS | $75,000-$100,000/yr | Dec 28 |
 | BenchMark Physical Therapy | [Physical Therapist - Float](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Pascagoula, MS | $77,000-$100,000/yr | Dec 28 |
-| Results Physiotherapy | [Physical Therapist](https://carejobs.now/jobs/results-physiotherapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Olive Branch, MS |  | Dec 27 |
+| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS |  | Dec 26 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Biloxi, MS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-biloxi-ms?utm_source=github&utm_medium=therapy-jobs-list) | Biloxi, MS | $1927/wk | Dec 25 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Grenada, MS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-grenada-ms?utm_source=github&utm_medium=therapy-jobs-list) | Grenada, MS | $2327/wk | Dec 24 |
 | BenchMark Physical Therapy | [Physical Therapist PRN](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS |  | Dec 22 |
@@ -44,31 +61,20 @@ Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist a
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lucedale, MS |  | Dec 17 |
 | Advantis Medical | [Travel Physical Therapist - Kosciusko, MS](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-kosciusko-ms?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko, MS | $2105/wk | Dec 16 |
 | Forrest General Hospital | [Physical Therapist](https://carejobs.now/jobs/forrest-general-hospital/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hattiesburg, MS |  | Dec 16 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Jackson, MS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-jackson-ms?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS | $2027/wk | Dec 16 |
-| Cross Country Healthcare | [Travel Physical Therapist Inpatient - Madison, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-madison-ms?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS | $2265/wk | Dec 15 |
-| Advantis Medical | [Travel Physical Therapist - Madison, MS](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-madison-ms?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS | $2297/wk | Dec 15 |
-| BrightSpring Health Services | [PT / Physical Therapist - Home Health](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, MS |  | Dec 15 |
-| AccentCare | [Physical Therapist / PT Home Health PRN](https://carejobs.now/jobs/accentcare/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, MS | $62,299-$160,297/yr | Dec 14 |
-| Advantis Medical | [Travel Physical Therapist - Batesville, MS](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $2170/wk | Dec 12 |
-| Cross Country Healthcare | [Travel Physical Therapist SNF - Clarksdale, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-clarksdale-ms?utm_source=github&utm_medium=therapy-jobs-list) | Clarksdale, MS | $2643/wk | Dec 7 |
-| South Central Regional Medical Center | [Physical Therapist-Magee General Hospital](https://carejobs.now/jobs/south-central-regional-medical-center/physical-therapist-magee-general-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Magee, MS |  | Dec 7 |
-| ARMStaffing | [Travel PT Physical Therapist - Ocean Springs, MS - $1917 Est. Wkly - Ocean Springs, MS](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-ocean-springs-ms-1917-est-wkly-ocean-springs-ms?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS | $1917/wk | Dec 4 |
-| RehabVisions | [Physical Therapist](https://carejobs.now/jobs/rehabvisions/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Vicksburg, MS |  | Dec 4 |
-| LifePoint Health | [Physical Therapist (PT), Inpatient Rehab](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-inpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS |  | Dec 2 |
-| Genesis HealthCare | [Physical Therapist (PT)](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Pass Christian, MS |  | Dec 1 |
-| VitalCaring | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/vitalcaring/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, Wiggins and 3 more, MS |  | Nov 30 |
-| Baptist Memorial Health Care | [Therapist-Physical I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-physical-i?utm_source=github&utm_medium=therapy-jobs-list) | Starkville, Columbus and 1 more, MS |  | Nov 30 |
-| Ochsner Health | [Physical Therapist - PRN - Inpatient - Ochsner Medical Center - Hancock](https://carejobs.now/jobs/ochsner-health/physical-therapist-prn-inpatient-ochsner-medical-center-hancock?utm_source=github&utm_medium=therapy-jobs-list) | Bay St. Louis, MS |  | Nov 30 |
-| CLC of Jackson | [Physical Therapist (PT)](https://carejobs.now/jobs/clc-of-jackson/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Nov 25 |
-| Baptist Memorial Health Care | [Physical Therapist I](https://carejobs.now/jobs/baptist-memorial-health-care/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Madison and Jackson, MS |  | Nov 24 |
 
 ## Physical therapist assistants
 
-**39 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.75 and $40.75, with $34.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**49 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.75 and $40.75, with $34.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Meridian and Senatobia, MS |  | Dec 29 |
+| ARMStaffing | [Travel PTA Physical Therapist Assistant - Philadelphia, MS - $1889 Est. Wkly - Philadelphia, MS](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-philadelphia-ms-1889-est-wkly-philadelphia-ms?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, MS | $1889/wk | Dec 31 |
+| Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, MS |  | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Meridian and Senatobia, MS |  | Dec 30 |
+| Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Indianola, MS | $1,175-$1,900/wk | Dec 30 |
+| iDEAL Hire | [Physical Therapy Assistant - Danvers, MS](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-danvers-ms?utm_source=github&utm_medium=therapy-jobs-list) | Danvers, MS |  | Dec 29 |
+| iDEAL Hire | [Physical Therapy Assistant - Framingham, MS](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-framingham-ms?utm_source=github&utm_medium=therapy-jobs-list) | Framingham, MS | $1470/wk | Dec 29 |
+| iDEAL Hire | [Physical Therapy Assistant - Lawrence, MS](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-lawrence-ms?utm_source=github&utm_medium=therapy-jobs-list) | Lawrence, MS | $1421/wk | Dec 29 |
 | Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cleveland, MS | $57,600-$105,000/yr | Dec 23 |
 | VitalCore Health Strategies | [Physical Therapist Assistant](https://carejobs.now/jobs/vitalcore-health-strategies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Parchman, MS | $30-$38/hr | Dec 22 |
 | VitalCaring | [Physical Therapy Assistant (PTA) - Home Health - PRN](https://carejobs.now/jobs/vitalcaring/physical-therapy-assistant-pta-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Southaven, MS |  | Dec 21 |
@@ -86,6 +92,7 @@ Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist a
 | AccentCare | [Physical Therapist Assistant / PTA, Home Health](https://carejobs.now/jobs/accentcare/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Indianola and Batesville, MS | $57,900-$109,000/yr | Dec 4 |
 | Southwest Mississippi Regional Medical Center | [St. Luke HH Licensed Physical Therapy Assistant PRN McComb8125-PT Assistant-7203](https://carejobs.now/jobs/southwest-mississippi-regional-medical-center/st-luke-hh-licensed-physical-therapy-assistant-prn-mccomb8125-pt-assistant-7203?utm_source=github&utm_medium=therapy-jobs-list) | McComb, MS |  | Dec 4 |
 | Southwest Mississippi Regional Medical Center | [St. Luke HH Licensed Physical Therapy Assistant Part-TimeMcComb8125-PT Assistant-7203](https://carejobs.now/jobs/southwest-mississippi-regional-medical-center/st-luke-hh-licensed-physical-therapy-assistant-part-timemccomb8125-pt-assistant-7203?utm_source=github&utm_medium=therapy-jobs-list) | McComb, MS |  | Dec 4 |
+| GLC Group (GLC On-The-Go) | [Physical Therapist Assistant - Rehabilitation - Gulfport, MS](https://carejobs.now/jobs/glc-on-the-go/physical-therapist-assistant-rehabilitation-gulfport-ms?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 2 |
 | Genesis HealthCare | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Clarksdale, MS |  | Dec 1 |
 | University of Mississippi Medical Center | [Physical Therapy Assistant - Greenwood - Part Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/physical-therapy-assistant-greenwood-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Greenwood, MS |  | Dec 1 |
 | Genesis HealthCare | [Physical Therapy Assistant (Journey Travel) - PTA](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-journey-travel-pta?utm_source=github&utm_medium=therapy-jobs-list) | Mississippi | $45.00 - $50.00 /Hr | Nov 20 |
@@ -101,37 +108,35 @@ Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist a
 | Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Oct 28 |
 | Creative Health Care Management | [Physical Therapy Assistant](https://carejobs.now/jobs/creative-health-care-management/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Yazoo City, MS |  | Oct 13 |
 | Creative Health Care Management | [Physical Therapy Assistant Full-Time or Part-Time](https://carejobs.now/jobs/creative-health-care-management/physical-therapy-assistant-full-time-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Clarksdale, MS |  | Oct 13 |
-| Memorial Health System (Gulfport) | [Physical Therapy Assistant Physical Therapy - Days - PRN- Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/physical-therapy-assistant-physical-therapy-days-prn-biloxi-location?utm_source=github&utm_medium=therapy-jobs-list) | Biloxi, MS |  | Sep 30 |
-| Baptist Memorial Health Care | [Assistant-Physical Therapist PRN II](https://carejobs.now/jobs/baptist-memorial-health-care/assistant-physical-therapist-prn-ii?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS |  | Sep 17 |
-| Ochsner Health | [Physical Therapy Asst - Outpatient Rehab - Coastal MS](https://carejobs.now/jobs/ochsner-health/physical-therapy-asst-outpatient-rehab-coastal-ms?utm_source=github&utm_medium=therapy-jobs-list) | Bay St. Louis, MS |  | Sep 1 |
-| Memorial Health System (Gulfport) | [Physical Therapist Assistant - Acute PT - Days - PRN](https://carejobs.now/jobs/memorial-health-system-gulfport/physical-therapist-assistant-acute-pt-days-prn?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Aug 14 |
-| Forrest General Hospital | [Licensed Physical Therapy Assistant (Lumberton)](https://carejobs.now/jobs/forrest-general-hospital/licensed-physical-therapy-assistant-lumberton?utm_source=github&utm_medium=therapy-jobs-list) | Lumberton, MS |  | Jul 1 |
-| Memorial Health System (Gulfport) | [Physical Therapy Assistant - Physical Therapy - Variable - PRN - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/physical-therapy-assistant-physical-therapy-variable-prn-biloxi-location?utm_source=github&utm_medium=therapy-jobs-list) | Biloxi, MS |  | Aug 12, 2025 |
 
 ## Occupational therapists
 
-**39 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.50 and $57.15, with $56.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**44 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.25 and $59.22, with $57.15 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 29 |
+| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $1,410-$3,719/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Occupational Therapist - Batesville, MS](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $2218/wk | Dec 30 |
 | Creative Health Care Management | [Occupational Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clarksdale, MS |  | Dec 29 |
-| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS |  | Dec 29 |
 | CHS (Community Health Systems) | [Occupational Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Flowood, MS |  | Dec 29 |
+| iDEAL Hire | [Occupational Therapist - Pittsfield, MS](https://carejobs.now/jobs/ideal-hire/occupational-therapist-pittsfield-ms?utm_source=github&utm_medium=therapy-jobs-list) | Pittsfield, MS |  | Dec 29 |
+| iDEAL Hire | [School Occupational Therapist - Lynn, MS](https://carejobs.now/jobs/ideal-hire/school-occupational-therapist-lynn-ms?utm_source=github&utm_medium=therapy-jobs-list) | Lynn, MS | $62/hr | Dec 29 |
 | Upstream Rehabilitation | [Pediatric Occupational Therapist](https://carejobs.now/jobs/upstream-rehabilitation/pediatric-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Meridian and Beyond Therapy-Gulfport, MS |  | Dec 26 |
 | Memorial Health System (Gulfport) | [Occupational Therapist - Rehab Acute OT - Days - PRN](https://carejobs.now/jobs/memorial-health-system-gulfport/occupational-therapist-rehab-acute-ot-days-prn?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 23 |
+| CompHealth | [Traveling Occupational Therapist Is Needed - Batesville, MS](https://carejobs.now/jobs/comphealth/traveling-occupational-therapist-is-needed-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $1596-$1868/wk | Dec 22 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Batesville, MS](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $1889/wk | Dec 22 |
 | Advantis Medical | [Travel Occupational Therapist - Batesville, MS](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS | $1939/wk | Dec 21 |
+| Alegiant Healthcare Staffing | [Travel Occupational Therapy:OT Inpatient Rehab,07:00:00-15:30:00 - Batesville, MS](https://carejobs.now/jobs/alegiant-healthcare-staffing/travel-occupational-therapy-ot-inpatient-rehab-07-00-00-15-30-00-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS |  | Dec 21 |
 | Baptist Memorial Health Care | [Therapist-Occupational I PRN](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-i-prn?utm_source=github&utm_medium=therapy-jobs-list) | Southaven and Columbus, MS |  | Dec 18 |
 | Tyler Holmes Memorial Hospital | [Occupational Therapist - PRN - includes Saturdays](https://carejobs.now/jobs/tyler-holmes-memorial-hospital/occupational-therapist-prn-includes-saturdays?utm_source=github&utm_medium=therapy-jobs-list) | Winona, MS | $52.74-$63.84/hr | Dec 17 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, Vicksburg and 4 more, MS |  | Dec 17 |
 | Select Medical | [Occupational Therapist- Per Diem](https://carejobs.now/jobs/select-medical/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Jackson, MS |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Picayune, MS |  | Dec 16 |
+| LifePoint Health | [Occupational Therapist (OT), PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS |  | Dec 15 |
 | Advantis Medical | [Travel Occupational Therapist - Meridian, MS](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-meridian-ms?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, MS | $1985/wk | Dec 11 |
 | Baptist Memorial Health Care | [Therapist-Occupational PRN I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-prn-i?utm_source=github&utm_medium=therapy-jobs-list) | Starkville, MS |  | Dec 9 |
 | UnitedHealth Group | [Occupational Therapist, PRN](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS |  | Dec 8 |
 | Advantis Medical | [Travel Occupational Therapist - Hattiesburg, MS](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-hattiesburg-ms?utm_source=github&utm_medium=therapy-jobs-list) | Hattiesburg, MS | $2418/wk | Dec 7 |
-| LifePoint Health | [Occupational Therapist (OT), Inpatient Rehab](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-inpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS |  | Dec 3 |
 | Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Clarksdale, MS |  | Dec 1 |
 | RehabVisions | [Occupational Therapist](https://carejobs.now/jobs/rehabvisions/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Vicksburg, MS |  | Nov 26 |
 | FOX Rehabilitation | [Occupational Therapist - Biloxi, MS](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-biloxi-ms?utm_source=github&utm_medium=therapy-jobs-list) | Biloxi, MS | $75,000 - $101,000/year | Nov 24 |
@@ -147,17 +152,20 @@ Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist a
 | University of Mississippi Medical Center | [Occupational Therapist - Children's of Mississippi - PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/occupational-therapist-children-s-of-mississippi-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Nov 4 |
 | North Mississippi Health Services | [Occupational Therapist- Outpatient Lymphedema](https://carejobs.now/jobs/north-mississippi-health-services/occupational-therapist-outpatient-lymphedema?utm_source=github&utm_medium=therapy-jobs-list) | Tupelo, MS | $65,166.40 - $81,463.20/year | Oct 28 |
 | Select Medical | [Occupational Therapist - Part-time](https://carejobs.now/jobs/select-medical/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS | $32-$50/hr | Oct 21 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Oct 21 |
 | The Pillars | [Occupational Therapist](https://carejobs.now/jobs/the-pillars/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Biloxi, MS |  | Oct 19 |
 | Magnolia Regional Health Center | [Occupational Therapist, Home Health](https://carejobs.now/jobs/magnolia-regional-health-center/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Corinth, MS |  | Oct 14 |
-| Ochsner Health | [Occupational Therapist - PRN - Ochsner Medical Center - Hancock](https://carejobs.now/jobs/ochsner-health/occupational-therapist-prn-ochsner-medical-center-hancock?utm_source=github&utm_medium=therapy-jobs-list) | Bay St. Louis, MS |  | Sep 18 |
-| Forrest General Hospital | [Occupational Therapist](https://carejobs.now/jobs/forrest-general-hospital/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hattiesburg, MS |  | Aug 18 |
 
 ## Occupational therapy assistants
 
-**16 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**20 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Converdia Health Staffing | [Travel Occupational Therapist - COTA](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist-cota?utm_source=github&utm_medium=therapy-jobs-list) | Indianola, MS | $1,360-$1,847/wk | Dec 30 |
+| iDEAL Hire | [- Occupational Therapy Assistant - North Adams, MS](https://carejobs.now/jobs/ideal-hire/occupational-therapy-assistant-north-adams-ms?utm_source=github&utm_medium=therapy-jobs-list) | North Adams, MS |  | Dec 30 |
+| iDEAL Hire | [Occupational Therapy Assistant - Stoughton, MS](https://carejobs.now/jobs/ideal-hire/occupational-therapy-assistant-stoughton-ms?utm_source=github&utm_medium=therapy-jobs-list) | Stoughton, MS | $1470/wk | Dec 29 |
+| iDEAL Hire | [Occupational Therapy Assistant - Woburn, MS](https://carejobs.now/jobs/ideal-hire/occupational-therapy-assistant-woburn-ms?utm_source=github&utm_medium=therapy-jobs-list) | Woburn, MS | $1372/wk | Dec 29 |
 | CLC of Jackson | [Certified Occupational Therapist (COTA)- PRN](https://carejobs.now/jobs/clc-of-jackson/certified-occupational-therapist-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Dec 28 |
 | Longwood | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/longwood/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Mississippi |  | Dec 21 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Holly Springs, Byhalia and 4 more, MS |  | Dec 17 |
@@ -177,13 +185,14 @@ Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist a
 
 ## Speech-language pathologists
 
-**32 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**33 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Magee, MS | $59,300-$141,000/yr | Dec 30 |
+| iDEAL Hire | [School- Speech Language Pathologist - Mattapan, MS](https://carejobs.now/jobs/ideal-hire/school-speech-language-pathologist-mattapan-ms?utm_source=github&utm_medium=therapy-jobs-list) | Mattapan, MS | $75/hr | Dec 30 |
 | Upstream Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/upstream-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Beyond Tupelo, Clinton and 2 more, MS |  | Dec 28 |
 | Upstream Rehabilitation | [Pediatric Speech Language Pathologist](https://carejobs.now/jobs/upstream-rehabilitation/pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Beyond Starkville, MS |  | Dec 26 |
-| Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Magee, MS | $59,300-$129,300/yr | Dec 21 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Greenwood, Cleveland and 5 more, MS |  | Dec 17 |
 | Select Medical | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 17 |
 | BrightSpring Health Services | [SLP / Speech Language Pathologist - Home Health](https://carejobs.now/jobs/brightspring-health-services/slp-speech-language-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Greenville and Meridian, MS |  | Dec 17 |

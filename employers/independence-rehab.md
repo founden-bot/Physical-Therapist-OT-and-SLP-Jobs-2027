@@ -5,14 +5,15 @@ description: "Open therapy jobs at Independence Rehab, with the pay each posting
 
 # Independence Rehab: therapy jobs (2027)
 
-**12 open therapy jobs at Independence Rehab on this list. Updated Dec 30, 2026.** [Independence Rehab on CareJobs.Now](https://carejobs.now/employers/independence-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**11 open therapy jobs at Independence Rehab on this list. Updated Dec 31, 2026.** [Independence Rehab on CareJobs.Now](https://carejobs.now/employers/independence-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [COTA Bellingham - Bellingham, WA](https://carejobs.now/jobs/independence-rehab/cota-bellingham-bellingham-wa?utm_source=github&utm_medium=therapy-jobs-list) | Bellingham, WA | $36-$41/hr | Dec 30 |
 | [COTA -ETCS & Pacific - Everett, WA](https://carejobs.now/jobs/independence-rehab/cota-etcs-pacific-everett-wa?utm_source=github&utm_medium=therapy-jobs-list) | Everett, WA | $37-$42/hr | Dec 29 |
 | [Clinical Lead PTA - Alpine Way - Shelton, WA](https://carejobs.now/jobs/independence-rehab/clinical-lead-pta-alpine-way-shelton-wa?utm_source=github&utm_medium=therapy-jobs-list) | Shelton, WA | $37-$42/hr | Dec 29 |
 | [PTA - Pacific & ETCS shared - Everett, WA](https://carejobs.now/jobs/independence-rehab/pta-pacific-etcs-shared-everett-wa?utm_source=github&utm_medium=therapy-jobs-list) | Everett, WA | $36-$41/hr | Dec 29 |
@@ -23,5 +24,3 @@ description: "Open therapy jobs at Independence Rehab, with the pay each posting
 | [COTA - Ponderosa Villa - Crawford, NE](https://carejobs.now/jobs/independence-rehab/cota-ponderosa-villa-crawford-ne?utm_source=github&utm_medium=therapy-jobs-list) | Crawford, NE | $30-$35.5/hr | Dec 9 |
 | [Physical Therapist Assistant (PTA) Full-Time - Crawford, NE](https://carejobs.now/jobs/independence-rehab/physical-therapist-assistant-pta-full-time-crawford-ne?utm_source=github&utm_medium=therapy-jobs-list) | Crawford, NE | $30-$35.5/hr | Dec 9 |
 | [COTA - Four Corners - Blanding, UT](https://carejobs.now/jobs/independence-rehab/cota-four-corners-blanding-ut?utm_source=github&utm_medium=therapy-jobs-list) | Blanding, UT | $32-$36/hr | Dec 4 |
-| [COTA - Bremerton - Bremerton, WA](https://carejobs.now/jobs/independence-rehab/cota-bremerton-bremerton-wa?utm_source=github&utm_medium=therapy-jobs-list) | Bremerton, WA | $36-$42/hr | Nov 30 |
-| [COTA Bellingham - Bellingham, WA](https://carejobs.now/jobs/independence-rehab/cota-bellingham-bellingham-wa?utm_source=github&utm_medium=therapy-jobs-list) | Bellingham, WA | $36-$41/hr | Nov 30 |

@@ -5,15 +5,15 @@ description: "Open therapy jobs at Carpenter Health Network, with the pay each p
 
 # Carpenter Health Network: therapy jobs (2027)
 
-**10 open therapy jobs at Carpenter Health Network on this list. Updated Dec 30, 2026.** [Carpenter Health Network on CareJobs.Now](https://carejobs.now/employers/carpenter-health-network?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Carpenter Health Network on this list. Updated Dec 31, 2026.** [Carpenter Health Network on CareJobs.Now](https://carejobs.now/employers/carpenter-health-network?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Physical Therapist](https://carejobs.now/jobs/carpenter-health-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 17 |
+| [Physical Therapist](https://carejobs.now/jobs/carpenter-health-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 31 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/carpenter-health-network/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Searcy and Little Rock, AR |  | Dec 17 |
 | [Physical Therapy Assistant](https://carejobs.now/jobs/carpenter-health-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 3 |
 | [Occupational Therapist](https://carejobs.now/jobs/carpenter-health-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Houma, Sibley and 2 more, LA |  | Nov 24 |

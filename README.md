@@ -2,11 +2,11 @@
 
 Open jobs for physical therapists (PT), physical therapist assistants (PTA), occupational therapists (OT), occupational therapy assistants (COTA) and speech-language pathologists (SLP) at US hospitals, outpatient clinics, schools, home health and nursing homes, by state, with the pay each posting states.
 
-**33,184 open therapy jobs in 50 states and Washington, DC. Updated Dec 30, 2026.** This list holds 6,474 of them, 3,473 with the pay in the posting: open your state for its jobs.
+**37,150 open therapy jobs in 50 states and Washington, DC. Updated Dec 31, 2026.** This list holds 5,934 of them, 3,406 with the pay in the posting: open your state for its jobs.
 
 [CareJobs.Now](https://carejobs.now/?utm_source=github&utm_medium=therapy-jobs-list) reads the job sites of hospitals, clinics, care companies and staffing agencies every night, and this list follows twice a day. A job leaves it when its employer takes it down.
 
-> "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+> "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 Your license has to be valid where the patients are. A PT or PTA can work in the states of the PT Compact on a privilege bought there; occupational therapy and speech-language pathology have newer compacts of their own, so check which states issue privileges yet. Read the posting for the setting and the productivity it expects.
 
@@ -18,11 +18,11 @@ Pay is the middle half of the hourly pay in the postings: a quarter pay less, a 
 
 | Job | Open jobs | Pay in the postings, an hour |
 |---|---|---|
-| [Physical therapists](jobs/physical-therapist.md) | 12,816 | $48.00 to $60.00 |
-| [Physical therapist assistants](jobs/physical-therapist-assistant.md) | 5,236 | $32.00 to $38.63 |
-| [Occupational therapists](jobs/occupational-therapist.md) | 6,635 | $46.77 to $60.00 |
-| [Occupational therapy assistants](jobs/occupational-therapy-assistant.md) | 3,216 | $31.73 to $39.50 |
-| [Speech-language pathologists](jobs/speech-language-pathologist.md) | 5,281 | $47.40 to $60.00 |
+| [Physical therapists](jobs/physical-therapist.md) | 14,664 | $47.55 to $60.00 |
+| [Physical therapist assistants](jobs/physical-therapist-assistant.md) | 5,719 | $31.97 to $38.50 |
+| [Occupational therapists](jobs/occupational-therapist.md) | 7,301 | $46.18 to $60.00 |
+| [Occupational therapy assistants](jobs/occupational-therapy-assistant.md) | 3,475 | $31.50 to $39.50 |
+| [Speech-language pathologists](jobs/speech-language-pathologist.md) | 5,991 | $46.74 to $60.00 |
 
 ## By state
 
@@ -30,67 +30,67 @@ Open jobs in each state. Its page has the jobs, and the pay for each kind.
 
 | State | Physical therapists | Physical therapist assistants | Occupational therapists | Occupational therapy assistants | Speech-language pathologists |
 |---|---|---|---|---|---|
-| [Alabama](states/alabama.md) | 185 | 87 | 82 | 52 | 83 |
-| [Alaska](states/alaska.md) | 53 | 18 | 44 | 7 | 30 |
-| [Arizona](states/arizona.md) | 298 | 78 | 185 | 61 | 121 |
-| [Arkansas](states/arkansas.md) | 122 | 77 | 70 | 42 | 69 |
-| [California](states/california.md) | 1,112 | 424 | 740 | 320 | 558 |
-| [Colorado](states/colorado.md) | 262 | 131 | 172 | 106 | 139 |
-| [Connecticut](states/connecticut.md) | 239 | 88 | 75 | 30 | 65 |
-| [Delaware](states/delaware.md) | 81 | 30 | 36 | 16 | 49 |
-| [District of Columbia](states/district-of-columbia.md) | 38 |  | 21 |  | 8 |
-| [Florida](states/florida.md) | 1,017 | 605 | 553 | 370 | 456 |
-| [Georgia](states/georgia.md) | 501 | 188 | 202 | 80 | 162 |
-| [Hawaii](states/hawaii.md) | 54 | 79 | 52 | 76 | 26 |
-| [Idaho](states/idaho.md) | 50 | 22 | 27 | 11 | 34 |
-| [Illinois](states/illinois.md) | 633 | 224 | 313 | 143 | 234 |
-| [Indiana](states/indiana.md) | 382 | 164 | 227 | 103 | 164 |
-| [Iowa](states/iowa.md) | 183 | 78 | 91 | 44 | 94 |
-| [Kansas](states/kansas.md) | 204 | 101 | 128 | 70 | 76 |
-| [Kentucky](states/kentucky.md) | 317 | 133 | 115 | 89 | 102 |
-| [Louisiana](states/louisiana.md) | 174 | 62 | 86 | 25 | 59 |
-| [Maine](states/maine.md) | 118 | 17 | 39 | 10 | 42 |
-| [Maryland](states/maryland.md) | 324 | 129 | 190 | 67 | 145 |
-| [Massachusetts](states/massachusetts.md) | 579 | 206 | 177 | 84 | 178 |
-| [Michigan](states/michigan.md) | 392 | 148 | 199 | 83 | 187 |
-| [Minnesota](states/minnesota.md) | 264 | 81 | 173 | 60 | 95 |
-| [Mississippi](states/mississippi.md) | 91 | 39 | 39 | 16 | 32 |
-| [Missouri](states/missouri.md) | 332 | 160 | 182 | 82 | 163 |
-| [Montana](states/montana.md) | 96 | 40 | 71 | 30 | 30 |
-| [Nebraska](states/nebraska.md) | 93 | 46 | 56 | 34 | 62 |
-| [Nevada](states/nevada.md) | 84 | 35 | 51 | 26 | 56 |
-| [New Hampshire](states/new-hampshire.md) | 148 | 46 | 55 | 16 | 60 |
-| [New Jersey](states/new-jersey.md) | 566 | 192 | 215 | 60 | 177 |
-| [New Mexico](states/new-mexico.md) | 114 | 61 | 58 | 39 | 46 |
-| [New York](states/new-york.md) | 630 | 249 | 419 | 207 | 314 |
-| [North Carolina](states/north-carolina.md) | 480 | 237 | 209 | 129 | 207 |
-| [North Dakota](states/north-dakota.md) | 59 | 14 | 35 | 13 | 20 |
-| [Ohio](states/ohio.md) | 466 | 225 | 307 | 155 | 240 |
-| [Oklahoma](states/oklahoma.md) | 178 | 112 | 117 | 57 | 93 |
-| [Oregon](states/oregon.md) | 179 | 79 | 122 | 39 | 55 |
-| [Pennsylvania](states/pennsylvania.md) | 704 | 234 | 257 | 129 | 214 |
-| [Rhode Island](states/rhode-island.md) | 69 | 43 | 28 | 16 | 28 |
-| [South Carolina](states/south-carolina.md) | 309 | 134 | 124 | 62 | 111 |
-| [South Dakota](states/south-dakota.md) | 61 | 27 | 42 | 16 | 31 |
-| [Tennessee](states/tennessee.md) | 294 | 124 | 121 | 99 | 127 |
-| [Texas](states/texas.md) | 964 | 547 | 547 | 323 | 507 |
-| [Utah](states/utah.md) | 43 | 14 | 27 | 13 | 20 |
-| [Vermont](states/vermont.md) | 72 | 24 | 34 | 15 | 26 |
-| [Virginia](states/virginia.md) | 521 | 211 | 235 | 122 | 207 |
-| [Washington](states/washington.md) | 366 | 118 | 218 | 66 | 113 |
-| [West Virginia](states/west-virginia.md) | 73 | 42 | 38 | 21 | 41 |
-| [Wisconsin](states/wisconsin.md) | 283 | 108 | 199 | 112 | 143 |
-| [Wyoming](states/wyoming.md) | 47 | 29 | 27 | 22 | 17 |
+| [Alabama](states/alabama.md) | 199 | 86 | 89 | 55 | 93 |
+| [Alaska](states/alaska.md) | 95 | 50 | 83 | 9 | 68 |
+| [Arizona](states/arizona.md) | 343 | 82 | 209 | 70 | 142 |
+| [Arkansas](states/arkansas.md) | 141 | 92 | 74 | 44 | 80 |
+| [California](states/california.md) | 1,348 | 490 | 884 | 378 | 665 |
+| [Colorado](states/colorado.md) | 327 | 148 | 204 | 109 | 172 |
+| [Connecticut](states/connecticut.md) | 269 | 94 | 76 | 32 | 72 |
+| [Delaware](states/delaware.md) | 96 | 31 | 39 | 19 | 63 |
+| [District of Columbia](states/district-of-columbia.md) | 41 | 6 | 22 |  | 11 |
+| [Florida](states/florida.md) | 1,096 | 627 | 579 | 375 | 483 |
+| [Georgia](states/georgia.md) | 659 | 195 | 203 | 83 | 170 |
+| [Hawaii](states/hawaii.md) | 67 | 80 | 70 | 79 | 26 |
+| [Idaho](states/idaho.md) | 56 | 25 | 31 | 12 | 47 |
+| [Illinois](states/illinois.md) | 697 | 236 | 347 | 147 | 258 |
+| [Indiana](states/indiana.md) | 449 | 168 | 241 | 107 | 173 |
+| [Iowa](states/iowa.md) | 221 | 95 | 101 | 46 | 99 |
+| [Kansas](states/kansas.md) | 253 | 120 | 168 | 81 | 84 |
+| [Kentucky](states/kentucky.md) | 368 | 136 | 122 | 90 | 106 |
+| [Louisiana](states/louisiana.md) | 197 | 67 | 89 | 26 | 64 |
+| [Maine](states/maine.md) | 171 | 25 | 59 | 13 | 55 |
+| [Maryland](states/maryland.md) | 376 | 157 | 222 | 85 | 172 |
+| [Massachusetts](states/massachusetts.md) | 694 | 271 | 208 | 118 | 225 |
+| [Michigan](states/michigan.md) | 442 | 157 | 227 | 87 | 218 |
+| [Minnesota](states/minnesota.md) | 307 | 84 | 193 | 68 | 121 |
+| [Mississippi](states/mississippi.md) | 128 | 49 | 44 | 20 | 33 |
+| [Missouri](states/missouri.md) | 377 | 184 | 215 | 92 | 222 |
+| [Montana](states/montana.md) | 150 | 62 | 96 | 52 | 43 |
+| [Nebraska](states/nebraska.md) | 114 | 56 | 72 | 34 | 81 |
+| [Nevada](states/nevada.md) | 95 | 51 | 61 | 26 | 61 |
+| [New Hampshire](states/new-hampshire.md) | 214 | 59 | 73 | 20 | 79 |
+| [New Jersey](states/new-jersey.md) | 628 | 217 | 236 | 63 | 189 |
+| [New Mexico](states/new-mexico.md) | 143 | 67 | 73 | 48 | 59 |
+| [New York](states/new-york.md) | 649 | 259 | 431 | 208 | 344 |
+| [North Carolina](states/north-carolina.md) | 559 | 248 | 223 | 130 | 234 |
+| [North Dakota](states/north-dakota.md) | 77 | 16 | 40 | 14 | 32 |
+| [Ohio](states/ohio.md) | 502 | 233 | 316 | 161 | 249 |
+| [Oklahoma](states/oklahoma.md) | 209 | 143 | 150 | 65 | 104 |
+| [Oregon](states/oregon.md) | 264 | 100 | 168 | 45 | 87 |
+| [Pennsylvania](states/pennsylvania.md) | 785 | 246 | 259 | 134 | 224 |
+| [Rhode Island](states/rhode-island.md) | 83 | 53 | 28 | 16 | 32 |
+| [South Carolina](states/south-carolina.md) | 379 | 146 | 133 | 58 | 124 |
+| [South Dakota](states/south-dakota.md) | 88 | 39 | 54 | 24 | 35 |
+| [Tennessee](states/tennessee.md) | 346 | 120 | 126 | 105 | 140 |
+| [Texas](states/texas.md) | 1,069 | 624 | 583 | 374 | 597 |
+| [Utah](states/utah.md) | 57 | 15 | 41 | 13 | 21 |
+| [Vermont](states/vermont.md) | 105 | 31 | 50 | 19 | 38 |
+| [Virginia](states/virginia.md) | 612 | 236 | 263 | 132 | 244 |
+| [Washington](states/washington.md) | 478 | 141 | 285 | 84 | 143 |
+| [West Virginia](states/west-virginia.md) | 91 | 52 | 40 | 24 | 56 |
+| [Wisconsin](states/wisconsin.md) | 317 | 110 | 215 | 112 | 159 |
+| [Wyoming](states/wyoming.md) | 59 | 40 | 42 | 31 | 26 |
 
 ## By city
 
-[Las Vegas, NV](cities/las-vegas-nv.md) (94), [Albuquerque, NM](cities/albuquerque-nm.md) (76), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (56), [Anchorage, AK](cities/anchorage-ak.md) (52), [Colorado Springs, CO](cities/colorado-springs-co.md) (44), [Omaha, NE](cities/omaha-ne.md) (44), [Wilmington, DE](cities/wilmington-de.md) (44), [Washington, DC](cities/washington-dc.md) (43), [Fargo, ND](cities/fargo-nd.md) (42), [Honolulu, HI](cities/honolulu-hi.md) (41), [Billings, MT](cities/billings-mt.md) (40), [Louisville, KY](cities/louisville-ky.md) (40), [Wichita, KS](cities/wichita-ks.md) (40), [Casper, WY](cities/casper-wy.md) (39), [Phoenix, AZ](cities/phoenix-az.md) (39), [Denver, CO](cities/denver-co.md) (38), [St. Louis, MO](cities/st-louis-mo.md) (37), [Topeka, KS](cities/topeka-ks.md) (37), [Portland, OR](cities/portland-or.md) (36), [Tucson, AZ](cities/tucson-az.md) (35), [Rapid City, SD](cities/rapid-city-sd.md) (34), [Providence, RI](cities/providence-ri.md) (33), [Little Rock, AR](cities/little-rock-ar.md) (32), [Shreveport, LA](cities/shreveport-la.md) (32), [Boise, ID](cities/boise-id.md) (31), [Nashville, TN](cities/nashville-tn.md) (31), [Warwick, RI](cities/warwick-ri.md) (31), [Lexington, KY](cities/lexington-ky.md) (30), [Springfield, MO](cities/springfield-mo.md) (30), [Baltimore, MD](cities/baltimore-md.md) (29), [Dover, DE](cities/dover-de.md) (29), [Reno, NV](cities/reno-nv.md) (29), [Seattle, WA](cities/seattle-wa.md) (29), [Birmingham, AL](cities/birmingham-al.md) (28), [Memphis, TN](cities/memphis-tn.md) (28), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (28), [Henderson, NV](cities/henderson-nv.md) (27), [Hilo, HI](cities/hilo-hi.md) (26), [Tulsa, OK](cities/tulsa-ok.md) (25), [Butte, MT](cities/butte-mt.md) (24), [Cheyenne, WY](cities/cheyenne-wy.md) (24), [Indianapolis, IN](cities/indianapolis-in.md) (24), [Philadelphia, PA](cities/philadelphia-pa.md) (24), [Pueblo, CO](cities/pueblo-co.md) (24), [Columbus, OH](cities/columbus-oh.md) (23), [Minneapolis, MN](cities/minneapolis-mn.md) (23), [Dallas, TX](cities/dallas-tx.md) (22), [Houston, TX](cities/houston-tx.md) (22), [Cincinnati, OH](cities/cincinnati-oh.md) (21), [Las Cruces, NM](cities/las-cruces-nm.md) (21), [Rutland, VT](cities/rutland-vt.md) (21), [Fairbanks, AK](cities/fairbanks-ak.md) (20), [Gulfport, MS](cities/gulfport-ms.md) (20), [Mesa, AZ](cities/mesa-az.md) (20), [Overland Park, KS](cities/overland-park-ks.md) (20), [Richmond, VA](cities/richmond-va.md) (20), [Salem, OR](cities/salem-or.md) (20), [Anderson, SC](cities/anderson-sc.md) (19), [Austin, TX](cities/austin-tx.md) (19), [New York, NY](cities/new-york-ny.md) (19)
+[Las Vegas, NV](cities/las-vegas-nv.md) (94), [Anchorage, AK](cities/anchorage-ak.md) (93), [Albuquerque, NM](cities/albuquerque-nm.md) (79), [Casper, WY](cities/casper-wy.md) (59), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (55), [Washington, DC](cities/washington-dc.md) (55), [Fargo, ND](cities/fargo-nd.md) (51), [Billings, MT](cities/billings-mt.md) (50), [Rapid City, SD](cities/rapid-city-sd.md) (49), [Wilmington, DE](cities/wilmington-de.md) (48), [Phoenix, AZ](cities/phoenix-az.md) (47), [Colorado Springs, CO](cities/colorado-springs-co.md) (46), [Louisville, KY](cities/louisville-ky.md) (40), [Honolulu, HI](cities/honolulu-hi.md) (39), [Baltimore, MD](cities/baltimore-md.md) (38), [Boise, ID](cities/boise-id.md) (37), [Omaha, NE](cities/omaha-ne.md) (36), [Seattle, WA](cities/seattle-wa.md) (36), [Shreveport, LA](cities/shreveport-la.md) (36), [Providence, RI](cities/providence-ri.md) (35), [Wichita, KS](cities/wichita-ks.md) (35), [Ogden, UT](cities/ogden-ut.md) (34), [Nashville, TN](cities/nashville-tn.md) (33), [Rutland, VT](cities/rutland-vt.md) (33), [Hilo, HI](cities/hilo-hi.md) (32), [Topeka, KS](cities/topeka-ks.md) (32), [Cheyenne, WY](cities/cheyenne-wy.md) (30), [Little Rock, AR](cities/little-rock-ar.md) (29), [Tucson, AZ](cities/tucson-az.md) (29), [Lexington, KY](cities/lexington-ky.md) (28), [Warwick, RI](cities/warwick-ri.md) (28), [Asheville, NC](cities/asheville-nc.md) (27), [Birmingham, AL](cities/birmingham-al.md) (27), [Henderson, NV](cities/henderson-nv.md) (27), [Indianapolis, IN](cities/indianapolis-in.md) (27), [Keene, NH](cities/keene-nh.md) (27), [Philadelphia, PA](cities/philadelphia-pa.md) (27), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (27), [Ada, OK](cities/ada-ok.md) (26), [Dover, DE](cities/dover-de.md) (26), [Portland, OR](cities/portland-or.md) (26), [Reno, NV](cities/reno-nv.md) (26), [Springfield, VT](cities/springfield-vt.md) (26), [Batesville, AR](cities/batesville-ar.md) (25), [Butte, MT](cities/butte-mt.md) (25), [Cincinnati, OH](cities/cincinnati-oh.md) (25), [Denver, CO](cities/denver-co.md) (25), [Waterville, ME](cities/waterville-me.md) (25), [Anthony, KS](cities/anthony-ks.md) (24), [Florence, SC](cities/florence-sc.md) (24), [Mitchell, SD](cities/mitchell-sd.md) (24), [Tulsa, OK](cities/tulsa-ok.md) (23), [Bowling Green, KY](cities/bowling-green-ky.md) (22), [Fairbanks, AK](cities/fairbanks-ak.md) (22), [Memphis, TN](cities/memphis-tn.md) (22), [Santa Fe, NM](cities/santa-fe-nm.md) (22), [Sierra Vista, AZ](cities/sierra-vista-az.md) (22), [Alexandria, LA](cities/alexandria-la.md) (21), [Bethel, AK](cities/bethel-ak.md) (21), [Charleston, WV](cities/charleston-wv.md) (21)
 
-542 more cities have a page: each state's page names its own.
+600 more cities have a page: each state's page names its own.
 
 ## By employer
 
-[Ventura MedStaff](employers/ventura-medstaff.md) (506), [Advantis Medical](employers/advantis-medical.md) (352), [Cross Country Healthcare](employers/cross-country-healthcare.md) (332), [UnitedHealth Group](employers/unitedhealth-group.md) (192), [TRS Healthcare](employers/trs-healthcare.md) (172), [ARMStaffing](employers/armstaffing.md) (148), [FOX Rehabilitation](employers/fox-rehabilitation.md) (140), [PAM Health](employers/pam-health.md) (87), [Ivy Rehab](employers/ivy-rehab.md) (83), [Select Medical](employers/select-medical.md) (77), [Evolve Therapy Services](employers/evolve-therapy-services.md) (71), [LifePoint Health](employers/lifepoint-health.md) (69), [BAYADA Home Health Care](employers/bayada.md) (68), [Mercy](employers/mercy.md) (68), [Aegis Therapies](employers/aegis-therapies.md) (65), [PACS Group](employers/pacs-group.md) (62), [Upstream Rehabilitation](employers/upstream-rehabilitation.md) (46), [Sanford Health](employers/sanford-health.md) (44), [BrightSpring Health Services](employers/brightspring-health-services.md) (39), [Trinity Health](employers/trinity-health.md) (36), [Humana](employers/humana.md) (31), [Providence](employers/providence.md) (31), [PruittHealth](employers/pruitthealth.md) (30), [Life Care Centers of America](employers/life-care-centers-of-america.md) (28), [EmpowerMe Wellness](employers/empowerme-wellness.md) (27), [Genesis HealthCare](employers/genesis-healthcare.md) (26), [Aveanna Healthcare](employers/aveanna-healthcare.md) (25), [Ernest Health](employers/ernest-health.md) (25), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (24), [Concept Rehab](employers/concept-rehab.md) (23), [Compassus](employers/compassus.md) (22), [Ignite Medical Resorts](employers/ignite-medical-resorts.md) (22), [Intermountain Health](employers/intermountain-health.md) (22), [Ochsner Health](employers/ochsner-health.md) (22), [Universal Health Services](employers/universal-health-services.md) (22), [Elara Caring](employers/elara-caring.md) (21), [Woven Care](employers/woven-care.md) (21), [Angels Care Home Health](employers/angels-care-home-health.md) (19), [Sevita](employers/sevita.md) (19), [Always Best Care Senior Services](employers/always-best-care-senior-services.md) (18), [Ascension](employers/ascension.md) (18), [CommuniCare Health Services](employers/communicare-health-services.md) (18), [Enhabit Home Health & Hospice](employers/enhabit-home-health-and-hospice.md) (18), [Therapy Spot](employers/therapy-spot.md) (18), [Vetter Senior Living](employers/vetter-senior-living.md) (18), [AdventHealth](employers/adventhealth.md) (17), [Continuum Rehab Group](employers/continuum-rehab-group.md) (17), [Vibra Healthcare](employers/vibra-healthcare.md) (17), [Banner Health](employers/banner-health.md) (16), [Liberty Healthcare Management](employers/liberty-healthcare-management.md) (16), [Hartford HealthCare](employers/hartford-healthcare.md) (15), [Key Rehabilitation](employers/key-rehabilitation.md) (15), [Avera Health](employers/avera-health.md) (14), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (14), [Corewell Health](employers/corewell-health.md) (14), [MedCare Pediatric Group](employers/medcare-pediatric.md) (14), [PurposeCare](employers/purposecare.md) (14), [Symbria](employers/symbria.md) (14), [Adventist Health](employers/adventist-health.md) (13), [Advocate Health](employers/advocate-health.md) (13), [CommonSpirit Health](employers/commonspirit-health.md) (13), [CORA Physical Therapy](employers/cora-physical-therapy.md) (13), [Creative Health Care Management](employers/creative-health-care-management.md) (13), [Jefferson Health](employers/jefferson-health.md) (13), [Legacy Healthcare Services](employers/legacy-healthcare-services.md) (13), [Mass General Brigham](employers/mass-general-brigham.md) (13), [Prime Healthcare](employers/prime-healthcare.md) (13), [PT Solutions](employers/pt-solutions.md) (13), [RehabVisions](employers/rehabvisions.md) (13), [Symbii Home Health](employers/symbii-home-health.md) (13), [UnityPoint Health](employers/unitypoint-health.md) (13), [U.S. Physical Therapy](employers/us-physical-therapy.md) (13), [WVU Medicine](employers/wvu-medicine.md) (13), [Addus HomeCare](employers/addus-homecare.md) (12), [Aquacare & Fitness Forum Physical Therapy](employers/aquacare-and-fitness-forum-physical-therapy.md) (12), [Dove Healthcare](employers/dove-healthcare.md) (12), [Independence Rehab](employers/independence-rehab.md) (12), [Nationwide Healthcare Services](employers/nationwide-healthcare-services.md) (12), [ScionHealth](employers/scionhealth.md) (12), [VitalCaring](employers/vitalcaring.md) (12)
+[Ventura MedStaff](employers/ventura-medstaff.md) (361), [Advantis Medical](employers/advantis-medical.md) (231), [Cross Country Healthcare](employers/cross-country-healthcare.md) (222), [AHS Staffing](employers/ahs-staffing.md) (200), [Wellspring One](employers/wellspring-one.md) (200), [UnitedHealth Group](employers/unitedhealth-group.md) (176), [CompHealth](employers/comphealth.md) (168), [iDEAL Hire](employers/ideal-hire.md) (160), [Malone Healthcare](employers/malone-healthcare.md) (120), [GLC Group (GLC On-The-Go)](employers/glc-on-the-go.md) (106), [FOX Rehabilitation](employers/fox-rehabilitation.md) (86), [ARMStaffing](employers/armstaffing.md) (84), [TRS Healthcare](employers/trs-healthcare.md) (83), [Ivy Rehab](employers/ivy-rehab.md) (62), [Aegis Therapies](employers/aegis-therapies.md) (61), [BAYADA Home Health Care](employers/bayada.md) (61), [PAM Health](employers/pam-health.md) (58), [Pioneer Healthcare Services](employers/pioneer-healthcare-services.md) (55), [Select Medical](employers/select-medical.md) (55), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (53), [PACS Group](employers/pacs-group.md) (52), [Evolve Therapy Services](employers/evolve-therapy-services.md) (51), [LifePoint Health](employers/lifepoint-health.md) (51), [Upstream Rehabilitation](employers/upstream-rehabilitation.md) (40), [Lucid Staffing Solutions](employers/lucid-staffing-solutions.md) (39), [BrightSpring Health Services](employers/brightspring-health-services.md) (35), [Sanford Health](employers/sanford-health.md) (35), [ProCare USA](employers/procare-usa.md) (29), [Humana](employers/humana.md) (28), [Prime Healthcare Staffing](employers/prime-healthcare-staffing.md) (28), [Trinity Health](employers/trinity-health.md) (28), [Ernest Health](employers/ernest-health.md) (25), [Life Care Centers of America](employers/life-care-centers-of-america.md) (25), [Genesis HealthCare](employers/genesis-healthcare.md) (24), [Concept Rehab](employers/concept-rehab.md) (22), [EmpowerMe Wellness](employers/empowerme-wellness.md) (22), [Elara Caring](employers/elara-caring.md) (21), [PruittHealth](employers/pruitthealth.md) (21), [Universal Health Services](employers/universal-health-services.md) (21), [Woven Care](employers/woven-care.md) (20), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (19), [Compassus](employers/compassus.md) (19), [Ochsner Health](employers/ochsner-health.md) (19), [Providence](employers/providence.md) (19), [Enhabit Home Health & Hospice](employers/enhabit-home-health-and-hospice.md) (18), [Intermountain Health](employers/intermountain-health.md) (17), [Vibra Healthcare](employers/vibra-healthcare.md) (17), [GHR Healthcare](employers/ghr-healthcare-llc.md) (16), [Ignite Medical Resorts](employers/ignite-medical-resorts.md) (16), [Sevita](employers/sevita.md) (16), [Vetter Senior Living](employers/vetter-senior-living.md) (16), [Ascension](employers/ascension.md) (15), [CommuniCare Health Services](employers/communicare-health-services.md) (15), [Hartford HealthCare](employers/hartford-healthcare.md) (15), [Avera Health](employers/avera-health.md) (14), [Revolution Healthcare Services](employers/revolution-healthcare-services.md) (14), [Therapy Spot](employers/therapy-spot.md) (14), [Banner Health](employers/banner-health.md) (13), [Continuum Rehab Group](employers/continuum-rehab-group.md) (13), [Creative Health Care Management](employers/creative-health-care-management.md) (13), [Dove Healthcare](employers/dove-healthcare.md) (13), [Gifted Healthcare](employers/gifted-healthcare.md) (13), [Health Advocates Network](employers/health-advocates-network.md) (13), [WVU Medicine](employers/wvu-medicine.md) (13), [Aveanna Healthcare](employers/aveanna-healthcare.md) (12), [Encompass Health](employers/encompass-health.md) (12), [RehabVisions](employers/rehabvisions.md) (12), [AdventHealth](employers/adventhealth.md) (11), [Always Best Care Senior Services](employers/always-best-care-senior-services.md) (11), [Angels Care Home Health](employers/angels-care-home-health.md) (11), [Independence Rehab](employers/independence-rehab.md) (11), [Jefferson Health](employers/jefferson-health.md) (11), [Key Rehabilitation](employers/key-rehabilitation.md) (11), [Legacy Healthcare Services](employers/legacy-healthcare-services.md) (11), [Symbii Home Health](employers/symbii-home-health.md) (11), [Symbria](employers/symbria.md) (11), [AB Staffing Solutions](employers/ab-staffing-solutions.md) (10), [Addus HomeCare](employers/addus-homecare.md) (10), [Aquacare & Fitness Forum Physical Therapy](employers/aquacare-and-fitness-forum-physical-therapy.md) (10), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (10)
 
 ## Before you apply
 
@@ -132,38 +132,38 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, Albertville and 2 more, AL |  | Dec 29 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville and Abbeville, AL |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Scottsboro, AL |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dothan, Phenix City and 4 more, AL |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapist (OT) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, Phenix City and 2 more, AL |  | Dec 30 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Phenix City, Birmingham and 3 more, AL |  | Dec 30 |
 | Humana | [Home Health Occupational Therapist Assistant](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, Fort Payne and 2 more, AL | $53,100-$105,000/yr | Dec 29 |
 
 ### Alaska
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Compassus | [Physical Therapist - Home Health](https://carejobs.now/jobs/compassus/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 30 |
-| PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 29 |
-| Providence | [Speech Language Pathologist - Providence Anchorage](https://carejobs.now/jobs/providence/speech-language-pathologist-providence-anchorage?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 30 |
-| Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla, Palmer and 1 more, AK |  | Dec 28 |
-| Select Medical | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla and Fairbanks, AK |  | Dec 17 |
+| Providence | [Physical Therapist - Providence St Elias Specialty Hospital](https://carejobs.now/jobs/providence/physical-therapist-providence-st-elias-specialty-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $49.65-$77.08/hr | Dec 31 |
+| SEARHC | [Occupational Therapist - Juneau, AK](https://carejobs.now/jobs/searhc/occupational-therapist-juneau-ak?utm_source=github&utm_medium=therapy-jobs-list) | Juneau, AK |  | Dec 30 |
+| Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla, Palmer and 1 more, AK |  | Dec 30 |
+| PACS Group | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Dec 28 |
+| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, Juneau and 3 more, AK | $1,927-$3,521/wk | Dec 31 |
 
 ### Arizona
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tucson, AZ |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mesa, Glendale and 4 more, AZ |  | Dec 29 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, Payson and 4 more, AZ |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Payson, Mesa and 3 more, AZ |  | Dec 30 |
+| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Oracle, AZ |  | Dec 30 |
 | LifePoint Health | [Speech Pathologist (SLP), Med/Surg](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-med-surg?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | Dec 29 |
-| PACS Group | [COTA, PRN](https://carejobs.now/jobs/pacs-group/cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ |  | Dec 29 |
+| PACS Group | [COTA - Palm Valley Post Acute](https://carejobs.now/jobs/pacs-group/cota-palm-valley-post-acute?utm_source=github&utm_medium=therapy-jobs-list) | Goodyear, AZ |  | Dec 30 |
 
 ### Arkansas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Physical Therapist (Exempt)](https://carejobs.now/jobs/mercy/physical-therapist-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith and Rogers, AR |  | Nov 23 |
-| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, AR |  | Dec 29 |
-| Siloam Springs Nursing & Rehabilitation | [PTA Physical Therapist Assistant](https://carejobs.now/jobs/siloam-springs-nursing-and-rehabilitation/pta-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Siloam Springs, AR | $32-$35/hr | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, Sherwood and 1 more, AR |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Smith, Little Rock and 1 more, AR |  | Dec 29 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Jonesboro, Hot Springs and 1 more, AR |  | Dec 30 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 30 |
+| Siloam Springs Nursing & Rehabilitation | [Cota Certified Occupational Therapy Assistant](https://carejobs.now/jobs/siloam-springs-nursing-and-rehabilitation/cota-certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Siloam Springs, AR | $32-$35/hr | Dec 29 |
 | LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Rogers and Fort Smith, AR |  | Dec 29 |
 
 ### California
@@ -171,10 +171,10 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pleasant Hill, Hayward and 1 more, CA |  | Dec 29 |
-| Central Coast Home Health & Hospice | [Physical Therapy Assistant (PTA)-Home Health - Paso Robles, CA](https://carejobs.now/jobs/central-coast-home-health-and-hospice/physical-therapy-assistant-pta-home-health-paso-robles-ca?utm_source=github&utm_medium=therapy-jobs-list) | Paso Robles, CA | $45-$55/visit | Dec 30 |
-| LifePoint Health | [Certified Occupational Therapist Assistant (COTA) PRN Lifepoint Rehabilitation at Kindred Hospital Indianapolis](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-prn-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | Paramount, Gardena and 1 more, CA |  | Dec 29 |
-| Providence | [Speech Language Pathologist - Hybrid Acute Care and Out Patient Pediatrics](https://carejobs.now/jobs/providence/speech-language-pathologist-hybrid-acute-care-and-out-patient-pediatrics?utm_source=github&utm_medium=therapy-jobs-list) | Apple Valley, CA | $48.79-$75.74/hr | Dec 30 |
-| Remedy Home Health Care | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/remedy-home-health-care/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Torrance and North Orange County, CA | $55-$70 per hour | Dec 29 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Sunnyvale and Los Gatos, CA |  | Dec 31 |
+| Valley Children's Healthcare | [Certified Occupational Therapist Assistant - Full Time - Madera, CA](https://carejobs.now/jobs/valley-childrens-healthcare/certified-occupational-therapist-assistant-full-time-madera-ca?utm_source=github&utm_medium=therapy-jobs-list) | Madera, CA | $33.98 - $49.30/hour | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Palo Alto, CA |  | Dec 30 |
+| Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Monica, CA | $41.65-$75.74/hr | Dec 30 |
 
 ### Colorado
 
@@ -182,29 +182,29 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist (At Home Healthcare - Alamosa)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-at-home-healthcare-alamosa?utm_source=github&utm_medium=therapy-jobs-list) | Alamosa, CO | $76,608 - $114,912/year | Dec 16 |
 | Woven Care | [Occupational Therapist - Early Career](https://carejobs.now/jobs/woven-care/occupational-therapist-early-career?utm_source=github&utm_medium=therapy-jobs-list) | Pueblo and Colorado Springs, CO | $82,000-$90,000/year | Dec 1 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs and Littleton, CO |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | World Arena, Monument and 1 more, CO |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Alamosa, Greeley and 11 more, CO |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, Aurora and 9 more, CO |  | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO |  | Dec 31 |
+| BrightSpring Health Services | [COTA / Certified Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/brightspring-health-services/cota-certified-occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Pueblo and Denver, CO |  | Nov 21 |
 
 ### Connecticut
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marlborough, Seymour and 3 more, CT |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapist (OT) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Milford, CT |  | Dec 30 |
 | Civita Care Bayview | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/civita-care-bayview/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Waterford, CT | $29.96/hr | Dec 29 |
-| Hartford HealthCare | [Physical Therapy Assistant (PTA, Rehab) - Outpatient](https://carejobs.now/jobs/hartford-healthcare/physical-therapy-assistant-pta-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Vernon and Norwich, CT |  | Dec 29 |
-| CareOne | [Occupational Therapist](https://carejobs.now/jobs/careone/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Southbury, CT |  | Dec 28 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Dec 30 |
+| FOX Rehabilitation | [Occupational Therapist - Darien, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-darien-ct?utm_source=github&utm_medium=therapy-jobs-list) | Darien, CT |  | Dec 30 |
 
 ### Delaware
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 2 |
 | UnitedHealth Group | [Speech Pathologist - Part-time Sussex County](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time-sussex-county?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE | $78,880 - $118,320/year | Oct 30 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 30 |
-| FOX Rehabilitation | [Occupational Therapy Assistant - Newport, DE](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-newport-de?utm_source=github&utm_medium=therapy-jobs-list) | Newport, DE | $21.63 - $33.65/hour | Dec 28 |
-| Pike Creek Nursing and Rehabilitation Center | [Speech Language Pathologist SLP CCC](https://carejobs.now/jobs/pike-creek-nursing-and-rehabilitation-center/speech-language-pathologist-slp-ccc?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $42-$52/hr | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown, DE |  | Dec 29 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Dec 30 |
+| Nationwide Healthcare Services | [Occupational Therapy Assistant](https://carejobs.now/jobs/nationwide-healthcare-services/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Dec 30 |
+| Polaris Healthcare and Rehabilitation Center | [Occupational Therapy Assistant](https://carejobs.now/jobs/polaris-healthcare-and-rehabilitation-center/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Dec 30 |
 
 ### District of Columbia
 
@@ -221,40 +221,40 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Valrico, Winter Haven and 2 more, FL |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, Melbourne and 1 more, FL |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Orlando, FL |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, Melbourne and 1 more, FL |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Orlando, FL |  | Dec 30 |
 | CORA Physical Therapy | [Physical Therapist Assistant-Full-Time $5K sign-on bonus-Outpatient Clinic- West Melbourne, FL - West Melbourne, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-5k-sign-on-bonus-outpatient-clinic-west-melbourne?utm_source=github&utm_medium=therapy-jobs-list) | West Melbourne, FL |  | Dec 7 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wesley Chapel, Sarasota and 23 more, FL |  | Dec 29 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wesley Chapel, Sarasota and 23 more, FL |  | Oct 21 |
 
 ### Georgia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Thomaston, Atlanta and 2 more, GA |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Thomasville, GA |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Marietta, Thomson and 2 more, GA |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Senoia, Peachtree Corners and 13 more, GA |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cumming, Loganville and 7 more, GA |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Thomasville, GA |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Marietta, Thomson and 2 more, GA |  | Dec 30 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | McDonough, Newnan and 4 more, GA |  | Dec 30 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, GA |  | Dec 30 |
 
 ### Hawaii
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 29 |
-| Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Aina Haina](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-aina-haina?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 29 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 30 |
+| Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Moanalua](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-moanalua?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 30 |
+| Adventist Health | [Occupational Therapist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/occupational-therapist-part-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kailua, HI | $42.20-$68.03/hr | Dec 30 |
 | Hawaii Health Systems | [Regional Physical Therapist IV](https://carejobs.now/jobs/hawaii-health-systems/regional-physical-therapist-iv?utm_source=github&utm_medium=therapy-jobs-list) | Big Island, HI |  | Dec 29 |
-| BAYADA Home Health Care | [Occupational Therapist- Visits](https://carejobs.now/jobs/bayada/occupational-therapist-visits?utm_source=github&utm_medium=therapy-jobs-list) | Pearl City and Ewa Beach, HI |  | Dec 29 |
-| Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku and Honolulu, HI |  | Dec 28 |
+| Aegis Therapies | [Speech Language Pathologist/SLP](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Lihue and Hilo, HI |  | Dec 29 |
 
 ### Idaho
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist (Idaho Home Health)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-idaho-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID | $41.64 - $62.46 hourly | Nov 16 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sandpoint, ID |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 29 |
-| Eden Health | [Home Health Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/eden-health/home-health-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Ponderay, ID |  | Dec 24 |
-| Humana | [Home Health Physical Therapist Assistant PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $57,600-$105,000/yr | Dec 21 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sandpoint, ID |  | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA), PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 31 |
+| Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
+| Ascend Health Idaho | [Occupational Therapist (OT) - Pocatello, ID](https://carejobs.now/jobs/ascend-health-idaho/occupational-therapist-ot-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 29 |
 
 ### Illinois
 
@@ -262,48 +262,48 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Metropolis, IL |  | Dec 29 |
 | CORA Physical Therapy | [Physical Therapist Assistant - Sterling, IL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-sterling-il?utm_source=github&utm_medium=therapy-jobs-list) | Sterling, IL |  | Nov 4 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shiloh, Libertyville and 2 more, IL |  | Dec 29 |
-| Ignite Medical Resorts | [Certified Occupational Therapist Assistant 3000K SIGN ON BONUS](https://carejobs.now/jobs/ignite-medical-resorts/certified-occupational-therapist-assistant-3000k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Batavia, IL | $30-$34/hr | Dec 29 |
-| Ascension | [Speech Language Pathologist Acute](https://carejobs.now/jobs/ascension/speech-language-pathologist-acute?utm_source=github&utm_medium=therapy-jobs-list) | Hoffman Estates, IL | $36.69-$59.30/hr | Dec 29 |
+| Ascension | [Occupational Therapist Outpatient](https://carejobs.now/jobs/ascension/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Schaumburg, IL |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Centralia, Dixon and 1 more, IL |  | Dec 30 |
+| Gracent | [Speech-Language Pathologist (CCC-SLP), Clinic-Based](https://carejobs.now/jobs/gracent/speech-language-pathologist-ccc-slp-clinic-based?utm_source=github&utm_medium=therapy-jobs-list) | Deerfield, IL | $85,000 - $95,000/year | Dec 30 |
 
 ### Indiana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bloomington, Connersville and 2 more, IN |  | Dec 29 |
-| PurposeCare | [OT-Occupational Therapist](https://carejobs.now/jobs/purposecare/ot-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis and Fort Wayne, IN |  | Dec 30 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Michigan City, West Lafayette and 2 more, IN |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newburgh, IN |  | Dec 29 |
-| LifePoint Health | [Certified Occupational Therapist Assistant (COTA) PRN Lifepoint Rehabilitation at Kindred Hospital Indianapolis](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-prn-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis, IN |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bloomington, Connersville and 1 more, IN |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | West Lafayette, Mitchell and 2 more, IN |  | Dec 30 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Newburgh, IN |  | Dec 30 |
+| BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Fort Wayne, IN |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Portage and Muncie, IN |  | Dec 30 |
 
 ### Iowa
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Washington, Atlantic and 1 more, IA |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 29 |
-| Elara Caring | [Physical Therapist](https://carejobs.now/jobs/elara-caring/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA |  | Dec 29 |
-| Sanford Health | [Speech-Language Pathologist / PRN](https://carejobs.now/jobs/sanford-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sheldon, IA | $36-$46.50/hr | Dec 23 |
-| LifePoint Health | [Occupational Therapist (OT) PRN, Inpatient Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn-inpatient-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 29 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 30 |
+| LifePoint Health | [Occupational Therapist (OT), Acute Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-acute-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, Cedar Rapids and 1 more, IA |  | Dec 30 |
+| Aegis Therapies | [Speech Language Pathologist/SLP](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Newton, IA |  | Dec 29 |
+| Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Grinnell, IA |  | Dec 30 |
+| Innovive Health | [Part-Time Occupational Therapist](https://carejobs.now/jobs/innovive-health/part-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Des Moines, IA | $40,000-$75,000/yr | Dec 28 |
 
 ### Kansas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lenexa East, Wichita and 5 more, KS |  | Dec 30 |
-| The University of Kansas Health System | [Occupational Therapist- Pelvic Health](https://carejobs.now/jobs/the-university-of-kansas-health-system/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 30 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 29 |
-| Ascension | [Speech Language Pathologist](https://carejobs.now/jobs/ascension/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 28 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lansing, Topeka and 5 more, KS |  | Dec 31 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Andover, Overland Park and 1 more, KS |  | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Salina, KS |  | Dec 31 |
+| Ascension | [Occupational Therapist Outpatient](https://carejobs.now/jobs/ascension/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Manhattan, KS |  | Dec 30 |
+| Angels Care Home Health | [Speech Language Pathologist - WaKeeney, KS](https://carejobs.now/jobs/angels-care-home-health/speech-language-pathologist-wakeeney-ks?utm_source=github&utm_medium=therapy-jobs-list) | WaKeeney, KS |  | Dec 30 |
 
 ### Kentucky
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Liberty, Lexington and 3 more, KY |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lexington-Regency, Hopkinsville and 1 more, KY |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Edgewood, Louisville and 2 more, KY |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | La Center, Paducah and 1 more, KY |  | Dec 29 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Elizabethtown, KY |  | Dec 30 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Morehead and Paducah, KY |  | Dec 30 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Louisville and Lexington, KY |  | Dec 30 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon and Butler, KY |  | Dec 29 |
 
 ### Louisiana
@@ -312,97 +312,97 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, DeRidder and 3 more, LA |  | Oct 24 |
 | Ochsner Health | [Speech Language Pathologist- PRN - NICU exp +](https://carejobs.now/jobs/ochsner-health/speech-language-pathologist-prn-nicu-exp?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Apr 28 |
+| CHRISTUS Health | [Certified Occupational Therapist Assistant - Physical Therapy Multi - Shreveport, LA](https://carejobs.now/jobs/christus-health/certified-occupational-therapist-assistant-physical-therapy-multi-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 30 |
+| Upstream Rehabilitation | [Occupational Therapist - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Dec 30 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, LA |  | Dec 30 |
 
 ### Maine
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Augusta, ME |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bangor and Portland, ME |  | Dec 29 |
+| Evolve Therapy Services | [Occupational Therapist (OT) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Waterville, ME |  | Dec 30 |
 | Humana | [Home Health Physical Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Sanford, ME | $58,400-$96,300/yr | Dec 29 |
-| LifePoint Health | [Physical Therapist (PT) PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 29 |
-| Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Skowhegan and Waterville, ME |  | Dec 17 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bangor and Portland, ME |  | Dec 30 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ME |  | Dec 29 |
 
 ### Maryland
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, MD |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salisbury and Bowie, MD |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bel Air, MD |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Westminster, MD |  | Dec 29 |
-| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 29 |
+| BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Westminster, Gaithersburg and 10 more, MD |  | Dec 30 |
+| Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Salisbury, MD |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Westminster, MD |  | Dec 30 |
+| Ascension | [Occupational Therapist Outpatient](https://carejobs.now/jobs/ascension/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 30 |
 
 ### Massachusetts
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Braintree, Duxbury and 6 more, MA |  | Dec 29 |
-| Thom Child & Family Services | [Occupational Therapist](https://carejobs.now/jobs/thom-child-and-family-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Westfield, Worcester and 2 more, MA |  | Nov 25 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Acton, Scituate and 9 more, MA |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Braintree, Ludlow and 4 more, MA |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Boston, MA |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Lynn, New Bedford and 7 more, MA |  | Dec 30 |
+| Sunflower Development Center | [Speech Language Pathologist](https://carejobs.now/jobs/sunflower-development-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Raynham, MA |  | Dec 31 |
+| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, MA |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Boston, MA |  | Dec 30 |
 
 ### Michigan
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Menominee, Hillsdale and 4 more, MI |  | Dec 29 |
-| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Alpena, MI |  | Dec 29 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Riverview, MI |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sterling Heights and Ann Arbor, MI |  | Dec 30 |
-| Concept Rehab | [Physical Therapist Assistant (PTA) – PRN / Okemos, MI](https://carejobs.now/jobs/concept-rehab/physical-therapist-assistant-pta-prn-okemos-mi?utm_source=github&utm_medium=therapy-jobs-list) | Okemos, MI |  | Dec 29 |
+| Ivy Rehab | [Pediatric Occupational Therapist - Canton, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-canton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Canton Township, MI |  | Dec 31 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Hancock, MI |  | Dec 31 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Riverview, MI |  | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sterling Heights and Ann Arbor, MI |  | Dec 31 |
 
 ### Minnesota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Hennepin Healthcare | [Physical Therapist I - Neuro](https://carejobs.now/jobs/hennepin-healthcare/physical-therapist-i-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $41.26-$49.51/hr | Dec 30 |
+| Mayo Clinic | [Physical Therapist](https://carejobs.now/jobs/mayo-clinic/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | St. James, MN | $64,100-$128,253/yr | Dec 30 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Thief River Falls, Mankato and 1 more, MN |  | Dec 30 |
+| Interim HealthCare of the Twin Cities | [Physical Therapist Assistant (PTA) - Casual](https://carejobs.now/jobs/interim-healthcare-of-the-twin-cities/physical-therapist-assistant-pta-casual?utm_source=github&utm_medium=therapy-jobs-list) | Roseville, MN | $31.4-$37.44/hr | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Le Sueur, Clara City and 3 more, MN |  | Dec 30 |
 | HealthPartners | [Occupational Therapist - Homecare](https://carejobs.now/jobs/healthpartners/occupational-therapist-homecare?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $38.4-$57.6/hr | Dec 29 |
-| Ivy Rehab | [Pediatric Speech Language Pathologist PRN - St Louis Park, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-prn-st-louis-park-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $33.3-$49.95/hr | Dec 29 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Clara City, St. Cloud and 3 more, MN |  | Dec 29 |
-| Mayo Clinic | [Physical Therapist](https://carejobs.now/jobs/mayo-clinic/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | St. James, MN | $64,100-$128,253/yr | Dec 29 |
 
 ### Mississippi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko and Gulfport, MS |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Meridian and Senatobia, MS |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 29 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Meridian and Senatobia, MS |  | Dec 30 |
+| Creative Health Care Management | [Occupational Therapist PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clarksdale, MS |  | Dec 29 |
+| Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Magee, MS | $59,300-$141,000/yr | Dec 30 |
 | CLC of Jackson | [Certified Occupational Therapist (COTA)- PRN](https://carejobs.now/jobs/clc-of-jackson/certified-occupational-therapist-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Dec 28 |
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cleveland, MS | $57,600-$105,000/yr | Dec 23 |
 
 ### Missouri
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Physical Therapist-Home Care Services-PRN](https://carejobs.now/jobs/mercy/physical-therapist-home-care-services-prn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 17 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Humansville, Sullivan and 1 more, MO |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, Seymour and 7 more, MO |  | Dec 29 |
-| UnitedHealth Group | [Speech Pathologist - Part-time](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, MO |  | Nov 11 |
-| Humana | [Home Health Occupational Therapist Assistant](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City and Farmington, MO | $53,100-$105,000/yr | Dec 29 |
+| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Linn, MO |  | Oct 24 |
+| SERC Physical Therapy | [Occupational Therapist (OT) - Outpatient](https://carejobs.now/jobs/serc-physical-therapy/occupational-therapist-ot-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Oak Grove, MO | $80,000 - $95,000/year | Dec 30 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Grandview, Humansville and 2 more, MO |  | Dec 30 |
+| Upstream Rehabilitation | [Occupational Therapist (OT)](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Oak Grove, MO | $80,000 - $95,000/year | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, Seymour and 4 more, MO |  | Dec 30 |
 
 ### Montana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Beartooth Billings Clinic | [Physical Therapist I](https://carejobs.now/jobs/beartooth-billings-clinic/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Joliet and Red Lodge, MT | $48.08-$61.24/hr | Nov 5 |
-| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 29 |
-| Eden Health | [Home Health Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/eden-health/home-health-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Libby, MT |  | Dec 24 |
+| Interim HealthCare of Central Montana | [Physical Therapist (PT) - PRN/Part-Time](https://carejobs.now/jobs/interim-healthcare-of-central-montana/physical-therapist-pt-prn-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Billings, Butte and 2 more, MT | $50-$65/hr | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 31 |
 | Compassus | [Home Health Certified Occupational Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 29 |
-| Granite Peak Home Health | [Licensed Physical Therapy Assistant](https://carejobs.now/jobs/granite-peak-home-health/licensed-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Miles City, Great Falls and 3 more, MT |  | Dec 24 |
+| Eden Health | [Home Health Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/eden-health/home-health-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Libby, MT |  | Dec 24 |
+| Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Billings, Laurel and 1 more, MT |  | Dec 17 |
 
 ### Nebraska
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Fremont, NE |  | Dec 28 |
+| Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Fremont, NE |  | Dec 30 |
 | Fairway Landings Senior Living | [Virtual Speech Therapist](https://carejobs.now/jobs/fairway-landings-senior-living/virtual-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 28 |
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 30 |
 | Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, NE | $57,600-$105,000/yr | Dec 23 |
 | Children's Nebraska | [Speech Language Pathologist / Speech Therapy](https://carejobs.now/jobs/childrens-nebraska/speech-language-pathologist-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln and Omaha, NE |  | Dec 17 |
 
@@ -412,8 +412,8 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Therapist- Per Diem (Saint Mary's Homecare-Reno)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-saint-mary-s-homecare-reno?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $78,880 - $118,320/year | Sep 23 |
 | Life Care Centers of America | [Licensed Physical Therapist Assistant We offer $10K sign-on bonus.](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant-we-offer-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $30-$40/hr | Dec 1 |
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Carson City and Fernley, NV | $57,600-$166,400/yr | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas and Henderson, NV |  | Dec 29 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson and Las Vegas, NV |  | Dec 30 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 30 |
 | PACS Group | [COTA, PRN](https://carejobs.now/jobs/pacs-group/cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Carson City, NV |  | Dec 29 |
 
 ### New Hampshire
@@ -421,160 +421,160 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 29 |
-| Coordinated Therapy Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/coordinated-therapy-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bedford, NH |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Concord, NH |  | Dec 29 |
-| Boothby Therapy Services | [Physical Therapy Assistant PTA - Milford, NH](https://carejobs.now/jobs/boothby-therapy-services/physical-therapy-assistant-pta-milford-nh?utm_source=github&utm_medium=therapy-jobs-list) | Milford, NH | $35-$40/hr | Dec 18 |
-| Home Healthcare and Hospice Community Services | [Physical Therapist](https://carejobs.now/jobs/home-healthcare-and-hospice-community-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH |  | Oct 20 |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Concord and Keene, NH |  | Dec 23 |
+| Boothby Therapy Services | [Speech Language Pathologist Concord, Pembroke, Hooksett, Dunbarton - Hooksett, NH](https://carejobs.now/jobs/boothby-therapy-services/speech-language-pathologist-concord-pembroke-hooksett-dunbarton-hooksett-nh?utm_source=github&utm_medium=therapy-jobs-list) | Hooksett, NH | $50-$60/hr | Dec 30 |
+| Coordinated Therapy Solutions | [Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 29 |
+| Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Nashua and Derry, NH |  | Dec 17 |
 
 ### New Jersey
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ |  | Dec 4 |
-| BAYADA Home Health Care | [Occupational Therapist](https://carejobs.now/jobs/bayada/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bayonne, Toms River Township and 5 more, NJ |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Flanders, NJ |  | Dec 29 |
-| Atlantic Health | [CCC-SLP: Per Diem Days, Atlantic Health Morristown Medical Center](https://carejobs.now/jobs/atlantic-health/ccc-slp-per-diem-days-atlantic-health-morristown-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ | $41.79-$73.56/hr | Dec 29 |
+| LifePoint Health | [Occupational Therapist (OT)-FT- Lifepoint Rehabilitation at Kindred Hospital Morris](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-ft-lifepoint-rehabilitation-at-kindred-hospital-morris?utm_source=github&utm_medium=therapy-jobs-list) | Dover, NJ | $45-$60/hr | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Flanders, NJ |  | Dec 30 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Livingston Township, NJ |  | Dec 29 |
+| VNA Health Group | [Occupational Therapist](https://carejobs.now/jobs/vna-health-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hudson County, Toms River Township and 3 more, NJ | $84,000 - $112,000/year | Dec 30 |
 
 ### New Mexico
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Albuquerque, NM ( Sign-on bonus)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-albuquerque-nm-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $85,120 - $127,680/year | Dec 16 |
+| Addus HomeCare | [Occupational Therapist](https://carejobs.now/jobs/addus-homecare/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe and Silver City, NM |  | Dec 31 |
 | Presbyterian Healthcare Services | [Physical Therapist Assistant - Inpatient](https://carejobs.now/jobs/presbyterian-healthcare-services/physical-therapist-assistant-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | New Mexico |  | Dec 21 |
-| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 29 |
-| CHS (Community Health Systems) | [Physical Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 29 |
-| Providence | [Speech Language Pathologist - Physical Therapy](https://carejobs.now/jobs/providence/speech-language-pathologist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Hobbs, NM | $37.69-$58.5/hr | Dec 23 |
+| LifePoint Health | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Farmington and Albuquerque, NM |  | Dec 29 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Dec 30 |
 
 ### New York
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, Niagara Falls and 1 more, NY |  | Dec 29 |
-| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 29 |
-| Oswego Health | [Physical Therapist, Oswego Hospital, Per Diem](https://carejobs.now/jobs/oswego-health/physical-therapist-oswego-hospital-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Oswego, NY | $50/hr | Dec 30 |
-| Spear Physical Therapy | [Occupational Therapist (Hand Therapist) - Washington Heights](https://carejobs.now/jobs/spear-physical-therapy/occupational-therapist-hand-therapist-washington-heights?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY | $88000-120000 per year | Dec 30 |
-| Chestnut Park Rehabilitation & Nursing Center | [Per diem SLP](https://carejobs.now/jobs/chestnut-park-rehabilitation-and-nursing-center/per-diem-slp?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta, NY | $55-$65/hr | Dec 28 |
+| Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Bronx, NY |  | Dec 30 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 30 |
+| Guthrie | [Physical Therapist - Physical Therapy - Part Time](https://carejobs.now/jobs/guthrie/physical-therapist-physical-therapy-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Binghamton, NY | $37.65 - $59.62/hr | Dec 30 |
+| Northwell Health | [$70/HR - Occupational Therapist Contract - FlexStaff](https://carejobs.now/jobs/northwell-health/70-hr-occupational-therapist-contract-flexstaff?utm_source=github&utm_medium=therapy-jobs-list) | Manhasset, NY | $65-$70/hr | Dec 30 |
 
 ### North Carolina
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Durham and Hickory, NC |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hendersonville, NC |  | Dec 29 |
-| Ignite Medical Resorts | [Occupational Therapist Part Time](https://carejobs.now/jobs/ignite-medical-resorts/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Huntersville, NC | $50-$57/hr | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mocksville, Ballantyne and 4 more, NC |  | Dec 29 |
-| LifePoint Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sylva and Clyde, NC |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hendersonville, NC |  | Dec 30 |
+| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Asheboro, Henderson and 4 more, NC |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Taylorsville, Wilkesboro and 7 more, NC |  | Dec 30 |
+| Liberty Healthcare Management | [Certified Occupational Therapy Assistant (COTA) - Liberty Commons of Columbus County](https://carejobs.now/jobs/liberty-healthcare-management/certified-occupational-therapy-assistant-cota-liberty-commons-of-columbus-county?utm_source=github&utm_medium=therapy-jobs-list) | Whiteville, NC |  | Dec 30 |
 
 ### North Dakota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wahpeton, Dickinson and 3 more, ND |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Dec 29 |
-| Anne Carlsen Center | [Speech Language Pathologist (SLP) - EI Devils Lake](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist-slp-ei-devils-lake?utm_source=github&utm_medium=therapy-jobs-list) | Devils Lake, ND |  | Dec 21 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Oct 21 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo and Grand Forks, ND |  | Dec 30 |
 | Altru Health System | [Physical Therapist Assistant RTS (ND/MN)](https://carejobs.now/jobs/altru-health-system/physical-therapist-assistant-rts-nd-mn?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND | $25.22 - $37.83/hour | Nov 30 |
-| CommonSpirit Health | [Physical Therapy Assistant](https://carejobs.now/jobs/commonspirit-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Turtle Lake, ND | $20.65-$49.22/hr | Nov 30 |
+| Anne Carlsen Center | [Speech Language Pathologist (SLP) - EI Devils Lake](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist-slp-ei-devils-lake?utm_source=github&utm_medium=therapy-jobs-list) | Devils Lake, ND |  | Dec 21 |
+| Sanford Health | [Physical Therapist](https://carejobs.now/jobs/sanford-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wahpeton, Dickinson and 3 more, ND |  | Dec 29 |
 
 ### Ohio
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist $7,500 Sign on Bonus!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-7-500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Madison and Columbus, OH |  | Dec 22 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dayton, Toledo and 1 more, OH |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Medina and Columbus, OH |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Delaware, Salem and 2 more, OH |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati and Dayton, OH |  | Dec 29 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Elyria, OH |  | Dec 30 |
+| Akron Children's | [Speech Pathologist NEX](https://carejobs.now/jobs/akron-childrens/speech-pathologist-nex?utm_source=github&utm_medium=therapy-jobs-list) | Akron, Warren and 1 more, OH |  | Dec 31 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Lucasville, Portsmouth and 1 more, OH |  | Dec 31 |
+| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Medina, Independence and 1 more, OH |  | Dec 30 |
 
 ### Oklahoma
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Acute Physical Therapy - Flex](https://carejobs.now/jobs/mercy/acute-physical-therapy-flex?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 23 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Blackwell, Shawnee and 1 more, OK |  | Dec 29 |
-| UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 23 |
-| Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Owasso and Broken Arrow, OK |  | Dec 28 |
-| Ascension | [Speech Language Pathologist Acute](https://carejobs.now/jobs/ascension/speech-language-pathologist-acute?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, OK | $36.69-$59.30/hr | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, Stroud and 2 more, OK |  | Dec 29 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Blackwell, Shawnee and 1 more, OK |  | Dec 30 |
+| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK |  | Dec 29 |
+| OU Health | [Certified Occupational Therapy Assistant - COTA - Adult Rehab - PRN - Days](https://carejobs.now/jobs/ou-health/certified-occupational-therapy-assistant-cota-adult-rehab-prn-days?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Claremore, Norman and 5 more, OK |  | Dec 31 |
 
 ### Oregon
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Roseburg, OR |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, Bend and 4 more, OR |  | Dec 29 |
-| Cascadia Healthcare | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/cascadia-healthcare/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Salem, Medford and 3 more, OR |  | Dec 29 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coos Bay and McMinnville, OR |  | Dec 29 |
-| Providence | [Physical Therapist](https://carejobs.now/jobs/providence/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Central Point, Medford and 3 more, OR | $37.87-$87.98/hr | Dec 28 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Coos Bay, OR |  | Dec 30 |
+| Upstream Rehabilitation | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fairview, OR |  | Dec 31 |
+| Providence | [Physical Therapist](https://carejobs.now/jobs/providence/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Central Point, Medford and 3 more, OR | $37.87-$80.84/hr | Dec 28 |
+| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OR |  | Dec 29 |
 
 ### Pennsylvania
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | State College and Washington, PA |  | Dec 29 |
-| St. Luke's University Health Network | [Occupational Therapist (Part Time, Days) Allentown Campus](https://carejobs.now/jobs/st-lukes-university-health-network/occupational-therapist-part-time-days-allentown-campus?utm_source=github&utm_medium=therapy-jobs-list) | Allentown, PA |  | Dec 30 |
-| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Portage, Erie and 1 more, PA |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Halifax, Millersville and 2 more, PA |  | Dec 29 |
-| LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lancaster, PA |  | Dec 29 |
+| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Bloomsburg and Sunbury, PA |  | Dec 30 |
+| Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Portage, Erie and 1 more, PA |  | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA), PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Langhorne, PA |  | Dec 31 |
+| Nationwide Healthcare Services | [Occupational Therapy Assistant](https://carejobs.now/jobs/nationwide-healthcare-services/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Roslyn, PA |  | Dec 30 |
 
 ### Rhode Island
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI |  | Dec 29 |
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Dec 29 |
-| Ivy Rehab | [PRN Licensed Physical Therapist Assistant - Cranston, RI](https://carejobs.now/jobs/ivy-rehab/prn-licensed-physical-therapist-assistant-cranston-ri?utm_source=github&utm_medium=therapy-jobs-list) | Cranston, RI | $28-$40/hr | Dec 30 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Dec 30 |
 | Brown University Health | [Ambulatory Pediatric Occupational Therapist - Providence, RI](https://carejobs.now/jobs/brown-university-health/ambulatory-pediatric-occupational-therapist-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Dec 28 |
+| BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://carejobs.now/jobs/bayada/home-health-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Exeter, RI |  | Dec 23 |
+| Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | North Kingstown, RI |  | Dec 17 |
 
 ### South Carolina
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hartsville and Lexington, SC |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hilton Head Island and Columbia, SC |  | Dec 29 |
-| BAYADA Home Health Care | [Occupational Therapist](https://carejobs.now/jobs/bayada/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marion, SC |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hilton Head Island and Columbia, SC |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Darlington, SC |  | Dec 30 |
+| Ahava Therapy Services | [Occupational Therapist](https://carejobs.now/jobs/ahava-therapy-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gaffney, SC |  | Dec 30 |
 | Spartanburg Regional Healthcare System | [Occupational Therapy Asst](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/occupational-therapy-asst?utm_source=github&utm_medium=therapy-jobs-list) | Spartanburg, SC |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Anderson, Irmo and 5 more, SC |  | Dec 29 |
 
 ### South Dakota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Irene, Custer and 1 more, SD |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD |  | Dec 29 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapist / OTR - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr-prn?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, SD |  | Dec 28 |
 | Sanford Health | [Speech-Language Pathologist / PRN](https://carejobs.now/jobs/sanford-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Watertown, SD | $36-$46.50/hr | Dec 23 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, Pierre and 8 more, SD |  | Dec 17 |
-| Madison Regional Health System | [Physical Therapist](https://carejobs.now/jobs/madison-regional-health-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Madison, SD |  | Dec 23 |
+| Avera Health | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/avera-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Eureka and Aberdeen, SD | $24-$38.25/hr | Dec 14 |
 
 ### Tennessee
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bolivar and Cookeville, TN |  | Dec 29 |
-| Methodist Le Bonheur Healthcare | [Early Intervention Occupational Therapist / Le Bonheur Community Outreach / Hybrid / PRN](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/early-intervention-occupational-therapist-le-bonheur-community-outreach-hybrid-prn?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Dec 14 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, Springfield and 9 more, TN |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Tullahoma, Columbia and 5 more, TN |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Columbia and Spencer, TN |  | Dec 29 |
+| Methodist Le Bonheur Healthcare | [Occupational Therapist / North / PRN / Weekends](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/occupational-therapist-north-prn-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Nov 20 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Lawrenceburg, TN |  | Dec 31 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Tullahoma, Columbia and 5 more, TN |  | Dec 30 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Columbia and Spencer, TN |  | Dec 30 |
 
 ### Texas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Longview, Corpus Christi and 2 more, TX |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, Houston and 1 more, TX |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, Terrell and 11 more, TX |  | Dec 29 |
-| Compassus | [Home Health Certified Occupational Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Austin, TX |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sugar Land, Austin and 21 more, TX |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, Houston and 1 more, TX |  | Dec 30 |
+| Medical Edge Recruitment | [Physical Therapist Assistant - Unique Opportunity - EMC/NCV Testing! - Houston, TX](https://carejobs.now/jobs/medical-edge-recruitment/physical-therapist-assistant-unique-opportunity-emc-ncv-testing-houston-tx?utm_source=github&utm_medium=therapy-jobs-list) | Houston, TX | $85000/yr | Dec 9 |
+| Creative Solutions in Healthcare | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/creative-solutions-in-healthcare/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bonham, Brownwood and 20 more, TX |  | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, Arlington and 1 more, TX |  | Dec 31 |
 
 ### Utah
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Logan and Clearfield, UT |  | Dec 30 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sandy, UT |  | Dec 29 |
-| Aegis Therapies | [Speech Language Pathologist - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Washington, UT |  | Dec 18 |
+| Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Logan and Clearfield, UT |  | Dec 31 |
+| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Riverton, UT |  | Dec 30 |
+| Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Ogden, UT |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | St. George and Draper, UT |  | Dec 16 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Price, UT |  | Dec 29 |
+| Intermountain Health | [Acute Care Occupational Therapist PRN](https://carejobs.now/jobs/intermountain-health/acute-care-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, Logan and 3 more, UT |  | Dec 23 |
 
 ### Vermont
 
@@ -582,56 +582,56 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Northfield, VT |  | Dec 29 |
 | UVM Health | [Occupational Therapist](https://carejobs.now/jobs/uvm-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $39.95 - $59.93/hour | Dec 28 |
-| BAYADA Home Health Care | [Senior Living Speech Language Pathologist](https://carejobs.now/jobs/bayada/senior-living-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bethel and Randolph, VT |  | Dec 17 |
+| Premier Rehab & Healthcare at Burlington | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/premier-rehab-and-healthcare-at-burlington/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $42-$52/hr | Dec 30 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Newport and Rutland, VT |  | Dec 1 |
-| Boothby Therapy Services | [Speech Language Pathologist - Burlington, VT](https://carejobs.now/jobs/boothby-therapy-services/speech-language-pathologist-burlington-vt?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, VT | $50-$60/hr | Dec 16 |
+| BAYADA Home Health Care | [Physical Therapist- Home Health](https://carejobs.now/jobs/bayada/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Richford, South Burlington and 4 more, VT |  | Dec 23 |
 
 ### Virginia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fredericksburg, Staunton and 1 more, VA |  | Dec 29 |
-| Ivy Rehab | [Physical Therapist Assistant (PTA) Pantops - Charlottesville, VA](https://carejobs.now/jobs/ivy-rehab/physical-therapist-assistant-pta-pantops-charlottesville-va?utm_source=github&utm_medium=therapy-jobs-list) | Charlottesville, VA | $27-$40/hr | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Galax, VA |  | Dec 31 |
+| Raleigh Court Health & Rehabilitation Center | [Occupational Therapist Assistant COTA](https://carejobs.now/jobs/raleigh-court-health-and-rehabilitation-center/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Roanoke, VA | $28-$37/hr | Dec 30 |
+| Inova | [Occupational Therapist (OT) Outpatient Rehab](https://carejobs.now/jobs/inova/occupational-therapist-ot-outpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, VA | $79664-$129854.4/yr | Oct 3 |
 | Carilion Clinic | [Occupational Therapist Assistant- Home Care](https://carejobs.now/jobs/carilion-clinic/occupational-therapist-assistant-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Roanoke, VA | $25.77 - $38.66/hour | Dec 29 |
-| Riverside Health | [Home Health OT PRN](https://carejobs.now/jobs/riverside-health/home-health-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Accomac, VA |  | Dec 30 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Ashburn, Woodstock and 7 more, VA |  | Dec 29 |
 
 ### Washington
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bellevue and Kennewick, WA |  | Dec 29 |
-| Cascadia Healthcare | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/cascadia-healthcare/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Tacoma, Shoreline and 2 more, WA |  | Dec 29 |
-| Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seattle, Colville and 1 more, WA | $41.65-$75.74/hr | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Pasco, Kennewick and 5 more, WA |  | Dec 29 |
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Port Orchard, Puyallup and 3 more, WA |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bellevue, WA |  | Dec 29 |
+| Upstream Rehabilitation | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Vancouver, Longview and 3 more, WA |  | Dec 31 |
+| Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seattle, Colville and 1 more, WA | $41.65-$75.74/hr | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Pasco and Kennewick, WA |  | Dec 31 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Port Orchard, Puyallup and 3 more, WA |  | Dec 30 |
 
 ### West Virginia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, Parkersburg and 1 more, WV | $57,600-$166,400/yr | Dec 29 |
-| Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Summersville, WV |  | Dec 28 |
-| CommuniCare Health Services | [Multi-Site Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/multi-site-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV |  | Dec 21 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown and Parkersburg, WV |  | Dec 29 |
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Point Pleasant, WV |  | Dec 29 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, Parkersburg and 1 more, WV |  | Dec 30 |
+| Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV | $59,300-$141,000/yr | Dec 30 |
+| Marshall Health Network | [Occupational Therapist](https://carejobs.now/jobs/marshall-health-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Huntington, WV |  | Dec 31 |
+| CommuniCare Health Services | [Full Time Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/full-time-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Martinsburg, WV |  | Dec 29 |
+| Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, Charleston and 1 more, WV |  | Dec 30 |
 
 ### Wisconsin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, WI |  | Dec 29 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 29 |
+| Aspirus Health | [OCCUPATIONAL THERAPIST Outpatient](https://carejobs.now/jobs/aspirus/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Rhinelander, WI |  | Dec 30 |
 | Compassus | [Home Health Speech Language Pathologist - PPV](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Marshfield and Sturgeon Bay, WI |  | Dec 29 |
-| Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sparta, Frederic and 2 more, WI |  | Dec 29 |
-| Mayo Clinic | [Physical Therapist](https://carejobs.now/jobs/mayo-clinic/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bloomer and Rice Lake, WI | $64,100-$128,253/yr | Dec 29 |
+| Aegis Therapies | [Occupational Therapy Assistant / OTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Boscobel and Spring Valley, WI |  | Dec 30 |
+| LifePoint Health | [Physical Therapy Assistant (PTA), PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Howard, WI |  | Dec 31 |
 
 ### Wyoming
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan and Cheyenne, WY |  | Dec 29 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Sheridan and Cheyenne, WY |  | Dec 30 |
 | Banner Health | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/banner-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Worland, WY |  | Dec 29 |
 | Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY |  | Dec 29 |
-| Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Gillette, WY |  | Dec 28 |
+| Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Gillette, WY |  | Dec 30 |
 | Brookside Health Group | [Physical Therapy Assistant](https://carejobs.now/jobs/brookside-health-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cheyenne, WY | $25-$35/hr | Dec 28 |

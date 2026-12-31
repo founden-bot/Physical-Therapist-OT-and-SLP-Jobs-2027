@@ -5,9 +5,9 @@ description: "Open therapy jobs at Providence Groups, with the pay each posting 
 
 # Providence Groups: therapy jobs (2027)
 
-**8 open therapy jobs at Providence Groups on this list. Updated Dec 30, 2026.** [Providence Groups on CareJobs.Now](https://carejobs.now/employers/providence-groups?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Providence Groups on this list. Updated Dec 31, 2026.** [Providence Groups on CareJobs.Now](https://carejobs.now/employers/providence-groups?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 

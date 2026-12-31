@@ -5,9 +5,9 @@ description: "Open therapy jobs at CharterCARE Health Partners, with the pay eac
 
 # CharterCARE Health Partners: therapy jobs (2027)
 
-**10 open therapy jobs at CharterCARE Health Partners on this list. Updated Dec 30, 2026.** [CharterCARE Health Partners on CareJobs.Now](https://carejobs.now/employers/chartercare-health-partners?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at CharterCARE Health Partners on this list. Updated Dec 31, 2026.** [CharterCARE Health Partners on CareJobs.Now](https://carejobs.now/employers/chartercare-health-partners?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 

@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Murray, UT (2027)"
-description: "9 open therapy jobs in Murray, Utah, with the pay each posting states. Updated every day."
+description: "8 open therapy jobs in Murray, Utah, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Murray, UT (2027)
 
-**9 open therapy jobs in Murray, UT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Utah: [physical therapists](https://carejobs.now/occupations/physical-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/utah?utm_source=github&utm_medium=therapy-jobs-list).
+**8 open therapy jobs in Murray, UT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Utah: [physical therapists](https://carejobs.now/occupations/physical-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/utah?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Utah](../states/utah.md) · [All therapy jobs](../README.md)
 
@@ -20,5 +20,4 @@ description: "9 open therapy jobs in Murray, Utah, with the pay each posting sta
 | Intermountain Health | [Acute Care Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/acute-care-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $43.09 - $66.47/hour | Dec 9 |
 | Intermountain Health | [Inpatient Occupational Therapist PRN](https://carejobs.now/jobs/intermountain-health/inpatient-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $43.09 - $66.47/hour | Nov 16 |
 | Symbii Home Health | [Occupational Therapist](https://carejobs.now/jobs/symbii-home-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 6 |
-| Symbii Home Health | [Physical Therapist](https://carejobs.now/jobs/symbii-home-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Symbii Home Health | [Physical Therapy Assistant](https://carejobs.now/jobs/symbii-home-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |

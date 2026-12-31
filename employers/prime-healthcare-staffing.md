@@ -1,0 +1,43 @@
+---
+title: "Prime Healthcare Staffing: therapy jobs (2027)"
+description: "Open therapy jobs at Prime Healthcare Staffing, with the pay each posting states. Updated every day."
+---
+
+# Prime Healthcare Staffing: therapy jobs (2027)
+
+**28 open therapy jobs at Prime Healthcare Staffing on this list. Updated Dec 31, 2026.** [Prime Healthcare Staffing on CareJobs.Now](https://carejobs.now/employers/prime-healthcare-staffing?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+
+[All therapy jobs](../README.md)
+
+| Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|
+| [Travel COTA - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Frederick, MD | $1,219-$1,417/wk | Dec 30 |
+| [Travel COTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-snf?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento, Santa Rosa and 9 more, CA | $1,178-$1,801/wk | Dec 30 |
+| [Travel OT - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-acute?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,780-$2,397/wk | Dec 30 |
+| [Travel OT - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, CA | $2,109-$2,888/wk | Dec 30 |
+| [Travel OT - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage and Bethel, AK | $1,510-$2,607/wk | Dec 30 |
+| [Travel OT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Sitka and Wasilla, AK | $2,067-$2,896/wk | Dec 30 |
+| [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $1,752-$2,608/wk | Dec 30 |
+| [Travel PT - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-acute?utm_source=github&utm_medium=therapy-jobs-list) | Monterey, CA | $1,612-$2,316/wk | Dec 30 |
+| [Travel PT - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, Woodland and 2 more, CA | $1,752-$3,008/wk | Dec 30 |
+| [Travel PT - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,510-$2,827/wk | Dec 30 |
+| [Travel PT - LTACH](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-ltach?utm_source=github&utm_medium=therapy-jobs-list) | Macon, GA | $2,467-$2,546/wk | Dec 30 |
+| [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Rainbow City, Pell City and 1 more, AL | $1,570-$3,348/wk | Dec 30 |
+| [Travel PT - Outpatient-Pelvic Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH | $2,367/week | Dec 30 |
+| [Travel PT - Pediatric](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Homer, AK | $2,247-$2,704/wk | Dec 30 |
+| [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, Andalusia and 2 more, AL | $1,711-$2,899/wk | Dec 30 |
+| [Travel PTA - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-acute?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,518-$1,718/wk | Dec 30 |
+| [Travel PTA - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento and Santa Maria, CA | $1,700-$1,798/wk | Dec 30 |
+| [Travel PTA - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Alturas, CA | $1,330-$1,927/wk | Dec 30 |
+| [Travel PTA - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Monterey, CA | $1,403-$2,025/wk | Dec 30 |
+| [Travel PTA - Pediatric](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Macomb, IL | $1,710/week | Dec 30 |
+| [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Newport and Hot Springs Village, AR | $1,178-$1,780/wk | Dec 30 |
+| [Travel SLP - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-acute?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ | $2,147/week | Dec 30 |
+| [Travel SLP - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Santa Maria, CA | $2,059-$2,836/wk | Dec 30 |
+| [Travel SLP - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,758-$2,747/wk | Dec 30 |
+| [Travel SLP - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Gunnison, CO | $2,018-$2,427/wk | Dec 30 |
+| [Travel SLP - Pediatric](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Paynesville, MN | $2,567-$2,687/wk | Dec 30 |
+| [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, Winfield and 1 more, AL | $1,822-$2,616/wk | Dec 30 |
+| [Travel SLP - School](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-school?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, OR | $2,427/week | Dec 30 |

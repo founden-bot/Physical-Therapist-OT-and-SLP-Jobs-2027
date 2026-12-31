@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Baton Rouge, LA (2027)"
-description: "14 open therapy jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
+description: "12 open therapy jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Baton Rouge, LA (2027)
 
-**14 open therapy jobs in Baton Rouge, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**12 open therapy jobs in Baton Rouge, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All therapy jobs](../README.md)
 
@@ -24,6 +24,4 @@ description: "14 open therapy jobs in Baton Rouge, Louisiana, with the pay each 
 | Carpenter Health Network | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/carpenter-health-network/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Carpenter Health Network | [Speech Therapist](https://carejobs.now/jobs/carpenter-health-network/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Ochsner Health | [Occupational Therapist- Acute- PRN- Ochsner Medical Center - Baton Rouge](https://carejobs.now/jobs/ochsner-health/occupational-therapist-acute-prn-ochsner-medical-center-baton-rouge?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 4 |
-| FMOL Health | [Speech Pathologist-Pediatric Developmental Therapy Center at College](https://carejobs.now/jobs/fmol-health/speech-pathologist-pediatric-developmental-therapy-center-at-college?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 15 |
 | Moreau Physical Therapy | [Lymphedema Certified Occupational Therapist Assistant - Baton Rouge, LA](https://carejobs.now/jobs/moreau-physical-therapy/lymphedema-certified-occupational-therapist-assistant-baton-rouge-la?utm_source=github&utm_medium=therapy-jobs-list) |  | Aug 6 |
-| FMOL Health | [Speech Pathologist 1 PRN FLT Main Campus](https://carejobs.now/jobs/fmol-health/speech-pathologist-1-prn-flt-main-campus?utm_source=github&utm_medium=therapy-jobs-list) |  | Jul 14 |

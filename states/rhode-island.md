@@ -1,32 +1,41 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Rhode Island (2027)"
-description: "184 open therapy jobs in Rhode Island, at CharterCARE Health Partners, Brown University Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "212 open therapy jobs in Rhode Island, at CharterCARE Health Partners, Brown University Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Rhode Island (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (33), [Warwick](../cities/warwick-ri.md) (31), [East Providence](../cities/east-providence-ri.md) (11), [North Providence](../cities/north-providence-ri.md) (10), [Cranston](../cities/cranston-ri.md) (9), [Johnston](../cities/johnston-ri.md) (7), [Pawtucket](../cities/pawtucket-ri.md) (6), [Smithfield](../cities/smithfield-ri.md) (6), [Woonsocket](../cities/woonsocket-ri.md) (6), [Newport](../cities/newport-ri.md) (5)
+By city: [Providence](../cities/providence-ri.md) (35), [Warwick](../cities/warwick-ri.md) (28), [North Providence](../cities/north-providence-ri.md) (16), [East Providence](../cities/east-providence-ri.md) (10), [Cranston](../cities/cranston-ri.md) (9), [Westerly](../cities/westerly-ri.md) (9), [Johnston](../cities/johnston-ri.md) (7), [Pawtucket](../cities/pawtucket-ri.md) (7), [Coventry](../cities/coventry-ri.md) (6), [Woonsocket](../cities/woonsocket-ri.md) (6), [Smithfield](../cities/smithfield-ri.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist assistants](#physical-therapist-assistants) (43), [Occupational therapists](#occupational-therapists) (28), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (28)
+Jump to: [Physical therapists](#physical-therapists) (83), [Physical therapist assistants](#physical-therapist-assistants) (53), [Occupational therapists](#occupational-therapists) (28), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (32)
 
 ## Physical therapists
 
-**69 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.97 and $56.25, with $55.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**83 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.97 and $56.25, with $55.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist, Prior OASIS Experience Require](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-prior-oasis-experience-require?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $89,376 - $134,064/year | Oct 23 |
-| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Johnston and East Providence, RI |  | Dec 29 |
-| Elara Caring | [Physical Therapist PT](https://carejobs.now/jobs/elara-caring/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 28 |
+| Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI | $1,550-$3,395/wk | Dec 31 |
+| AHS Staffing | [Physical Therapist - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Pawtucket, Woonsocket and 2 more, RI |  | Dec 30 |
+| Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Johnston and East Providence, RI |  | Dec 30 |
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, Westerly and 2 more, RI |  | Dec 30 |
+| Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1,711-$2,899/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapist - Coventry, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-coventry-ri?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, RI | $2157/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapist - Providence, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $2437/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapist - Westerly, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-westerly-ri?utm_source=github&utm_medium=therapy-jobs-list) | Westerly, RI | $2097/wk | Dec 30 |
+| iDEAL Hire | [Physical Therapist - North Providence, RI](https://carejobs.now/jobs/ideal-hire/physical-therapist-north-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI | $2394/wk | Dec 29 |
 | Brown University Health | [Physical Therapist - Inpatient Adult Acute Care - Providence, RI](https://carejobs.now/jobs/brown-university-health/physical-therapist-inpatient-adult-acute-care-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Dec 21 |
+| Elara Caring | [Physical Therapist (PT)](https://carejobs.now/jobs/elara-caring/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 21 |
 | ARMStaffing | [Travel PT Physical Therapist - Providence, RI - $2579 Est. Wkly - Providence, RI](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-providence-ri-2579-est-wkly-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $2579/wk | Dec 18 |
 | Ivy Rehab | [Licensed Physical Therapist - Warwick, RI](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $85000/yr | Dec 18 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Providence, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $2,078-$2,627/wk | Dec 18 |
@@ -47,32 +56,30 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Barrington, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-barrington-ri?utm_source=github&utm_medium=therapy-jobs-list) | Barrington, RI | $2367/wk | Dec 1 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Cranston, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-cranston-ri?utm_source=github&utm_medium=therapy-jobs-list) | Cranston, RI | $2367/wk | Dec 1 |
 | Advantis Medical | [Travel Physical Therapist - North Providence, RI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-north-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI | $2557/wk | Nov 24 |
+| GLC Group (GLC On-The-Go) | [Physical Therapist - Rehabilitation - North Providence, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapist-rehabilitation-north-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI | $2,331 - $2,454/week | Nov 24 |
+| CompHealth | [Physical Therapist Is Wanted for Traveling Coverage in Rhode Island - Providence, RI](https://carejobs.now/jobs/comphealth/physical-therapist-is-wanted-for-traveling-coverage-in-rhode-island-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1879-$2152/wk | Nov 24 |
+| GLC Group (GLC On-The-Go) | [Physical Therapist - Rehabilitation - Coventry, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapist-rehabilitation-coventry-ri?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, RI | $1,839 - $1,936/week | Nov 18 |
+| GLC Group (GLC On-The-Go) | [Physical Therapist - Rehabilitation - Westerly, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapist-rehabilitation-westerly-ri?utm_source=github&utm_medium=therapy-jobs-list) | Westerly, RI | $1,989 - $2,093/week | Nov 17 |
 | University Orthopedics | [Physical Therapist](https://carejobs.now/jobs/university-orthopedics/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, Cranston and 1 more, RI |  | Nov 16 |
 | Mass General Brigham | [Inpatient Physical Therapist - Spaulding RI](https://carejobs.now/jobs/mass-general-brigham/inpatient-physical-therapist-spaulding-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $83,200.00 - $119,787.20/year | Nov 16 |
 | Brown University Health | [Physical Therapist Per Diem - Inpatient, Adult Acute Care - Providence, RI](https://carejobs.now/jobs/brown-university-health/physical-therapist-per-diem-inpatient-adult-acute-care-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Nov 14 |
-| Crystal Lake Rehabilitation & Care Center | [Physical Therapist](https://carejobs.now/jobs/crystal-lake-rehabilitation-and-care-center/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Burrillville, RI |  | Nov 11 |
-| Stillwater Assisted Living and Skilled Nursing Community | [Physical Therapist (Per Diem)](https://carejobs.now/jobs/stillwater-assisted-living-and-skilled-nursing-community/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Smithfield, RI |  | Nov 11 |
-| AdviniaCare Summit Commons | [Physical Therapist (PT)](https://carejobs.now/jobs/adviniacare-summit-commons/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Nov 11 |
-| AdviniaCare Scallop Shell | [Physical Therapist (PT)](https://carejobs.now/jobs/adviniacare-scallop-shell/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | South Kingstown, RI |  | Nov 11 |
-| AdviniaCare Providence | [Physical Therapist (PT)](https://carejobs.now/jobs/adviniacare-providence/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Nov 11 |
-| AdviniaCare Orchard View | [Physical Therapist (PT)](https://carejobs.now/jobs/adviniacare-orchard-view/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Riverside, RI |  | Nov 11 |
-| AdviniaCare Newport | [Physical Therapist](https://carejobs.now/jobs/adviniacare-newport/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newport, RI |  | Nov 11 |
-| Respiratory and Rehabilitation Center of Rhode Island | [Physical Therapist](https://carejobs.now/jobs/respiratory-and-rehabilitation-center-of-rhode-island/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, RI |  | Nov 11 |
-| FOX Rehabilitation | [Physical Therapist - Warwick, RI](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Rhode Island | $70,000 - $115,000/year | Nov 11 |
-| Brown University Health | [Inpatient Pedi Physical Therapist PD - Providence, RI](https://carejobs.now/jobs/brown-university-health/inpatient-pedi-physical-therapist-pd-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Nov 2 |
-| Advantis Medical | [Travel Physical Therapist - Warwick, RI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $2,105-$2,304/wk | Oct 29 |
-| AdviniaCare Waterview Villa | [Physical Therapist](https://carejobs.now/jobs/adviniacare-waterview-villa/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Oct 29 |
-| Warren Center (4) | [Physical Therapist](https://carejobs.now/jobs/warren-center-4/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warren, RI |  | Oct 29 |
 
 ## Physical therapist assistants
 
-**43 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.00 and $38.28, with $36.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**53 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.00 and $38.67, with $36.88 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 29 |
+| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, Westerly and 1 more, RI |  | Dec 30 |
+| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Johnston and East Providence, RI |  | Dec 30 |
+| Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1,178-$1,780/wk | Dec 30 |
+| CompHealth | [Traveling Position in RI for Physical Therapy Assistant - Warwick, RI](https://carejobs.now/jobs/comphealth/traveling-position-in-ri-for-physical-therapy-assistant-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $1333-$1588/wk | Dec 30 |
 | Ivy Rehab | [PRN Licensed Physical Therapist Assistant - Cranston, RI](https://carejobs.now/jobs/ivy-rehab/prn-licensed-physical-therapist-assistant-cranston-ri?utm_source=github&utm_medium=therapy-jobs-list) | Cranston, RI | $28-$40/hr | Dec 30 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Johnston and East Providence, RI |  | Dec 29 |
+| Wellspring One | [Travel Allied: Physical Therapy Assistant - Coventry, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-coventry-ri?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, RI | $1539/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapy Assistant - Providence, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1629/wk | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapy Assistant - Westerly, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-westerly-ri?utm_source=github&utm_medium=therapy-jobs-list) | Westerly, RI | $1497/wk | Dec 30 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Warwick, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $1677/wk | Dec 26 |
 | BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/bayada/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cumberland, RI |  | Dec 22 |
 | ARMStaffing | [Travel PTA Physical Therapist Assistant - Warwick, RI - $1713 Est. Wkly - Warwick, RI](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-warwick-ri-1713-est-wkly-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $1713.32/wk | Dec 21 |
@@ -84,11 +91,14 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 | Ivy Rehab | [physical therapist assistant - Johnston, RI](https://carejobs.now/jobs/ivy-rehab/physical-therapist-assistant-johnston-ri?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI | $28-$40/hr | Dec 14 |
 | UnitedHealth Group | [Physical Therapist Assistant PTA - Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $25.20-$52.92/hr | Dec 10 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Providence, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1376/wk | Dec 10 |
+| GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Providence, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Dec 9 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Providence, RI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1496/wk | Dec 9 |
 | AdviniaCare Newport | [Physical Therapist Assistant](https://carejobs.now/jobs/adviniacare-newport/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Newport, RI |  | Dec 2 |
 | Genesis HealthCare | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Cumberland and Warwick, RI |  | Dec 1 |
 | Pawtucket Falls Health Care | [Physical Therapist assistant](https://carejobs.now/jobs/pawtucket-falls-health-care/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Pawtucket, RI | $36-$39/hr | Nov 20 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Coventry, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-coventry-ri?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, RI | $1290/wk | Nov 20 |
+| GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Coventry, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-coventry-ri?utm_source=github&utm_medium=therapy-jobs-list) | Coventry, RI | $1,269 - $1,336/week | Nov 18 |
+| GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Westerly, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-westerly-ri?utm_source=github&utm_medium=therapy-jobs-list) | Westerly, RI |  | Nov 17 |
 | University Orthopedics | [Physical Therapy Assistant](https://carejobs.now/jobs/university-orthopedics/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | East Providence and East Greenwich, RI |  | Nov 16 |
 | Highbar Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/highbar-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Smithfield and Cranston, RI | $26-34 per hour | Nov 11 |
 | Greenville Center (3) | [Physical Therapist Assistant](https://carejobs.now/jobs/greenville-center-3/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Smithfield, RI |  | Nov 11 |
@@ -100,26 +110,14 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 | AdviniaCare Orchard View | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/adviniacare-orchard-view/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Nov 11 |
 | Brentwood Nursing Home | [Physical Therapy Assistant- Per Diem](https://carejobs.now/jobs/brentwood-nursing-home/physical-therapy-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Nov 11 |
 | AdviniaCare Waterview Villa | [Physical Therapist Assistant](https://carejobs.now/jobs/adviniacare-waterview-villa/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Oct 29 |
-| Warren Center (4) | [Physical Therapist Assistant](https://carejobs.now/jobs/warren-center-4/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Warren, RI |  | Oct 29 |
-| Berkshire Place Nursing and Rehabilitation Center | [Physical Therapy Assistant (PTA) PRN](https://carejobs.now/jobs/berkshire-place-nursing-and-rehabilitation-center/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $38-$45/hr | Oct 29 |
-| GreenTree Healthcare Management | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/greentree-healthcare-management/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Bristol, RI |  | Oct 29 |
-| GreenTree Healthcare Management | [Physical Therapy Assistant (PTA) PRN](https://carejobs.now/jobs/greentree-healthcare-management/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $38-$45/hr | Oct 29 |
-| Silver Creek Manor Nursing and Rehabilitation Center | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/silver-creek-manor-nursing-and-rehabilitation-center/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Bristol, RI |  | Oct 29 |
-| Advantis Medical | [Travel Physical Therapy Assistant - Warwick, RI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $1800/wk | Oct 26 |
-| Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist Inpatient - Warwick, RI](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-inpatient-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $1676/wk | Sep 22 |
-| Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF (Webster)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf-webster?utm_source=github&utm_medium=therapy-jobs-list) | Woonsocket, RI | $36-$38/hr | Sep 22 |
-| LifePoint Health | [Physical Therapy Assistant (PTA) Lifepoint Rehabilitation at Kent Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-lifepoint-rehabilitation-at-kent-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $27.00 - $34.00 per hour | Sep 9 |
-| LifePoint Health | [Physical Therapy Assistant (PTA) PRN Lifepoint Rehabilitation at Kent Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn-lifepoint-rehabilitation-at-kent-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $35.00 per hour | Sep 3 |
 
 ## Occupational therapists
 
-**28 open in Rhode Island. Updated Dec 30, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**28 open in Rhode Island. Updated Dec 31, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI |  | Dec 29 |
 | Brown University Health | [Ambulatory Pediatric Occupational Therapist - Providence, RI](https://carejobs.now/jobs/brown-university-health/ambulatory-pediatric-occupational-therapist-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Dec 28 |
-| Sterling Therapy Providers | [Occupational Therapist (OT)](https://carejobs.now/jobs/sterling-therapy-providers/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $44-$60/hr | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, RI |  | Dec 23 |
 | FOX Rehabilitation | [Occupational Therapist - Portsmouth, RI](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-portsmouth-ri?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, RI |  | Dec 22 |
 | Sevita | [Pediatric Occupation Therapist](https://carejobs.now/jobs/sevita/pediatric-occupation-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pawtucket, East Greenwich and 1 more, RI |  | Dec 17 |
@@ -142,15 +140,17 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 | AdviniaCare Orchard View | [Occupational Therapist (OT)](https://carejobs.now/jobs/adviniacare-orchard-view/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Riverside, RI |  | Nov 11 |
 | AdviniaCare Oakland Grove | [Occupational Therapist](https://carejobs.now/jobs/adviniacare-oakland-grove/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Woonsocket, RI |  | Nov 11 |
 | Warren Center (4) | [Occupational Therapist](https://carejobs.now/jobs/warren-center-4/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warren, RI |  | Oct 29 |
+| Sterling Therapy Providers | [Occupational Therapist OT](https://carejobs.now/jobs/sterling-therapy-providers/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $44-$60/hr | Oct 29 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI |  | Oct 21 |
 | Care New England | [Occupational Therapist, Homecare](https://carejobs.now/jobs/care-new-england/occupational-therapist-homecare?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Aug 13 |
 
 ## Occupational therapy assistants
 
-**16 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.00 and $34.50, with $34.00 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**16 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.00 and $34.50, with $34.00 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI |  | Dec 29 |
+| Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI |  | Dec 30 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | North Kingstown, RI |  | Dec 17 |
 | Care New England | [Occupational Therapy Assistant FT Days Partial IOP](https://carejobs.now/jobs/care-new-england/occupational-therapy-assistant-ft-days-partial-iop?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Dec 9 |
 | CharterCARE Health Partners | [Certified Occupational Therapy Asst (COTA) - SJH](https://carejobs.now/jobs/chartercare-health-partners/certified-occupational-therapy-asst-cota-sjh?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI |  | Dec 2 |
@@ -168,11 +168,13 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 
 ## Speech-language pathologists
 
-**28 open in Rhode Island. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**32 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.50 and $56.25, with $50.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Dec 29 |
+| Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Dec 30 |
+| ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI |  | Dec 30 |
+| Wellspring One | [Travel Allied: Speech Language Pathologist - Providence, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $2295/wk | Dec 30 |
 | BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://carejobs.now/jobs/bayada/home-health-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Exeter, RI |  | Dec 23 |
 | Advantis Medical | [Travel Speech Language Pathologist - North Providence, RI](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-north-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI | $2088/wk | Dec 18 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Providence, RI](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1945/wk | Dec 18 |
@@ -190,6 +192,7 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 | CharterCARE Health Partners | [Speech Language Pathologist - SJH](https://carejobs.now/jobs/chartercare-health-partners/speech-language-pathologist-sjh?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI |  | Dec 2 |
 | CharterCARE Health Partners | [Speech Pathologist - Per Diem, RWMC](https://carejobs.now/jobs/chartercare-health-partners/speech-pathologist-per-diem-rwmc?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 1 |
+| Onward Search Education | [Speech Language Pathologist - Chepachet, RI](https://carejobs.now/jobs/onward-search-education/speech-language-pathologist-chepachet-ri?utm_source=github&utm_medium=therapy-jobs-list) | Chepachet, RI | $60-$65/hr | Nov 13 |
 | AdviniaCare Providence | [Speech Language Pathologist](https://carejobs.now/jobs/adviniacare-providence/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI |  | Nov 11 |
 | AdviniaCare Orchard View | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/adviniacare-orchard-view/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Riverside, RI |  | Nov 11 |
 | AdviniaCare Oakland Grove | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/adviniacare-oakland-grove/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Woonsocket, RI |  | Nov 11 |
@@ -200,4 +203,5 @@ Jump to: [Physical therapists](#physical-therapists) (69), [Physical therapist a
 | Advantis Medical | [Travel Speech Language Pathologist - North Smithfield,, RI](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-north-smithfield-ri?utm_source=github&utm_medium=therapy-jobs-list) | North Smithfield, RI | $2,494-$2,515/wk | Oct 26 |
 | Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI |  | Oct 21 |
 | Mass General Brigham | [Pediatric Speech Language Pathologist (Bilingual) - Spaulding](https://carejobs.now/jobs/mass-general-brigham/pediatric-speech-language-pathologist-bilingual-spaulding?utm_source=github&utm_medium=therapy-jobs-list) | Pawtucket, RI | $83,200.00 - $119,787.20/year | Sep 24 |
+| CompHealth | [A RI Facility Seeks a Traveling Speech Language Pathologist - Central Falls, RI](https://carejobs.now/jobs/comphealth/a-ri-facility-seeks-a-traveling-speech-language-pathologist-central-falls-ri?utm_source=github&utm_medium=therapy-jobs-list) | Central Falls, RI | $2241-$2402/wk | Jun 2 |
 

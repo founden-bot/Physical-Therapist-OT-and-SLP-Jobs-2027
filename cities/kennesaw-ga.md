@@ -5,9 +5,9 @@ description: "8 open therapy jobs in Kennesaw, Georgia, with the pay each postin
 
 # Physical Therapist, OT and SLP Jobs in Kennesaw, GA (2027)
 
-**8 open therapy jobs in Kennesaw, GA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Georgia: [physical therapists](https://carejobs.now/occupations/physical-therapist/georgia?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/georgia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/georgia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/georgia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/georgia?utm_source=github&utm_medium=therapy-jobs-list).
+**8 open therapy jobs in Kennesaw, GA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Georgia: [physical therapists](https://carejobs.now/occupations/physical-therapist/georgia?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/georgia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/georgia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/georgia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/georgia?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Georgia](../states/georgia.md) · [All therapy jobs](../README.md)
 
@@ -15,9 +15,9 @@ description: "8 open therapy jobs in Kennesaw, Georgia, with the pay each postin
 |---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist SLP](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | $78,880 - $118,320/year | Dec 8 |
 | UnitedHealth Group | [PTA Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
+| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $1,570-$3,348/wk | Dec 30 |
 | PruittHealth | [COTA - ALF](https://carejobs.now/jobs/pruitthealth/cota-alf?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | AccentCare | [Speech Language Pathologist - SLP, Home Health, PRN](https://carejobs.now/jobs/accentcare/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Assistant Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Reliant Rehabilitation | [Speech Language Pathologist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
-| PT Solutions | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/pt-solutions/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | AccentCare | [Certified Occupational Therapy Assistant / COTA, Home Health PRN](https://carejobs.now/jobs/accentcare/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | $73,000-$102,405/yr | Nov 18 |

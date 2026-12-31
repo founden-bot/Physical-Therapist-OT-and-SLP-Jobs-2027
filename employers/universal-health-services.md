@@ -5,9 +5,9 @@ description: "Open therapy jobs at Universal Health Services, with the pay each 
 
 # Universal Health Services: therapy jobs (2027)
 
-**22 open therapy jobs at Universal Health Services on this list. Updated Dec 30, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**21 open therapy jobs at Universal Health Services on this list. Updated Dec 31, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -27,7 +27,6 @@ description: "Open therapy jobs at Universal Health Services, with the pay each 
 | [ACCUTE REHAB (COTA) OCCUPATIONAL THERAPY ASST, Part Time](https://carejobs.now/jobs/universal-health-services/accute-rehab-cota-occupational-therapy-asst-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $28.78-$41.01/hr | Dec 4 |
 | [Occupational Therapy Assistant(COTA) - Inpatient Rehab Therapy- PRN](https://carejobs.now/jobs/universal-health-services/occupational-therapy-assistant-cota-inpatient-rehab-therapy-prn?utm_source=github&utm_medium=therapy-jobs-list) | Enid, OK |  | Dec 4 |
 | [Occupational Therapist (FT Days)](https://carejobs.now/jobs/universal-health-services/occupational-therapist-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas and Henderson, NV | $41.02-$58.69/hr | Nov 30 |
-| [Speech Language Pathologist-Clinical Year-FT-Acute Care](https://carejobs.now/jobs/universal-health-services/speech-language-pathologist-clinical-year-ft-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Enid, OK |  | Nov 30 |
 | [Occupational Therapist-Full Time Days](https://carejobs.now/jobs/universal-health-services/occupational-therapist-full-time-days?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV | $44.30-$67.12/hr | Nov 23 |
 | [Occupational Therapist (Per DI](https://carejobs.now/jobs/universal-health-services/occupational-therapist-per-di?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC | $60/hr | Nov 5 |
 | [Speech Pathologist/Therapist (PT Days)](https://carejobs.now/jobs/universal-health-services/speech-pathologist-therapist-pt-days?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV | $41.02-$54.35/hr | Nov 5 |

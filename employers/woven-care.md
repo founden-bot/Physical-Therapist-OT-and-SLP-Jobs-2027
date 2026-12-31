@@ -5,9 +5,9 @@ description: "Open therapy jobs at Woven Care, with the pay each posting states.
 
 # Woven Care: therapy jobs (2027)
 
-**21 open therapy jobs at Woven Care on this list. Updated Dec 30, 2026.** [Woven Care on CareJobs.Now](https://carejobs.now/employers/woven-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**20 open therapy jobs at Woven Care on this list. Updated Dec 31, 2026.** [Woven Care on CareJobs.Now](https://carejobs.now/employers/woven-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All therapy jobs](../README.md)
 
@@ -31,6 +31,5 @@ description: "Open therapy jobs at Woven Care, with the pay each posting states.
 | [COTA (Float)](https://carejobs.now/jobs/woven-care/cota-float?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $75,000 - $85,000/year | Dec 4 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
 | [Occupational Therapist](https://carejobs.now/jobs/woven-care/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
-| [Physical Therapist (PT)](https://carejobs.now/jobs/woven-care/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
 | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
 | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
