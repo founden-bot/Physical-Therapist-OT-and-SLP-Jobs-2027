@@ -5,7 +5,7 @@ description: "Open therapy jobs at LifePoint Health, with the pay each posting s
 
 # LifePoint Health: therapy jobs (2027)
 
-**67 open therapy jobs at LifePoint Health on this list. Updated Dec 30, 2026.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**69 open therapy jobs at LifePoint Health on this list. Updated Dec 30, 2026.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -46,8 +46,10 @@ description: "Open therapy jobs at LifePoint Health, with the pay each posting s
 | [Speech Pathologist (SLP) PRN Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-prn-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Dec 15 |
 | [Certified Occupational Therapist Assistant (COTA) PRN Lifepoint Rehabilitation at St Mary Medical Center](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-prn-lifepoint-rehabilitation-at-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Hobart, IN |  | Dec 14 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Etowah and Winchester, TN |  | Dec 10 |
+| [Physical Therapist (PT). PRN Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-lifepoint-rehabilitation-at-national-park-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Dec 10 |
 | [Speech Pathologist (SLP)](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert, AZ |  | Dec 10 |
 | [Speech-Language Pathologist (SLP), PRN Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn-lifepoint-rehabilitation-at-national-park-medical?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Dec 10 |
+| [Physical Therapist (PT), Lifepoint Rehabilitation at Jefferson Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-jefferson-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Pine Bluff, AR |  | Dec 9 |
 | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at St. Catherine Rehab Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-st-catherine-rehab-center?utm_source=github&utm_medium=therapy-jobs-list) | East Chicago, IN |  | Dec 9 |
 | [Certified Occupational Therapist Assistant (COTA) PRN Lifepoint Rehabilitation at Saline Memorial Hospital](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-prn-lifepoint-rehabilitation-at-saline?utm_source=github&utm_medium=therapy-jobs-list) | Benton, AR |  | Dec 8 |
 | [Physical Therapist Assistant (PTA) Lifepoint Rehabilitation at Singing River Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-assistant-pta-lifepoint-rehabilitation-at-singing-river-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Pascagoula, MS |  | Dec 8 |

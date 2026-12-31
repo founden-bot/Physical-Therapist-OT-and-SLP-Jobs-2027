@@ -5,7 +5,7 @@ description: "Open therapy jobs at Baptist Memorial Health Care, with the pay ea
 
 # Baptist Memorial Health Care: therapy jobs (2027)
 
-**15 open therapy jobs at Baptist Memorial Health Care on this list. Updated Dec 30, 2026.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**14 open therapy jobs at Baptist Memorial Health Care on this list. Updated Dec 30, 2026.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,7 +14,6 @@ description: "Open therapy jobs at Baptist Memorial Health Care, with the pay ea
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Pediatric Physical Therapist](https://carejobs.now/jobs/baptist-memorial-health-care/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Union City, TN |  | Oct 15 |
-| [Therapist-Physical II - Outpatient](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-physical-ii-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, MS |  | Jul 31, 2025 |
 | [Therapist-Occupational III](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-iii?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Dec 22 |
 | [Therapist-Occupational I PRN](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-i-prn?utm_source=github&utm_medium=therapy-jobs-list) | Southaven and Columbus, MS |  | Dec 18 |
 | [Assistant-Physical Therapist](https://carejobs.now/jobs/baptist-memorial-health-care/assistant-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Paragould and Jonesboro, AR |  | Dec 9 |

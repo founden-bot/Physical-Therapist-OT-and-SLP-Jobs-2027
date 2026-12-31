@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in St. Louis, MO (2027)"
-description: "36 open therapy jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "37 open therapy jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in St. Louis, MO (2027)
 
-**36 open therapy jobs in St. Louis, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Missouri: [physical therapists](https://carejobs.now/occupations/physical-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
+**37 open therapy jobs in St. Louis, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Missouri: [physical therapists](https://carejobs.now/occupations/physical-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -18,6 +18,7 @@ description: "36 open therapy jobs in St. Louis, Missouri, with the pay each pos
 | Mercy | [Physical Therapy Assistant/Per Diem - Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-per-diem-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
 | Mercy | [Physical Therapist/FT Mercy Clinic Town & Country](https://carejobs.now/jobs/mercy/physical-therapist-ft-mercy-clinic-town-country?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
 | Mercy | [Speech Therapist/Per Diem - NICU](https://carejobs.now/jobs/mercy/speech-therapist-per-diem-nicu?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
+| Mercy | [Physical Therapy Assistant/FT Mercy STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-ft-mercy-stl?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 12 |
 | Mercy | [Physical Therapist, Full-Time Ortho/Sports, St. Peters](https://carejobs.now/jobs/mercy/physical-therapist-full-time-ortho-sports-st-peters?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | Mercy | [Occupational Therapist/Per Diem NICU - Mercy Hospital STL](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-nicu-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Mercy | [Physical Therapist - weekend/PT Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapist-weekend-pt-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 29 |

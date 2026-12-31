@@ -64,11 +64,10 @@ Jump to: [Physical therapists](#physical-therapists) (630), [Physical therapist 
 
 ## Physical therapist assistants
 
-**249 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.10 and $38.00, with $34.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-york?utm_source=github&utm_medium=therapy-jobs-list).
+**249 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.10 and $38.00, with $34.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/new-york?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Glens Falls Hospital | [Physical Therapist Assistant (PTA) - Physical Therapy Outpatient (Quaker Road)](https://carejobs.now/jobs/glens-falls-hospital/physical-therapist-assistant-pta-physical-therapy-outpatient-quaker-road?utm_source=github&utm_medium=therapy-jobs-list) | Queensbury, NY | $21.71 to $34.26 per hour | Oct 20 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Harrison, NY](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-harrison-ny?utm_source=github&utm_medium=therapy-jobs-list) | Harrison, NY | $1482/wk | Dec 30 |
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Kingston and Amherst, NY |  | Dec 29 |
 | Catholic Health (Buffalo) | [Physical Therapist Assistant Outpatient TRI](https://carejobs.now/jobs/catholic-health-buffalo/physical-therapist-assistant-outpatient-tri?utm_source=github&utm_medium=therapy-jobs-list) | Williamsville, NY |  | Dec 28 |

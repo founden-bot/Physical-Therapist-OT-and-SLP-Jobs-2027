@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Hot Springs, AR (2027)"
-description: "12 open therapy jobs in Hot Springs, Arkansas, with the pay each posting states. Updated every day."
+description: "13 open therapy jobs in Hot Springs, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Hot Springs, AR (2027)
 
-**12 open therapy jobs in Hot Springs, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**13 open therapy jobs in Hot Springs, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -18,6 +18,7 @@ description: "12 open therapy jobs in Hot Springs, Arkansas, with the pay each p
 | The Springs of Park Ave | [Occupational Therapist](https://carejobs.now/jobs/the-springs-of-park-ave/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 19 |
 | The Springs of Park Ave | [Physical Therapist](https://carejobs.now/jobs/the-springs-of-park-ave/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 19 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| LifePoint Health | [Physical Therapist (PT). PRN Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-lifepoint-rehabilitation-at-national-park-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | LifePoint Health | [Speech-Language Pathologist (SLP), PRN Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn-lifepoint-rehabilitation-at-national-park-medical?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | Humana | [Home Health Speech Language Pathologist](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $59,300-$141,000/yr | Dec 9 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 7 |

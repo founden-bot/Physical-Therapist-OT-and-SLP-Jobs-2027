@@ -5,7 +5,7 @@ description: "Open therapy jobs at ARMStaffing, with the pay each posting states
 
 # ARMStaffing: therapy jobs (2027)
 
-**147 open therapy jobs at ARMStaffing on this list. Updated Dec 30, 2026.** [ARMStaffing on CareJobs.Now](https://carejobs.now/employers/armstaffing?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**148 open therapy jobs at ARMStaffing on this list. Updated Dec 30, 2026.** [ARMStaffing on CareJobs.Now](https://carejobs.now/employers/armstaffing?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -106,6 +106,7 @@ description: "Open therapy jobs at ARMStaffing, with the pay each posting states
 | [Travel Speech Language Pathologist (SLP) Hospital - Asheville, NC - $1676 Est. Wkly - Asheville, NC](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-asheville-nc-1676-est-wkly-asheville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Asheville, NC | $1676.45/wk | Dec 20 |
 | [Travel Speech Language Pathologist (SLP) Hospital - Englewood, FL - $1437 Est. Wkly - Englewood, FL](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-englewood-fl-1437-est-wkly-englewood-fl?utm_source=github&utm_medium=therapy-jobs-list) | Englewood, FL | $1437.3/wk | Dec 20 |
 | [Travel OT Occupational Therapist - Pahala, HI - $2416 Est. Wkly - Pahala, HI](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-pahala-hi-2416-est-wkly-pahala-hi?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI | $2416.5/wk | Dec 19 |
+| [Travel PT Physical Therapist - Clarksville, TN - $1917 Est. Wkly - Clarksville, TN](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-clarksville-tn-1917-est-wkly-clarksville-tn?utm_source=github&utm_medium=therapy-jobs-list) | Clarksville, TN | $1917/wk | Dec 19 |
 | [Travel PT Physical Therapist - Fargo, ND - $2379 Est. Wkly - Fargo, ND](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-fargo-nd-2379-est-wkly-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2379/wk | Dec 19 |
 | [Travel PT Physical Therapist - Lewistown, MT - $2579 Est. Wkly - Lewistown, MT](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-lewistown-mt-2579-est-wkly-lewistown-mt?utm_source=github&utm_medium=therapy-jobs-list) | Lewistown, MT | $2579/wk | Dec 19 |
 | [Travel PT Physical Therapist - Pasco, WA - $2176 Est. Wkly - Pasco, WA](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-pasco-wa-2176-est-wkly-pasco-wa?utm_source=github&utm_medium=therapy-jobs-list) | Pasco, WA | $2176/wk | Dec 19 |

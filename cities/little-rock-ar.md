@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Little Rock, AR (2027)"
-description: "31 open therapy jobs in Little Rock, Arkansas, with the pay each posting states. Updated every day."
+description: "32 open therapy jobs in Little Rock, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Little Rock, AR (2027)
 
-**31 open therapy jobs in Little Rock, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**32 open therapy jobs in Little Rock, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -28,6 +28,7 @@ description: "31 open therapy jobs in Little Rock, Arkansas, with the pay each p
 | BrightSpring Health Services | [PT / Physical Therapist - Home Health](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | BrightSpring Health Services | [Physical Therapist/ PT- Outpatient Senior Living](https://carejobs.now/jobs/brightspring-health-services/physical-therapist-pt-outpatient-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Baptist Health (Arkansas) | [Physical Therapist Assistant I](https://carejobs.now/jobs/baptist-health-arkansas/physical-therapist-assistant-i?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
+| University of Arkansas for Medical Sciences | [Physical Therapist Part-Time - TOSH Inpatient](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/physical-therapist-part-time-tosh-inpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 11 |
 | Baptist Health (Arkansas) | [Home Health Speech Pathologist II](https://carejobs.now/jobs/baptist-health-arkansas/home-health-speech-pathologist-ii?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | EmpowerMe Wellness | [Licensed Occupational Therapist (OT) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | University of Arkansas for Medical Sciences | [Occupational Therapist Part Time - PRI inpatient](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/occupational-therapist-part-time-pri-inpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |

@@ -17,11 +17,12 @@ Jump to: [Physical therapists](#physical-therapists) (148), [Physical therapist 
 
 ## Physical therapists
 
-**148 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.17 and $55.00, with $47.58 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**148 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.17 and $55.00, with $47.58 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 29 |
+| CompHealth | [Traveling Job in NH for Physical Therapist - Hanover, NH](https://carejobs.now/jobs/comphealth/traveling-job-in-nh-for-physical-therapist-hanover-nh?utm_source=github&utm_medium=therapy-jobs-list) | Hanover, NH | $1898-$2179/wk | Sep 8 |
 | Home Healthcare and Hospice Community Services | [Physical Therapist](https://carejobs.now/jobs/home-healthcare-and-hospice-community-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH |  | Oct 20 |
 | Advantis Medical | [Travel Physical Therapist - Wakefield, NH](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-wakefield-nh?utm_source=github&utm_medium=therapy-jobs-list) | Wakefield, NH | $2091/wk | Dec 30 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Union, NH](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-union-nh?utm_source=github&utm_medium=therapy-jobs-list) | Union, NH | $2057/wk | Dec 30 |

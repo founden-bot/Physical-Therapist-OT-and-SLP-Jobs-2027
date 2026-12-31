@@ -17,13 +17,12 @@ Jump to: [Physical therapists](#physical-therapists) (91), [Physical therapist a
 
 ## Physical therapists
 
-**91 open in Mississippi. Updated Dec 30, 2026.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**91 open in Mississippi. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko and Gulfport, MS |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS |  | Dec 18 |
-| Baptist Memorial Health Care | [Therapist-Physical II - Outpatient](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-physical-ii-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, MS |  | Jul 31, 2025 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, Vicksburg and 7 more, MS |  | Dec 30 |
 | BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport and Biloxi, MS |  | Dec 29 |
 | Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Vicksburg, MS |  | Dec 29 |

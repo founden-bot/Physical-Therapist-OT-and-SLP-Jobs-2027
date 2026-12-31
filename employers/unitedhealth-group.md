@@ -5,7 +5,7 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 
 # UnitedHealth Group: therapy jobs (2027)
 
-**195 open therapy jobs at UnitedHealth Group on this list. Updated Dec 30, 2026.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**192 open therapy jobs at UnitedHealth Group on this list. Updated Dec 30, 2026.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -64,9 +64,7 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [Physical Therapist PT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Conyers, GA |  | Nov 17 |
 | [Physical Therapist (Idaho Home Health)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-idaho-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID | $41.64 - $62.46 hourly | Nov 16 |
 | [Physical Therapist - $10,000 Sign-on Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Marco Island and Bonita Springs, FL |  | Nov 13 |
-| [Physical Therapist - Home Health - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Calico Rock, AR |  | Nov 13 |
 | [Speech Therapist - $5000 Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-5000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Forest City, NC | $71,200-$127,200/yr | Nov 13 |
-| [Physical Therapist - Home Health - Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, AR |  | Nov 12 |
 | [Full-Time Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/full-time-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lee's Summit, MO | $80,864 - $121,296/year | Nov 11 |
 | [Home Health - Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Port Royal, PA |  | Nov 11 |
 | [Physical Therapist Assistant Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, MO | $28.00 - $42.00 hourly | Nov 11 |
@@ -130,7 +128,6 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [Speech Language Pathologist / Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Crossett, AR | $45.00 to $51.20 per hour | Sep 28 |
 | [Speech Therapist Home Health Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Hickory and Fayetteville, NC |  | Sep 25 |
 | [Speech Therapist- Per Diem (Saint Mary's Homecare-Reno)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-saint-mary-s-homecare-reno?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $78,880 - $118,320/year | Sep 23 |
-| [Physical Therapist - Option of 4 day work week!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-option-of-4-day-work-week?utm_source=github&utm_medium=therapy-jobs-list) | Helena-West Helena, AR |  | Sep 22 |
 | [Physical Therapist - $10,000 Sign On Bonus - Palestine TX](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-palestine-tx?utm_source=github&utm_medium=therapy-jobs-list) | Palestine, TX |  | Sep 9 |
 | [Physical Therapist- $10,000 Sign on Bonus - Sacramento CA](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-sacramento-ca?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento, CA | $97,888 - $146,832/year | Sep 4 |
 | [Physical Therapist - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ash Flat, AR |  | Aug 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Dallas, TX (2027)"
-description: "21 open therapy jobs in Dallas, Texas, with the pay each posting states. Updated every day."
+description: "22 open therapy jobs in Dallas, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Dallas, TX (2027)
 
-**21 open therapy jobs in Dallas, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
+**22 open therapy jobs in Dallas, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -27,6 +27,7 @@ description: "21 open therapy jobs in Dallas, Texas, with the pay each posting s
 | Adaptive Home Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/adaptive-home-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Candor Consulting & Diagnostics | [Speech Language Pathologist (Bilingual)](https://carejobs.now/jobs/candor-consulting-and-diagnostics/speech-language-pathologist-bilingual?utm_source=github&utm_medium=therapy-jobs-list) | $55.00 per hour | Dec 28 |
+| Erickson Senior Living | [Physical Therapist (PRN)](https://carejobs.now/jobs/erickson-senior-living/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $50-$55/hr | Dec 28 |
 | LifePoint Health | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | UT Southwestern Medical Center | [Inpatient Rehab Speech Language Pathologist Fulltime CUH](https://carejobs.now/jobs/ut-southwestern-medical-center/inpatient-rehab-speech-language-pathologist-fulltime-cuh?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 25 |
 | ARMStaffing | [Travel COTA Certified Occupational Therapist Assistant - Dallas, TX - $1441 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-cota-certified-occupational-therapist-assistant-dallas-tx-1441-est-wkly-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | $1441/wk | Dec 24 |

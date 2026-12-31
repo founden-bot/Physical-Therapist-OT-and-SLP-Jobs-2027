@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Houston, TX (2027)"
-description: "21 open therapy jobs in Houston, Texas, with the pay each posting states. Updated every day."
+description: "22 open therapy jobs in Houston, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Houston, TX (2027)
 
-**21 open therapy jobs in Houston, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
+**22 open therapy jobs in Houston, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -24,6 +24,7 @@ description: "21 open therapy jobs in Houston, Texas, with the pay each posting 
 | MedCare Pediatric Group | [Physical Therapist Assistant (PTA) – In-Home Pediatric Care](https://carejobs.now/jobs/medcare-pediatric/physical-therapist-assistant-pta-in-home-pediatric-care?utm_source=github&utm_medium=therapy-jobs-list) | $35-40 per hour | Dec 29 |
 | Aegis Therapies | [Occupational Therapist / OTR - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
+| Erickson Senior Living | [Physical Therapist (PRN)](https://carejobs.now/jobs/erickson-senior-living/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $50-$55/hr | Dec 28 |
 | HMG Healthcare | [Physical Therapy Assistant-Licensed/PTA (PRN)](https://carejobs.now/jobs/hmg-healthcare/physical-therapy-assistant-licensed-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | HMG Healthcare | [Speech Therapist/CCC-SLP (PRN)](https://carejobs.now/jobs/hmg-healthcare/speech-therapist-ccc-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | PACS Group | [PTA-PRN](https://carejobs.now/jobs/pacs-group/pta-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |

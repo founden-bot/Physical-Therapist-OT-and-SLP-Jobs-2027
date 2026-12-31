@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Arkansas (2027)"
-description: "380 open therapy jobs in Arkansas, at UnitedHealth Group, Advantis Medical, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "380 open therapy jobs in Arkansas, at UnitedHealth Group, LifePoint Health, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Arkansas (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (31), [Fort Smith](../cities/fort-smith-ar.md) (14), [Springdale](../cities/springdale-ar.md) (14), [Batesville](../cities/batesville-ar.md) (13), [Hot Springs](../cities/hot-springs-ar.md) (12), [Fayetteville](../cities/fayetteville-ar.md) (10), [Jonesboro](../cities/jonesboro-ar.md) (10), [Rogers](../cities/rogers-ar.md) (9), [West Memphis](../cities/west-memphis-ar.md) (8), [Searcy](../cities/searcy-ar.md) (7), [Siloam Springs](../cities/siloam-springs-ar.md) (7), [Bentonville](../cities/bentonville-ar.md) (6), [Conway](../cities/conway-ar.md) (6), [Mountain Home](../cities/mountain-home-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (32), [Fort Smith](../cities/fort-smith-ar.md) (14), [Springdale](../cities/springdale-ar.md) (14), [Batesville](../cities/batesville-ar.md) (13), [Hot Springs](../cities/hot-springs-ar.md) (13), [Fayetteville](../cities/fayetteville-ar.md) (10), [Jonesboro](../cities/jonesboro-ar.md) (10), [Rogers](../cities/rogers-ar.md) (9), [West Memphis](../cities/west-memphis-ar.md) (8), [Searcy](../cities/searcy-ar.md) (7), [Siloam Springs](../cities/siloam-springs-ar.md) (7), [Bentonville](../cities/bentonville-ar.md) (6), [Conway](../cities/conway-ar.md) (6)
 
 Jump to: [Physical therapists](#physical-therapists) (122), [Physical therapist assistants](#physical-therapist-assistants) (77), [Occupational therapists](#occupational-therapists) (70), [Occupational therapy assistants](#occupational-therapy-assistants) (42), [Speech-language pathologists](#speech-language-pathologists) (69)
 
@@ -31,9 +31,6 @@ Jump to: [Physical therapists](#physical-therapists) (122), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist - New Grads Welcome! - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-new-grads-welcome-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Horseshoe Bend, AR | $34.23 to $61.15 per hour | May 15 |
 | UnitedHealth Group | [Physical Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Fordyce, AR | $39.45-$72.32/hr | Dec 24 |
 | UnitedHealth Group | [Physical Therapist PT Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, AR | $25.20-$59.17/hr | Oct 6 |
-| UnitedHealth Group | [Physical Therapist - Home Health - $5000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-5000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Calico Rock, AR |  | Nov 13 |
-| UnitedHealth Group | [Physical Therapist - Home Health - Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, AR |  | Nov 12 |
-| UnitedHealth Group | [Physical Therapist - Option of 4 day work week!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-option-of-4-day-work-week?utm_source=github&utm_medium=therapy-jobs-list) | Helena-West Helena, AR |  | Sep 22 |
 | LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Rogers, AR |  | Dec 29 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Forrest City and 1 more, AR | $57,600-$166,400/yr | Dec 29 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Hot Springs, AR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-hot-springs-ar?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR | $2,121-$2,541/wk | Dec 26 |
@@ -69,6 +66,9 @@ Jump to: [Physical therapists](#physical-therapists) (122), [Physical therapist 
 | BrightSpring Health Services | [Physical Therapist/ PT- Outpatient Senior Living](https://carejobs.now/jobs/brightspring-health-services/physical-therapist-pt-outpatient-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 15 |
 | BrightSpring Health Services | [PT / Physical Therapist - Home Health](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Searcy, Little Rock and 2 more, AR |  | Dec 15 |
 | BrightSpring Health Services | [PT / Physical Therapist - Home Health - $15k Sign On](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health-15k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR |  | Dec 15 |
+| University of Arkansas for Medical Sciences | [Physical Therapist Part-Time - TOSH Inpatient](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/physical-therapist-part-time-tosh-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 11 |
+| LifePoint Health | [Physical Therapist (PT). PRN Lifepoint Rehabilitation at National Park Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-lifepoint-rehabilitation-at-national-park-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hot Springs, AR |  | Dec 10 |
+| LifePoint Health | [Physical Therapist (PT), Lifepoint Rehabilitation at Jefferson Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-jefferson-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Pine Bluff, AR |  | Dec 9 |
 
 ## Physical therapist assistants
 
