@@ -5,7 +5,7 @@ description: "Open therapy jobs at CompHealth, with the pay each posting states.
 
 # CompHealth: therapy jobs (2027)
 
-**168 open therapy jobs at CompHealth on this list. Updated Dec 31, 2026.** [CompHealth on CareJobs.Now](https://carejobs.now/employers/comphealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**167 open therapy jobs at CompHealth on this list. Updated Dec 31, 2026.** [CompHealth on CareJobs.Now](https://carejobs.now/employers/comphealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -54,7 +54,6 @@ description: "Open therapy jobs at CompHealth, with the pay each posting states.
 | [A ME Facility Is Seeking a Traveling Physical Therapist - Topsham, ME](https://carejobs.now/jobs/comphealth/a-me-facility-is-seeking-a-traveling-physical-therapist-topsham-me?utm_source=github&utm_medium=therapy-jobs-list) | Topsham, ME | $1786-$2065/wk | Dec 29 |
 | [A NE Facility Seeks a Traveling Physical Therapist - Valentine, NE](https://carejobs.now/jobs/comphealth/a-ne-facility-seeks-a-traveling-physical-therapist-valentine-ne?utm_source=github&utm_medium=therapy-jobs-list) | Valentine, NE | $2152-$2277/wk | Dec 29 |
 | [A New Jersey Facility Is Seeking a Traveling Physical Therapist - Sewell, NJ](https://carejobs.now/jobs/comphealth/a-new-jersey-facility-is-seeking-a-traveling-physical-therapist-sewell-nj?utm_source=github&utm_medium=therapy-jobs-list) | Sewell, NJ | $1786-$2065/wk | Dec 29 |
-| [A Physical Therapist Is Needed for Traveling Assistance in Colorado - Loveland, CO](https://carejobs.now/jobs/comphealth/a-physical-therapist-is-needed-for-traveling-assistance-in-colorado-loveland-co?utm_source=github&utm_medium=therapy-jobs-list) | Loveland, CO | $1786-$2065/wk | Dec 29 |
 | [A Physical Therapist Is Needed for Traveling Coverage - Norwich, CT](https://carejobs.now/jobs/comphealth/a-physical-therapist-is-needed-for-traveling-coverage-norwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Norwich, CT | $1786-$2065/wk | Dec 29 |
 | [A Physical Therapist Is Needed for Traveling Help - Phoenix, AZ](https://carejobs.now/jobs/comphealth/a-physical-therapist-is-needed-for-traveling-help-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $1879-$2152/wk | Dec 29 |
 | [A Traveling Physical Therapist Is Wanted - Brandenburg, KY](https://carejobs.now/jobs/comphealth/a-traveling-physical-therapist-is-wanted-brandenburg-ky?utm_source=github&utm_medium=therapy-jobs-list) | Brandenburg, KY | $1879-$2152/wk | Dec 29 |

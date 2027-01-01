@@ -5,7 +5,7 @@ description: "Open therapy jobs at Malone Healthcare, with the pay each posting 
 
 # Malone Healthcare: therapy jobs (2027)
 
-**120 open therapy jobs at Malone Healthcare on this list. Updated Dec 31, 2026.** [Malone Healthcare on CareJobs.Now](https://carejobs.now/employers/malone-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**119 open therapy jobs at Malone Healthcare on this list. Updated Dec 31, 2026.** [Malone Healthcare on CareJobs.Now](https://carejobs.now/employers/malone-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -77,7 +77,6 @@ description: "Open therapy jobs at Malone Healthcare, with the pay each posting 
 | [Physical Therapist - Belle Fourche, SD](https://carejobs.now/jobs/malone-healthcare/physical-therapist-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $2,553.71/week | Dec 30 |
 | [Physical Therapist - Bethel, AK](https://carejobs.now/jobs/malone-healthcare/physical-therapist-bethel-ak?utm_source=github&utm_medium=therapy-jobs-list) | Bethel, AK |  | Dec 30 |
 | [Physical Therapist - Borger, TX](https://carejobs.now/jobs/malone-healthcare/physical-therapist-borger-tx?utm_source=github&utm_medium=therapy-jobs-list) | Borger, TX | $2,200.31/week | Dec 30 |
-| [Physical Therapist - Bryson City, NC](https://carejobs.now/jobs/malone-healthcare/physical-therapist-bryson-city-nc?utm_source=github&utm_medium=therapy-jobs-list) | Bryson City, NC | $1,970.48/week | Dec 30 |
 | [Physical Therapist - Cheraw, SC](https://carejobs.now/jobs/malone-healthcare/physical-therapist-cheraw-sc?utm_source=github&utm_medium=therapy-jobs-list) | Cheraw, SC | $2,435.44/week | Dec 30 |
 | [Physical Therapist - Childress, TX](https://carejobs.now/jobs/malone-healthcare/physical-therapist-childress-tx?utm_source=github&utm_medium=therapy-jobs-list) | Childress, TX | $2,014.28/week | Dec 30 |
 | [Physical Therapist - Conway, SC](https://carejobs.now/jobs/malone-healthcare/physical-therapist-conway-sc?utm_source=github&utm_medium=therapy-jobs-list) | Conway, SC | $2,089.34/week | Dec 30 |

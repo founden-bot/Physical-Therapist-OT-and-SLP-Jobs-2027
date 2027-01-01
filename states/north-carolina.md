@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in North Carolina (2027)"
-description: "1,394 open therapy jobs in North Carolina, at UnitedHealth Group, Aegis Therapies, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "1,394 open therapy jobs in North Carolina, at UnitedHealth Group, BAYADA Home Health Care, Aegis Therapies and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in North Carolina (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Asheville](../cities/asheville-nc.md) (27), [Raleigh](../cities/raleigh-nc.md) (16), [Charlotte](../cities/charlotte-nc.md) (13), [Fayetteville](../cities/fayetteville-nc.md) (13), [Durham](../cities/durham-nc.md) (11), [Mount Olive](../cities/mount-olive-nc.md) (9), [Gastonia](../cities/gastonia-nc.md) (7), [Albemarle](../cities/albemarle-nc.md) (6), [Belmont](../cities/belmont-nc.md) (5), [Cary](../cities/cary-nc.md) (5), [Greenville](../cities/greenville-nc.md) (5), [Lumberton](../cities/lumberton-nc.md) (5), [Statesville](../cities/statesville-nc.md) (5)
+By city: [Asheville](../cities/asheville-nc.md) (27), [Raleigh](../cities/raleigh-nc.md) (17), [Fayetteville](../cities/fayetteville-nc.md) (15), [Charlotte](../cities/charlotte-nc.md) (13), [Durham](../cities/durham-nc.md) (11), [Mount Olive](../cities/mount-olive-nc.md) (9), [Gastonia](../cities/gastonia-nc.md) (7), [Albemarle](../cities/albemarle-nc.md) (6), [Belmont](../cities/belmont-nc.md) (5), [Cary](../cities/cary-nc.md) (5), [Greenville](../cities/greenville-nc.md) (5), [Lumberton](../cities/lumberton-nc.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (559), [Physical therapist assistants](#physical-therapist-assistants) (248), [Occupational therapists](#occupational-therapists) (223), [Occupational therapy assistants](#occupational-therapy-assistants) (130), [Speech-language pathologists](#speech-language-pathologists) (234)
 
@@ -32,6 +32,8 @@ Jump to: [Physical therapists](#physical-therapists) (559), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist Home Health- New Bern NC](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-new-bern-nc?utm_source=github&utm_medium=therapy-jobs-list) | Snow Hill, NC | $86,184.00 - $105,336.00/year | Nov 2 |
 | Liberty Healthcare Management | [Travel Physical Therapist](https://carejobs.now/jobs/liberty-healthcare-management/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, NC |  | Oct 29 |
 | BAYADA Home Health Care | [Physical Therapist, PT - Home Health](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, Smithfield and 9 more, NC |  | Dec 28 |
+| BAYADA Home Health Care | [Weekend Physical Therapist, (PT) - Home Health](https://carejobs.now/jobs/bayada/weekend-physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville and Raleigh, NC |  | Dec 24 |
+| BAYADA Home Health Care | [Physical Therapist, PT, Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, Rockingham and 1 more, NC |  | Dec 24 |
 | BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Laurinburg, Rocky Mount and 4 more, NC |  | Dec 11 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mocksville, Ballantyne and 23 more, NC |  | Dec 31 |
 | Advantis Medical | [Travel Physical Therapist - Belmont, NC](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-belmont-nc?utm_source=github&utm_medium=therapy-jobs-list) | Belmont, NC | $2173/wk | Dec 31 |
@@ -67,8 +69,6 @@ Jump to: [Physical therapists](#physical-therapists) (559), [Physical therapist 
 | Concentric Healthcare Solutions | [Travel - Physical Therapist (762) - Wed- Sat- 8:00am- 5:30pm](https://carejobs.now/jobs/concentric-healthcare-solutions/travel-physical-therapist-762-wed-sat-8-00am-5-30pm?utm_source=github&utm_medium=therapy-jobs-list) | Asheville, NC |  | Dec 30 |
 | Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pinehurst, Fayetteville and 1 more, NC | $997-$3,314/wk | Dec 30 |
 | Malone Healthcare | [Physical Therapist - Highlands, NC](https://carejobs.now/jobs/malone-healthcare/physical-therapist-highlands-nc?utm_source=github&utm_medium=therapy-jobs-list) | Highlands, NC | $1,796-$2,159/wk | Dec 30 |
-| Malone Healthcare | [Physical Therapist - Bryson City, NC](https://carejobs.now/jobs/malone-healthcare/physical-therapist-bryson-city-nc?utm_source=github&utm_medium=therapy-jobs-list) | Bryson City, NC | $1,970.48/week | Dec 30 |
-| Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Statesville, NC |  | Dec 30 |
 
 ## Physical therapist assistants
 

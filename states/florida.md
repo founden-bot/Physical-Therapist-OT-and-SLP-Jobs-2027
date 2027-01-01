@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Sarasota](../cities/sarasota-fl.md) (21), [Naples](../cities/naples-fl.md) (14), [Tampa](../cities/tampa-fl.md) (13), [Pensacola](../cities/pensacola-fl.md) (12), [Jacksonville](../cities/jacksonville-fl.md) (11), [Lakeland](../cities/lakeland-fl.md) (10), [Atlantis](../cities/atlantis-fl.md) (8), [Ocala](../cities/ocala-fl.md) (8), [St. Petersburg](../cities/st-petersburg-fl.md) (8), [Brandon](../cities/brandon-fl.md) (7), [Gainesville](../cities/gainesville-fl.md) (6), [Orlando](../cities/orlando-fl.md) (6), [The Villages](../cities/the-villages-fl.md) (6), [Wesley Chapel](../cities/wesley-chapel-fl.md) (6), [Margate](../cities/margate-fl.md) (5)
+By city: [Sarasota](../cities/sarasota-fl.md) (20), [Naples](../cities/naples-fl.md) (14), [Tampa](../cities/tampa-fl.md) (13), [Pensacola](../cities/pensacola-fl.md) (12), [Jacksonville](../cities/jacksonville-fl.md) (11), [Lakeland](../cities/lakeland-fl.md) (10), [Atlantis](../cities/atlantis-fl.md) (8), [Ocala](../cities/ocala-fl.md) (8), [St. Petersburg](../cities/st-petersburg-fl.md) (8), [Brandon](../cities/brandon-fl.md) (7), [Gainesville](../cities/gainesville-fl.md) (6), [Orlando](../cities/orlando-fl.md) (6), [The Villages](../cities/the-villages-fl.md) (6), [Margate](../cities/margate-fl.md) (5), [Wesley Chapel](../cities/wesley-chapel-fl.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (1,096), [Physical therapist assistants](#physical-therapist-assistants) (627), [Occupational therapists](#occupational-therapists) (579), [Occupational therapy assistants](#occupational-therapy-assistants) (375), [Speech-language pathologists](#speech-language-pathologists) (483)
 
@@ -126,14 +126,13 @@ Jump to: [Physical therapists](#physical-therapists) (1,096), [Physical therapis
 
 ## Occupational therapists
 
-**579 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.57 and $55.31, with $49.77 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/florida?utm_source=github&utm_medium=therapy-jobs-list).
+**579 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.57 and $55.31, with $49.77 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/florida?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Altamonte Springs, Sarasota and 3 more, FL |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Ocala, FL |  | Dec 23 |
 | UnitedHealth Group | [OT Occupational Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/ot-occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Pensacola and Venice, FL |  | Nov 24 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wesley Chapel, Sarasota and 23 more, FL |  | Oct 21 |
 | ARMStaffing | [Travel OT Occupational Therapist - Brandon, FL - $1591 Est. Wkly - Brandon, FL](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-brandon-fl-1591-est-wkly-brandon-fl?utm_source=github&utm_medium=therapy-jobs-list) | Brandon, FL | $1591.4/wk | Dec 31 |
 | AHS Staffing | [Occupational Therapist - 4619 (PRN)](https://carejobs.now/jobs/ahs-staffing/occupational-therapist-4619-prn?utm_source=github&utm_medium=therapy-jobs-list) | Tallahassee, FL | $18/hr | Dec 30 |
 | AHS Staffing | [OT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/ot-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Lakeland, FL | $18-$24.96/hr | Dec 30 |

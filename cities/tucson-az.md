@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Tucson, AZ (2027)"
-description: "29 open therapy jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "30 open therapy jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Tucson, AZ (2027)
 
-**29 open therapy jobs in Tucson, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**30 open therapy jobs in Tucson, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -17,6 +17,7 @@ description: "29 open therapy jobs in Tucson, Arizona, with the pay each posting
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist PT $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $80,864 - $121,296/year | Nov 24 |
 | UnitedHealth Group | [Physical Therapist Tucson $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-tucson-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $41.64 - $62.46 hourly | Oct 8 |
+| Care Options for Kids | [Speech Language Pathologist (SLP) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $90,000-$136,500/yr | Oct 1 |
 | AHS Staffing | [Physical Therapist - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Amare Medical Network | [Travel Education - Edu - Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-education-edu-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $68.39/hr | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $49.55-$80.65/hr | Dec 30 |

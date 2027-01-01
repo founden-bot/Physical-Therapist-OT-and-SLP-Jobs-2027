@@ -13,8 +13,8 @@ description: "10 open therapy jobs in Allentown, Pennsylvania, with the pay each
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Jefferson Health | [Home Care Occupational Therapist OT](https://carejobs.now/jobs/jefferson-health/home-care-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Jefferson Health | [Home Care Physical Therapy Assistant PTA](https://carejobs.now/jobs/jefferson-health/home-care-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Jefferson Health | [Speech Language Pathologist Per Diem Home Care, Bucks, Chester and Montgomery County](https://carejobs.now/jobs/jefferson-health/speech-language-pathologist-per-diem-home-care-bucks-chester-and-montgomery-county?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

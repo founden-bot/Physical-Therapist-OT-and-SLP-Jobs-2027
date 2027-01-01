@@ -13,7 +13,6 @@ description: "12 open therapy jobs in Grand Forks, North Dakota, with the pay ea
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Altru Health System | [Physical Therapist](https://carejobs.now/jobs/altru-health-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
@@ -24,4 +23,5 @@ description: "12 open therapy jobs in Grand Forks, North Dakota, with the pay ea
 | Altru Health System | [Physical Therapist Assistant RTS (ND/MN)](https://carejobs.now/jobs/altru-health-system/physical-therapist-assistant-rts-nd-mn?utm_source=github&utm_medium=therapy-jobs-list) | $25.22 - $37.83/hour | Nov 30 |
 | Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 28 |
 | Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | Universal Health Services | [Occupational Therapist (PRN)](https://carejobs.now/jobs/universal-health-services/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 13 |

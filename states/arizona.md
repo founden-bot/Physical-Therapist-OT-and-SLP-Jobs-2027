@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (47), [Tucson](../cities/tucson-az.md) (29), [Sierra Vista](../cities/sierra-vista-az.md) (22), [Scottsdale](../cities/scottsdale-az.md) (16), [Yuma](../cities/yuma-az.md) (15), [Mesa](../cities/mesa-az.md) (13), [Flagstaff](../cities/flagstaff-az.md) (12), [Prescott](../cities/prescott-az.md) (11), [Avondale](../cities/avondale-az.md) (9), [Tuba City](../cities/tuba-city-az.md) (9), [Gilbert](../cities/gilbert-az.md) (8), [Chandler](../cities/chandler-az.md) (7), [Surprise](../cities/surprise-az.md) (6), [Oro Valley](../cities/oro-valley-az.md) (5), [Payson](../cities/payson-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (49), [Tucson](../cities/tucson-az.md) (30), [Sierra Vista](../cities/sierra-vista-az.md) (22), [Scottsdale](../cities/scottsdale-az.md) (16), [Yuma](../cities/yuma-az.md) (15), [Mesa](../cities/mesa-az.md) (13), [Flagstaff](../cities/flagstaff-az.md) (12), [Prescott](../cities/prescott-az.md) (11), [Avondale](../cities/avondale-az.md) (9), [Gilbert](../cities/gilbert-az.md) (9), [Tuba City](../cities/tuba-city-az.md) (9), [Chandler](../cities/chandler-az.md) (7), [Surprise](../cities/surprise-az.md) (6), [Oro Valley](../cities/oro-valley-az.md) (5), [Payson](../cities/payson-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (343), [Physical therapist assistants](#physical-therapist-assistants) (82), [Occupational therapists](#occupational-therapists) (209), [Occupational therapy assistants](#occupational-therapy-assistants) (70), [Speech-language pathologists](#speech-language-pathologists) (142)
 
@@ -28,6 +28,7 @@ Jump to: [Physical therapists](#physical-therapists) (343), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist Tucson $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-tucson-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Tucson, AZ | $41.64 - $62.46 hourly | Oct 8 |
 | UnitedHealth Group | [Physical Therapist PT $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Tucson, AZ | $80,864 - $121,296/year | Nov 24 |
 | UnitedHealth Group | [Physical Therapist - South Yuma (San Luis, Somerto](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-south-yuma-san-luis-somerto?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ | $80,864 - $121,296/year | Nov 6 |
+| Care Options for Kids | [Physical Therapist (PT) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert and Phoenix, AZ | $98,000-$110,000/year | Oct 1 |
 | Life Care Centers of America | [Physical Therapist (PT) $15,000 Sign-on](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt-15-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ |  | Dec 18 |
 | UnitedHealth Group | [Physical Therapist - Central Yuma](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-central-yuma?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ | $80,864 - $121,296/year | Nov 5 |
 | UnitedHealth Group | [Physical Therapist - East Yuma (Foothills,Wellton)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-east-yuma-foothills-wellton?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ | $80,864 - $121,296/year | Nov 5 |
@@ -68,7 +69,6 @@ Jump to: [Physical therapists](#physical-therapists) (343), [Physical therapist 
 | CompHealth | [Traveling Opportunity in AZ for Physical Therapist - Queen Creek, AZ](https://carejobs.now/jobs/comphealth/traveling-opportunity-in-az-for-physical-therapist-queen-creek-az?utm_source=github&utm_medium=therapy-jobs-list) | Queen Creek, AZ | $1879-$2152/wk | Dec 29 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, Tucson and 1 more, AZ | $57,600-$166,400/yr | Dec 29 |
 | iDEAL Hire | [Physical Therapist - Casa Grande, AZ](https://carejobs.now/jobs/ideal-hire/physical-therapist-casa-grande-az?utm_source=github&utm_medium=therapy-jobs-list) | Casa Grande, AZ |  | Dec 29 |
-| Pioneer Healthcare Services | [Travel Physical Therapist - Phoenix, AZ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $2306.22-$2377.55/wk | Dec 29 |
 
 ## Physical therapist assistants
 
@@ -119,10 +119,11 @@ Jump to: [Physical therapists](#physical-therapists) (343), [Physical therapist 
 
 ## Occupational therapists
 
-**209 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.21 and $56.84, with $50.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**209 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.21 and $56.84, with $50.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Care Options for Kids | [Occupational Therapist (OT) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Laveen, Phoenix and 5 more, AZ | $90,000-$117,000/yr | Nov 11 |
 | Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Scottsdale and Kingman, AZ | $1,927-$3,521/wk | Dec 31 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Phoenix, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $2,527-$2,567/wk | Dec 31 |
 | AHS Staffing | [AZ - Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/az-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tuba City, AZ | $19.58/hr | Dec 30 |
@@ -213,10 +214,11 @@ Jump to: [Physical therapists](#physical-therapists) (343), [Physical therapist 
 
 ## Speech-language pathologists
 
-**142 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.75 and $60.50, with $54.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**142 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.75 and $60.50, with $54.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Care Options for Kids | [Speech Language Pathologist (SLP) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix and Tucson, AZ | $90,000-$136,500/yr | Oct 1 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, Payson and 4 more, AZ |  | Dec 30 |
 | AHS Staffing | [Travel Speech Language Pathologist - Acute Inpatient](https://carejobs.now/jobs/ahs-staffing/travel-speech-language-pathologist-acute-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $2935.00/week | Dec 30 |
 | Voca Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/voca-healthcare/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista and Phoenix, AZ | $58.48-$80.62/hr | Dec 30 |

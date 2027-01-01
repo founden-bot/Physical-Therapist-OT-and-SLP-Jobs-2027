@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Colorado Springs, CO (2027)"
-description: "46 open therapy jobs in Colorado Springs, Colorado, with the pay each posting states. Updated every day."
+description: "48 open therapy jobs in Colorado Springs, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Colorado Springs, CO (2027)
 
-**46 open therapy jobs in Colorado Springs, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**48 open therapy jobs in Colorado Springs, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -26,6 +26,8 @@ description: "46 open therapy jobs in Colorado Springs, Colorado, with the pay e
 | Woven Care | [Physical Therapist Assistant (PTA) - Early Career](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-early-career?utm_source=github&utm_medium=therapy-jobs-list) | $31-33/hour | Nov 30 |
 | Woven Care | [Physical Therapist Assistant (PTA) - Experienced Clinician](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | $33-35/hour | Nov 30 |
 | Woven Care | [Physical Therapist Assistant (PTA) - New Grad](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-new-grad?utm_source=github&utm_medium=therapy-jobs-list) | $29-30/hour | Nov 30 |
+| Care Options for Kids | [Occupational Therapist (OT) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | $100,000-$169,000/yr | Nov 12 |
+| Care Options for Kids | [Physical Therapist (PT) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | $123500.00 - $150800.00 / year | Oct 21 |
 | Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,927-$3,521/wk | Dec 31 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

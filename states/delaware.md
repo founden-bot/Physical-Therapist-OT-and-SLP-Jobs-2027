@@ -11,17 +11,16 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (48), [Dover](../cities/dover-de.md) (26), [Milford](../cities/milford-de.md) (17), [Millsboro](../cities/millsboro-de.md) (16), [Seaford](../cities/seaford-de.md) (15), [Newark](../cities/newark-de.md) (14), [Georgetown](../cities/georgetown-de.md) (7), [Hockessin](../cities/hockessin-de.md) (5), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
+By city: [Wilmington](../cities/wilmington-de.md) (48), [Dover](../cities/dover-de.md) (25), [Milford](../cities/milford-de.md) (17), [Millsboro](../cities/millsboro-de.md) (16), [Seaford](../cities/seaford-de.md) (15), [Newark](../cities/newark-de.md) (14), [Georgetown](../cities/georgetown-de.md) (7), [Hockessin](../cities/hockessin-de.md) (5), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (96), [Physical therapist assistants](#physical-therapist-assistants) (31), [Occupational therapists](#occupational-therapists) (39), [Occupational therapy assistants](#occupational-therapy-assistants) (19), [Speech-language pathologists](#speech-language-pathologists) (63)
 
 ## Physical therapists
 
-**96 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**96 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 2 |
 | BAYADA Home Health Care | [Pediatric Physical Therapist](https://carejobs.now/jobs/bayada/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Castle and Milton, DE |  | Dec 2 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 31 |
 | BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 30 |

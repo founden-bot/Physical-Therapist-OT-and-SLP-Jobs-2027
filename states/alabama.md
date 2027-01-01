@@ -212,8 +212,8 @@ Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Therapist (Thomas Home Health)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-thomas-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fairhope, AL | $70,992 - $106,488/year | Dec 11 |
-| UnitedHealth Group | [Speech-Language Pathologist - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden and Albertville, AL | $34.15-$62.50/hr | Oct 14 |
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fayette and Roanoke, AL |  | Dec 17 |
+| UnitedHealth Group | [Speech-Language Pathologist - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden and Albertville, AL | $34.15-$62.50/hr | Oct 14 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL | $12-$25.51/hr | Dec 30 |
 | AHS Staffing | [Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Evergreen and Eufaula, AL | $18-$36.40/hr | Dec 30 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL |  | Dec 30 |

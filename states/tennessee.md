@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Nashville](../cities/nashville-tn.md) (33), [Memphis](../cities/memphis-tn.md) (22), [Murfreesboro](../cities/murfreesboro-tn.md) (17), [Chattanooga](../cities/chattanooga-tn.md) (12), [Cookeville](../cities/cookeville-tn.md) (12), [Knoxville](../cities/knoxville-tn.md) (10), [Etowah](../cities/etowah-tn.md) (9), [Franklin](../cities/franklin-tn.md) (9), [Winchester](../cities/winchester-tn.md) (8), [Columbia](../cities/columbia-tn.md) (6), [Ducktown](../cities/ducktown-tn.md) (6), [La Follette](../cities/la-follette-tn.md) (6), [Martin](../cities/martin-tn.md) (6), [Tiptonville](../cities/tiptonville-tn.md) (6)
+By city: [Nashville](../cities/nashville-tn.md) (33), [Memphis](../cities/memphis-tn.md) (23), [Murfreesboro](../cities/murfreesboro-tn.md) (17), [Chattanooga](../cities/chattanooga-tn.md) (12), [Cookeville](../cities/cookeville-tn.md) (12), [Knoxville](../cities/knoxville-tn.md) (10), [Etowah](../cities/etowah-tn.md) (9), [Franklin](../cities/franklin-tn.md) (9), [Winchester](../cities/winchester-tn.md) (8), [Columbia](../cities/columbia-tn.md) (6), [Ducktown](../cities/ducktown-tn.md) (6), [La Follette](../cities/la-follette-tn.md) (6), [Martin](../cities/martin-tn.md) (6), [Tiptonville](../cities/tiptonville-tn.md) (6)
 
 Jump to: [Physical therapists](#physical-therapists) (346), [Physical therapist assistants](#physical-therapist-assistants) (120), [Occupational therapists](#occupational-therapists) (126), [Occupational therapy assistants](#occupational-therapy-assistants) (105), [Speech-language pathologists](#speech-language-pathologists) (140)
 
@@ -120,13 +120,14 @@ Jump to: [Physical therapists](#physical-therapists) (346), [Physical therapist 
 
 ## Occupational therapists
 
-**126 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.25 and $46.18, with $45.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list).
+**126 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.25 and $46.18, with $45.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Methodist Le Bonheur Healthcare | [Occupational Therapist / North / PRN / Weekends](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/occupational-therapist-north-prn-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Nov 20 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon and Cookeville, TN |  | Dec 28 |
 | Methodist Le Bonheur Healthcare | [Occupational Therapist / OUTPATIENT / North / Full-Time](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/occupational-therapist-outpatient-north-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Nov 6 |
+| Methodist Le Bonheur Healthcare | [Early Intervention Occupational Therapist / Le Bonheur Community Outreach / Hybrid / PRN](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/early-intervention-occupational-therapist-le-bonheur-community-outreach-hybrid-prn?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Dec 14 |
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Columbia, Tullahoma and 7 more, TN |  | Dec 30 |
 | Upstream Rehabilitation | [Occupational Therapist - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, TN |  | Dec 30 |
 | Results Physiotherapy | [Occupational Therapist - Pelvic Health](https://carejobs.now/jobs/results-physiotherapy/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, TN | $78,000 - $95,000 / year | Dec 30 |

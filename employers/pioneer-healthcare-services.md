@@ -5,7 +5,7 @@ description: "Open therapy jobs at Pioneer Healthcare Services, with the pay eac
 
 # Pioneer Healthcare Services: therapy jobs (2027)
 
-**55 open therapy jobs at Pioneer Healthcare Services on this list. Updated Dec 31, 2026.** [Pioneer Healthcare Services on CareJobs.Now](https://carejobs.now/employers/pioneer-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**54 open therapy jobs at Pioneer Healthcare Services on this list. Updated Dec 31, 2026.** [Pioneer Healthcare Services on CareJobs.Now](https://carejobs.now/employers/pioneer-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -64,7 +64,6 @@ description: "Open therapy jobs at Pioneer Healthcare Services, with the pay eac
 | [Travel Occupational Therapist - Sitka, AK](https://carejobs.now/jobs/pioneer-healthcare-services/travel-occupational-therapist-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list) | Sitka, AK |  | Dec 29 |
 | [Travel Occupational Therapist - Toms River, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-occupational-therapist-toms-river-nj?utm_source=github&utm_medium=therapy-jobs-list) | Toms River Township, NJ | $1947.32-$2007.55/wk | Dec 29 |
 | [Travel Physical Therapist - Morris, MN](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-morris-mn?utm_source=github&utm_medium=therapy-jobs-list) | Morris, MN | $2369.71-$2443/wk | Dec 29 |
-| [Travel Physical Therapist - Phoenix, AZ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $2306.22-$2377.55/wk | Dec 29 |
 | [Travel Physical Therapy Assistant - Aberdeen, MD](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-aberdeen-md?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, MD |  | Dec 29 |
 | [Travel Physical Therapy Assistant - Greer, SC](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-greer-sc?utm_source=github&utm_medium=therapy-jobs-list) | Greer, SC | $1682.65-$1734.69/wk | Dec 29 |
 | [Travel Speech Language Pathologist - Lakeland, FL](https://carejobs.now/jobs/pioneer-healthcare-services/travel-speech-language-pathologist-lakeland-fl?utm_source=github&utm_medium=therapy-jobs-list) | Lakeland, FL |  | Dec 29 |

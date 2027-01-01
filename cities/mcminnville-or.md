@@ -13,9 +13,9 @@ description: "9 open therapy jobs in McMinnville, Oregon, with the pay each post
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Concentric Healthcare Solutions | [Therapy - COTA](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | PACS Group | [Speech Language Pathologist](https://carejobs.now/jobs/pacs-group/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |

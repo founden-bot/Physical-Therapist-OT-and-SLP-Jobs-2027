@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Colorado Springs](../cities/colorado-springs-co.md) (46), [Denver](../cities/denver-co.md) (25), [Pueblo](../cities/pueblo-co.md) (17), [Aurora](../cities/aurora-co.md) (16), [Meeker](../cities/meeker-co.md) (15), [Thornton](../cities/thornton-co.md) (13), [Littleton](../cities/littleton-co.md) (11), [Julesburg](../cities/julesburg-co.md) (10), [Longmont](../cities/longmont-co.md) (10), [Brighton](../cities/brighton-co.md) (7), [Gunnison](../cities/gunnison-co.md) (7), [Cañon City](../cities/ca-on-city-co.md) (6), [Englewood](../cities/englewood-co.md) (6), [Golden](../cities/golden-co.md) (6), [Grand Junction](../cities/grand-junction-co.md) (6), [Greeley](../cities/greeley-co.md) (6), [Westminster](../cities/westminster-co.md) (6), [Arvada](../cities/arvada-co.md) (5), [Castle Rock](../cities/castle-rock-co.md) (5), [Lakewood](../cities/lakewood-co.md) (5), [Monument](../cities/monument-co.md) (5)
+By city: [Colorado Springs](../cities/colorado-springs-co.md) (48), [Denver](../cities/denver-co.md) (27), [Aurora](../cities/aurora-co.md) (17), [Pueblo](../cities/pueblo-co.md) (17), [Meeker](../cities/meeker-co.md) (15), [Thornton](../cities/thornton-co.md) (13), [Littleton](../cities/littleton-co.md) (11), [Julesburg](../cities/julesburg-co.md) (10), [Longmont](../cities/longmont-co.md) (10), [Brighton](../cities/brighton-co.md) (7), [Gunnison](../cities/gunnison-co.md) (7), [Cañon City](../cities/ca-on-city-co.md) (6), [Englewood](../cities/englewood-co.md) (6), [Golden](../cities/golden-co.md) (6), [Grand Junction](../cities/grand-junction-co.md) (6), [Greeley](../cities/greeley-co.md) (6), [Westminster](../cities/westminster-co.md) (6), [Arvada](../cities/arvada-co.md) (5), [Castle Rock](../cities/castle-rock-co.md) (5), [Lakewood](../cities/lakewood-co.md) (5), [Monument](../cities/monument-co.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (327), [Physical therapist assistants](#physical-therapist-assistants) (148), [Occupational therapists](#occupational-therapists) (204), [Occupational therapy assistants](#occupational-therapy-assistants) (109), [Speech-language pathologists](#speech-language-pathologists) (172)
 
@@ -24,6 +24,7 @@ Jump to: [Physical therapists](#physical-therapists) (327), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist (At Home Healthcare - Alamosa)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-at-home-healthcare-alamosa?utm_source=github&utm_medium=therapy-jobs-list) | Alamosa, CO | $76,608 - $114,912/year | Dec 16 |
 | UnitedHealth Group | [Physical Therapist (At Home Healthcare-Longmont)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-at-home-healthcare-longmont?utm_source=github&utm_medium=therapy-jobs-list) | Longmont, CO | $93,632 - $140,448/year | Oct 29 |
 | UnitedHealth Group | [Physical Therapist (Fort Morgan) $7,500 Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-fort-morgan-7-500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Fort Morgan, CO | $34.23 to $61.15 per hour | Sep 29 |
+| Care Options for Kids | [Physical Therapist (PT) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $123500.00 - $150800.00 / year | Oct 21 |
 | UnitedHealth Group | [Physical Therapist (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-berkley-home-health-aurora?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $93,632 - $140,448/year | Dec 29 |
 | AdventHealth | [Oncology Physical Therapist - Outpatient Full-Time Days](https://carejobs.now/jobs/adventhealth/oncology-physical-therapist-outpatient-full-time-days?utm_source=github&utm_medium=therapy-jobs-list) | Denver, CO | $36.14 - $67.21/hour | Nov 21 |
 | Woven Care | [Physical Therapist (PT) - New Grad](https://carejobs.now/jobs/woven-care/physical-therapist-pt-new-grad?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs and Pueblo, CO | $80,000-82,000/year | Nov 30 |
@@ -68,7 +69,6 @@ Jump to: [Physical therapists](#physical-therapists) (327), [Physical therapist 
 | LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Denver, CO |  | Dec 29 |
 | AdventHealth | [Physical Therapist - Outpatient Orthopedics](https://carejobs.now/jobs/adventhealth/physical-therapist-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $36.14 - $67.21/hour | Dec 29 |
 | CompHealth | [A CO Facility Is Searching for a Traveling Physical Therapist - Colorado Springs, CO](https://carejobs.now/jobs/comphealth/a-co-facility-is-searching-for-a-traveling-physical-therapist-colorado-springs-co?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $1786-$2065/wk | Dec 29 |
-| CompHealth | [A Physical Therapist Is Needed for Traveling Assistance in Colorado - Loveland, CO](https://carejobs.now/jobs/comphealth/a-physical-therapist-is-needed-for-traveling-assistance-in-colorado-loveland-co?utm_source=github&utm_medium=therapy-jobs-list) | Loveland, CO | $1786-$2065/wk | Dec 29 |
 
 ## Physical therapist assistants
 
@@ -122,10 +122,12 @@ Jump to: [Physical therapists](#physical-therapists) (327), [Physical therapist 
 
 ## Occupational therapists
 
-**204 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.48 and $54.78, with $50.50 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**204 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.48 and $54.78, with $50.50 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Care Options for Kids | [Occupational Therapist (OT) - Up to $5,000 Sign-On Bonus](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Denver, CO | $94,640-$169,000/yr | Dec 7 |
+| Care Options for Kids | [Occupational Therapist (OT) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | Centennial, Colorado Springs and 1 more, CO | $100,000-$169,000/yr | Nov 12 |
 | Woven Care | [Occupational Therapist - Early Career](https://carejobs.now/jobs/woven-care/occupational-therapist-early-career?utm_source=github&utm_medium=therapy-jobs-list) | Pueblo and Colorado Springs, CO | $82,000-$90,000/year | Dec 1 |
 | Woven Care | [Occupational Therapist - Experienced Clinician](https://carejobs.now/jobs/woven-care/occupational-therapist-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | Pueblo and Colorado Springs, CO | $90,000-$112,000/year | Dec 1 |
 | Woven Care | [Occupational Therapist - New Grad](https://carejobs.now/jobs/woven-care/occupational-therapist-new-grad?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $80,000-$90,000/yr | Dec 1 |
@@ -220,11 +222,13 @@ Jump to: [Physical therapists](#physical-therapists) (327), [Physical therapist 
 
 ## Speech-language pathologists
 
-**172 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.00 and $54.95, with $50.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**172 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.00 and $54.95, with $50.00 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Therapist -Per Diem (Colorado Springs)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-colorado-springs?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $71,200 - $127,200/year | Dec 17 |
+| Care Options for Kids | [Speech Language Pathologist (SLP) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | Aurora and Denver, CO | $100000.00 - $169000.00 / year | Nov 13 |
+| Care Options for Kids | [Speech Language Pathologist- Up to $3,000 Sign On](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-up-to-3-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Commerce City, CO | $123000.00 - $169000.00 / year | Oct 13 |
 | Woven Care | [Speech-Language Pathologist (SLP) - Feeding Specialty](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp-feeding-specialty?utm_source=github&utm_medium=therapy-jobs-list) | Pueblo and Monument, CO |  | Dec 1 |
 | Woven Care | [Speech-Language Pathologist (SLP) - Experienced Clinician](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | Monument and Pueblo, CO |  | Nov 30 |
 | Woven Care | [Speech-Language Pathologist (SLP) - Early Career](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp-early-career?utm_source=github&utm_medium=therapy-jobs-list) | Monument and Pueblo, CO |  | Nov 30 |

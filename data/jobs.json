@@ -933,7 +933,6 @@
     "SC",
     "SD",
     "TN",
-    "TX",
     "VA",
     "WI",
     "WV",
@@ -1675,7 +1674,6 @@
     "MN",
     "MO",
     "MT",
-    "NC",
     "ND",
     "NH",
     "NM",
@@ -1758,7 +1756,6 @@
     "OR",
     "SC",
     "TN",
-    "TX",
     "UT",
     "VA"
    ],
@@ -2272,6 +2269,20 @@
    "url": "https://carejobs.now/jobs/unitedhealth-group/physical-therapist-south-yuma-san-luis-somerto?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Physical Therapist (PT) *Sign On Bonus Available",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "physical-therapist"
+   ],
+   "where": "Gilbert and Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$98,000-$110,000/year",
+   "posted_on": "2026-10-01",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Physical Therapist (PT) $15,000 Sign-on",
    "employer": "Life Care Centers of America",
    "kinds": [
@@ -2695,20 +2706,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/ideal-hire/physical-therapist-casa-grande-az?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
-   "title": "Travel Physical Therapist - Phoenix, AZ",
-   "employer": "Pioneer Healthcare Services",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$2306.22-$2377.55/wk",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Physical Therapist - $5000 Bonus",
@@ -3483,6 +3480,20 @@
    "url": "https://carejobs.now/jobs/unitedhealth-group/physical-therapist-fort-morgan-7-500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Physical Therapist (PT) - Up to $5,000 Sign On Bonus - Immediate Caseload",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "physical-therapist"
+   ],
+   "where": "Colorado Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$123500.00 - $150800.00 / year",
+   "posted_on": "2026-10-21",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Physical Therapist (Berkley Home Health - Aurora)",
    "employer": "UnitedHealth Group",
    "kinds": [
@@ -3751,20 +3762,6 @@
    "pay": "$1786-$2065/wk",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/comphealth/a-co-facility-is-searching-for-a-traveling-physical-therapist-colorado-springs-co?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
-   "title": "A Physical Therapist Is Needed for Traveling Assistance in Colorado - Loveland, CO",
-   "employer": "CompHealth",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "Loveland, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$1786-$2065/wk",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/comphealth/a-physical-therapist-is-needed-for-traveling-assistance-in-colorado-loveland-co?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Physical Therapist Sign on Bonus $15,000",
@@ -4197,19 +4194,6 @@
    "url": "https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-bridgeport-ct?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
-   "title": "Physical Therapist – Flexible Scheduling",
-   "employer": "BAYADA Home Health Care",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "Dover, DE",
-   "states": [
-    "DE"
-   ],
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
    "title": "Pediatric Physical Therapist",
    "employer": "BAYADA Home Health Care",
    "kinds": [
@@ -4384,7 +4368,8 @@
    ],
    "where": "Wilmington, DE",
    "states": [
-    "DE"
+    "DE",
+    "NC"
    ],
    "posted_on": "2026-12-24",
    "url": "https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list"
@@ -11786,6 +11771,19 @@
    "url": "https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Weekend Physical Therapist, (PT) - Home Health",
+   "employer": "BAYADA Home Health Care",
+   "kinds": [
+    "physical-therapist"
+   ],
+   "where": "Fayetteville and Raleigh, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-24",
+   "url": "https://carejobs.now/jobs/bayada/weekend-physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Travel Physical Therapist - Belmont, NC",
    "employer": "Advantis Medical",
    "kinds": [
@@ -12034,20 +12032,6 @@
    "pay": "$1,796–$2,159/wk",
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/malone-healthcare/physical-therapist-highlands-nc?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
-   "title": "Physical Therapist - Bryson City, NC",
-   "employer": "Malone Healthcare",
-   "kinds": [
-    "physical-therapist"
-   ],
-   "where": "Bryson City, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$1,970.48/week",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/malone-healthcare/physical-therapist-bryson-city-nc?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Travel Physical Therapist - Home Health",
@@ -14439,6 +14423,33 @@
    ],
    "posted_on": "2026-10-06",
    "url": "https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-greenville-tx?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist (PT) - Up to $5,000 Sign-On Bonus",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "physical-therapist"
+   ],
+   "where": "Donna and Conroe, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$98280.00 - $115440.00 / year",
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-up-to-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Physical Therapist (PT)",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "physical-therapist"
+   ],
+   "where": "Killeen, Leander and 11 more, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Travel PT Physical Therapist — Dallas, TX — $1947 Est. Wkly - Dallas, TX",
@@ -34577,6 +34588,20 @@
    "url": "https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-sitka-ak?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Occupational Therapist (OT) *Sign On Bonus Available",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "occupational-therapist"
+   ],
+   "where": "Laveen, Phoenix and 5 more, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$90,000–$117,000/yr",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Travel Occupational Therapist (OT) - Phoenix, AZ",
    "employer": "Ventura MedStaff",
    "kinds": [
@@ -34835,7 +34860,8 @@
    "states": [
     "AZ",
     "NV",
-    "PA"
+    "PA",
+    "TX"
    ],
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list"
@@ -35813,6 +35839,35 @@
    "url": "https://carejobs.now/jobs/comphealth/a-california-facility-seeks-a-traveling-occupational-therapist-cupertino-ca?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Occupational Therapist (OT) - Up to $5,000 Sign-On Bonus",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "occupational-therapist"
+   ],
+   "where": "Denver, CO",
+   "states": [
+    "CO",
+    "TX"
+   ],
+   "pay": "$94,640–$169,000/yr",
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Occupational Therapist (OT) - Up to $5,000 Sign On Bonus - Immediate Caseload",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "occupational-therapist"
+   ],
+   "where": "Centennial, Colorado Springs and 1 more, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$100,000–$169,000/yr",
+   "posted_on": "2026-11-12",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Occupational Therapist - Early Career",
    "employer": "Woven Care",
    "kinds": [
@@ -36590,13 +36645,11 @@
    "states": [
     "CT",
     "DE",
-    "FL",
     "ID",
     "MS",
     "ND",
     "RI",
     "SD",
-    "TX",
     "UT",
     "WV"
    ],
@@ -48608,6 +48661,19 @@
    "url": "https://carejobs.now/jobs/methodist-le-bonheur-healthcare/occupational-therapist-outpatient-north-full-time?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Early Intervention Occupational Therapist | Le Bonheur Community Outreach | Hybrid | PRN",
+   "employer": "Methodist Le Bonheur Healthcare",
+   "kinds": [
+    "occupational-therapist"
+   ],
+   "where": "Memphis, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/methodist-le-bonheur-healthcare/early-intervention-occupational-therapist-le-bonheur-community-outreach-hybrid-prn?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Occupational Therapist - Pelvic Health",
    "employer": "Results Physiotherapy",
    "kinds": [
@@ -48824,6 +48890,20 @@
    "pay": "$78,508 - $117,762/year",
    "posted_on": "2026-11-07",
    "url": "https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ot-otr?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Occupational Therapist (OT) - $5,000 Sign On Bonus",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "occupational-therapist"
+   ],
+   "where": "Donna, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$95160.00 - $112320.00 / year",
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Occupational Therapist OT OTR UMC/Amedisys Home Health",
@@ -66909,20 +66989,6 @@
    "url": "https://carejobs.now/jobs/unitedhealth-group/speech-therapist-thomas-home-health?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
-   "title": "Speech-Language Pathologist - $5,000 Bonus",
-   "employer": "UnitedHealth Group",
-   "kinds": [
-    "speech-language-pathologist"
-   ],
-   "where": "Gadsden and Albertville, AL",
-   "states": [
-    "AL"
-   ],
-   "pay": "$34.15–$62.50/hr",
-   "posted_on": "2026-10-14",
-   "url": "https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list"
-  },
-  {
    "title": "Speech Pathologist",
    "employer": "UnitedHealth Group",
    "kinds": [
@@ -66941,6 +67007,20 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Speech-Language Pathologist - $5,000 Bonus",
+   "employer": "UnitedHealth Group",
+   "kinds": [
+    "speech-language-pathologist"
+   ],
+   "where": "Gadsden and Albertville, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": "$34.15–$62.50/hr",
+   "posted_on": "2026-10-14",
+   "url": "https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "SLP",
@@ -68356,6 +68436,20 @@
    "url": "https://carejobs.now/jobs/comphealth/speech-language-pathologist-is-wanted-for-permanent-coverage-in-alaska-anchorage-ak?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
+   "title": "Speech Language Pathologist (SLP) *Sign On Bonus Available",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "speech-language-pathologist"
+   ],
+   "where": "Phoenix and Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$90,000–$136,500/yr",
+   "posted_on": "2026-10-01",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
    "title": "Speech Language Pathologist (SLP)",
    "employer": "Life Care Centers of America",
    "kinds": [
@@ -69733,6 +69827,34 @@
    "pay": "$71,200 - $127,200/year",
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-colorado-springs?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Speech Language Pathologist (SLP) - Up to $5,000 Sign On Bonus - Immediate Caseload",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "speech-language-pathologist"
+   ],
+   "where": "Aurora and Denver, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$100000.00 - $169000.00 / year",
+   "posted_on": "2026-11-13",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Speech Language Pathologist- Up to $3,000 Sign On",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "speech-language-pathologist"
+   ],
+   "where": "Commerce City, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$123000.00 - $169000.00 / year",
+   "posted_on": "2026-10-13",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-up-to-3-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Speech-Language Pathologist (SLP) - Feeding Specialty",
@@ -82460,6 +82582,20 @@
    "pay": "$71,200 - $127,200/year",
    "posted_on": "2026-06-09",
    "url": "https://carejobs.now/jobs/unitedhealth-group/speech-therapist-palestine-tx?utm_source=github&utm_medium=therapy-jobs-list"
+  },
+  {
+   "title": "Speech Language Pathologist (SLP) - Up to $5,000 Sign-On Bonus",
+   "employer": "Care Options for Kids",
+   "kinds": [
+    "speech-language-pathologist"
+   ],
+   "where": "Donna, Brownsville and 4 more, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$47,320–$118,300/yr",
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-up-to-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list"
   },
   {
    "title": "Speech Therapist - 15119 (NICU)",

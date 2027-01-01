@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Raleigh, NC (2027)"
-description: "16 open therapy jobs in Raleigh, North Carolina, with the pay each posting states. Updated every day."
+description: "17 open therapy jobs in Raleigh, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Raleigh, NC (2027)
 
-**16 open therapy jobs in Raleigh, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
+**17 open therapy jobs in Raleigh, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,6 +14,7 @@ description: "16 open therapy jobs in Raleigh, North Carolina, with the pay each
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | $80,864-$127,680/yr | Dec 29 |
+| BAYADA Home Health Care | [Weekend Physical Therapist, (PT) - Home Health](https://carejobs.now/jobs/bayada/weekend-physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
 | UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | $12-$25.51/hr | Dec 30 |
 | BAYADA Home Health Care | [Outpatient Occupational Therapist, (OT) - Senior Living](https://carejobs.now/jobs/bayada/outpatient-occupational-therapist-ot-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

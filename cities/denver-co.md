@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Denver, CO (2027)"
-description: "25 open therapy jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "27 open therapy jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Denver, CO (2027)
 
-**25 open therapy jobs in Denver, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**27 open therapy jobs in Denver, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,8 +13,10 @@ description: "25 open therapy jobs in Denver, Colorado, with the pay each postin
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Care Options for Kids | [Occupational Therapist (OT) - Up to $5,000 Sign-On Bonus](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $94,640-$169,000/yr | Dec 7 |
 | AdventHealth | [Oncology Physical Therapist - Outpatient Full-Time Days](https://carejobs.now/jobs/adventhealth/oncology-physical-therapist-outpatient-full-time-days?utm_source=github&utm_medium=therapy-jobs-list) | $36.14 - $67.21/hour | Nov 21 |
 | BrightSpring Health Services | [COTA / Certified Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/brightspring-health-services/cota-certified-occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 21 |
+| Care Options for Kids | [Speech Language Pathologist (SLP) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | $100000.00 - $169000.00 / year | Nov 13 |
 | Malone Healthcare | [Speech Language Pathologist - Therapist - Denver, CO](https://carejobs.now/jobs/malone-healthcare/speech-language-pathologist-therapist-denver-co?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | AHS Staffing | [LPNT HCS (Cortes) - Travel: Occupational Therapist (OT) - KH Denver (OP) - Denver, CO](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-cortes-travel-occupational-therapist-ot-kh-denver-op-denver-co?utm_source=github&utm_medium=therapy-jobs-list) | $19.29/hr | Dec 30 |
 | Namaste Home Health and Hospice | [Home Health Physical Therapist - West and NW Metro Areas](https://carejobs.now/jobs/namaste-home-health-and-hospice/home-health-physical-therapist-west-and-nw-metro-areas?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

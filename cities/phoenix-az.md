@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Phoenix, AZ (2027)"
-description: "47 open therapy jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
+description: "49 open therapy jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Phoenix, AZ (2027)
 
-**47 open therapy jobs in Phoenix, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**49 open therapy jobs in Phoenix, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -16,6 +16,9 @@ description: "47 open therapy jobs in Phoenix, Arizona, with the pay each postin
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Occupational Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $21.83-$48.27/hr | Dec 17 |
 | UnitedHealth Group | [Physical Therapist Assistant - Central Phoenix](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-central-phoenix?utm_source=github&utm_medium=therapy-jobs-list) | $28.00 - $42.00 hourly | Dec 9 |
+| Care Options for Kids | [Occupational Therapist (OT) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $90,000-$117,000/yr | Nov 11 |
+| Care Options for Kids | [Physical Therapist (PT) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $98,000-$110,000/year | Oct 1 |
+| Care Options for Kids | [Speech Language Pathologist (SLP) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $90,000-$136,500/yr | Oct 1 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Phoenix, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | $2,527-$2,567/wk | Dec 31 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Phoenix, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | $2,159-$2,567/wk | Dec 31 |
@@ -38,7 +41,6 @@ description: "47 open therapy jobs in Phoenix, Arizona, with the pay each postin
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 29 |
 | PACS Group | [COTA, PRN](https://carejobs.now/jobs/pacs-group/cota-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
-| Pioneer Healthcare Services | [Travel Physical Therapist - Phoenix, AZ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | $2306.22-$2377.55/wk | Dec 29 |
 | Cortica | [Speech Language Pathologist - Part Time with Mentorship & Growth Pathways](https://carejobs.now/jobs/cortica/speech-language-pathologist-part-time-with-mentorship-growth-pathways?utm_source=github&utm_medium=therapy-jobs-list) | $60/hr - $70/hr | Dec 28 |
 | PACS Group | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/pacs-group/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | PACS Group | [Physical Therapist Assistant](https://carejobs.now/jobs/pacs-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |

@@ -152,7 +152,6 @@ Jump to: [Physical therapists](#physical-therapists) (77), [Physical therapist a
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Oct 21 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Dec 30 |
 | Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2,159-$3,116/wk | Dec 30 |
 | Trustaff | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/trustaff/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $1,610-$4,056/wk | Dec 30 |
@@ -179,6 +178,7 @@ Jump to: [Physical therapists](#physical-therapists) (77), [Physical therapist a
 | Anne Carlsen Center | [Speech Language Pathologist](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck and Jamestown, ND |  | Nov 4 |
 | PAM Health | [Speech Language Pathologist (SLP) - PRN / Fargo Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-prn-fargo-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Nov 4 |
 | Sanford Health | [Speech Therapist - Inpatient](https://carejobs.now/jobs/sanford-health/speech-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $32.00 - $46.50/hour | Nov 2 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Grand Forks, ND |  | Oct 21 |
 | Essentia Health | [Speech Language Pathologist (SLP) - Acute Care (Casual) - Fargo - Fargo, ND](https://carejobs.now/jobs/essentia-health/speech-language-pathologist-slp-acute-care-casual-fargo-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND |  | Oct 7 |
 | GLC Group (GLC On-The-Go) | [Speech Language Pathologist - Rehabilitation - Fargo, ND](https://carejobs.now/jobs/glc-on-the-go/speech-language-pathologist-rehabilitation-fargo-nd?utm_source=github&utm_medium=therapy-jobs-list) | Fargo, ND | $2,002 - $2,108/week | Sep 23 |
 | Sanford Health | [Speech Therapist](https://carejobs.now/jobs/sanford-health/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $32-$46.50/hr | Sep 8 |

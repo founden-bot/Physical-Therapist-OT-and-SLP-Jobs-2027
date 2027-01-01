@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Gilbert, AZ (2027)"
-description: "8 open therapy jobs in Gilbert, Arizona, with the pay each posting states. Updated every day."
+description: "9 open therapy jobs in Gilbert, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Gilbert, AZ (2027)
 
-**8 open therapy jobs in Gilbert, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Gilbert, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,7 @@ description: "8 open therapy jobs in Gilbert, Arizona, with the pay each posting
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Care Options for Kids | [Physical Therapist (PT) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $98,000-$110,000/year | Oct 1 |
 | Concentric Healthcare Solutions | [LPNT IRF PER DIEM POOL: PTA - Dignity Health Rehab - Gilbert AZ](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-irf-per-diem-pool-pta-dignity-health-rehab-gilbert-az?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Concentric Healthcare Solutions | [Occupational Therapist - Rehab](https://carejobs.now/jobs/concentric-healthcare-solutions/occupational-therapist-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

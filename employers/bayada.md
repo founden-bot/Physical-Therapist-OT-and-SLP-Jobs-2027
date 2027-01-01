@@ -14,11 +14,11 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Physical Therapist, PT - Home Health](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, Smithfield and 9 more, NC |  | Dec 28 |
+| [Weekend Physical Therapist, (PT) - Home Health](https://carejobs.now/jobs/bayada/weekend-physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville and Raleigh, NC |  | Dec 24 |
 | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 11 |
 | [Occupational Therapist- Pediatric Visits](https://carejobs.now/jobs/bayada/occupational-therapist-pediatric-visits?utm_source=github&utm_medium=therapy-jobs-list) | Newark and Millsboro, DE |  | Dec 2 |
 | [Pediatric Physical Therapist](https://carejobs.now/jobs/bayada/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Castle and Milton, DE |  | Dec 2 |
 | [Pediatric Speech Therapist](https://carejobs.now/jobs/bayada/pediatric-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Smyrna, DE |  | Dec 2 |
-| [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 2 |
 | [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown and Greenville, DE |  | Dec 2 |
 | [Physical Therapist- New Grad PT - Home Health](https://carejobs.now/jobs/bayada/physical-therapist-new-grad-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Nashua and Lebanon, NH |  | Nov 27 |
 | [Physical Therapist - New Gradudate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-gradudate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Cockeysville, Towson and 1 more, MD | $82,680 - $98,280/year | Nov 25 |
