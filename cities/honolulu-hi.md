@@ -5,15 +5,15 @@ description: "39 open therapy jobs in Honolulu, Hawaii, with the pay each postin
 
 # Physical Therapist, OT and SLP Jobs in Honolulu, HI (2027)
 
-**39 open therapy jobs in Honolulu, HI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Hawaii: [physical therapists](https://carejobs.now/occupations/physical-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
+**39 open therapy jobs in Honolulu, HI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Hawaii: [physical therapists](https://carejobs.now/occupations/physical-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Hawaii](../states/hawaii.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Waialae](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-waialae?utm_source=github&utm_medium=therapy-jobs-list) | $100000-$120000/yr | Dec 30 |
 | Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Moanalua](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-moanalua?utm_source=github&utm_medium=therapy-jobs-list) | $80/hr | Dec 30 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |

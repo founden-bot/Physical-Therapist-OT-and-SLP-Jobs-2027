@@ -5,16 +5,16 @@ description: "Open therapy jobs at CommuniCare Health Services, with the pay eac
 
 # CommuniCare Health Services: therapy jobs (2027)
 
-**15 open therapy jobs at CommuniCare Health Services on this list. Updated Dec 31, 2026.** [CommuniCare Health Services on CareJobs.Now](https://carejobs.now/employers/communicare-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**14 open therapy jobs at CommuniCare Health Services on this list. Updated Jan 1, 2027.** [CommuniCare Health Services on CareJobs.Now](https://carejobs.now/employers/communicare-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [PRN Home Health Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/communicare-health-services/prn-home-health-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Indiana |  | Dec 31 |
 | [Full Time Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/full-time-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Connersville and Greenfield, IN |  | Dec 29 |
-| [Full Time Occupational Therapist (OT)](https://carejobs.now/jobs/communicare-health-services/full-time-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati and Grande Pointe Healthcare Community, OH |  | Dec 22 |
 | [Multi-Site Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/multi-site-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Massillon and Canton, OH |  | Dec 21 |
 | [PRN Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/communicare-health-services/prn-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Greenwood, Indianapolis and 6 more, IN |  | Dec 19 |
 | [Full Time Physical Therapist (PT)](https://carejobs.now/jobs/communicare-health-services/full-time-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Wellsburg, WV |  | Dec 18 |
@@ -27,4 +27,3 @@ description: "Open therapy jobs at CommuniCare Health Services, with the pay eac
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg and Belmont, WV |  | Nov 25 |
 | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg and Charleston, WV |  | Nov 18 |
 | [Home Health Occupational Therapist (OT)](https://carejobs.now/jobs/communicare-health-services/home-health-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Barboursville, WV |  | Oct 28 |
-| [Physical Therapy Assistant, PTA](https://carejobs.now/jobs/communicare-health-services/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Moundsville and Parkersburg, WV |  | Oct 14 |

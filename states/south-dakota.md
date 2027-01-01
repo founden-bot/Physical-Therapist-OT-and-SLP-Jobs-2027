@@ -1,34 +1,37 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in South Dakota (2027)"
-description: "240 open therapy jobs in South Dakota, at Sanford Health, Avera Health, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "244 open therapy jobs in South Dakota, at Sanford Health, Avera Health, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in South Dakota (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rapid City](../cities/rapid-city-sd.md) (49), [Mitchell](../cities/mitchell-sd.md) (24), [Belle Fourche](../cities/belle-fourche-sd.md) (20), [Sioux Falls](../cities/sioux-falls-sd.md) (19), [Aberdeen](../cities/aberdeen-sd.md) (8), [Pierre](../cities/pierre-sd.md) (7), [Webster](../cities/webster-sd.md) (7), [Huron](../cities/huron-sd.md) (5)
+By city: [Rapid City](../cities/rapid-city-sd.md) (49), [Mitchell](../cities/mitchell-sd.md) (26), [Belle Fourche](../cities/belle-fourche-sd.md) (20), [Sioux Falls](../cities/sioux-falls-sd.md) (19), [Aberdeen](../cities/aberdeen-sd.md) (8), [Pierre](../cities/pierre-sd.md) (7), [Webster](../cities/webster-sd.md) (7), [Huron](../cities/huron-sd.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist assistants](#physical-therapist-assistants) (39), [Occupational therapists](#occupational-therapists) (54), [Occupational therapy assistants](#occupational-therapy-assistants) (24), [Speech-language pathologists](#speech-language-pathologists) (35)
+Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist assistants](#physical-therapist-assistants) (40), [Occupational therapists](#occupational-therapists) (57), [Occupational therapy assistants](#occupational-therapy-assistants) (24), [Speech-language pathologists](#speech-language-pathologists) (35)
 
 ## Physical therapists
 
-**88 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.50 and $48.16, with $44.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**88 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.50 and $48.16, with $44.88 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, Mitchell and 3 more, SD | $1,529-$3,289/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $997-$3,314/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, Mitchell and 2 more, SD | $1,711-$2,899/wk | Jan 1 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Jan 1 |
+| Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Jan 1 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,550-$3,395/wk | Dec 31 |
+| Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD |  | Dec 31 |
+| Avera Health | [Physical Therapist / PRN / Long Term Care](https://carejobs.now/jobs/avera-health/physical-therapist-prn-long-term-care?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Yankton, SD | $37.50 - $56.50/hour | Dec 31 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD |  | Dec 30 |
-| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, Mitchell and 3 more, SD |  | Dec 30 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $997-$3,314/wk | Dec 30 |
 | Malone Healthcare | [Physical Therapist - Belle Fourche, SD](https://carejobs.now/jobs/malone-healthcare/physical-therapist-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $2,553.71/week | Dec 30 |
-| Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, Mitchell and 2 more, SD | $1,711-$2,899/wk | Dec 30 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Winner, SD | $49.55-$80.65/hr | Dec 30 |
 | Wayward Medical | [Travel PT: In-Patient](https://carejobs.now/jobs/wayward/travel-pt-in-patient?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Dec 30 |
 | ARMStaffing | [Travel PT Physical Therapist - Belle Fourche, SD - $2763 Est. Wkly - Belle Fourche, SD](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-belle-fourche-sd-2763-est-wkly-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $2763/wk | Dec 30 |
@@ -41,7 +44,6 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Malone Healthcare | [Physical Therapist - Rapid City, SD](https://carejobs.now/jobs/malone-healthcare/physical-therapist-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $2,814.05/week | Dec 29 |
 | TRS Healthcare | [Travel Physical Therapist - LTC/SNF/Rehab - Belle Fourche, SD](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-ltc-snf-rehab-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $2842.86/wk | Dec 29 |
 | Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Irene, Custer and 1 more, SD |  | Dec 29 |
-| Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD |  | Dec 29 |
 | iDEAL Hire | [Physical Therapist - Belle Fourche, SD](https://carejobs.now/jobs/ideal-hire/physical-therapist-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD |  | Dec 29 |
 | TRS Healthcare | [Travel Physical Therapist - Home Health - Rapid City, SD](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-home-health-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,925-$3,148/wk | Dec 28 |
 | CompHealth | [A Facility in South Dakota Seeks a Traveling Physical Therapist - Webster, SD](https://carejobs.now/jobs/comphealth/a-facility-in-south-dakota-seeks-a-traveling-physical-therapist-webster-sd?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $2403-$2655/wk | Dec 28 |
@@ -49,8 +51,7 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Sanford Health | [Physical Therapist - Home Health and Skilled Nursing - FT](https://carejobs.now/jobs/sanford-health/physical-therapist-home-health-and-skilled-nursing-ft?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $37.50 - $62.00/hour | Dec 24 |
 | Madison Regional Health System | [Physical Therapist](https://carejobs.now/jobs/madison-regional-health-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Madison, SD |  | Dec 23 |
 | Cross Country Healthcare | [Travel Physical Therapist Inpatient - Webster, SD](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-webster-sd?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $2899/wk | Dec 22 |
-| Avera Health | [Physical Therapist / PRN / Long Term Care](https://carejobs.now/jobs/avera-health/physical-therapist-prn-long-term-care?utm_source=github&utm_medium=therapy-jobs-list) | Yankton, SD | $37.50 - $56.50/hour | Dec 18 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Rapid City, SD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,903-$2,749/wk | Dec 18 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Rapid City, SD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,903-$2,089/wk | Dec 18 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clark, Rapid City and 8 more, SD |  | Dec 17 |
 | Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Vermillion, SD |  | Dec 17 |
 | Advantis Medical | [Travel Physical Therapist - Sioux Falls, SD](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-sioux-falls-sd?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $2173/wk | Dec 15 |
@@ -60,24 +61,24 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Sanford Health | [Physical Therapist - BHOSC / Full-Time](https://carejobs.now/jobs/sanford-health/physical-therapist-bhosc-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $35.00 - $52.00/hour | Dec 9 |
 | Avera Health | [Physical Therapist (PT)](https://carejobs.now/jobs/avera-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, Sioux Falls and 3 more, SD | $35.50-$59.75/hr | Dec 8 |
 | Avera Health | [Outpatient Physical Therapist](https://carejobs.now/jobs/avera-health/outpatient-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brookings, SD | $36.00 - $54.00/hour | Dec 7 |
-| CompHealth | [Physical Therapist Is Wanted for Traveling Assistance in South Dakota - Rapid City, SD](https://carejobs.now/jobs/comphealth/physical-therapist-is-wanted-for-traveling-assistance-in-south-dakota-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1879-$2152/wk | Dec 7 |
 
 ## Physical therapist assistants
 
-**39 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.01 and $31.25, with $29.41 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**40 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.11 and $31.81, with $29.90 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Pierre, Mitchell and 1 more, SD |  | Jan 1 |
+| Voca Healthcare | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $36.83-$51.03/hr | Jan 1 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, Rapid City and 1 more, SD | $1,178-$1,780/wk | Jan 1 |
+| Trustaff | [Physical Therapy Assistant](https://carejobs.now/jobs/trustaff/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,744-$1,995/wk | Dec 31 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD |  | Dec 30 |
-| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Pierre, Mitchell and 1 more, SD |  | Dec 30 |
 | Malone Healthcare | [PTA - Therapist - Rapid City, SD](https://carejobs.now/jobs/malone-healthcare/pta-therapist-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,753.34/week | Dec 30 |
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, Rapid City and 1 more, SD | $1,178-$1,780/wk | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist Assistant](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Pierre, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-pierre-sd?utm_source=github&utm_medium=therapy-jobs-list) | Pierre, SD | $1661/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Rapid City, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,570-$1,661/wk | Dec 30 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Irene, SD |  | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wilmot, SD |  | Dec 28 |
-| Trustaff | [Physical Therapy Assistant](https://carejobs.now/jobs/trustaff/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,964-$1,995/wk | Dec 27 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Rapid City, SD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,289-$1,517/wk | Dec 25 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Rapid City, SD](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1402/wk | Dec 24 |
 | Sanford Health | [Physical Therapist Assistant - Home Health and Skilled Nursing - FT](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-home-health-and-skilled-nursing-ft?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $24.00 - $38.50/hour | Dec 24 |
@@ -93,14 +94,14 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Brookings Health System | [Physical Therapist Assistant](https://carejobs.now/jobs/brookings-health-system/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Brookings, SD | $23.39 - $34.62/hour | Nov 13 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - $5,000.00 Bonus!](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-5-000-00-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Custer, SD |  | Nov 5 |
 | GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Rapid City, SD](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,355 - $1,426/week | Oct 8 |
-| Monument Health | [Physical Therapist Assistant / Home Health- Southern Hills - Rapid City, SD](https://carejobs.now/jobs/monument-health/physical-therapist-assistant-home-health-southern-hills-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $26.14 - $32.67/hour | Sep 30 |
+| Monument Health | [Physical Therapist Assistant / Home Health- Southern Hills - Rapid City, SD](https://carejobs.now/jobs/monument-health/physical-therapist-assistant-home-health-southern-hills-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $26.14 - $32.67/hour | Oct 7 |
+| Avera Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/avera-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, SD | $25.75 - $38.25/hour | Oct 7 |
 | GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Pierre, SD](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-pierre-sd?utm_source=github&utm_medium=therapy-jobs-list) | Pierre, SD | $1,368-$1,536/wk | Sep 29 |
 | Alegiant Healthcare Staffing | [Travel Physical Therapy:PTA SNF,07:00:00-15:30:00 - Pierre, SD](https://carejobs.now/jobs/alegiant-healthcare-staffing/travel-physical-therapy-pta-snf-07-00-00-15-30-00-pierre-sd?utm_source=github&utm_medium=therapy-jobs-list) | Pierre, SD |  | Sep 29 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Aberdeen, SD](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-aberdeen-sd?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, SD | $1852/wk | Sep 24 |
 | Huron Regional Medical Center | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/huron-regional-medical-center/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Huron, SD |  | Sep 14 |
 | GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Mitchell, SD](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $1,482 - $1,560/week | Aug 18 |
 | Avera Health | [Physical Therapist Assistant](https://carejobs.now/jobs/avera-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Eureka, SD |  | Aug 6 |
-| Avera Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/avera-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, SD | $25.50 - $38.00/hour | Aug 6 |
 | Monument Health | [Physical Therapist Assistant - Inpatient - Rapid City, SD](https://carejobs.now/jobs/monument-health/physical-therapist-assistant-inpatient-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $26.14 - $32.67/hour | Jun 19 |
 | Sanford Health | [Physical Therapist Assistant - Webster Medical Center](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-webster-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $20.50 - $33.00/hour | May 5 |
 | Winner Regional Healthcare Center | [Physical Therapy Assistant](https://carejobs.now/jobs/winner-regional-healthcare-center/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Winner, SD |  | Mar 12 |
@@ -109,13 +110,13 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 
 ## Occupational therapists
 
-**54 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $39.97 and $42.63, with $42.25 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**57 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.97 and $42.63, with $42.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Belle Fourche, SD | $1,410-$3,719/wk | Dec 30 |
-| Convergence Medical Staffing | [Travel Occupational Therapist - Occupational Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-occupational-therapist-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City and Mitchell, SD | $1,752-$2,608/wk | Dec 30 |
+| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Belle Fourche, SD | $1,410-$3,719/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel Occupational Therapist - Occupational Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-occupational-therapist-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City and Mitchell, SD | $1,752-$2,608/wk | Jan 1 |
 | iDEAL Hire | [Occupational Therapist - Rapid City, SD](https://carejobs.now/jobs/ideal-hire/occupational-therapist-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapist - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $2239/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapist - Rapid City, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $2241/wk | Dec 30 |
@@ -124,11 +125,13 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Sanford Health | [Occupational Therapist / PRN](https://carejobs.now/jobs/sanford-health/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Watertown, SD | $32.50-$52/hr | Dec 23 |
 | Aegis Therapies | [Occupational Therapist / OTR](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr?utm_source=github&utm_medium=therapy-jobs-list) | Wilmot, SD |  | Dec 22 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clark, Mitchell and 6 more, SD |  | Dec 17 |
+| CompHealth | [Facility in South Dakota Is Searching for a Traveling Occupational Therapist - Mitchell, SD](https://carejobs.now/jobs/comphealth/facility-in-south-dakota-is-searching-for-a-traveling-occupational-therapist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $1786-$2065/wk | Dec 16 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Belle Fourche, SD](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $2032.86/wk | Dec 9 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Mitchell, SD](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $1945/wk | Dec 1 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Rapid City, SD](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1945/wk | Dec 1 |
 | Vibra Healthcare | [Occupational Therapist OT PRN](https://carejobs.now/jobs/vibra-healthcare/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Nov 25 |
 | CompHealth | [A SD Facility Seeks a Traveling Occupational Therapist - Sioux Falls, SD](https://carejobs.now/jobs/comphealth/a-sd-facility-seeks-a-traveling-occupational-therapist-sioux-falls-sd?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $1676-$2374/wk | Nov 20 |
+| CompHealth | [A Traveling Occupational Therapist Is Needed - Big Stone City, SD](https://carejobs.now/jobs/comphealth/a-traveling-occupational-therapist-is-needed-big-stone-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Big Stone City, SD | $2152-$2277/wk | Nov 20 |
 | Sanford Health | [Occupational Therapist - Home Health - PRN](https://carejobs.now/jobs/sanford-health/occupational-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $32.50-$52/hr | Nov 16 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Sioux Falls, SD](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-sioux-falls-sd?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $2367/wk | Nov 14 |
 | Brookings Health System | [Occupational Therapist](https://carejobs.now/jobs/brookings-health-system/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brookings, SD |  | Nov 13 |
@@ -150,16 +153,15 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | AB Staffing Solutions | [Occupational Therapist - Milbank, SD](https://carejobs.now/jobs/ab-staffing-solutions/occupational-therapist-milbank-sd?utm_source=github&utm_medium=therapy-jobs-list) | Milbank, SD |  | Mar 5, 2026 |
 | AB Staffing Solutions | [Occupational Therapist - Belle Fourche, SD](https://carejobs.now/jobs/ab-staffing-solutions/occupational-therapist-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD |  | Feb 23, 2026 |
 | Philip Health Services | [Occupational Therapist - Philip, SD](https://carejobs.now/jobs/philip-health-services/occupational-therapist-philip-sd?utm_source=github&utm_medium=therapy-jobs-list) | Philip, SD | $47.03-$62.7/hr | Nov 14, 2025 |
-| AB Staffing Solutions | [Occupational Therapist - Spearfish, SD](https://carejobs.now/jobs/ab-staffing-solutions/occupational-therapist-spearfish-sd?utm_source=github&utm_medium=therapy-jobs-list) | Spearfish, SD |  | Oct 20, 2025 |
-| Interim HealthCare of the Black Hills | [Occupational Therapist (OT)](https://carejobs.now/jobs/interim-healthcare-of-the-black-hills/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City and Spearfish, SD | $75-$95/hr | Nov 29, 2024 |
+| Alegiant Healthcare Staffing | [Travel Occupational Therapy:OT Acute Care,08:00:00-16:00:00 - Sisseton, SD](https://carejobs.now/jobs/alegiant-healthcare-staffing/travel-occupational-therapy-ot-acute-care-08-00-00-16-00-00-sisseton-sd?utm_source=github&utm_medium=therapy-jobs-list) | Sisseton, SD |  | Nov 7, 2025 |
 
 ## Occupational therapy assistants
 
-**24 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $26.75 and $26.75, with $26.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**24 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $26.75 and $26.75, with $26.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Huron, SD |  | Dec 30 |
+| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Huron, SD |  | Jan 1 |
 | Clear Choice Resources | [Travel Therapy - COTA](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-cota?utm_source=github&utm_medium=therapy-jobs-list) | Butte County, SD | $822-$1,693/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapy Assistant - Huron, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapy-assistant-huron-sd?utm_source=github&utm_medium=therapy-jobs-list) | Huron, SD | $1661/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapy Assistant - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapy-assistant-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $1661/wk | Dec 30 |
@@ -176,7 +178,7 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Huron, SD](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-huron-sd?utm_source=github&utm_medium=therapy-jobs-list) | Huron, SD | $1377/wk | Nov 18 |
 | GLC Group (GLC On-The-Go) | [COTA - Rehabilitation - Huron, SD](https://carejobs.now/jobs/glc-on-the-go/cota-rehabilitation-huron-sd?utm_source=github&utm_medium=therapy-jobs-list) | Huron, SD |  | Nov 16 |
 | Vibra Healthcare | [Certified Occupational Therapy Assistant COTA Full Time](https://carejobs.now/jobs/vibra-healthcare/certified-occupational-therapy-assistant-cota-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD |  | Oct 21 |
-| Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Belle Fourche, SD](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $1409/wk | Oct 7 |
+| Cross Country Healthcare | [Travel Occupational Therapist Assistant SNF - Belle Fourche, SD](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $1839/wk | Oct 7 |
 | GLC Group (GLC On-The-Go) | [Occupational Therapist Assistant - Rehabilitation - Belle Fourche, SD](https://carejobs.now/jobs/glc-on-the-go/occupational-therapist-assistant-rehabilitation-belle-fourche-sd?utm_source=github&utm_medium=therapy-jobs-list) | Belle Fourche, SD | $1,513 - $1,593/week | Oct 7 |
 | Sanford Health | [Certified Occupational Therapy Assistant (COTA) - Canby & Clear Lake Medical Centers / PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-canby-clear-lake-medical-centers-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clear Lake, SD | $20.50 - $33.00/hour | Sep 9 |
 | Sanford Health | [Certified Occupational Therapy Assistant (COTA) - Inpatient Rehab / PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-inpatient-rehab-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $20.50 - $33.00/hour | Sep 9 |
@@ -186,10 +188,11 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 
 ## Speech-language pathologists
 
-**35 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.25 and $42.63, with $41.25 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**35 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.25 and $42.63, with $41.25 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Avera Health | [Speech Pathologist (SLP) / Nursing Home](https://carejobs.now/jobs/avera-health/speech-pathologist-slp-nursing-home?utm_source=github&utm_medium=therapy-jobs-list) | Yankton, SD | $32.25 - $48.50/hour | Aug 20 |
 | AHS Staffing | [Travel Speech Language Pathologist - Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/travel-speech-language-pathologist-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD |  | Dec 30 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD |  | Dec 30 |
 | Wellspring One | [Travel Allied: Speech Language Pathologist - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $2239/wk | Dec 30 |
@@ -210,6 +213,5 @@ Jump to: [Physical therapists](#physical-therapists) (88), [Physical therapist a
 | Avera Health | [Speech Pathologist (SLP) / Inpatient Rehab/ PRN /](https://carejobs.now/jobs/avera-health/speech-pathologist-slp-inpatient-rehab-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $36.00 - $54.00/hour | Oct 7 |
 | Monument Health | [Speech Therapist - Outpatient / Home Plus - Rapid City, SD](https://carejobs.now/jobs/monument-health/speech-therapist-outpatient-home-plus-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $38.23 - $47.79/hour | Sep 25 |
 | Avera Health | [Speech Language Pathologist](https://carejobs.now/jobs/avera-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $32.25 - $48.50/hour | Aug 20 |
-| Avera Health | [Speech Pathologist (SLP) / Nursing Home](https://carejobs.now/jobs/avera-health/speech-pathologist-slp-nursing-home?utm_source=github&utm_medium=therapy-jobs-list) | Yankton, SD | $32.25 - $48.50/hour | Aug 20 |
 | Monument Health | [Speech Therapist - Rapid City, SD](https://carejobs.now/jobs/monument-health/speech-therapist-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $38.23 - $47.79/hour | May 28 |
 

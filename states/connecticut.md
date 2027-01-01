@@ -1,41 +1,47 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Connecticut (2027)"
-description: "543 open therapy jobs in Connecticut, at Hartford HealthCare, UnitedHealth Group, FOX Rehabilitation and others, with the pay each posting states. Updated every day."
+description: "555 open therapy jobs in Connecticut, at Hartford HealthCare, UnitedHealth Group, FOX Rehabilitation and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Connecticut (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Danbury](../cities/danbury-ct.md) (13), [Stamford](../cities/stamford-ct.md) (13), [Waterbury](../cities/waterbury-ct.md) (13), [Norwalk](../cities/norwalk-ct.md) (12), [New Haven](../cities/new-haven-ct.md) (11), [Hamden](../cities/hamden-ct.md) (7), [Bridgeport](../cities/bridgeport-ct.md) (6), [Canaan](../cities/canaan-ct.md) (6), [Southington](../cities/southington-ct.md) (6), [Vernon](../cities/vernon-ct.md) (6), [Avon](../cities/avon-ct.md) (5), [Enfield](../cities/enfield-ct.md) (5), [Greenwich](../cities/greenwich-ct.md) (5), [Norwich](../cities/norwich-ct.md) (5), [Waterford](../cities/waterford-ct.md) (5)
+By city: [Danbury](../cities/danbury-ct.md) (13), [Stamford](../cities/stamford-ct.md) (13), [New Haven](../cities/new-haven-ct.md) (12), [Waterbury](../cities/waterbury-ct.md) (12), [Norwalk](../cities/norwalk-ct.md) (11), [Hamden](../cities/hamden-ct.md) (9), [Greenwich](../cities/greenwich-ct.md) (8), [Avon](../cities/avon-ct.md) (7), [Canaan](../cities/canaan-ct.md) (7), [Southington](../cities/southington-ct.md) (6), [Vernon](../cities/vernon-ct.md) (6), [Norwich](../cities/norwich-ct.md) (5), [Rocky Hill](../cities/rocky-hill-ct.md) (5), [Waterford](../cities/waterford-ct.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist assistants](#physical-therapist-assistants) (94), [Occupational therapists](#occupational-therapists) (76), [Occupational therapy assistants](#occupational-therapy-assistants) (32), [Speech-language pathologists](#speech-language-pathologists) (72)
+Jump to: [Physical therapists](#physical-therapists) (276), [Physical therapist assistants](#physical-therapist-assistants) (95), [Occupational therapists](#occupational-therapists) (77), [Occupational therapy assistants](#occupational-therapy-assistants) (34), [Speech-language pathologists](#speech-language-pathologists) (73)
 
 ## Physical therapists
 
-**269 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.85 and $56.25, with $50.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**276 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.85 and $56.50, with $50.25 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marlborough, Seymour and 3 more, CT |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marlborough, Seymour and 3 more, CT |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $39.45-$72.32/hr | Dec 24 |
 | UnitedHealth Group | [Physical Therapist Sign on Bonus $15,000](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus-15-000?utm_source=github&utm_medium=therapy-jobs-list) | Milford and Hamden, CT |  | Nov 1 |
 | UnitedHealth Group | [Physical Therapist - $10k Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Stratford, New Haven and 1 more, CT | $93,632 - $140,448/year | Dec 14 |
-| UnitedHealth Group | [Home Health Physical Therapist - $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeport, CT | $93,632 - $140,448/year | Dec 14 |
+| AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT |  | Jan 1 |
+| Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Windham, Hartford and 1 more, CT |  | Jan 1 |
+| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $1,594-$3,554/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Southington and Avon, CT | $997-$3,314/wk | Jan 1 |
+| Concentric Healthcare Solutions | [Therapy - Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Stamford, CT |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Sharon, Avon and 2 more, CT | $1,403-$3,348/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, Danbury and 1 more, CT | $1,711-$2,899/wk | Jan 1 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Avon, CT |  | Jan 1 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Branford, CT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-branford-ct?utm_source=github&utm_medium=therapy-jobs-list) | Branford, CT | $2204/wk | Jan 1 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Milford, CT | $1,550-$3,395/wk | Dec 31 |
+| Evolve Therapy Services | [Physical Therapist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | New Haven, CT |  | Dec 31 |
+| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $57,600-$166,400/yr | Dec 31 |
+| Humana | [Home Health Physical Therapist, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $83,700-$153,600/yr | Dec 31 |
+| iDEAL Hire | [Physical Therapist - Greenwich, CT](https://carejobs.now/jobs/ideal-hire/physical-therapist-greenwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $2520/wk | Dec 31 |
 | AHS Staffing | [Physical Therapist - 40573](https://carejobs.now/jobs/ahs-staffing/physical-therapist-40573?utm_source=github&utm_medium=therapy-jobs-list) | Norwich, CT |  | Dec 30 |
 | AHS Staffing | [Physical Therapist - 40585](https://carejobs.now/jobs/ahs-staffing/physical-therapist-40585?utm_source=github&utm_medium=therapy-jobs-list) | Sharon, CT | $19.89/hr | Dec 30 |
-| AHS Staffing | [Physical Therapist - 40592](https://carejobs.now/jobs/ahs-staffing/physical-therapist-40592?utm_source=github&utm_medium=therapy-jobs-list) | East Hartford, CT |  | Dec 30 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Dec 30 |
-| Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hartford and New Britain, CT |  | Dec 30 |
-| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $1,594-$3,554/wk | Dec 30 |
-| Concentric Healthcare Solutions | [Therapy - Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Stamford, CT |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Enfield and Southington, CT | $1,570-$3,348/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Danbury and Branford, CT | $1,711-$2,899/wk | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bristol and Newington, CT |  | Dec 30 |
 | Advantis Medical | [Travel Physical Therapist - Avon, CT](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-avon-ct?utm_source=github&utm_medium=therapy-jobs-list) | Avon, CT | $2168/wk | Dec 30 |
 | Elara Caring | [Physical Therapist PT Home Health](https://carejobs.now/jobs/elara-caring/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeport, CT |  | Dec 30 |
@@ -51,31 +57,26 @@ Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist 
 | CompHealth | [A Facility in Connecticut Seeks a Traveling Physical Therapist - East Hartford, CT](https://carejobs.now/jobs/comphealth/a-facility-in-connecticut-seeks-a-traveling-physical-therapist-east-hartford-ct?utm_source=github&utm_medium=therapy-jobs-list) | East Hartford, CT | $1786-$2065/wk | Dec 29 |
 | CompHealth | [A Physical Therapist Is Needed for Traveling Coverage - Norwich, CT](https://carejobs.now/jobs/comphealth/a-physical-therapist-is-needed-for-traveling-coverage-norwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Norwich, CT | $1786-$2065/wk | Dec 29 |
 | CompHealth | [CT Facility Seeks a Traveling Physical Therapist - Enfield, CT](https://carejobs.now/jobs/comphealth/ct-facility-seeks-a-traveling-physical-therapist-enfield-ct?utm_source=github&utm_medium=therapy-jobs-list) | Enfield, CT | $1786-$2065/wk | Dec 29 |
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $57,600-$166,400/yr | Dec 29 |
-| Humana | [Home Health Physical Therapist-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $83,700-$153,600/yr | Dec 29 |
 | iDEAL Hire | [Physical Therapist - Williamantic, CT](https://carejobs.now/jobs/ideal-hire/physical-therapist-williamantic-ct?utm_source=github&utm_medium=therapy-jobs-list) | Williamantic, CT | $2296/wk | Dec 29 |
 | Elara Caring | [Physical Therapist (PT) - PRN](https://carejobs.now/jobs/elara-caring/physical-therapist-pt-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Hill, CT |  | Dec 27 |
+| TLC Nursing Associates | [Travel Local Inpatient Rehab Physical Therapist - Rocky Hill, CT](https://carejobs.now/jobs/tlc-nursing-associates/travel-local-inpatient-rehab-physical-therapist-rocky-hill-ct?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Hill, CT | $76/hr | Dec 24 |
+| TLC Nursing Associates | [Travel Inpatient Rehab Physical Therapist - Rocky Hill, CT](https://carejobs.now/jobs/tlc-nursing-associates/travel-inpatient-rehab-physical-therapist-rocky-hill-ct?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Hill, CT | $2860/wk | Dec 24 |
 | Hamden Rehabilitation and Healthcare Center | [Physical Therapist (PT)](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT | $43-$58/hr | Dec 24 |
 | Pathwell Health | [Home Health Physical Therapist PT](https://carejobs.now/jobs/pathwell-health/home-health-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, Trumbull and 3 more, CT | $90,000-$130,000/yr | Dec 24 |
-| Cross Country Healthcare | [Travel Physical Therapist SNF - Stamford, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-stamford-ct?utm_source=github&utm_medium=therapy-jobs-list) | Stamford, CT | $2700/wk | Dec 23 |
-| Cross Country Healthcare | [Travel Physical Therapist Inpatient - Newington, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-newington-ct?utm_source=github&utm_medium=therapy-jobs-list) | Newington, CT | $2090/wk | Dec 23 |
-| Ivy Rehab | [Part Time Licensed Physical Therapist - Avon, CT](https://carejobs.now/jobs/ivy-rehab/part-time-licensed-physical-therapist-avon-ct?utm_source=github&utm_medium=therapy-jobs-list) | Avon, CT | $40-$55/hr | Dec 22 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Danbury, CT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-danbury-ct?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $1924/wk | Dec 22 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Norwalk, CT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-norwalk-ct?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT | $1924/wk | Dec 22 |
-| Elara Caring | [Physical Therapist (PT)](https://carejobs.now/jobs/elara-caring/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | East Haven, Norwalk and 2 more, CT |  | Dec 21 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Bridgeport, CT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-bridgeport-ct?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeport, CT | $2714/wk | Dec 21 |
 
 ## Physical therapist assistants
 
-**94 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $28.85 and $38.50, with $35.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**95 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.85 and $38.50, with $35.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shelton and Stamford, CT |  | Dec 29 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT | $1,178-$1,780/wk | Jan 1 |
+| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Groton and Watertown, CT | $57,600-$105,000/yr | Dec 31 |
+| iDEAL Hire | [Physical Therapy Assistant - Simsbury, CT](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-simsbury-ct?utm_source=github&utm_medium=therapy-jobs-list) | Simsbury, CT |  | Dec 31 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Dec 30 |
 | Concentric Healthcare Solutions | [PTA](https://carejobs.now/jobs/concentric-healthcare-solutions/pta?utm_source=github&utm_medium=therapy-jobs-list) | Middlebury, CT |  | Dec 30 |
 | Concentric Healthcare Solutions | [Therapy - PTA](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-pta?utm_source=github&utm_medium=therapy-jobs-list) | Groton and Greeenwich, CT |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT | $1,178-$1,780/wk | Dec 30 |
 | Hartford HealthCare | [HomeCare Physical Therapy Assistant - Bristol/Plainville](https://carejobs.now/jobs/hartford-healthcare/homecare-physical-therapy-assistant-bristol-plainville?utm_source=github&utm_medium=therapy-jobs-list) | Southington, CT |  | Dec 30 |
 | Hamden Rehabilitation and Healthcare Center | [Physical Therapy Assistant](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT |  | Dec 30 |
 | Hartford HealthCare | [Physical Therapy Assistant (PTA, Rehab) - Outpatient](https://carejobs.now/jobs/hartford-healthcare/physical-therapy-assistant-pta-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Vernon and Norwich, CT |  | Dec 29 |
@@ -84,7 +85,6 @@ Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist 
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Mystic, CT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-mystic-ct?utm_source=github&utm_medium=therapy-jobs-list) | Mystic, CT | $1930/wk | Dec 29 |
 | FOX Rehabilitation | [Physical Therapy Assistant - Southbury, CT](https://carejobs.now/jobs/fox-rehabilitation/physical-therapy-assistant-southbury-ct?utm_source=github&utm_medium=therapy-jobs-list) | Southbury, CT | $21.63 - $36.06/hour | Dec 23 |
 | FOX Rehabilitation | [Physical Therapy Assistant - West Hartford, CT](https://carejobs.now/jobs/fox-rehabilitation/physical-therapy-assistant-west-hartford-ct?utm_source=github&utm_medium=therapy-jobs-list) | West Hartford, CT | $21.63 - $36.06/hour | Dec 23 |
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Groton and Watertown, CT | $57,600-$105,000/yr | Dec 23 |
 | Physical Therapy & Sports Medicine Centers | [Physical Therapist Assistant](https://carejobs.now/jobs/physical-therapy-and-sports-medicine-centers/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Newtown, Shelton and 9 more, CT |  | Dec 22 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist SNF - Greenwich, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-snf-greenwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $1720/wk | Dec 21 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Watertown, CT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-watertown-ct?utm_source=github&utm_medium=therapy-jobs-list) | Watertown, CT | $1825/wk | Dec 21 |
@@ -110,37 +110,39 @@ Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist 
 | Humana | [Physical Therapist Assistant](https://carejobs.now/jobs/humana/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT | $64,200-$96,300/yr | Nov 16 |
 | Pendleton Rehabilitation and Nursing Center | [Physical Therapist Assistant – Skilled Nursing](https://carejobs.now/jobs/pendleton-rehabilitation-and-nursing-center/physical-therapist-assistant-skilled-nursing?utm_source=github&utm_medium=therapy-jobs-list) | Mystic, CT | $30-$40/hr | Nov 11 |
 | Villa at Stamford Premier Rehabilitation & Healthcare | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/villa-at-stamford-premier-rehabilitation-and-healthcare/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, Stamford and 1 more, CT | $50/hr | Nov 11 |
-| Bride Brook Rehabilitation and Nursing Center | [Physical Therapy Assistant Per Diem](https://carejobs.now/jobs/bride-brook-rehabilitation-and-nursing-center/physical-therapy-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | East Lyme, CT | $30-$40/hr | Nov 10 |
 
 ## Occupational therapists
 
-**76 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.92 and $55.83, with $51.53 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**77 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.75 and $55.83, with $51.53 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Evolve Therapy Services | [Occupational Therapist (OT) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Milford, CT |  | Dec 30 |
+| UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Groton and Norwalk, CT |  | Dec 28 |
+| UnitedHealth Group | [Occupational Therapist - $10,000 Sign-on](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-10-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $44.66 - $66.99 hourly | Nov 19 |
+| UnitedHealth Group | [Occupational Therapist - $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Stamford, CT | $44.66 - $66.99 hourly | Oct 2 |
+| AHS Staffing | [Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $18-$36.45/hr | Jan 1 |
+| Hamden Rehabilitation and Healthcare Center | [Occupational Therapist](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT |  | Dec 31 |
+| Evolve Therapy Services | [Occupational Therapist (OT) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Milford and West Haven, CT |  | Dec 30 |
 | FOX Rehabilitation | [Occupational Therapist - Darien, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-darien-ct?utm_source=github&utm_medium=therapy-jobs-list) | Darien, CT |  | Dec 30 |
 | CareOne | [Occupational Therapist](https://carejobs.now/jobs/careone/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Southbury, CT |  | Dec 28 |
 | FOX Rehabilitation | [Occupational Therapist - Norwalk, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-norwalk-ct?utm_source=github&utm_medium=therapy-jobs-list) | Connecticut and Norwalk, CT |  | Dec 28 |
-| UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Groton and Norwalk, CT |  | Dec 28 |
 | Northwell Health | [Occupational Therapist - Home Care - FlexStaff](https://carejobs.now/jobs/northwell-health/occupational-therapist-home-care-flexstaff?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $70-$81/hr | Dec 24 |
 | Hamden Rehabilitation and Healthcare Center | [Occupational Therapist (OT)](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT | $42-$54/hr | Dec 24 |
 | Aegis Therapies | [Occupational Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | North Branford, CT |  | Dec 22 |
+| Hartford HealthCare | [Occupational Therapist (OT, Outpatient, Rehab) - Skilled Nursing](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-ot-outpatient-rehab-skilled-nursing?utm_source=github&utm_medium=therapy-jobs-list) | Bloomfield, CT |  | Dec 21 |
 | Hartford HealthCare | [Occupational Therapist (OT, Rehab) - Outpatient](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-ot-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Norwich, CT |  | Dec 21 |
-| Trinity Health | [Occupational Therapist - Acute Care](https://carejobs.now/jobs/trinity-health/occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Waterbury, CT | $32.90-$62.10/hr | Dec 18 |
 | Trinity Health | [Occupational Therapist](https://carejobs.now/jobs/trinity-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Stafford Springs, CT |  | Dec 17 |
 | Hartford HealthCare | [Occupational Therapist - Outpatient Rehab](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-outpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Southington, CT |  | Dec 15 |
 | RVNAhealth | [Occupational Therapist - Home Health (South) - Norwalk, CT](https://carejobs.now/jobs/rvnahealth/occupational-therapist-home-health-south-norwalk-ct?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT |  | Dec 15 |
-| Hartford HealthCare | [Occupational Therapist (OT) - Outpatient Rehab](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-ot-outpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | West Hartford, CT |  | Dec 14 |
 | Benhaven | [Substitute Occupational Therapist (OTR/L) - Wallingford, CT](https://carejobs.now/jobs/benhaven/substitute-occupational-therapist-otr-l-wallingford-ct?utm_source=github&utm_medium=therapy-jobs-list) | Wallingford, CT |  | Dec 8 |
 | UnitedHealth Group | [Occupational Therapist, PRN](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Stamford, CT |  | Dec 8 |
 | Symbria | [Occupational Therapist - OT - PRN](https://carejobs.now/jobs/symbria/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Avon, CT |  | Dec 4 |
 | Genesis HealthCare | [Occupational Therapist (OT)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Durham, CT |  | Dec 1 |
-| Evolve Therapy Services | [Occupational Therapist (OT) In House Therapy Team](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | West Haven, CT |  | Dec 1 |
 | Genesis HealthCare | [Occupational Therapist (OT) - Mobile Outpatient](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot-mobile-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Vernon, CT |  | Nov 30 |
 | UnitedHealth Group | [Home Health OT - $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/home-health-ot-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Wilton, CT | $90,904 - $136,356/year | Nov 23 |
 | Yale New Haven Health | [Occupational Therapist- Acute Care](https://carejobs.now/jobs/yale-new-haven-health/occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | New Haven, CT | $29.23-$64.46/hr | Nov 19 |
 | Evolve Therapy Services | [Occupational Therapist (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $40-$70/hr | Nov 19 |
+| Evolve Therapy Services | [Occupational Therapist (New Grads Encouraged to Apply)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-new-grads-encouraged-to-apply?utm_source=github&utm_medium=therapy-jobs-list) | Westport, CT | $40-$45/hr | Nov 19 |
 | FOX Rehabilitation | [Occupational Therapist - Greenwich, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-greenwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $79,000 - $116,000/year | Nov 17 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Hill, CT |  | Nov 12 |
 | Villa at Stamford Premier Rehabilitation & Healthcare | [Occupational Therapist OTR](https://carejobs.now/jobs/villa-at-stamford-premier-rehabilitation-and-healthcare/occupational-therapist-otr?utm_source=github&utm_medium=therapy-jobs-list) | Stamford, CT | $55-57/hr | Nov 11 |
@@ -157,15 +159,16 @@ Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist 
 | Pathwell Health | [Home Health Occupational Therapist OT](https://carejobs.now/jobs/pathwell-health/home-health-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $90000-$120000/yr | Oct 29 |
 | Select Medical | [Occupational Therapist-PRN Functional Capacity Evaluations](https://carejobs.now/jobs/select-medical/occupational-therapist-prn-functional-capacity-evaluations?utm_source=github&utm_medium=therapy-jobs-list) | Newington, Middletown and 1 more, CT | $50-$60/hr | Oct 21 |
 | Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Oct 21 |
-| Yale New Haven Health | [Inpatient Occupational Therapist](https://carejobs.now/jobs/yale-new-haven-health/inpatient-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $32.15-$70.91/hr | Oct 21 |
 
 ## Occupational therapy assistants
 
-**32 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $31.85 and $36.13, with $33.64 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**34 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.85 and $36.13, with $33.64 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Dec 30 |
+| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel COTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-snf?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $1,178-$1,801/wk | Jan 1 |
+| Hamden Rehabilitation and Healthcare Center | [COTA](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/cota?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT |  | Dec 31 |
 | Wellspring One | [Travel Allied: Occupational Therapy Assistant - Danbury, CT](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapy-assistant-danbury-ct?utm_source=github&utm_medium=therapy-jobs-list) | Danbury, CT | $1477/wk | Dec 30 |
 | Civita Care Bayview | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/civita-care-bayview/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Waterford, CT | $29.96/hr | Dec 29 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, CT |  | Dec 23 |
@@ -198,13 +201,17 @@ Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist 
 
 ## Speech-language pathologists
 
-**72 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.85 and $57.29, with $51.77 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**73 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.85 and $57.29, with $51.77 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Norwich and Waterford, CT |  | Dec 29 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Norwalk, CT |  | Dec 23 |
-| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $1,822-$2,616/wk | Dec 30 |
+| UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Norwich and Waterford, CT |  | Oct 14 |
+| Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $2,144-$3,116/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $1,822-$2,616/wk | Jan 1 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Canaan, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-canaan-ct?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $2,451-$2,650/wk | Dec 31 |
+| iDEAL Hire | [Speech Language Pathologist - Canaan, CT](https://carejobs.now/jobs/ideal-hire/speech-language-pathologist-canaan-ct?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $2230/wk | Dec 31 |
+| Pioneer Healthcare Services | [Travel Speech Language Pathologist - Canaan, CT](https://carejobs.now/jobs/pioneer-healthcare-services/travel-speech-language-pathologist-canaan-ct?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT |  | Dec 31 |
 | Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Old Saybrook, CT | $59,300-$141,000/yr | Dec 30 |
 | Apple Rehab Mystic | [Licensed Speech Language Pathologist, Per Diem](https://carejobs.now/jobs/apple-rehab-mystic/licensed-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Stonington, CT | $55-$60/hr | Dec 29 |
 | Hamden Rehabilitation and Healthcare Center | [Speech Pathologist (ST)](https://carejobs.now/jobs/hamden-rehabilitation-and-healthcare-center/speech-pathologist-st?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT | $46-$57/hr | Dec 26 |
@@ -216,13 +223,10 @@ Jump to: [Physical therapists](#physical-therapists) (269), [Physical therapist 
 | Reliant Rehabilitation | [Speech Language Pathologist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Waterford, CT |  | Dec 17 |
 | Sevita | [Pediatric Speech Pathologist](https://carejobs.now/jobs/sevita/pediatric-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Hartford, CT |  | Dec 16 |
 | Trinity Health | [Speech Language Pathologist Per Diem](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Hartford, CT |  | Dec 15 |
-| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Canaan, CT](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-canaan-ct?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $2687/wk | Dec 15 |
 | Hartford HealthCare | [Speech Language Pathologist (SLP, Therapy, Rehab)](https://carejobs.now/jobs/hartford-healthcare/speech-language-pathologist-slp-therapy-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Vernon, CT |  | Dec 14 |
 | Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | South Windsor, CT |  | Dec 14 |
 | Hartford HealthCare | [Per Diem HomeCare Speech Language Pathologist](https://carejobs.now/jobs/hartford-healthcare/per-diem-homecare-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Southington, CT |  | Dec 9 |
 | The Stepping Stones Group | [CF Speech Language Pathologist - Holiday Bonus Included! - Stafford Springs, CT](https://carejobs.now/jobs/stepping-stones-group/cf-speech-language-pathologist-holiday-bonus-included-stafford-springs-ct?utm_source=github&utm_medium=therapy-jobs-list) | Stafford Springs, CT |  | Dec 8 |
-| GLC Group (GLC On-The-Go) | [Speech Language Pathologist - LTC/SNF - Canaan, CT](https://carejobs.now/jobs/glc-on-the-go/speech-language-pathologist-ltc-snf-canaan-ct?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $2,681 - $2,823/week | Dec 7 |
-| Cross Country Healthcare | [Travel Speech Language Pathologist SNF - Canaan, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-snf-canaan-ct?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT | $2650/wk | Dec 7 |
 | FOX Rehabilitation | [Speech Language Pathologist - Manchester, CT](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-manchester-ct?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, CT | $75,000 - $110,000/year | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Canaan, CT |  | Dec 1 |
 | Evolve Therapy Services | [Speech Language Pathologist (Skilled Nursing) Virtual](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-skilled-nursing-virtual?utm_source=github&utm_medium=therapy-jobs-list) | N/a, CT | $50-$55/hr | Nov 25 |

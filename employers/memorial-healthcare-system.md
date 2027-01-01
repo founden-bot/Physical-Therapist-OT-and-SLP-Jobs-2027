@@ -5,9 +5,9 @@ description: "Open therapy jobs at Memorial Healthcare System (South Florida), w
 
 # Memorial Healthcare System (South Florida): therapy jobs (2027)
 
-**5 open therapy jobs at Memorial Healthcare System (South Florida) on this list. Updated Dec 31, 2026.** [Memorial Healthcare System (South Florida) on CareJobs.Now](https://carejobs.now/employers/memorial-healthcare-system?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at Memorial Healthcare System (South Florida) on this list. Updated Jan 1, 2027.** [Memorial Healthcare System (South Florida) on CareJobs.Now](https://carejobs.now/employers/memorial-healthcare-system?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 

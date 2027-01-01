@@ -1,18 +1,19 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Piggott, AR (2027)"
-description: "5 open therapy jobs in Piggott, Arkansas, with the pay each posting states. Updated every day."
+description: "6 open therapy jobs in Piggott, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Piggott, AR (2027)
 
-**5 open therapy jobs in Piggott, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**6 open therapy jobs in Piggott, AR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arkansas](../states/arkansas.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | $12-$25.51/hr | Jan 1 |
 | Wellspring One | [Travel Allied: Speech Language Pathologist - Piggott, AR](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-piggott-ar?utm_source=github&utm_medium=therapy-jobs-list) | $2247/wk | Dec 30 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Advantis Medical | [Travel Speech Language Pathologist - Piggott, AR](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-piggott-ar?utm_source=github&utm_medium=therapy-jobs-list) | $2049/wk | Dec 10 |

@@ -1,33 +1,30 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Tulsa, OK (2027)"
-description: "23 open therapy jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
+description: "20 open therapy jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Tulsa, OK (2027)
 
-**23 open therapy jobs in Tulsa, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**20 open therapy jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Tulsa, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2,207-$2,527/wk | Dec 31 |
-| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Dec 30 |
-| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,367-$3,394/wk | Dec 30 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| THP Healthcare Staffing | [Travel Physical Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-physical-therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $1,875-$2,706/wk | Dec 30 |
-| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $41.95-$85.35/hr | Dec 30 |
-| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
-| CompHealth | [A Facility in Oklahoma Is Searching for a Traveling Physical Therapist - Tulsa, OK](https://carejobs.now/jobs/comphealth/a-facility-in-oklahoma-is-searching-for-a-traveling-physical-therapist-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $1879-$2152/wk | Dec 23 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,529-$3,289/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Jan 1 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| THP Healthcare Staffing | [Travel Physical Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-physical-therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $1,875-$2,706/wk | Jan 1 |
+| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $36.83-$85.35/hr | Jan 1 |
+| Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Cross Country Healthcare | [Travel Physical Therapist SNF - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $1,885-$2,071/wk | Dec 31 |
+| Pioneer Healthcare Services | [Travel Physical Therapist - Tulsa, OK](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Tulsa, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2,107-$2,527/wk | Dec 31 |
+| iDEAL Hire | [Physical Therapist - Tulsa, OK](https://carejobs.now/jobs/ideal-hire/physical-therapist-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $1838/wk | Dec 31 |
 | Compassus | [Physical Therapist Assistant PTA Home Health](https://carejobs.now/jobs/compassus/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
-| Cross Country Healthcare | [Travel Physical Therapist SNF - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2071/wk | Dec 23 |
-| Advantis Medical | [Travel Physical Therapy Assistant - Tulsa, OK](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $1692/wk | Dec 19 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Tulsa, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | $1692/wk | Dec 19 |
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Ascension | [Occupational Therapy Assistant](https://carejobs.now/jobs/ascension/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $23.84-$36.93/hr | Dec 14 |
 | Southern Hills Rehab Center | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/southern-hills-rehab-center/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 11 |

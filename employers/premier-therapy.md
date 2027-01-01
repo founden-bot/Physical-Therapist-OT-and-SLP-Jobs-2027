@@ -5,9 +5,9 @@ description: "Open therapy jobs at Premier Therapy, with the pay each posting st
 
 # Premier Therapy: therapy jobs (2027)
 
-**10 open therapy jobs at Premier Therapy on this list. Updated Dec 31, 2026.** [Premier Therapy on CareJobs.Now](https://carejobs.now/employers/premier-therapy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**9 open therapy jobs at Premier Therapy on this list. Updated Jan 1, 2027.** [Premier Therapy on CareJobs.Now](https://carejobs.now/employers/premier-therapy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -19,7 +19,6 @@ description: "Open therapy jobs at Premier Therapy, with the pay each posting st
 | [Physical Therapist Assistant (PTA) - Full-Time - Doylestown, OH](https://carejobs.now/jobs/premier-therapy/physical-therapist-assistant-pta-full-time-doylestown-oh?utm_source=github&utm_medium=therapy-jobs-list) | Doylestown, OH |  | Dec 28 |
 | [Speech-Language Pathologist (SLP) - Full-Time - OH](https://carejobs.now/jobs/premier-therapy/speech-language-pathologist-slp-full-time-oh?utm_source=github&utm_medium=therapy-jobs-list) | Ohio |  | Dec 28 |
 | [Speech-Language Pathologist (SLP) - Full-Time - Youngstown, OH](https://carejobs.now/jobs/premier-therapy/speech-language-pathologist-slp-full-time-youngstown-oh?utm_source=github&utm_medium=therapy-jobs-list) | Youngstown, OH |  | Dec 28 |
-| [Physical Therapist Assistant (PTA) - Full-Time - Lititz, PA](https://carejobs.now/jobs/premier-therapy/physical-therapist-assistant-pta-full-time-lititz-pa?utm_source=github&utm_medium=therapy-jobs-list) | Lititz, PA |  | Dec 23 |
 | [Occupational Therapy Assistant (COTA) - Georgetown, OH](https://carejobs.now/jobs/premier-therapy/occupational-therapy-assistant-cota-georgetown-oh?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, OH |  | Dec 17 |
 | [Occupational Therapy Assistant (COTA) - Olean, NY](https://carejobs.now/jobs/premier-therapy/occupational-therapy-assistant-cota-olean-ny?utm_source=github&utm_medium=therapy-jobs-list) | Olean, NY | $30-$35/hr | Dec 14 |
 | [Occupational Therapy Assistant (COTA) PRN - Olean, NY](https://carejobs.now/jobs/premier-therapy/occupational-therapy-assistant-cota-prn-olean-ny?utm_source=github&utm_medium=therapy-jobs-list) | Olean, NY |  | Dec 11 |

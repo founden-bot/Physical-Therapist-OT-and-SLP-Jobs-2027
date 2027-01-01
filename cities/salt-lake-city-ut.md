@@ -1,19 +1,19 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Salt Lake City, UT (2027)"
-description: "27 open therapy jobs in Salt Lake City, Utah, with the pay each posting states. Updated every day."
+description: "24 open therapy jobs in Salt Lake City, Utah, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Salt Lake City, UT (2027)
 
-**27 open therapy jobs in Salt Lake City, UT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Utah: [physical therapists](https://carejobs.now/occupations/physical-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/utah?utm_source=github&utm_medium=therapy-jobs-list).
+**24 open therapy jobs in Salt Lake City, UT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Utah: [physical therapists](https://carejobs.now/occupations/physical-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/utah?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Utah](../states/utah.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Intermountain Health | [Acute Care Occupational Therapist PRN](https://carejobs.now/jobs/intermountain-health/acute-care-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | Advantis Medical | [Travel Physical Therapist - Salt Lake City, UT](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-salt-lake-city-ut?utm_source=github&utm_medium=therapy-jobs-list) | $2040/wk | Dec 18 |
 | Advantis Medical | [Travel Speech Language Pathologist - Salt Lake City, UT](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-salt-lake-city-ut?utm_source=github&utm_medium=therapy-jobs-list) | $2040/wk | Dec 18 |
@@ -27,9 +27,7 @@ description: "27 open therapy jobs in Salt Lake City, Utah, with the pay each po
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | Legacy Healthcare Services | [Physical Therapist](https://carejobs.now/jobs/legacy-healthcare-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | Legacy Healthcare Services | [Speech Language Pathologist](https://carejobs.now/jobs/legacy-healthcare-services/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
-| BrightSpring Health Services | [Physical Therapist](https://carejobs.now/jobs/brightspring-health-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | BrightSpring Health Services | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/brightspring-health-services/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 12 |
-| University of Utah Health | [Physical Therapist](https://carejobs.now/jobs/university-of-utah-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | Intermountain Health | [Behavioral Health Occupational Therapist Assistant COTA](https://carejobs.now/jobs/intermountain-health/behavioral-health-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | $29.43 - $45.39/hour | Dec 7 |
 | Woven Care | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 29 |
 | Woven Care | [Occupational Therapist](https://carejobs.now/jobs/woven-care/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 29 |
@@ -39,4 +37,3 @@ description: "27 open therapy jobs in Salt Lake City, Utah, with the pay each po
 | Shriners Children's | [Speech Language Pathologist](https://carejobs.now/jobs/shriners-childrens/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 19 |
 | University of Utah Health | [Speech Pathologist Specializing in VUAD (Voice Upper Airway Disorders)](https://carejobs.now/jobs/university-of-utah-health/speech-pathologist-specializing-in-vuad-voice-upper-airway-disorders?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 19 |
 | Aveanna Healthcare | [Speech Language Pathologist (SLP) - $5,000 Relocation to Grand Junction, CO - Salt Lake City, UT](https://carejobs.now/jobs/aveanna-healthcare/speech-language-pathologist-slp-5-000-relocation-to-grand-junction-co-salt-lake-city-ut?utm_source=github&utm_medium=therapy-jobs-list) | $82000-$150000/yr | May 11 |
-| AB Staffing Solutions | [Occupational Therapist - Salt Lake City, UT](https://carejobs.now/jobs/ab-staffing-solutions/occupational-therapist-salt-lake-city-ut?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 26, 2025 |

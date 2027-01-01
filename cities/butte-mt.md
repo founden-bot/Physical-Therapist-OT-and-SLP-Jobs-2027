@@ -5,19 +5,19 @@ description: "25 open therapy jobs in Butte, Montana, with the pay each posting 
 
 # Physical Therapist, OT and SLP Jobs in Butte, MT (2027)
 
-**25 open therapy jobs in Butte, MT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Montana: [physical therapists](https://carejobs.now/occupations/physical-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/montana?utm_source=github&utm_medium=therapy-jobs-list).
+**25 open therapy jobs in Butte, MT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Montana: [physical therapists](https://carejobs.now/occupations/physical-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/montana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/montana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/montana?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Montana](../states/montana.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Dec 30 |
+| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Jan 1 |
+| TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,211-$3,001/wk | Jan 1 |
 | AHS Staffing | [Therapy/Rehabilitation - OT Home Health @ Compassus Home Health - Butte](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-ot-home-health-compassus-home-health-butte?utm_source=github&utm_medium=therapy-jobs-list) | $19.93/hr | Dec 30 |
 | Clear Choice Resources | [Travel Therapy - COTA](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-cota?utm_source=github&utm_medium=therapy-jobs-list) | $822-$1,693/wk | Dec 30 |
 | Interim HealthCare of Central Montana | [Physical Therapist (PT) - PRN/Part-Time](https://carejobs.now/jobs/interim-healthcare-of-central-montana/physical-therapist-pt-prn-part-time?utm_source=github&utm_medium=therapy-jobs-list) | $50-$65/hr | Dec 30 |
-| TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,211-$3,001/wk | Dec 30 |
 | Ventura MedStaff | [Travel Certified Occupational Therapy Assistant (COTA) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | $1,608-$1,947/wk | Dec 30 |
 | Compassus | [Home Health Occupational Therapist - Sign on Bonus](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | iDEAL Hire | [Occupational Therapist - Butte, MT](https://carejobs.now/jobs/ideal-hire/occupational-therapist-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | $2142/wk | Dec 28 |

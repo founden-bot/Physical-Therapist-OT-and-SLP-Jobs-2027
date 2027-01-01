@@ -1,31 +1,33 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Mitchell, SD (2027)"
-description: "24 open therapy jobs in Mitchell, South Dakota, with the pay each posting states. Updated every day."
+description: "26 open therapy jobs in Mitchell, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Mitchell, SD (2027)
 
-**24 open therapy jobs in Mitchell, SD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in South Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**26 open therapy jobs in Mitchell, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Dakota](../states/south-dakota.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Dec 30 |
-| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Jan 1 |
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,529-$3,289/wk | Jan 1 |
+| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,752-$2,608/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Jan 1 |
+| Avera Health | [Physical Therapist / PRN / Long Term Care](https://carejobs.now/jobs/avera-health/physical-therapist-prn-long-term-care?utm_source=github&utm_medium=therapy-jobs-list) | $37.50 - $56.50/hour | Dec 31 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | AHS Staffing | [Travel Speech Language Pathologist - Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/travel-speech-language-pathologist-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,752-$2,608/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapist - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | $2239/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapy Assistant - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapy-assistant-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | $1661/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapist - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | $2379/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Speech Language Pathologist - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | $2239/wk | Dec 30 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
+| CompHealth | [Facility in South Dakota Is Searching for a Traveling Occupational Therapist - Mitchell, SD](https://carejobs.now/jobs/comphealth/facility-in-south-dakota-is-searching-for-a-traveling-occupational-therapist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | $1786-$2065/wk | Dec 16 |
 | Avera Health | [Physical Therapist (PT)](https://carejobs.now/jobs/avera-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $35.50-$59.75/hr | Dec 8 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Mitchell, SD](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | $1945/wk | Dec 1 |
 | Avera Health | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/avera-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | $25.75 - $38.25/hour | Nov 25 |

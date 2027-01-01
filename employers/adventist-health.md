@@ -5,15 +5,15 @@ description: "Open therapy jobs at Adventist Health, with the pay each posting s
 
 # Adventist Health: therapy jobs (2027)
 
-**8 open therapy jobs at Adventist Health on this list. Updated Dec 31, 2026.** [Adventist Health on CareJobs.Now](https://carejobs.now/employers/adventist-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Adventist Health on this list. Updated Jan 1, 2027.** [Adventist Health on CareJobs.Now](https://carejobs.now/employers/adventist-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Occupational Therapist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/occupational-therapist-part-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Simi Valley and Los Angeles, CA | $42.20-$68.03/hr | Dec 30 |
+| [Occupational Therapist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/occupational-therapist-part-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kailua, HI | $42.20-$68.03/hr | Dec 30 |
 | [Speech Pathologist - Per Diem - Day Shift](https://carejobs.now/jobs/adventist-health/speech-pathologist-per-diem-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $41.44-$80.34/hr | Dec 19 |
 | [Occupational Therapy Assistant (Per-Diem, Day Shift)](https://carejobs.now/jobs/adventist-health/occupational-therapy-assistant-per-diem-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $31.41-$47.07/hr | Dec 10 |
 | [Physical Therapist (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/physical-therapist-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $43.98-$70.07/hr | Dec 7 |

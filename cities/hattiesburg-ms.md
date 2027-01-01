@@ -1,19 +1,18 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Hattiesburg, MS (2027)"
-description: "11 open therapy jobs in Hattiesburg, Mississippi, with the pay each posting states. Updated every day."
+description: "10 open therapy jobs in Hattiesburg, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Hattiesburg, MS (2027)
 
-**11 open therapy jobs in Hattiesburg, MS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Mississippi: [physical therapists](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**10 open therapy jobs in Hattiesburg, MS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Mississippi: [physical therapists](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Mississippi](../states/mississippi.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Forrest General Hospital | [Physical Therapist](https://carejobs.now/jobs/forrest-general-hospital/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | Advantis Medical | [Travel Occupational Therapist - Hattiesburg, MS](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-hattiesburg-ms?utm_source=github&utm_medium=therapy-jobs-list) | $2418/wk | Dec 7 |
 | CHS (Community Health Systems) | [Physical Therapy Asst](https://carejobs.now/jobs/chs-community-health-systems/physical-therapy-asst?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 7 |
 | CHS (Community Health Systems) | [Speech Pathologist](https://carejobs.now/jobs/chs-community-health-systems/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 7 |

@@ -5,16 +5,15 @@ description: "Open therapy jobs at Aveanna Healthcare, with the pay each posting
 
 # Aveanna Healthcare: therapy jobs (2027)
 
-**12 open therapy jobs at Aveanna Healthcare on this list. Updated Dec 31, 2026.** [Aveanna Healthcare on CareJobs.Now](https://carejobs.now/employers/aveanna-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**11 open therapy jobs at Aveanna Healthcare on this list. Updated Jan 1, 2027.** [Aveanna Healthcare on CareJobs.Now](https://carejobs.now/employers/aveanna-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Home Health Occupational Therapist OT Full Time 20K Relocation Bonus - Chattanooga, TN](https://carejobs.now/jobs/aveanna-healthcare/home-health-occupational-therapist-ot-full-time-20k-relocation-bonus-chattanooga-tn?utm_source=github&utm_medium=therapy-jobs-list) | Chattanooga, TN | $90000-$105000/yr | Dec 16 |
-| [Home Health Occupational Therapist OT Full Time 20K Relocation Bonus - Knoxville, TN](https://carejobs.now/jobs/aveanna-healthcare/home-health-occupational-therapist-ot-full-time-20k-relocation-bonus-knoxville-tn?utm_source=github&utm_medium=therapy-jobs-list) | Knoxville, TN | $90000-$105000/yr | Dec 16 |
 | [Home Health Physical Therapist Assistant PTA Part Time PRN - Foley, AL](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-assistant-pta-part-time-prn-foley-al?utm_source=github&utm_medium=therapy-jobs-list) | Foley, AL | $28-$38/hr | Dec 15 |
 | [Home Health Physical Therapist Assistant PTA Full Time - Thiensville, WI](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-assistant-pta-full-time-thiensville-wi?utm_source=github&utm_medium=therapy-jobs-list) | Thiensville, WI | $35-$38/hr | Dec 9 |
 | [Home Health Physical Therapist Assistant PTA Full Time - Hiawatha, IA](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-assistant-pta-full-time-hiawatha-ia?utm_source=github&utm_medium=therapy-jobs-list) | Hiawatha, IA | $28-$38/hr | Dec 8 |

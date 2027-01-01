@@ -5,9 +5,9 @@ description: "Open therapy jobs at Hartford HealthCare, with the pay each postin
 
 # Hartford HealthCare: therapy jobs (2027)
 
-**15 open therapy jobs at Hartford HealthCare on this list. Updated Dec 31, 2026.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**15 open therapy jobs at Hartford HealthCare on this list. Updated Jan 1, 2027.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -19,10 +19,10 @@ description: "Open therapy jobs at Hartford HealthCare, with the pay each postin
 | [Physical Therapy (PT, Rehab, Outpatient) - Per Diem](https://carejobs.now/jobs/hartford-healthcare/physical-therapy-pt-rehab-outpatient-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Torrington, CT |  | Dec 29 |
 | [Physical Therapy - (PT, Rehab) - Outpatient](https://carejobs.now/jobs/hartford-healthcare/physical-therapy-pt-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Storrs, Torrington and 1 more, CT |  | Dec 29 |
 | [Physical Therapy Assistant (PTA, Rehab) - Outpatient](https://carejobs.now/jobs/hartford-healthcare/physical-therapy-assistant-pta-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Vernon and Norwich, CT |  | Dec 29 |
+| [Occupational Therapist (OT, Outpatient, Rehab) - Skilled Nursing](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-ot-outpatient-rehab-skilled-nursing?utm_source=github&utm_medium=therapy-jobs-list) | Bloomfield, CT |  | Dec 21 |
 | [Occupational Therapist (OT, Rehab) - Outpatient](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-ot-rehab-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Norwich, CT |  | Dec 21 |
 | [Float Speech Language Pathologist - Acute Care - HOCC and MidState](https://carejobs.now/jobs/hartford-healthcare/float-speech-language-pathologist-acute-care-hocc-and-midstate?utm_source=github&utm_medium=therapy-jobs-list) | New Britain, CT |  | Dec 17 |
 | [Occupational Therapist - Outpatient Rehab](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-outpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Southington, CT |  | Dec 15 |
-| [Occupational Therapist (OT) - Outpatient Rehab](https://carejobs.now/jobs/hartford-healthcare/occupational-therapist-ot-outpatient-rehab?utm_source=github&utm_medium=therapy-jobs-list) | West Hartford, CT |  | Dec 14 |
 | [Speech Language Pathologist (SLP, Therapy, Rehab)](https://carejobs.now/jobs/hartford-healthcare/speech-language-pathologist-slp-therapy-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Vernon, CT |  | Dec 14 |
 | [HomeCare Occupational Therapy Assistant](https://carejobs.now/jobs/hartford-healthcare/homecare-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Southington and Bridgeport, CT |  | Dec 9 |
 | [Per Diem HomeCare Speech Language Pathologist](https://carejobs.now/jobs/hartford-healthcare/per-diem-homecare-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Southington, CT |  | Dec 9 |

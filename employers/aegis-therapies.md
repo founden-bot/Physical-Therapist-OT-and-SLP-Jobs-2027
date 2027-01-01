@@ -5,35 +5,34 @@ description: "Open therapy jobs at Aegis Therapies, with the pay each posting st
 
 # Aegis Therapies: therapy jobs (2027)
 
-**61 open therapy jobs at Aegis Therapies on this list. Updated Dec 31, 2026.** [Aegis Therapies on CareJobs.Now](https://carejobs.now/employers/aegis-therapies?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**58 open therapy jobs at Aegis Therapies on this list. Updated Jan 1, 2027.** [Aegis Therapies on CareJobs.Now](https://carejobs.now/employers/aegis-therapies?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newburgh, Jeffersonville and 1 more, IN |  | Dec 31 |
 | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Palo Alto, CA |  | Dec 30 |
 | [Occupational Therapy Assistant / OTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-ota?utm_source=github&utm_medium=therapy-jobs-list) | Naples, FL |  | Dec 30 |
-| [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jeffersonville and Charlestown, IN |  | Dec 30 |
-| [Physical Therapy Assistant / Physical Therapist Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Tomball, TX |  | Dec 30 |
 | [Occupational Therapist / OT](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Naples, FL |  | Dec 29 |
 | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville and Abbeville, AL |  | Dec 29 |
 | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville, AL |  | Dec 29 |
-| [Physical Therapy Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Indian Harbour Beach, FL |  | Dec 29 |
+| [Physical Therapy Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Newburgh, IN |  | Dec 29 |
 | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Highlands Ranch, CO |  | Dec 29 |
-| [Physical Therapy Assistant / PTA - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Naples, FL |  | Dec 29 |
+| [Physical Therapy Assistant / PTA - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Hinesville and Marshallville, GA |  | Dec 29 |
 | [Speech Language Pathologist/SLP](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Naples and Winter Garden, FL |  | Dec 29 |
 | [Licensed Physical Therapy Assistant Outpatient](https://carejobs.now/jobs/aegis-therapies/licensed-physical-therapy-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | St. Michael, MN |  | Dec 28 |
 | [Occupational Therapist / OTR - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fort Valley, Columbus and 2 more, GA |  | Dec 28 |
 | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Highlands Ranch, CO |  | Dec 28 |
 | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville, AL |  | Dec 28 |
 | [Physical Therapy Assistant PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | East Lansing, MI |  | Dec 23 |
-| [Occupational Therapist](https://carejobs.now/jobs/aegis-therapies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 22 |
+| [Occupational Therapist](https://carejobs.now/jobs/aegis-therapies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lexington, KY |  | Dec 22 |
 | [Occupational Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Abbeville, AL |  | Dec 22 |
 | [Occupational Therapist / OTR](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr?utm_source=github&utm_medium=therapy-jobs-list) | Alma and Ludowici, GA |  | Dec 22 |
 | [Occupational Therapy Assistant / COTA / OTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-ota?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, KY |  | Dec 22 |
-| [Physical Therapist Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gatesville, Raleigh and 6 more, NC |  | Dec 22 |
+| [Physical Therapist Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Darlington, SC |  | Dec 22 |
 | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Butler and Lebanon, KY |  | Dec 22 |
 | [Speech Language Pathologist / SLP-CCC](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-ccc?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, KY |  | Dec 22 |
 | [Speech Language Pathologist CCC / Speech Therapist / SLP](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-ccc-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Blanchester, OH |  | Dec 22 |
@@ -41,7 +40,7 @@ description: "Open therapy jobs at Aegis Therapies, with the pay each posting st
 | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | North Branford, CT |  | Dec 20 |
 | [Certified Occupational Therapy Assistant (COTA) Fulltime](https://carejobs.now/jobs/aegis-therapies/certified-occupational-therapy-assistant-cota-fulltime?utm_source=github&utm_medium=therapy-jobs-list) | Centerville Township and Marshall, MI |  | Dec 18 |
 | [Home Health Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/home-health-occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wilmar, MN | $27 to $40 per hour | Dec 18 |
-| [Occupational Therapist - Part Time](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | White Bear Lake, MN |  | Dec 18 |
+| [Occupational Therapist - Part Time](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Spencer, Memphis and 1 more, TN |  | Dec 18 |
 | [Occupational Therapist - Primary - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-primary-prn?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV |  | Dec 18 |
 | [Occupational Therapist / OT - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Dec 18 |
 | [Occupational Therapist / OT - Part Time](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Washington, IA |  | Dec 18 |
@@ -49,11 +48,9 @@ description: "Open therapy jobs at Aegis Therapies, with the pay each posting st
 | [Occupational Therapist Assistant](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bells and Erwin, TN |  | Dec 18 |
 | [Occupational Therapist Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 18 |
 | [Occupational Therapy Assistant /COTA - Part Time](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Abbeville, AL |  | Dec 18 |
-| [Physical Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Newton, IA |  | Dec 18 |
-| [Physical Therapist / PT - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-part-time?utm_source=github&utm_medium=therapy-jobs-list) | DeWitt, IA |  | Dec 18 |
 | [Physical Therapist Assistant (PTA) - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Bridgewater Township, NJ |  | Dec 18 |
 | [Physical Therapist Assistant - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV |  | Dec 18 |
-| [Physical Therapist Assistant - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati, OH |  | Dec 18 |
+| [Physical Therapist Assistant - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Erwin, Murfreesboro and 1 more, TN |  | Dec 18 |
 | [Physical Therapist Assistant Fulltime](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-fulltime?utm_source=github&utm_medium=therapy-jobs-list) | South Haven and Allendale, MI |  | Dec 18 |
 | [Physical Therapist Assistant Premium Rate - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-assistant-premium-rate-prn?utm_source=github&utm_medium=therapy-jobs-list) | North Branford, CT |  | Dec 18 |
 | [Speech Language Pathologist (SLP) - PRN](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Orono and Little Falls, MN |  | Dec 18 |

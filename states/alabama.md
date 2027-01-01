@@ -1,84 +1,84 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Alabama (2027)"
-description: "522 open therapy jobs in Alabama, at UnitedHealth Group, Enhabit Home Health & Hospice, Huntsville Hospital Health System and others, with the pay each posting states. Updated every day."
+description: "527 open therapy jobs in Alabama, at UnitedHealth Group, Huntsville Hospital Health System, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (27), [Huntsville](../cities/huntsville-al.md) (17), [Florence](../cities/florence-al.md) (14), [Mobile](../cities/mobile-al.md) (14), [Selma](../cities/selma-al.md) (13), [Montgomery](../cities/montgomery-al.md) (8), [Elba](../cities/elba-al.md) (7), [Rainbow City](../cities/rainbow-city-al.md) (7), [Dothan](../cities/dothan-al.md) (6), [Eufaula](../cities/eufaula-al.md) (6), [Phenix City](../cities/phenix-city-al.md) (6), [Cullman](../cities/cullman-al.md) (5), [Decatur](../cities/decatur-al.md) (5), [Oneonta](../cities/oneonta-al.md) (5), [Sylacauga](../cities/sylacauga-al.md) (5), [Tuscumbia](../cities/tuscumbia-al.md) (5), [Winfield](../cities/winfield-al.md) (5)
+By city: [Birmingham](../cities/birmingham-al.md) (26), [Huntsville](../cities/huntsville-al.md) (16), [Mobile](../cities/mobile-al.md) (16), [Florence](../cities/florence-al.md) (14), [Selma](../cities/selma-al.md) (12), [Elba](../cities/elba-al.md) (7), [Montgomery](../cities/montgomery-al.md) (7), [Phenix City](../cities/phenix-city-al.md) (6), [Cullman](../cities/cullman-al.md) (5), [Decatur](../cities/decatur-al.md) (5), [Dothan](../cities/dothan-al.md) (5), [Eufaula](../cities/eufaula-al.md) (5), [Muscle Shoals](../cities/muscle-shoals-al.md) (5), [Oneonta](../cities/oneonta-al.md) (5), [Rainbow City](../cities/rainbow-city-al.md) (5), [Sylacauga](../cities/sylacauga-al.md) (5), [Winfield](../cities/winfield-al.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist assistants](#physical-therapist-assistants) (86), [Occupational therapists](#occupational-therapists) (89), [Occupational therapy assistants](#occupational-therapy-assistants) (55), [Speech-language pathologists](#speech-language-pathologists) (93)
+Jump to: [Physical therapists](#physical-therapists) (205), [Physical therapist assistants](#physical-therapist-assistants) (85), [Occupational therapists](#occupational-therapists) (87), [Occupational therapy assistants](#occupational-therapy-assistants) (56), [Speech-language pathologists](#speech-language-pathologists) (94)
 
 ## Physical therapists
 
-**199 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $47.50 and $50.00, with $49.31 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**205 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.50 and $50.00, with $49.31 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, Albertville and 2 more, AL |  | Dec 29 |
-| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Red Bay and Decatur, AL |  | Oct 24 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, Albertville and 2 more, AL |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist (Atmore Community Home Care)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-atmore-community-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Atmore, AL | $76,608 - $114,912/year | Dec 14 |
+| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Red Bay and Decatur, AL |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Tuscaloosa, AL | $80,864-$127,680/yr | Dec 29 |
+| AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Andalusia, Eufaula and 1 more, AL |  | Jan 1 |
+| AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, Pell City and 1 more, AL |  | Jan 1 |
+| Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, AL |  | Jan 1 |
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lanett, Greensboro and 2 more, AL | $1,529-$3,289/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jacksonville, Elba and 5 more, AL | $997-$3,314/wk | Jan 1 |
+| Concentric Healthcare Solutions | [Allied Health Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/allied-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, AL |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Rainbow City, Pell City and 1 more, AL | $1,403-$3,348/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Greensboro, Alabaster and 6 more, AL | $1,711-$2,899/wk | Jan 1 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Muscle Shoals, AL |  | Jan 1 |
+| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Elba, Anniston and 2 more, AL | $1,367-$3,394/wk | Jan 1 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Prattville, Moody and 7 more, AL |  | Dec 31 |
-| AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Andalusia, Eufaula and 1 more, AL |  | Dec 30 |
-| AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rainbow City, AL |  | Dec 30 |
-| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Moody, Mobile and 1 more, AL |  | Dec 30 |
+| Upstream Rehabilitation | [Physical Therapist - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $75,000-$100,000/yr | Dec 31 |
+| Cross Country Healthcare | [Travel Physical Therapist SNF - Muscle Shoals, AL](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-muscle-shoals-al?utm_source=github&utm_medium=therapy-jobs-list) | Muscle Shoals, AL | $2155/wk | Dec 31 |
+| Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL |  | Dec 31 |
+| Results Physiotherapy | [Physical Therapist](https://carejobs.now/jobs/results-physiotherapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Meridianville, Athens and 1 more, AL |  | Dec 31 |
+| Results Physiotherapy | [Physical Therapist - PRN](https://carejobs.now/jobs/results-physiotherapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $40-$55/hr | Dec 31 |
+| BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Moody, Mobile and 1 more, AL |  | Dec 31 |
+| Malone Healthcare | [Physical Therapist - Muscle Shoals, AL](https://carejobs.now/jobs/malone-healthcare/physical-therapist-muscle-shoals-al?utm_source=github&utm_medium=therapy-jobs-list) | Muscle Shoals, AL | $2,309.51/week | Dec 31 |
+| Humana | [Home Health Physical Therapist, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Andalusia, AL | $83,700-$153,600/yr | Dec 31 |
+| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Cullman, AL | $83,700-$153,600/yr | Dec 31 |
+| iDEAL Hire | [Physical Therapist - Muscle Shoals, AL](https://carejobs.now/jobs/ideal-hire/physical-therapist-muscle-shoals-al?utm_source=github&utm_medium=therapy-jobs-list) | Muscle Shoals, AL | $2107/wk | Dec 31 |
+| Pioneer Healthcare Services | [Travel Physical Therapist - Muscle Shoals, AL](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-muscle-shoals-al?utm_source=github&utm_medium=therapy-jobs-list) | Muscle Shoals, AL |  | Dec 31 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, Dothan and 4 more, AL |  | Dec 30 |
-| Results Physiotherapy | [Physical Therapist](https://carejobs.now/jobs/results-physiotherapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Meridianville, Athens and 1 more, AL |  | Dec 30 |
 | Drayer Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Prattville, Scottsboro and 1 more, AL |  | Dec 30 |
-| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lanett, Greensboro and 2 more, AL |  | Dec 30 |
-| Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL |  | Dec 30 |
-| Results Physiotherapy | [Physical Therapist - PRN](https://carejobs.now/jobs/results-physiotherapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $40-$55/hr | Dec 30 |
-| Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, AL |  | Dec 30 |
-| Concentric Healthcare Solutions | [Allied Health Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/allied-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, AL |  | Dec 30 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jacksonville, Elba and 5 more, AL | $997-$3,314/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Rainbow City, Pell City and 1 more, AL | $1,570-$3,348/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, Andalusia and 2 more, AL | $1,711-$2,899/wk | Dec 30 |
-| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Elba, Anniston and 2 more, AL | $1,367-$3,394/wk | Dec 30 |
 | iDEAL Hire | [Physical Therapist - Andalusia, AL](https://carejobs.now/jobs/ideal-hire/physical-therapist-andalusia-al?utm_source=github&utm_medium=therapy-jobs-list) | Andalusia, AL | $1788/wk | Dec 30 |
 | iDEAL Hire | [Physical Therapist - Montgomery, AL](https://carejobs.now/jobs/ideal-hire/physical-therapist-montgomery-al?utm_source=github&utm_medium=therapy-jobs-list) | Montgomery, AL | $1673/wk | Dec 30 |
 | CHS (Community Health Systems) | [Physical Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, Enterprise and 2 more, AL |  | Dec 29 |
-| Upstream Rehabilitation | [Physical Therapist - Visit Based Earning - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-visit-based-earning-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Auburn, AL |  | Dec 29 |
 | BenchMark Physical Therapy | [Physical Therapist - Visit Based Earning - Pelvic Health](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-visit-based-earning-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Auburn, AL |  | Dec 29 |
 | Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville, AL |  | Dec 29 |
 | Birmingham Rehabilitation and Wellness Center | [Physical Therapist](https://carejobs.now/jobs/birmingham-rehabilitation-and-wellness-center/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL |  | Dec 29 |
-| Humana | [Home Health Physical Therapist-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Andalusia, AL | $83,700-$153,600/yr | Dec 29 |
 | UnitedHealth Group | [PRN Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Opp, AL |  | Dec 29 |
-| Ventura MedStaff | [Travel Physical Therapist (PT) - Tuscumbia, AL](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-tuscumbia-al?utm_source=github&utm_medium=therapy-jobs-list) | Tuscumbia, AL | $2407/wk | Dec 29 |
 | BenchMark Physical Therapy | [Physical Therapist - Float](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $77,000-$100,000/yr | Dec 28 |
-| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Cullman, AL | $93,000-$153,600/yr | Dec 28 |
 | UAB Medicine | [PT - Physical Therapist - Acute Physical Therapy - Flexi/PRN (801)](https://carejobs.now/jobs/uab-medicine/pt-physical-therapist-acute-physical-therapy-flexi-prn-801?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL | $57.00 / hour | Dec 22 |
 | Results Physiotherapy | [Physical Therapist - Float](https://carejobs.now/jobs/results-physiotherapy/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL | $75,000-$95,000/yr | Dec 21 |
+| GLC Group (GLC On-The-Go) | [Physical Therapist - Rehabilitation - Owens Cross Roads, AL](https://carejobs.now/jobs/glc-on-the-go/physical-therapist-rehabilitation-owens-cross-roads-al?utm_source=github&utm_medium=therapy-jobs-list) | Owens Cross Roads, AL | $1,693 - $1,782/week | Dec 21 |
 | Advantis Medical | [Travel Physical Therapist - Florence, AL](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $2173/wk | Dec 18 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Florence, AL](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $2227/wk | Dec 18 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, Bessemer and 7 more, AL |  | Dec 17 |
-| Select Medical | [Physical Therapist](https://carejobs.now/jobs/select-medical/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Montgomery, AL |  | Dec 17 |
-| Select Medical | [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wetumpka and Montgomery, AL |  | Dec 17 |
-| ATI Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, Rainbow City and 6 more, AL |  | Dec 17 |
-| Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Clanton, Dothan and 6 more, AL |  | Dec 17 |
-| Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, Huntsville and 13 more, AL |  | Dec 17 |
 
 ## Physical therapist assistants
 
-**86 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.25 and $33.00, with $31.58 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**85 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.25 and $33.00, with $31.58 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL |  | Dec 29 |
+| Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham and Elba, AL | $1,157-$1,900/wk | Jan 1 |
+| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Scottsboro, AL |  | Dec 31 |
+| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL | $57,600-$105,000/yr | Dec 31 |
+| Humana | [Home Health Physical Therapist Assistant, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Cullman, AL | $57,600-$96,300/yr | Dec 31 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Phenix City, Birmingham and 3 more, AL |  | Dec 30 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Scottsboro, AL |  | Dec 30 |
-| Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham and Elba, AL | $1,175-$1,900/wk | Dec 30 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Deatsville, AL](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-deatsville-al?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville, AL | $1692/wk | Dec 30 |
-| Humana | [Home Health Physical Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Cullman, AL | $58,400-$96,300/yr | Dec 29 |
 | Evolve Therapy Services | [Physical Therapist Assistant (PTA) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-pta-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Phenix City, Russellville and 2 more, AL |  | Dec 28 |
 | Compassus | [Physical Therapist Assistant PTA Home Health](https://carejobs.now/jobs/compassus/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Vestavia Hills, AL |  | Dec 23 |
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL | $57,600-$105,000/yr | Dec 23 |
 | UnitedHealth Group | [PTA - Physical Therapy Asst (Home Health)](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapy-asst-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Atmore, AL | $25.20 - $37.80 hourly | Dec 22 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Mobile, AL](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-mobile-al?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $1657/wk | Dec 18 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Pell City, Selma and 6 more, AL |  | Dec 17 |
@@ -105,34 +105,34 @@ Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist 
 | Genesis HealthCare | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Decatur, Tuscumbia and 2 more, AL |  | Dec 1 |
 | Birmingham Rehabilitation and Wellness Center | [Licensed Physical Therapy Assistant PTA](https://carejobs.now/jobs/birmingham-rehabilitation-and-wellness-center/licensed-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL |  | Nov 28 |
 | Huntsville Hospital Health System | [Licensed Physical Therapy Assistant - Highlands Outpatient Physical Therapy - FT - 1st shift](https://carejobs.now/jobs/hh-health-system/licensed-physical-therapy-assistant-highlands-outpatient-physical-therapy-ft-1st-shift?utm_source=github&utm_medium=therapy-jobs-list) | Scottsboro, AL |  | Nov 26 |
-| East Alabama Medical Center | [Physical Therapy Assistant - Inpatient Rehab Facilty](https://carejobs.now/jobs/east-alabama-medical-center/physical-therapy-assistant-inpatient-rehab-facilty?utm_source=github&utm_medium=therapy-jobs-list) | Opelika, AL |  | Nov 24 |
 | Johnson & Hayes Physical Therapists | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/johnson-and-hayes-physical-therapists/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta, AL | $28-$30/hr | Nov 13 |
 | Bellway Health and Rehabilitation Center | [Physical Therapy Assistant Contract](https://carejobs.now/jobs/bellway-health-and-rehabilitation-center/physical-therapy-assistant-contract?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL |  | Nov 12 |
 | Southeast Health | [Licensed Physical Therapy Assistant](https://carejobs.now/jobs/southeast-health/licensed-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alabama |  | Nov 12 |
 | Right at Home Tuscaloosa | [PRN Physical Therapist Assistant/PTA](https://carejobs.now/jobs/right-at-home-tuscaloosa/prn-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Tuscaloosa, AL |  | Nov 11 |
+| Rivertown Health and Rehabilitation Center | [PTA Physical Therapy Assistant](https://carejobs.now/jobs/rivertown-health-and-rehabilitation-center/pta-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Montgomery, AL |  | Nov 11 |
 
 ## Occupational therapists
 
-**89 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.00 and $60.00, with $55.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**87 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.00 and $60.00, with $55.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta and Sylacauga, AL |  | Dec 28 |
+| UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, AL |  | Dec 23 |
+| Talent4Health | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/talent4health/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL |  | Jan 1 |
+| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Elba and Birmingham, AL | $1,185-$2,859/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $1,752-$2,608/wk | Jan 1 |
+| TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Elba, AL | $1,211-$3,001/wk | Jan 1 |
+| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Birmingham, AL | $1,367-$2,914/wk | Jan 1 |
+| Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL |  | Dec 31 |
+| Cross Country Healthcare | [Travel Occupational Therapist SNF - Florence, AL](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $1,760-$1,918/wk | Dec 31 |
 | Malone Healthcare | [Occupational Therapist - Florence, AL](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL |  | Dec 31 |
-| Talent4Health | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/talent4health/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $2,011-$3,136/wk | Dec 30 |
-| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Elba and Birmingham, AL | $1,185-$2,859/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $1,752-$2,608/wk | Dec 30 |
-| TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Elba, AL | $1,211-$3,001/wk | Dec 30 |
-| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham and Florence, AL | $1,377-$2,914/wk | Dec 30 |
-| Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL |  | Dec 30 |
+| iDEAL Hire | [Occupational Therapist - Florence, AL](https://carejobs.now/jobs/ideal-hire/occupational-therapist-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL |  | Dec 31 |
 | Evolve Therapy Services | [Occupational Therapist (OT) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-ot-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, Phenix City and 2 more, AL |  | Dec 30 |
-| Cross Country Healthcare | [Travel Occupational Therapist SNF - Florence, AL](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL | $1918/wk | Dec 29 |
 | Humana | [Occupational Therapist Home Health](https://carejobs.now/jobs/humana/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fort Payne, AL | $76,900-$141,000/yr | Dec 29 |
-| iDEAL Hire | [Occupational Therapist - Florence, AL](https://carejobs.now/jobs/ideal-hire/occupational-therapist-florence-al?utm_source=github&utm_medium=therapy-jobs-list) | Florence, AL |  | Dec 29 |
 | Upstream Rehabilitation | [Occupational Therapist - Hand Therapist - (NEO) Northeast Orthopedics](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-hand-therapist-neo-northeast-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Rainbow City, AL | $80,000 - $98,000 / year | Dec 24 |
 | Integrity Rehab Group | [Occupational Therapist - Hand Therapist - (NEO) Northeast Orthopedics](https://carejobs.now/jobs/integrity-rehab-group/occupational-therapist-hand-therapist-neo-northeast-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Rainbow City, AL | $80,000 - $98,000 / year | Dec 24 |
 | The SpOT Clinic | [Pediatric Occupational Therapist](https://carejobs.now/jobs/the-spot-clinic/pediatric-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gulf Shores and Madison, AL | $35+/hr | Dec 23 |
-| UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Brewton, AL |  | Dec 23 |
 | Aegis Therapies | [Occupational Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Abbeville, AL |  | Dec 22 |
 | East Alabama Medical Center | [Occupational Therapist - EAMC Occupational Therapy](https://carejobs.now/jobs/east-alabama-medical-center/occupational-therapist-eamc-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Opelika, AL |  | Dec 22 |
 | UnitedHealth Group | [PRN Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/prn-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fairhope, AL |  | Dec 22 |
@@ -160,11 +160,12 @@ Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist 
 
 ## Occupational therapy assistants
 
-**55 open in Alabama. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**56 open in Alabama. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL |  | Dec 30 |
+| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL |  | Jan 1 |
+| LifePoint Health | [Certified Occupational Therapist Assistant (COTA) Lifepoint Rehabilitation at Springhill Medical Center, PRN](https://carejobs.now/jobs/lifepoint-health/certified-occupational-therapist-assistant-cota-lifepoint-rehabilitation-at-springhill?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL |  | Dec 31 |
 | Wellspring One | [Travel Allied: Occupational Therapy Assistant - Selma, AL](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapy-assistant-selma-al?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL | $1571/wk | Dec 30 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville and Abbeville, AL |  | Dec 29 |
 | Humana | [Home Health Occupational Therapist Assistant](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, Fort Payne and 2 more, AL | $53,100-$105,000/yr | Dec 29 |
@@ -203,25 +204,25 @@ Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist 
 | Right at Home Birmingham | [In Home Care Certified Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/right-at-home-birmingham/in-home-care-certified-occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hoover, AL |  | Oct 29 |
 | Redmont Health and Rehabilitation Center | [COTA Occupational Therapy Assistant](https://carejobs.now/jobs/redmont-health-and-rehabilitation-center/cota-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL |  | Oct 29 |
 | Greenway Health and Rehabilitation Center | [COTA Occupational Therapy Assistant](https://carejobs.now/jobs/greenway-health-and-rehabilitation-center/cota-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Grand Bay, AL |  | Oct 29 |
-| Compassus | [Certified Occupational Therapist Assistant COTA Home Health PRN](https://carejobs.now/jobs/compassus/certified-occupational-therapist-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Vestavia Hills, AL |  | Oct 22 |
 
 ## Speech-language pathologists
 
-**93 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.00 and $50.00, with $48.33 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**94 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.17 and $50.00, with $46.88 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Therapist (Thomas Home Health)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-thomas-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fairhope, AL | $70,992 - $106,488/year | Dec 11 |
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fayette and Roanoke, AL |  | Dec 17 |
-| UnitedHealth Group | [Speech-Language Pathologist - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden and Albertville, AL | $34.15-$62.50/hr | Oct 14 |
-| AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL | $12-$25.51/hr | Dec 30 |
-| AHS Staffing | [Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Evergreen and Eufaula, AL | $18-$36.40/hr | Dec 30 |
+| UnitedHealth Group | [Speech-Language Pathologist - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden, AL | $34.15 to $51.20 per hour | Oct 14 |
+| UnitedHealth Group | [Speech Therapist (SLP) - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-slp-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Albertville, AL | $35.00 to $62.50 per hour | Dec 31 |
+| AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL | $12-$25.51/hr | Jan 1 |
+| AHS Staffing | [Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Evergreen and Eufaula, AL | $18-$36.40/hr | Jan 1 |
+| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, Winfield and 1 more, AL | $1,822-$2,616/wk | Jan 1 |
+| Restore Therapy Services | [Speech Language Pathologist (PRN - SLP) - Aspire West](https://carejobs.now/jobs/restore-therapy-services/speech-language-pathologist-prn-slp-aspire-west?utm_source=github&utm_medium=therapy-jobs-list) | Northport, AL |  | Dec 31 |
+| UnitedHealth Group | [Speech Therapist - Home Health - PRN](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Red Bay and Fort Payne, AL | $71,200 - $127,200/year | Dec 31 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL |  | Dec 30 |
-| Clear Choice Resources | [Travel Therapy - SLP](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-slp?utm_source=github&utm_medium=therapy-jobs-list) | Lauderdale County, AL |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, Winfield and 1 more, AL | $1,822-$2,616/wk | Dec 30 |
 | Amare Medical Network | [Travel Speech Language Pathologist (SLP)](https://carejobs.now/jobs/amare-medical-network/travel-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Montgomery, AL |  | Dec 30 |
 | Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL | $59,300-$141,000/yr | Dec 30 |
-| UnitedHealth Group | [Speech Therapist (SLP) - PRN](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Red Bay and Fort Payne, AL |  | Dec 30 |
 | Wellspring One | [Travel Allied: Speech Language Pathologist - Winfield, AL](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-winfield-al?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL | $2287/wk | Dec 30 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Deatsville, AL |  | Dec 28 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Attalla, Oxford and 5 more, AL |  | Dec 17 |
@@ -244,7 +245,6 @@ Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist 
 | Huntsville Hospital Health System | [Speech Therapist- Inpatient Therapy- New Madison Street Tower](https://carejobs.now/jobs/hh-health-system/speech-therapist-inpatient-therapy-new-madison-street-tower?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL |  | Dec 4 |
 | BrightSpring Health Services | [SLP / Speech Language Pathologist - Home Health - $10k Sign On](https://carejobs.now/jobs/brightspring-health-services/slp-speech-language-pathologist-home-health-10k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Auburn, AL |  | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tuscumbia, Florence and 1 more, AL |  | Dec 1 |
-| Evolve Therapy Services | [Speech Language Pathologist (SLP) In House SNF](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-in-house-snf?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, Selma and 3 more, AL |  | Dec 1 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Winfield, AL](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-winfield-al?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL | $2027/wk | Dec 1 |
 | East Alabama Medical Center | [Speech Therapist - Inpatient Rehab Facilty](https://carejobs.now/jobs/east-alabama-medical-center/speech-therapist-inpatient-rehab-facilty?utm_source=github&utm_medium=therapy-jobs-list) | Opelika, AL |  | Nov 24 |
 | Genesis HealthCare | [Speech Pathologist - FEES Endoscopist](https://carejobs.now/jobs/genesis-healthcare/speech-pathologist-fees-endoscopist?utm_source=github&utm_medium=therapy-jobs-list) | Decatur, AL | $40-$50/hr | Nov 19 |
@@ -252,4 +252,5 @@ Jump to: [Physical therapists](#physical-therapists) (199), [Physical therapist 
 | FOX Rehabilitation | [Speech Language Pathologist - Mobile, AL](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-mobile-al?utm_source=github&utm_medium=therapy-jobs-list) | Mobile, AL | $64,000 - $95,000/year | Nov 17 |
 | Aveanna Healthcare | [Speech Language Therapist SLP Part Time 100 Per Eval - Anniston, AL](https://carejobs.now/jobs/aveanna-healthcare/speech-language-therapist-slp-part-time-100-per-eval-anniston-al?utm_source=github&utm_medium=therapy-jobs-list) | Anniston, AL | $41-$55/hr | Nov 17 |
 | Restore Therapy Services | [Speech Language Pathologist (Part Time - SLP) - Restore Huntsville](https://carejobs.now/jobs/restore-therapy-services/speech-language-pathologist-part-time-slp-restore-huntsville?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL |  | Nov 17 |
+| Southeast Health | [Speech Pathologist CCC SLP full time position](https://carejobs.now/jobs/southeast-health/speech-pathologist-ccc-slp-full-time-position?utm_source=github&utm_medium=therapy-jobs-list) | Alabama |  | Nov 17 |
 

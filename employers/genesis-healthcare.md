@@ -5,9 +5,9 @@ description: "Open therapy jobs at Genesis HealthCare, with the pay each posting
 
 # Genesis HealthCare: therapy jobs (2027)
 
-**24 open therapy jobs at Genesis HealthCare on this list. Updated Dec 31, 2026.** [Genesis HealthCare on CareJobs.Now](https://carejobs.now/employers/genesis-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**24 open therapy jobs at Genesis HealthCare on this list. Updated Jan 1, 2027.** [Genesis HealthCare on CareJobs.Now](https://carejobs.now/employers/genesis-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -18,7 +18,7 @@ description: "Open therapy jobs at Genesis HealthCare, with the pay each posting
 | [Physical Therapist (PT)](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 1 |
 | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/genesis-healthcare/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Decatur, Tuscumbia and 2 more, AL |  | Dec 1 |
 | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tuscumbia, Florence and 1 more, AL |  | Dec 1 |
-| [Speech Therapist (SLP)](https://carejobs.now/jobs/genesis-healthcare/speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, Laconia and 2 more, NH | $41.80-$60/hr | Dec 1 |
+| [Speech Therapist (SLP)](https://carejobs.now/jobs/genesis-healthcare/speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Clayton and Belen, NM | $41.80-$60/hr | Dec 1 |
 | [Occupational Therapist (OT) - Mobile Outpatient](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist-ot-mobile-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Vernon, CT |  | Nov 30 |
 | [OT-Assistant](https://carejobs.now/jobs/genesis-healthcare/ot-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $29-$40/hr | Nov 27 |
 | [OT-Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/ot-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Nashua, NH | $30-$40/hr | Nov 27 |

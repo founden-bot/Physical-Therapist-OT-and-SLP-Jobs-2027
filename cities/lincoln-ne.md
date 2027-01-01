@@ -5,15 +5,15 @@ description: "12 open therapy jobs in Lincoln, Nebraska, with the pay each posti
 
 # Physical Therapist, OT and SLP Jobs in Lincoln, NE (2027)
 
-**12 open therapy jobs in Lincoln, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nebraska: [physical therapists](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**12 open therapy jobs in Lincoln, NE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nebraska: [physical therapists](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nebraska](../states/nebraska.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$105,000/yr | Dec 23 |
+| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$105,000/yr | Dec 31 |
 | Children's Nebraska | [Speech Language Pathologist / Speech Therapy](https://carejobs.now/jobs/childrens-nebraska/speech-language-pathologist-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | EmpowerMe Wellness | [Licensed Occupational Therapist (OT) PRN](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |

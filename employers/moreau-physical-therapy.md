@@ -5,9 +5,9 @@ description: "Open therapy jobs at Moreau Physical Therapy, with the pay each po
 
 # Moreau Physical Therapy: therapy jobs (2027)
 
-**8 open therapy jobs at Moreau Physical Therapy on this list. Updated Dec 31, 2026.** [Moreau Physical Therapy on CareJobs.Now](https://carejobs.now/employers/moreau-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Moreau Physical Therapy on this list. Updated Jan 1, 2027.** [Moreau Physical Therapy on CareJobs.Now](https://carejobs.now/employers/moreau-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 

@@ -1,19 +1,21 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Washington, DC (2027)"
-description: "55 open therapy jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "58 open therapy jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Washington, DC (2027)
 
-**55 open therapy jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [physical therapists](https://carejobs.now/occupations/physical-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list).
+**58 open therapy jobs in Washington, DC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in District of Columbia: [physical therapists](https://carejobs.now/occupations/physical-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/district-of-columbia?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | $12-$25.51/hr | Dec 30 |
+| AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | $12-$25.51/hr | Jan 1 |
+| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,367-$3,394/wk | Jan 1 |
+| iDEAL Hire | [Physical Therapist - Washington, DC](https://carejobs.now/jobs/ideal-hire/physical-therapist-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Concentric Healthcare Solutions | [PTA](https://carejobs.now/jobs/concentric-healthcare-solutions/pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Concentric Healthcare Solutions | [Therapy - PTA](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | iDEAL Hire | [Physical Therapy Assistant - Washington, DC](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
@@ -49,6 +51,7 @@ description: "55 open therapy jobs in Washington, District of Columbia, with the
 | KidsCare Home Health | [D.C. Physical Therapist](https://carejobs.now/jobs/kidscare-home-health/d-c-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
 | KidsCare Home Health | [D.C. Speech Language Pathologist](https://carejobs.now/jobs/kidscare-home-health/d-c-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
 | MedStar Health | [Physical Therapist - PRN Acute Care](https://carejobs.now/jobs/medstar-health/physical-therapist-prn-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | $65.00 - $65.00 /Hr | Dec 1 |
+| Alegiant Healthcare Staffing | [Travel Occupational Therapy:OT SNF,07:00:00-15:30:00 - Washington, DC](https://carejobs.now/jobs/alegiant-healthcare-staffing/travel-occupational-therapy-ot-snf-07-00-00-15-30-00-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 27 |
 | MedStar Health | [Speech Language Pathologist - PRN](https://carejobs.now/jobs/medstar-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $65.00 - $65.00 /Hr | Nov 23 |
 | Children's National Hospital | [Occupational Therapist I](https://carejobs.now/jobs/childrens-national-hospital/occupational-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | $77,584.00 - $137,051.20/year | Nov 18 |
 | Harborside Health & Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/harborside-health-and-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $45-$58/hr | Nov 11 |
@@ -59,10 +62,10 @@ description: "55 open therapy jobs in Washington, District of Columbia, with the
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 24 |
 | Creative Health Care Management | [Occupational Therapist Full Time or PRN](https://carejobs.now/jobs/creative-health-care-management/occupational-therapist-full-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 20 |
 | Creative Health Care Management | [Physical Therapist Part-Time or PRN](https://carejobs.now/jobs/creative-health-care-management/physical-therapist-part-time-or-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 20 |
+| Children's National Hospital | [Physical Therapist II - Neonatal ICU](https://carejobs.now/jobs/childrens-national-hospital/physical-therapist-ii-neonatal-icu?utm_source=github&utm_medium=therapy-jobs-list) | $82,222.40 - $137,051.20/year | Oct 7 |
 | MedStar Health | [Physical Therapist Assistant PTA - Outpatient](https://carejobs.now/jobs/medstar-health/physical-therapist-assistant-pta-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $25.35-$46.12/hr | Oct 1 |
 | Genesis HealthCare | [Physical Therapist (Journey Travel) - PT](https://carejobs.now/jobs/genesis-healthcare/physical-therapist-journey-travel-pt?utm_source=github&utm_medium=therapy-jobs-list) | $55-$70/hr | Sep 17 |
 | UnitedHealth Group | [Physical Therapist - $25,000 Sign On, $10,000 Relocation Assistance](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-25-000-sign-on-10-000-relocation-assistance?utm_source=github&utm_medium=therapy-jobs-list) |  | Aug 17 |
-| Children's National Hospital | [Physical Therapist II - Neonatal ICU](https://carejobs.now/jobs/childrens-national-hospital/physical-therapist-ii-neonatal-icu?utm_source=github&utm_medium=therapy-jobs-list) | $82,222.40 - $137,051.20/year | Aug 10 |
 | MedStar Health | [Burn Rehabilitation Therapist - PRN PT or OT](https://carejobs.now/jobs/medstar-health/burn-rehabilitation-therapist-prn-pt-or-ot?utm_source=github&utm_medium=therapy-jobs-list) | $65.00 - $65.00 /Hr | Mar 31 |
 | Ergo Solutions | [Physical Therapy Assistant- Home Health](https://carejobs.now/jobs/ergo-solutions/physical-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 5, 2022 |
 | Ergo Solutions | [Occupational Therapist](https://carejobs.now/jobs/ergo-solutions/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jun 15, 2022 |

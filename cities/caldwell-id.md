@@ -5,9 +5,9 @@ description: "5 open therapy jobs in Caldwell, Idaho, with the pay each posting 
 
 # Physical Therapist, OT and SLP Jobs in Caldwell, ID (2027)
 
-**5 open therapy jobs in Caldwell, ID, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Idaho: [physical therapists](https://carejobs.now/occupations/physical-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**5 open therapy jobs in Caldwell, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Idaho: [physical therapists](https://carejobs.now/occupations/physical-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Idaho](../states/idaho.md) · [All therapy jobs](../README.md)
 

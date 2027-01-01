@@ -5,9 +5,9 @@ description: "Open therapy jobs at Sanford Health, with the pay each posting sta
 
 # Sanford Health: therapy jobs (2027)
 
-**35 open therapy jobs at Sanford Health on this list. Updated Dec 31, 2026.** [Sanford Health on CareJobs.Now](https://carejobs.now/employers/sanford-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**34 open therapy jobs at Sanford Health on this list. Updated Jan 1, 2027.** [Sanford Health on CareJobs.Now](https://carejobs.now/employers/sanford-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -37,7 +37,6 @@ description: "Open therapy jobs at Sanford Health, with the pay each posting sta
 | [Occupational Therapist - Home Health - PRN](https://carejobs.now/jobs/sanford-health/occupational-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Auburn, NE | $32.50-$52/hr | Nov 16 |
 | [Speech Therapist - Inpatient](https://carejobs.now/jobs/sanford-health/speech-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Bismarck, ND | $32.00 - $46.50/hour | Nov 2 |
 | [Certified Occupational Therapy Assistant (COTA) - Home Health](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE | $24.00 - $38.50/hour | Oct 19 |
-| [Physical Therapist Assistant - Home Care - PRN](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-home-care-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hastings, NE | $24.00 - $38.50/hour | Oct 15 |
 | [Speech Language Pathologist - Skilled Nursing - Full Time](https://carejobs.now/jobs/sanford-health/speech-language-pathologist-skilled-nursing-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Wagner, SD | $34.50 - $52/hour | Oct 15 |
 | [Certified Occupational Therapy Assistant (COTA) - Full Time](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Oct 14 |
 | [Certified Occupational Therapy Assistant (COTA) - Skilled Nursing and Home Health - PRN](https://carejobs.now/jobs/sanford-health/certified-occupational-therapy-assistant-cota-skilled-nursing-and-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Syracuse and Auburn, NE | $24.00 - $38.50/hour | Oct 14 |

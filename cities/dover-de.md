@@ -1,19 +1,21 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Dover, DE (2027)"
-description: "25 open therapy jobs in Dover, Delaware, with the pay each posting states. Updated every day."
+description: "26 open therapy jobs in Dover, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Dover, DE (2027)
 
-**25 open therapy jobs in Dover, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**26 open therapy jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| BAYADA Home Health Care | [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
 | UnitedHealth Group | [Occupational Therapist - FT/PT/PRN New Castle County](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ft-pt-prn-new-castle-county?utm_source=github&utm_medium=therapy-jobs-list) | $82,640 - $123,960/year | Oct 28 |
+| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | BAYADA Home Health Care | [Physical Therapist](https://carejobs.now/jobs/bayada/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | BAYADA Home Health Care | [Physical Therapy Assistant](https://carejobs.now/jobs/bayada/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | FOX Rehabilitation | [Physical Therapist - Dagsboro, DE](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-dagsboro-de?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
@@ -24,7 +26,6 @@ description: "25 open therapy jobs in Dover, Delaware, with the pay each posting
 | Select Medical | [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | ATI Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | PAM Health | [Occupational Therapist (OT) - PRN Days / Dover Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-prn-days-dover-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
-| PAM Health | [Physical Therapist (PT) PRN Days / Dover Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-pt-prn-days-dover-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | PAM Health | [Physical Therapist Assistant (PTA) - PRN Days / Dover Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-prn-days-dover-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) - PRN Weekends / Dover Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-weekends-dover-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |
 | PAM Health | [Physical Therapist Assistant (PTA) - PRN Weekends / Dover Rehab](https://carejobs.now/jobs/pam-health/physical-therapist-assistant-pta-prn-weekends-dover-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |

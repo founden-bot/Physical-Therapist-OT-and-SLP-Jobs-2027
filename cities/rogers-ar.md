@@ -1,20 +1,21 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Rogers, AR (2027)"
-description: "8 open therapy jobs in Rogers, Arkansas, with the pay each posting states. Updated every day."
+description: "9 open therapy jobs in Rogers, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Rogers, AR (2027)
 
-**8 open therapy jobs in Rogers, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Rogers, AR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arkansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arkansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arkansas?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arkansas](../states/arkansas.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercy | [Physical Therapist (Exempt)](https://carejobs.now/jobs/mercy/physical-therapist-exempt?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 23 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Mercy | [Speech Therapist (Non-Exempt)](https://carejobs.now/jobs/mercy/speech-therapist-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | LifePoint Health | [Speech Language Pathologist (SLP) PRN](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Mercy | [Occupational Therapist](https://carejobs.now/jobs/mercy/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |

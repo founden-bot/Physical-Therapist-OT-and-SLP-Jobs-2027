@@ -5,15 +5,14 @@ description: "Open therapy jobs at Banner Health, with the pay each posting stat
 
 # Banner Health: therapy jobs (2027)
 
-**13 open therapy jobs at Banner Health on this list. Updated Dec 31, 2026.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**12 open therapy jobs at Banner Health on this list. Updated Jan 1, 2027.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Physical Therapist](https://carejobs.now/jobs/banner-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mesa, Tucson and 1 more, AZ |  | Dec 29 |
 | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/banner-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Page, AZ |  | Dec 29 |
 | [Speech Pathologist](https://carejobs.now/jobs/banner-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mesa and Phoenix, AZ |  | Dec 29 |
 | [Occupational Therapist](https://carejobs.now/jobs/banner-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert, Tucson and 3 more, AZ |  | Dec 23 |

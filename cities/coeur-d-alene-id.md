@@ -5,17 +5,17 @@ description: "15 open therapy jobs in Coeur d'Alene, Idaho, with the pay each po
 
 # Physical Therapist, OT and SLP Jobs in Coeur d'Alene, ID (2027)
 
-**15 open therapy jobs in Coeur d'Alene, ID, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Idaho: [physical therapists](https://carejobs.now/occupations/physical-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**15 open therapy jobs in Coeur d'Alene, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Idaho: [physical therapists](https://carejobs.now/occupations/physical-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Idaho](../states/idaho.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $83,700-$153,600/yr | Dec 31 |
 | Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
-| Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $93,000-$153,600/yr | Dec 28 |
-| Humana | [Home Health Physical Therapist Assistant PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$105,000/yr | Dec 21 |
+| Humana | [Home Health Physical Therapist Assistant PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | $64,000-$105,000/yr | Dec 21 |
 | Kootenai Health | [OP Pelvic Health - Physical Therapist](https://carejobs.now/jobs/kootenai-health/op-pelvic-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
 | Kootenai Health | [OP Sports Therapy- Physical Therapist](https://carejobs.now/jobs/kootenai-health/op-sports-therapy-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
 | Manito Home Health | [Speech Therapist (ST) / Home Health](https://carejobs.now/jobs/manito-home-health/speech-therapist-st-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $50 per hour | Nov 25 |

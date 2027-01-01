@@ -5,17 +5,17 @@ description: "19 open therapy jobs in Sioux Falls, South Dakota, with the pay ea
 
 # Physical Therapist, OT and SLP Jobs in Sioux Falls, SD (2027)
 
-**19 open therapy jobs in Sioux Falls, SD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in South Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**19 open therapy jobs in Sioux Falls, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/south-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Dakota](../states/south-dakota.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Jan 1 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapist - Sioux Falls, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-sioux-falls-sd?utm_source=github&utm_medium=therapy-jobs-list) | $2379/wk | Dec 30 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Reliant Rehabilitation | [Speech Language Pathologist](https://carejobs.now/jobs/reliant-rehabilitation/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

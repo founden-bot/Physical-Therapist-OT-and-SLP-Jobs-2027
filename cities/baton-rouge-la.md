@@ -1,24 +1,23 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Baton Rouge, LA (2027)"
-description: "12 open therapy jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
+description: "11 open therapy jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Baton Rouge, LA (2027)
 
-**12 open therapy jobs in Baton Rouge, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**11 open therapy jobs in Baton Rouge, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 29 |
+| Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 31 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Merakey | [Speech Language Pathologist](https://carejobs.now/jobs/merakey/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | FOX Rehabilitation | [Occupational Therapist – Baton Rouge, LA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-baton-rouge-la?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 17 |
 | Seaside Health System | [PRN Occupational Therapist](https://carejobs.now/jobs/seaside-health-system/prn-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
-| Carpenter Health Network | [Speech Therapist (ST)](https://carejobs.now/jobs/carpenter-health-network/speech-therapist-st?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 6 |
 | Carpenter Health Network | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/carpenter-health-network/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Carpenter Health Network | [Occupational Therapist (OT)](https://carejobs.now/jobs/carpenter-health-network/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Carpenter Health Network | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/carpenter-health-network/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |

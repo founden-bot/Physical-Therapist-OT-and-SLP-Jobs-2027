@@ -1,83 +1,86 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Iowa (2027)"
-description: "562 open therapy jobs in Iowa, at Aegis Therapies, EmpowerMe Wellness, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "577 open therapy jobs in Iowa, at Aegis Therapies, Ventura MedStaff, EmpowerMe Wellness and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Iowa (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Davenport](../cities/davenport-ia.md) (17), [Cedar Rapids](../cities/cedar-rapids-ia.md) (14), [Dubuque](../cities/dubuque-ia.md) (14), [Iowa City](../cities/iowa-city-ia.md) (14), [Des Moines](../cities/des-moines-ia.md) (12), [Sioux City](../cities/sioux-city-ia.md) (11), [West Burlington](../cities/west-burlington-ia.md) (10), [Ottumwa](../cities/ottumwa-ia.md) (8), [Coralville](../cities/coralville-ia.md) (6), [Fort Dodge](../cities/fort-dodge-ia.md) (6), [Algona](../cities/algona-ia.md) (5), [Ames](../cities/ames-ia.md) (5), [Bettendorf](../cities/bettendorf-ia.md) (5), [New Hampton](../cities/new-hampton-ia.md) (5), [Vinton](../cities/vinton-ia.md) (5)
+By city: [Davenport](../cities/davenport-ia.md) (20), [Cedar Rapids](../cities/cedar-rapids-ia.md) (16), [Dubuque](../cities/dubuque-ia.md) (15), [Iowa City](../cities/iowa-city-ia.md) (13), [Ottumwa](../cities/ottumwa-ia.md) (11), [Sioux City](../cities/sioux-city-ia.md) (11), [Des Moines](../cities/des-moines-ia.md) (10), [West Burlington](../cities/west-burlington-ia.md) (10), [Ames](../cities/ames-ia.md) (6), [Coralville](../cities/coralville-ia.md) (6), [Fort Dodge](../cities/fort-dodge-ia.md) (6), [Algona](../cities/algona-ia.md) (5), [New Hampton](../cities/new-hampton-ia.md) (5), [Sac City](../cities/sac-city-ia.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist assistants](#physical-therapist-assistants) (95), [Occupational therapists](#occupational-therapists) (101), [Occupational therapy assistants](#occupational-therapy-assistants) (46), [Speech-language pathologists](#speech-language-pathologists) (99)
+Jump to: [Physical therapists](#physical-therapists) (230), [Physical therapist assistants](#physical-therapist-assistants) (97), [Occupational therapists](#occupational-therapists) (103), [Occupational therapy assistants](#occupational-therapy-assistants) (46), [Speech-language pathologists](#speech-language-pathologists) (101)
 
 ## Physical therapists
 
-**221 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.97 and $50.44, with $48.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**230 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.13 and $49.75, with $47.69 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Physical Therapist (PT), Lifepoint Rehabilitation at Mercy Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-mercy-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Oct 21 |
+| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Ottumwa Regional Health Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-ottumwa-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA |  | Jun 24, 2025 |
+| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Nov 6 |
+| AHS Staffing | [CWHH-Physical Therapist](https://carejobs.now/jobs/ahs-staffing/cwhh-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Urbandale, IA | $41.35/hr | Jan 1 |
+| AHS Staffing | [LPNT HCS (Knight) - Travel: Physical Therapist (PT) - Mercy Med Ctr Cedar Rapids - Cedar Rapids, IA](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-knight-travel-physical-therapist-pt-mercy-med-ctr-cedar-rapids-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $20.85/hr | Jan 1 |
+| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington and Fort Dodge, IA | $36.83-$85.35/hr | Jan 1 |
+| Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton, Davenport and 1 more, IA |  | Jan 1 |
+| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Monticello and New Hampton, IA | $1,529-$3,289/wk | Jan 1 |
+| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Dodge and Dubuque, IA | $1,594-$3,554/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton, IA | $997-$3,314/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Monticello and Dubuque, IA | $1,752-$3,008/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Belle Plaine, Fort Dodge and 1 more, IA | $1,403-$3,348/wk | Jan 1 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Dodge, Iowa City and 1 more, IA |  | Jan 1 |
+| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, Vinton and 1 more, IA | $1,367-$3,394/wk | Jan 1 |
+| Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA |  | Jan 1 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, West Burlington and 2 more, IA | $1,550-$3,395/wk | Dec 31 |
 | Malone Healthcare | [Physical Therapist - Cedar Rapids, IA](https://carejobs.now/jobs/malone-healthcare/physical-therapist-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $1,956.54/week | Dec 31 |
+| Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA |  | Dec 31 |
+| Trinity Health | [Physical Therapist- PRN](https://carejobs.now/jobs/trinity-health/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton and Mason City, IA |  | Dec 31 |
 | AHS Staffing | [LPNT HCS (Knight) - Travel: Physical Therapy (PT) - Genesis Medical Center Davenport - Davenport, IA](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-knight-travel-physical-therapy-pt-genesis-medical-center-davenport-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 30 |
-| AHS Staffing | [Physical Therapist - 50041](https://carejobs.now/jobs/ahs-staffing/physical-therapist-50041?utm_source=github&utm_medium=therapy-jobs-list) | Toledo, IA | $29/hr | Dec 30 |
-| AHS Staffing | [Temp - PT - Rehab (Days) Fort Dodge, IA](https://carejobs.now/jobs/ahs-staffing/temp-pt-rehab-days-fort-dodge-ia?utm_source=github&utm_medium=therapy-jobs-list) | Fort Dodge, IA | $40.89/hr | Dec 30 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 30 |
-| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington and Fort Dodge, IA | $41.95-$85.35/hr | Dec 30 |
-| ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Monticello and New Hampton, IA |  | Dec 30 |
-| Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton, Davenport and 1 more, IA |  | Dec 30 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton, IA | $997-$3,314/wk | Dec 30 |
 | Convergence Medical Staffing | [Travel Physical Therapist - Outpatient](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton, IA | $2,073-$2,627/wk | Dec 30 |
 | Malone Healthcare | [Physical Therapist - Dubuque, IA](https://carejobs.now/jobs/malone-healthcare/physical-therapist-dubuque-ia?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA | $2,222.76/week | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA | $1,752-$3,008/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Fort Dodge and Vinton, IA | $1,570-$3,348/wk | Dec 30 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Dodge, Iowa City and 1 more, IA |  | Dec 30 |
-| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, Vinton and 1 more, IA | $1,367-$3,394/wk | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, IA | $49.55-$80.65/hr | Dec 30 |
 | Cross Country Healthcare | [Travel Physical Therapist Home Health - Dubuque, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-home-health-dubuque-ia?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA | $2535/wk | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque and West Burlington, IA |  | Dec 30 |
-| Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA |  | Dec 30 |
 | Wayward Medical | [Travel PT: Other](https://carejobs.now/jobs/wayward/travel-pt-other?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA |  | Dec 30 |
+| GHR Healthcare | [Travel PT Hospital - Cedar Rapids, IA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-pt-hospital-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $1,810 - $1,940/week | Dec 30 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Grinnell, IA |  | Dec 30 |
 | CompHealth | [An Iowa Facility Seeks a Traveling Physical Therapist - West Burlington, IA](https://carejobs.now/jobs/comphealth/an-iowa-facility-seeks-a-traveling-physical-therapist-west-burlington-ia?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA | $2403-$2529/wk | Dec 30 |
 | Prolink Staffing | [Allied Health - Physical Therapist - Dubuque, IA](https://carejobs.now/jobs/prolink-staffing/allied-health-physical-therapist-dubuque-ia?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA | $2748.03/wk | Dec 30 |
 | Lucid Staffing Solutions | [Travel Physical Therapist (PT): Home Health/Hospice - Dubuque, IA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-home-health-hospice-dubuque-ia?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA | $2625.40/week | Dec 29 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Dubuque, IA](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-dubuque-ia?utm_source=github&utm_medium=therapy-jobs-list) | Dubuque, IA | $2461.26/wk | Dec 29 |
 | Aegis Therapies | [Physical Therapist / PT](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Washington, Atlantic and 1 more, IA |  | Dec 29 |
-| Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA |  | Dec 29 |
 | Elara Caring | [Physical Therapist](https://carejobs.now/jobs/elara-caring/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA |  | Dec 29 |
 | Trinity Health | [Outpatient Physical Therapist PRN Clive Aquatics](https://carejobs.now/jobs/trinity-health/outpatient-physical-therapist-prn-clive-aquatics?utm_source=github&utm_medium=therapy-jobs-list) | Clive, IA |  | Dec 29 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - West Burlington, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-west-burlington-ia?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA | $2781/wk | Dec 28 |
+| iDEAL Hire | [Physical Therapist - Belle Plaine, IA](https://carejobs.now/jobs/ideal-hire/physical-therapist-belle-plaine-ia?utm_source=github&utm_medium=therapy-jobs-list) | Belle Plaine, IA | $2520/wk | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Davenport, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $2106/wk | Dec 26 |
 | TRS Healthcare | [Travel Physical Therapist - Clinic/Outpatient - West Burlington, IA](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-clinic-outpatient-west-burlington-ia?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA | $2662.14/wk | Dec 24 |
 | Innovive Health | [Part-Time Physical Therapist](https://carejobs.now/jobs/innovive-health/part-time-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City and Des Moines, IA |  | Dec 24 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Mount Pleasant, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-mount-pleasant-ia?utm_source=github&utm_medium=therapy-jobs-list) | Mount Pleasant, IA | $2367/wk | Dec 24 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - West Burlington, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-west-burlington-ia?utm_source=github&utm_medium=therapy-jobs-list) | West Burlington, IA | $2707/wk | Dec 24 |
-| GHR Healthcare | [Travel PT Hospital - Cedar Rapids, IA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-pt-hospital-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $1,810 - $1,940/week | Dec 18 |
-| Aegis Therapies | [Physical Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Newton, IA |  | Dec 18 |
-| Aegis Therapies | [Physical Therapist / PT - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-part-time?utm_source=github&utm_medium=therapy-jobs-list) | DeWitt, IA |  | Dec 18 |
-| GHR Healthcare | [Travel PT Rehab - New Hampton, IA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-pt-rehab-new-hampton-ia?utm_source=github&utm_medium=therapy-jobs-list) | New Hampton, IA | $1,920 - $2,060/week | Dec 17 |
 
 ## Physical therapist assistants
 
-**95 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.86 and $32.63, with $31.13 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**97 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.86 and $32.63, with $31.13 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Grundy Center, Hull and 1 more, IA |  | Jan 1 |
+| Voca Healthcare | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $36.83-$51.03/hr | Jan 1 |
+| Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Jan 1 |
+| Talent4Health | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/talent4health/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Iowa | $1,403-$2,092/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Hull, Sac City and 1 more, IA | $1,178-$1,780/wk | Jan 1 |
+| TGL MedStaff | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $736-$2,098/wk | Jan 1 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 30 |
-| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Grundy Center, Hull and 1 more, IA |  | Dec 30 |
 | AHS Staffing | [Temp - PTA - Inpatient (Days) Sioux City, IA](https://carejobs.now/jobs/ahs-staffing/temp-pta-inpatient-days-sioux-city-ia?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $1340.38/week | Dec 30 |
 | AHS Staffing | [Travel Physical Therapy Assistant - SNF](https://carejobs.now/jobs/ahs-staffing/travel-physical-therapy-assistant-snf?utm_source=github&utm_medium=therapy-jobs-list) | Fort Dodge and Pomeroy, IA | $1,303-$1,423/wk | Dec 30 |
-| Voca Healthcare | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $40.92-$50.92/hr | Dec 30 |
-| Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 30 |
-| Talent4Health | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/talent4health/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Iowa | $1,403-$2,092/wk | Dec 30 |
 | Prime Healthcare Staffing | [Travel PTA - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $1,330-$1,927/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Bettendorf, IA | $1,178-$1,780/wk | Dec 30 |
-| TGL MedStaff | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA | $736-$2,098/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Bettendorf, IA](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-bettendorf-ia?utm_source=github&utm_medium=therapy-jobs-list) | Bettendorf, IA | $1667/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Grundy Center, IA](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-grundy-center-ia?utm_source=github&utm_medium=therapy-jobs-list) | Grundy Center, IA | $1807/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Hull, IA](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-hull-ia?utm_source=github&utm_medium=therapy-jobs-list) | Hull, IA | $1667/wk | Dec 30 |
@@ -86,16 +89,19 @@ Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist 
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bettendorf and Indianola, IA |  | Dec 28 |
 | Sanford Health | [Physical Therapist Assistant - PRN](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Estherville, Le Mars and 1 more, IA |  | Dec 23 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Hull, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-hull-ia?utm_source=github&utm_medium=therapy-jobs-list) | Hull, IA | $1524/wk | Dec 22 |
+| GLC Group (GLC On-The-Go) | [Physical Therapy Assistant (PTA) - Rehabilitation - Davenport, IA](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-pta-rehabilitation-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Estherville, Sac City and 9 more, IA |  | Dec 17 |
 | Select Medical | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Marshalltown, State Center and 2 more, IA |  | Dec 17 |
 | Athletico | [Physical Therapist Assistant](https://carejobs.now/jobs/athletico/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Waukee and Creston, IA |  | Dec 17 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Sac City, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-sac-city-ia?utm_source=github&utm_medium=therapy-jobs-list) | Sac City, IA | $1377/wk | Dec 17 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Sac City, IA](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-sac-city-ia?utm_source=github&utm_medium=therapy-jobs-list) | Sac City, IA | $1434/wk | Dec 16 |
+| GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Sac City, IA](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-sac-city-ia?utm_source=github&utm_medium=therapy-jobs-list) | Sac City, IA | $1,672 - $1,760/week | Dec 16 |
 | EmpowerMe Wellness | [Licensed Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Council Bluffs, IA |  | Dec 16 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist Inpatient - Davenport, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-inpatient-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $1578/wk | Dec 16 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Davenport, IA](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $1799/wk | Dec 16 |
 | TRS Healthcare | [Travel Physical Therapy Assistant - Rehab Inpatient - Davenport, IA](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-rehab-inpatient-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $1698.42/wk | Dec 16 |
 | ATI Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Urbandale, IA |  | Dec 16 |
+| ProCare USA | [Travel Physical Therapy Assistant - Davenport, IA](https://carejobs.now/jobs/procare-usa/travel-physical-therapy-assistant-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $1310.72/wk | Dec 16 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Davenport, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA | $1678/wk | Dec 16 |
 | EmpowerMe Wellness | [Licensed Physical Therapist Assistant (PTA) PRN](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Vinton, IA |  | Dec 14 |
 | Select Medical | [Physical Therapy Assistant (PTA) - Per Diem](https://carejobs.now/jobs/select-medical/physical-therapy-assistant-pta-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 12 |
@@ -105,27 +111,26 @@ Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist 
 | Aveanna Healthcare | [Home Health Physical Therapist Assistant PTA Full Time - Hiawatha, IA](https://carejobs.now/jobs/aveanna-healthcare/home-health-physical-therapist-assistant-pta-full-time-hiawatha-ia?utm_source=github&utm_medium=therapy-jobs-list) | Hiawatha, IA | $28-$38/hr | Dec 8 |
 | EmpowerMe Wellness | [Licensed Physical Therapist Assistant (PTA) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City, IA |  | Dec 7 |
 | Symbria | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City, IA |  | Dec 5 |
-| RehabVisions | [Physical Therapist Assistant](https://carejobs.now/jobs/rehabvisions/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Vinton and Pocahontas, IA |  | Dec 4 |
-| Innovive Health | [PRN Physical Therapist Assistant](https://carejobs.now/jobs/innovive-health/prn-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Des Moines, IA | $30-$32/hr | Dec 3 |
-| UnityPoint Health | [Physical Therapy Assistant I](https://carejobs.now/jobs/unitypoint-health/physical-therapy-assistant-i?utm_source=github&utm_medium=therapy-jobs-list) | Des Moines, IA |  | Nov 30 |
 
 ## Occupational therapists
 
-**101 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.67 and $45.00, with $44.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**103 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.67 and $45.00, with $44.47 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 30 |
+| LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at Mercy Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-mercy-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Jul 8 |
+| LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at Ottumwa Regional Health Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-ottumwa-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA |  | Feb 26, 2026 |
+| Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids and Ottumwa, IA |  | Jan 1 |
+| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Dec 31 |
 | AHS Staffing | [Travel Occupational Therapist - SNF](https://carejobs.now/jobs/ahs-staffing/travel-occupational-therapist-snf?utm_source=github&utm_medium=therapy-jobs-list) | Iowa Falls, IA |  | Dec 30 |
-| Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids and Ottumwa, IA |  | Dec 30 |
-| LifePoint Health | [Occupational Therapist (OT), Acute Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-acute-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, Cedar Rapids and 1 more, IA |  | Dec 30 |
-| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Dec 30 |
+| Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Dec 30 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Cedar Rapids, IA](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $2307/wk | Dec 30 |
 | LifePoint Health | [Occupational Therapist (OT) PRN, Inpatient Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn-inpatient-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 29 |
 | Malone Healthcare | [Occupational Therapist - Cedar Rapids, IA](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $2,139.59/week | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Cedar Rapids, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $2347/wk | Dec 29 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Onawa, IA](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-onawa-ia?utm_source=github&utm_medium=therapy-jobs-list) | Onawa, IA | $2470.96/wk | Dec 29 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Cedar Rapids, IA](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $2316.9/wk | Dec 29 |
-| Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Dec 29 |
 | Health Carousel Travel Nursing | [Travel Occupational Therapist](https://carejobs.now/jobs/health-carousel/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Atlantic and Cedar Falls, IA | $2,277-$3,187/wk | Dec 28 |
 | Innovive Health | [Part-Time Occupational Therapist](https://carejobs.now/jobs/innovive-health/part-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Des Moines, IA | $40,000-$75,000/yr | Dec 28 |
 | Aegis Therapies | [Occupational Therapist / OTR - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr-prn?utm_source=github&utm_medium=therapy-jobs-list) | Des Moines, IA |  | Dec 28 |
@@ -147,6 +152,7 @@ Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist 
 | UnityPoint Health | [Occupational Therapist](https://carejobs.now/jobs/unitypoint-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sioux City and Waterloo, IA |  | Dec 16 |
 | Select Medical | [Occupational Therapist- Per Diem](https://carejobs.now/jobs/select-medical/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 16 |
 | Guttenberg Municipal Hospital | [Occupational Therapist - Guttenberg, IA](https://carejobs.now/jobs/guttenberg-municipal-hospital/occupational-therapist-guttenberg-ia?utm_source=github&utm_medium=therapy-jobs-list) | Guttenberg, IA | $35.15-$52.72/hr | Dec 16 |
+| ProCare USA | [Travel Occupational Therapist - Ottumwa, IA](https://carejobs.now/jobs/procare-usa/travel-occupational-therapist-ottumwa-ia?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA | $1913.28/wk | Dec 16 |
 | University of Iowa Health Care | [PRN / Occupational Therapist, Staff-Senior / Acute Care Inpatient / Medical Center University](https://carejobs.now/jobs/university-of-iowa-health-care/prn-occupational-therapist-staff-senior-acute-care-inpatient-medical-center-university?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City, IA |  | Dec 16 |
 | Marquis Companies | [Occupational Therapist](https://carejobs.now/jobs/marquis-companies/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, Keokuk and 1 more, IA |  | Dec 15 |
 | EmpowerMe Wellness | [Licensed Occupational Therapist (OT) PRN](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids and Vinton, IA |  | Dec 14 |
@@ -154,15 +160,14 @@ Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist 
 | ChildServe | [Occupational Therapist (Full-Time) $5, 000 sign-on bonus!](https://carejobs.now/jobs/childserve/occupational-therapist-full-time-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City, IA |  | Dec 10 |
 | UnityPoint Health | [Occupational Therapist-Home Care](https://carejobs.now/jobs/unitypoint-health/occupational-therapist-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Waterloo, IA |  | Dec 9 |
 | Key Rehabilitation | [Occupational Therapist (OT)](https://carejobs.now/jobs/key-rehabilitation/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Forest City, Kalona and 2 more, IA |  | Dec 9 |
-| EmpowerMe Wellness | [Licensed Occupational Therapist (OT) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Falls and Iowa City, IA |  | Dec 8 |
 
 ## Occupational therapy assistants
 
-**46 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.73 and $33.00, with $32.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**46 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.73 and $33.00, with $32.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Denison, Waukon and 1 more, IA |  | Dec 30 |
+| AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Denison, Waukon and 1 more, IA |  | Jan 1 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Council Bluffs, West Des Moines and 1 more, IA |  | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 28 |
 | West Bend Health and Rehabilitation | [Occupational Therapist Assistant](https://carejobs.now/jobs/west-bend-health-and-rehabilitation/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | West Bend, IA |  | Dec 23 |
@@ -205,14 +210,15 @@ Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist 
 
 ## Speech-language pathologists
 
-**99 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $41.50 and $46.76, with $43.63 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**101 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.50 and $46.76, with $43.63 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Ames, IA | $1,707-$2,916/wk | Jan 1 |
+| Clear Choice Resources | [Travel Therapy - SLP](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-slp?utm_source=github&utm_medium=therapy-jobs-list) | Story County, IA |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Ames, IA | $1,822-$2,616/wk | Jan 1 |
 | AHS Staffing | [Travel Speech Language Pathologist - SNF](https://carejobs.now/jobs/ahs-staffing/travel-speech-language-pathologist-snf?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $2219.60/week | Dec 30 |
-| Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Ames, IA | $1,707-$2,916/wk | Dec 30 |
 | Clear Choice Resources | [Therapy - SLP](https://carejobs.now/jobs/clear-choice-resources/therapy-slp?utm_source=github&utm_medium=therapy-jobs-list) | Story County, IA |  | Dec 30 |
-| Clear Choice Resources | [Travel Therapy - SLP](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-slp?utm_source=github&utm_medium=therapy-jobs-list) | Story County, IA |  | Dec 30 |
 | Aegis Therapies | [Speech Language Pathologist/SLP](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Newton, IA |  | Dec 29 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, IA |  | Dec 28 |
 | CompHealth | [Iowa Facility Seeks a Traveling Speech Language Pathologist - Ames, IA](https://carejobs.now/jobs/comphealth/iowa-facility-seeks-a-traveling-speech-language-pathologist-ames-ia?utm_source=github&utm_medium=therapy-jobs-list) | Ames, IA | $1596-$1868/wk | Dec 25 |
@@ -248,5 +254,4 @@ Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist 
 | Advantis Medical | [Travel Speech Language Pathologist - Ames, IA](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-ames-ia?utm_source=github&utm_medium=therapy-jobs-list) | Ames, IA | $1931/wk | Nov 17 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Ames, IA](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-ames-ia?utm_source=github&utm_medium=therapy-jobs-list) | Ames, IA | $2027/wk | Nov 14 |
 | UnityPoint Health | [Speech Language Pathologist SLP - Hospital (Weekend Package)](https://carejobs.now/jobs/unitypoint-health/speech-language-pathologist-slp-hospital-weekend-package?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Nov 13 |
-| Guthrie County Hospital | [Speech Therapist - PRN](https://carejobs.now/jobs/guthrie-county-hospital/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Guthrie Center, IA |  | Nov 12 |
 

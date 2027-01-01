@@ -1,20 +1,19 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Waterbury, CT (2027)"
-description: "13 open therapy jobs in Waterbury, Connecticut, with the pay each posting states. Updated every day."
+description: "12 open therapy jobs in Waterbury, Connecticut, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Waterbury, CT (2027)
 
-**13 open therapy jobs in Waterbury, CT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+**12 open therapy jobs in Waterbury, CT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Connecticut](../states/connecticut.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Trinity Health | [Physical Therapist - Acute Care Inpatient](https://carejobs.now/jobs/trinity-health/physical-therapist-acute-care-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | $39.10 - $60.00/hour | Dec 30 |
-| Trinity Health | [Occupational Therapist - Acute Care](https://carejobs.now/jobs/trinity-health/occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | $32.90-$62.10/hr | Dec 18 |
 | Concentra | [Physical Therapist Assistant Full Time](https://carejobs.now/jobs/concentra/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
 | Evolve Therapy Services | [Speech Language Pathologist (SLP) In House Therapy Team](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-slp-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 20 |
 | Access Rehab Centers | [Occupational Therapist (OT) School Based Position](https://carejobs.now/jobs/access-rehab-centers/occupational-therapist-ot-school-based-position?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |

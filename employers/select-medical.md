@@ -5,9 +5,9 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 
 # Select Medical: therapy jobs (2027)
 
-**55 open therapy jobs at Select Medical on this list. Updated Dec 31, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**51 open therapy jobs at Select Medical on this list. Updated Jan 1, 2027.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -20,12 +20,10 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 | [Occupational Therapist](https://carejobs.now/jobs/select-medical/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Glendale, Mesa and 2 more, AZ |  | Dec 17 |
 | [Occupational Therapist - Injury Prevention Specialist- KORT- Louisville,KY](https://carejobs.now/jobs/select-medical/occupational-therapist-injury-prevention-specialist-kort-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, KY |  | Dec 17 |
 | [Occupational Therapist-Hand Therapist](https://carejobs.now/jobs/select-medical/occupational-therapist-hand-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert, Tucson and 1 more, AZ |  | Dec 17 |
-| [PRN Occupational Therapist- NovaCare- Fridley,MN](https://carejobs.now/jobs/select-medical/prn-occupational-therapist-novacare-fridley-mn?utm_source=github&utm_medium=therapy-jobs-list) | Fridley, MN | $40.00/hour-$50.00/hour | Dec 17 |
-| [Physical Therapist](https://carejobs.now/jobs/select-medical/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Montgomery, AL |  | Dec 17 |
-| [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wetumpka and Montgomery, AL |  | Dec 17 |
+| [Physical Therapist](https://carejobs.now/jobs/select-medical/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 17 |
+| [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Newark and Dover, DE |  | Dec 17 |
 | [Physical Therapist - Per Diem](https://carejobs.now/jobs/select-medical/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 17 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla and Fairbanks, AK |  | Dec 17 |
-| [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Forked River, Flanders and 1 more, NJ | $27-$44/hr | Dec 17 |
 | [Physical Therapist Assistant - part-time](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Madison, CT |  | Dec 17 |
 | [Physical Therapist Assistant-KORT- Corydon, IN](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-kort-corydon-in?utm_source=github&utm_medium=therapy-jobs-list) | Corydon, IN | $25.50 per hour | Dec 17 |
 | [Physical Therapist Assistant-KORT-Sellersburg, IN](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-kort-sellersburg-in?utm_source=github&utm_medium=therapy-jobs-list) | Sellersburg, IN | $25.50/hour-$28.00/hour | Dec 17 |
@@ -35,7 +33,6 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 | [Occupational Therapist- Per Diem](https://carejobs.now/jobs/select-medical/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springdale, AR |  | Dec 16 |
 | [Part Time-Pediatric Occupational Therapist - KORT-Louisville, KY](https://carejobs.now/jobs/select-medical/part-time-pediatric-occupational-therapist-kort-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, KY | $34.00/hour | Dec 16 |
 | [Pediatric Speech Language Pathologist - KORT- Louisville, KY](https://carejobs.now/jobs/select-medical/pediatric-speech-language-pathologist-kort-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, KY | $53,000/year | Dec 16 |
-| [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Collinsville, IL |  | Dec 16 |
 | [Occupational Therapist-Outpatient](https://carejobs.now/jobs/select-medical/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Conway, NH |  | Dec 15 |
 | [Physical Therapist Assistant - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ |  | Dec 15 |
 | [Physical Therapist Assistant-OP/Ortho-Sign On Bonus!](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-op-ortho-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Glen, NH | $30-$40/hr | Dec 15 |
@@ -60,7 +57,6 @@ description: "Open therapy jobs at Select Medical, with the pay each posting sta
 | [Physical Therapist Assistant- $8,000 sign on bonus](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-8-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas and Henderson, NV | $30-$38/hr | Nov 24 |
 | [Certified Occupational Therapy Assistant (COTA) / PRN](https://carejobs.now/jobs/select-medical/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Macon and Atlanta, GA | $39-$40/hr | Nov 17 |
 | [Certified Occupational Therapist Assistant (COTA) Per Diem - Tier 2](https://carejobs.now/jobs/select-medical/certified-occupational-therapist-assistant-cota-per-diem-tier-2?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY | $40.00 per hour | Nov 13 |
-| [COTA - Certified Occupational Therapy Assistant (Neuro) Part-Time](https://carejobs.now/jobs/select-medical/cota-certified-occupational-therapy-assistant-neuro-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Mesa, AZ | $30.00+/hour | Nov 11 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/select-medical/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Golden Valley, MN |  | Nov 11 |
 | [Occupational Therapist Acute Care](https://carejobs.now/jobs/select-medical/occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, WV | $50/hr | Nov 10 |
 | [Physical Therapist Assistant - Acute Care](https://carejobs.now/jobs/select-medical/physical-therapist-assistant-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, WV | $35/hr | Nov 10 |

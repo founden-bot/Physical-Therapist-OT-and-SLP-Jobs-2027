@@ -1,28 +1,27 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Birmingham, AL (2027)"
-description: "27 open therapy jobs in Birmingham, Alabama, with the pay each posting states. Updated every day."
+description: "26 open therapy jobs in Birmingham, Alabama, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Birmingham, AL (2027)
 
-**27 open therapy jobs in Birmingham, AL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Alabama: [physical therapists](https://carejobs.now/occupations/physical-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**26 open therapy jobs in Birmingham, AL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Alabama: [physical therapists](https://carejobs.now/occupations/physical-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/alabama?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/alabama?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Alabama](../states/alabama.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,185-$2,859/wk | Dec 30 |
-| Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $1,175-$1,900/wk | Dec 30 |
+| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,185-$2,859/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $1,157-$1,900/wk | Jan 1 |
+| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,367-$2,914/wk | Jan 1 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,377-$2,914/wk | Dec 30 |
 | Birmingham Rehabilitation and Wellness Center | [Physical Therapist](https://carejobs.now/jobs/birmingham-rehabilitation-and-wellness-center/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | CHS (Community Health Systems) | [Physical Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | UAB Medicine | [PT - Physical Therapist - Acute Physical Therapy - Flexi/PRN (801)](https://carejobs.now/jobs/uab-medicine/pt-physical-therapist-acute-physical-therapy-flexi-prn-801?utm_source=github&utm_medium=therapy-jobs-list) | $57.00 / hour | Dec 22 |
-| ATI Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Select Medical | [Speech Language Pathologist (SLP) - Per Diem](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp-per-diem?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | ATI Physical Therapy | [Physical Therapist Assistant](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |

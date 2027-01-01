@@ -5,21 +5,21 @@ description: "Open therapy jobs at Enhabit Home Health & Hospice, with the pay e
 
 # Enhabit Home Health & Hospice: therapy jobs (2027)
 
-**18 open therapy jobs at Enhabit Home Health & Hospice on this list. Updated Dec 31, 2026.** [Enhabit Home Health & Hospice on CareJobs.Now](https://carejobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**17 open therapy jobs at Enhabit Home Health & Hospice on this list. Updated Jan 1, 2027.** [Enhabit Home Health & Hospice on CareJobs.Now](https://carejobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Physical Therapist (PT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Clanton, Dothan and 6 more, AL |  | Dec 17 |
-| [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, Huntsville and 13 more, AL |  | Dec 17 |
+| [Physical Therapist (PT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, Boise and 1 more, ID |  | Dec 17 |
+| [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Boise, Twin Falls and 3 more, ID |  | Dec 17 |
 | [Certified Occupational Therapy Assistant (COTA) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Glendale and Tucson, AZ |  | Dec 16 |
 | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clanton, AL |  | Dec 16 |
 | [Occupational Therapist (OT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, AL |  | Dec 16 |
 | [Occupational Therapist (OT) - Home Health - Part Time - Exempt](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-part-time-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Vernon, AL |  | Dec 16 |
-| [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fruitland, ID |  | Dec 16 |
+| [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fruitland and Pocatello, ID |  | Dec 16 |
 | [Physical Therapy Assistant (PTA) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Anniston, Hoover and 2 more, AL |  | Dec 16 |
 | [Physical Therapy Assistant (PTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapy-assistant-pta-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Clanton, Pell City and 2 more, AL |  | Dec 16 |
 | [Speech Language Pathologist (SLP) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden, AL |  | Dec 16 |
@@ -29,5 +29,4 @@ description: "Open therapy jobs at Enhabit Home Health & Hospice, with the pay e
 | [Speech Language Pathologist (SLP) - Home Health - Part Time - Exempt](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-part-time-exempt?utm_source=github&utm_medium=therapy-jobs-list) | Vernon and Carrollton, AL |  | Dec 15 |
 | [Speech Language Pathologist (SLP) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Springdale, AR |  | Dec 14 |
 | [Certified Occupational Therapy Assistant (COTA) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Greenwood Village, CO |  | Dec 11 |
-| [Occupational Therapist (OT) - Home Health - Part Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT |  | Dec 1 |
 | [Occupational Therapist (OT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Hill, CT |  | Nov 12 |

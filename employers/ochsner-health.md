@@ -5,15 +5,15 @@ description: "Open therapy jobs at Ochsner Health, with the pay each posting sta
 
 # Ochsner Health: therapy jobs (2027)
 
-**19 open therapy jobs at Ochsner Health on this list. Updated Dec 31, 2026.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**18 open therapy jobs at Ochsner Health on this list. Updated Jan 1, 2027.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Speech Language Pathologist- PRN - NICU exp +](https://carejobs.now/jobs/ochsner-health/speech-language-pathologist-prn-nicu-exp?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Apr 28 |
+| [Certified Occupational Therapy Assistant - PRN - Acute Care - OLGMC Occupational Therapy](https://carejobs.now/jobs/ochsner-health/certified-occupational-therapy-assistant-prn-acute-care-olgmc-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Dec 30 |
 | [Physical Therapist (Outpatient) - Full-Time - Ochsner Therapy & Wellness - ONI -](https://carejobs.now/jobs/ochsner-health/physical-therapist-outpatient-full-time-ochsner-therapy-wellness-oni?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 23 |
 | [Physical Therapist - Acute Care - Full Time - Ochsner St. Mary](https://carejobs.now/jobs/ochsner-health/physical-therapist-acute-care-full-time-ochsner-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 23 |
 | [Physical Therapist - Acute Care - PRN - Ochsner St. Mary](https://carejobs.now/jobs/ochsner-health/physical-therapist-acute-care-prn-ochsner-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 23 |
@@ -31,4 +31,3 @@ description: "Open therapy jobs at Ochsner Health, with the pay each posting sta
 | [Speech Language Pathologist - Outpatient - Ochsner Medical Center](https://carejobs.now/jobs/ochsner-health/speech-language-pathologist-outpatient-ochsner-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, MS |  | Jun 3 |
 | [Speech Pathologist-PRN- Ochsner Rush Medical Center](https://carejobs.now/jobs/ochsner-health/speech-pathologist-prn-ochsner-rush-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, MS |  | Mar 27 |
 | [Certified Occupational Therapy Assistant- PRN](https://carejobs.now/jobs/ochsner-health/certified-occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Aug 6, 2025 |
-| [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/ochsner-health/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Jun 24, 2025 |

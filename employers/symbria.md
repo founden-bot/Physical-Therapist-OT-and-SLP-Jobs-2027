@@ -5,15 +5,15 @@ description: "Open therapy jobs at Symbria, with the pay each posting states. Up
 
 # Symbria: therapy jobs (2027)
 
-**11 open therapy jobs at Symbria on this list. Updated Dec 31, 2026.** [Symbria on CareJobs.Now](https://carejobs.now/employers/symbria?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**11 open therapy jobs at Symbria on this list. Updated Jan 1, 2027.** [Symbria on CareJobs.Now](https://carejobs.now/employers/symbria?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Physical Therapy Assistant - PTA - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Normal, Springfield and 2 more, IL |  | Dec 16 |
+| [Physical Therapy Assistant - PTA - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Central Falls and Warwick, RI |  | Dec 16 |
 | [Speech Language Pathologist - PRN](https://carejobs.now/jobs/symbria/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Elgin, Oak Brook and 1 more, IL |  | Dec 15 |
 | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/symbria/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Washington, PA |  | Dec 10 |
 | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City, IA |  | Dec 5 |

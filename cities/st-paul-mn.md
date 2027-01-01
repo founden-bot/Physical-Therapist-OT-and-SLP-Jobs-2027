@@ -5,15 +5,15 @@ description: "6 open therapy jobs in St. Paul, Minnesota, with the pay each post
 
 # Physical Therapist, OT and SLP Jobs in St. Paul, MN (2027)
 
-**6 open therapy jobs in St. Paul, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Minnesota: [physical therapists](https://carejobs.now/occupations/physical-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
+**6 open therapy jobs in St. Paul, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Minnesota: [physical therapists](https://carejobs.now/occupations/physical-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/minnesota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/minnesota?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Minnesota](../states/minnesota.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Children's Minnesota | [Occupational Therapist](https://carejobs.now/jobs/childrens-minnesota/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $78400-$113600/yr | Dec 23 |
+| Children's Minnesota | [Occupational Therapist](https://carejobs.now/jobs/childrens-minnesota/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $78400-$113600/yr | Jan 1 |
 | Sanford Health | [Physical Therapist Assistant - PRN](https://carejobs.now/jobs/sanford-health/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | HealthPartners | [Occupational Therapist/Occupational Therapy Assistant](https://carejobs.now/jobs/healthpartners/occupational-therapist-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $35.3-$52.94/hr | Dec 15 |
 | St. Anthony Park Home | [Speech Language Pathologist-Part-time](https://carejobs.now/jobs/st-anthony-park-home/speech-language-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | $45-$55/hr | Dec 14 |

@@ -1,31 +1,34 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Ogden, UT (2027)"
-description: "34 open therapy jobs in Ogden, Utah, with the pay each posting states. Updated every day."
+description: "37 open therapy jobs in Ogden, Utah, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Ogden, UT (2027)
 
-**34 open therapy jobs in Ogden, UT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Utah: [physical therapists](https://carejobs.now/occupations/physical-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/utah?utm_source=github&utm_medium=therapy-jobs-list).
+**37 open therapy jobs in Ogden, UT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Utah: [physical therapists](https://carejobs.now/occupations/physical-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/utah?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/utah?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/utah?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Utah](../states/utah.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,927-$3,521/wk | Dec 31 |
+| Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,185-$2,859/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $997-$3,314/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel OT - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-acute?utm_source=github&utm_medium=therapy-jobs-list) | $1,615-$2,397/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel PT - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-acute?utm_source=github&utm_medium=therapy-jobs-list) | $1,612-$2,316/wk | Jan 1 |
+| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,367-$2,914/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Occupational Therapy](https://carejobs.now/jobs/thp-healthcare-staffing/travel-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | $1,872-$2,525/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Physical Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-physical-therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $1,875-$2,706/wk | Jan 1 |
+| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $36.83-$85.35/hr | Jan 1 |
+| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Preferred Healthcare Staffing | [Physical Therapist (PT) - Acute Care](https://carejobs.now/jobs/preferred-healthcare-staffing/physical-therapist-pt-acute-care?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
-| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,185-$2,859/wk | Dec 30 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $997-$3,314/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel OT - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-acute?utm_source=github&utm_medium=therapy-jobs-list) | $1,780-$2,397/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel PT - Acute](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-acute?utm_source=github&utm_medium=therapy-jobs-list) | $1,612-$2,316/wk | Dec 30 |
-| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,377-$2,914/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Occupational Therapy](https://carejobs.now/jobs/thp-healthcare-staffing/travel-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | $1,872-$2,525/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Physical Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-physical-therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $1,875-$2,706/wk | Dec 30 |
-| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $41.95-$85.35/hr | Dec 30 |
+| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,560-$3,521/wk | Dec 30 |
 | ARMStaffing | [Travel OT Occupational Therapist - Ogden, UT - $1959 Est. Wkly - Ogden, UT](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-ogden-ut-1959-est-wkly-ogden-ut?utm_source=github&utm_medium=therapy-jobs-list) | $1959/wk | Dec 29 |
 | ARMStaffing | [Travel PT Physical Therapist - Ogden, UT - $1959 Est. Wkly - Ogden, UT](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-ogden-ut-1959-est-wkly-ogden-ut?utm_source=github&utm_medium=therapy-jobs-list) | $1959/wk | Dec 29 |
-| Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Malone Healthcare | [Occupational Therapist - Ogden, UT](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-ogden-ut?utm_source=github&utm_medium=therapy-jobs-list) | $1,775.12/week | Dec 29 |
 | Malone Healthcare | [Physical Therapist - Ogden, UT](https://carejobs.now/jobs/malone-healthcare/physical-therapist-ogden-ut?utm_source=github&utm_medium=therapy-jobs-list) | $1,775.12/week | Dec 29 |
 | iDEAL Hire | [Physical Therapist - Ogden, UT](https://carejobs.now/jobs/ideal-hire/physical-therapist-ogden-ut?utm_source=github&utm_medium=therapy-jobs-list) | $1764/wk | Dec 29 |

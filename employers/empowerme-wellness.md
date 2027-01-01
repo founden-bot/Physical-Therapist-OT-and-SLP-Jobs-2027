@@ -5,9 +5,9 @@ description: "Open therapy jobs at EmpowerMe Wellness, with the pay each posting
 
 # EmpowerMe Wellness: therapy jobs (2027)
 
-**22 open therapy jobs at EmpowerMe Wellness on this list. Updated Dec 31, 2026.** [EmpowerMe Wellness on CareJobs.Now](https://carejobs.now/employers/empowerme-wellness?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**22 open therapy jobs at EmpowerMe Wellness on this list. Updated Jan 1, 2027.** [EmpowerMe Wellness on CareJobs.Now](https://carejobs.now/employers/empowerme-wellness?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -17,8 +17,8 @@ description: "Open therapy jobs at EmpowerMe Wellness, with the pay each posting
 | [Licensed Occupational Therapist (OT)](https://carejobs.now/jobs/empowerme-wellness/licensed-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Maumelle, AR |  | Dec 16 |
 | [Licensed Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Scottsdale, Phoenix and 1 more, AZ |  | Dec 16 |
 | [Licensed Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Thornton and Littleton, CO |  | Dec 16 |
-| [Licensed Speech-Language Pathologist (SLP) PRN or Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-prn-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ |  | Dec 16 |
-| [Licensed Speech-Language Pathologist (SLP) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Atlanta, GA |  | Dec 16 |
+| [Licensed Speech-Language Pathologist (SLP) PRN or Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-prn-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Leesburg and Martinez, GA |  | Dec 16 |
+| [Licensed Speech-Language Pathologist (SLP) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Denver, Centennial and 1 more, CO |  | Dec 16 |
 | [Licensed Physical Therapist (PT)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID |  | Dec 15 |
 | [Licensed Speech-Language Pathologist (SLP) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Batavia, Waterloo and 3 more, IL |  | Dec 15 |
 | [Licensed Certified Occupational Therapy Assistant (COTA) PRN](https://carejobs.now/jobs/empowerme-wellness/licensed-certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Thornton, CO |  | Dec 14 |

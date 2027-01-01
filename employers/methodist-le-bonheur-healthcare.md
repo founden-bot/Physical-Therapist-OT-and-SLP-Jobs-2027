@@ -5,15 +5,14 @@ description: "Open therapy jobs at Methodist Le Bonheur Healthcare, with the pay
 
 # Methodist Le Bonheur Healthcare: therapy jobs (2027)
 
-**9 open therapy jobs at Methodist Le Bonheur Healthcare on this list. Updated Dec 31, 2026.** [Methodist Le Bonheur Healthcare on CareJobs.Now](https://carejobs.now/employers/methodist-le-bonheur-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Methodist Le Bonheur Healthcare on this list. Updated Jan 1, 2027.** [Methodist Le Bonheur Healthcare on CareJobs.Now](https://carejobs.now/employers/methodist-le-bonheur-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Early Intervention Occupational Therapist / Le Bonheur Community Outreach / Hybrid / PRN](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/early-intervention-occupational-therapist-le-bonheur-community-outreach-hybrid-prn?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Dec 14 |
 | [Physical Therapist / PRN / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/physical-therapist-prn-university?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Dec 10 |
 | [Occupational Therapist / North / PRN / Weekends](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/occupational-therapist-north-prn-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Nov 20 |
 | [Physical Therapist / Le Bonheur / PRN / Days](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/physical-therapist-le-bonheur-prn-days?utm_source=github&utm_medium=therapy-jobs-list) | Memphis, TN |  | Nov 18 |
