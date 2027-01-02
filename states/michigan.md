@@ -114,7 +114,7 @@ Jump to: [Physical therapists](#physical-therapists) (459), [Physical therapist 
 
 ## Occupational therapists
 
-**233 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.50 and $59.25, with $50.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/michigan?utm_source=github&utm_medium=therapy-jobs-list).
+**233 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.50 and $59.25, with $50.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/michigan?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -122,7 +122,6 @@ Jump to: [Physical therapists](#physical-therapists) (459), [Physical therapist 
 | LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Alpena, MI |  | Dec 31 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Farmington Hills, MI |  | Dec 31 |
 | Optimal Care | [Home Health Occupational Therapist](https://carejobs.now/jobs/optimal-care/home-health-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sterling Heights, MI | $84,000-$94,000/yr | Nov 17 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at My Michigan Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-my-michigan-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Alma, MI |  | Sep 30 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MI | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alpena and Jackson, MI |  | Jan 1 |
 | Talent4Health | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/talent4health/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Alpena, MI |  | Jan 1 |

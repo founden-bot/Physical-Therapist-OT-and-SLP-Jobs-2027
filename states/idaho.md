@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (36), [Pocatello](../cities/pocatello-id.md) (19), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (15), [Lewiston](../cities/lewiston-id.md) (12), [Twin Falls](../cities/twin-falls-id.md) (11), [Post Falls](../cities/post-falls-id.md) (8), [Nampa](../cities/nampa-id.md) (7), [Meridian](../cities/meridian-id.md) (6), [Burley](../cities/burley-id.md) (5), [Caldwell](../cities/caldwell-id.md) (5)
+By city: [Boise](../cities/boise-id.md) (36), [Pocatello](../cities/pocatello-id.md) (18), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (15), [Lewiston](../cities/lewiston-id.md) (12), [Twin Falls](../cities/twin-falls-id.md) (11), [Post Falls](../cities/post-falls-id.md) (8), [Nampa](../cities/nampa-id.md) (7), [Meridian](../cities/meridian-id.md) (6), [Burley](../cities/burley-id.md) (5), [Caldwell](../cities/caldwell-id.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist assistants](#physical-therapist-assistants) (25), [Occupational therapists](#occupational-therapists) (31), [Occupational therapy assistants](#occupational-therapy-assistants) (13), [Speech-language pathologists](#speech-language-pathologists) (47)
 
@@ -22,14 +22,13 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist (Idaho Home Health)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-idaho-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID | $41.64 - $62.46 hourly | Nov 16 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Portneuf Medical Center ARU](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-portneuf-medical-center-aru?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 14 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 30 |
 | ScionHealth | [Physical Therapist (PT) Neurological Conditions Outpatient Full-Time](https://carejobs.now/jobs/scionhealth/physical-therapist-pt-neurological-conditions-outpatient-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID |  | Jan 1 |
 | Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Post Falls, ID |  | Dec 31 |
 | Therapeutic Associates Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/therapeutic-associates-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 31 |
 | Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $83,700-$153,600/yr | Dec 31 |
 | PACS Group | [Physical Therapist - PRN](https://carejobs.now/jobs/pacs-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Nampa, ID |  | Dec 31 |
 | AHS Staffing | [Physical Therapist - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Moscow, ID |  | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 30 |
 | Concentric Healthcare Solutions | [SH 438 SH ST. JOSEPH REG MED CTR - Travel: Physical Therapist (PT) Days](https://carejobs.now/jobs/concentric-healthcare-solutions/sh-438-sh-st-joseph-reg-med-ctr-travel-physical-therapist-pt-days?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID |  | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Grangeville, ID | $49.55-$80.65/hr | Dec 30 |
 | Eden Health | [Home Health Physical Therapist (PT)](https://carejobs.now/jobs/eden-health/home-health-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Ponderay, ID |  | Dec 24 |
@@ -41,6 +40,7 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fruitland and Pocatello, ID |  | Dec 16 |
 | EmpowerMe Wellness | [Licensed Physical Therapist (PT)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID |  | Dec 15 |
+| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Portneuf Medical Center ARU](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-portneuf-medical-center-aru?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 14 |
 | LifePoint Health | [Physical Therapist (PT), PRN Lifepoint Rehabilitation at Portneuf Medical Center ARU](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-lifepoint-rehabilitation-at-portneuf-medical-center-aru?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 14 |
 | Ardent Health | [Physical Therapist](https://carejobs.now/jobs/ardent-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 11 |
 | KidsCare Home Health | [Physical Therapist](https://carejobs.now/jobs/kidscare-home-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Caldwell, ID |  | Dec 10 |
@@ -153,11 +153,10 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 
 ## Speech-language pathologists
 
-**47 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.30 and $54.78, with $54.14 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**47 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.30 and $54.78, with $54.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at Portneuf Medical Center ARU](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-portneuf-medical-center-aru?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Jul 27 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Jan 1 |
 | Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello and Boise, ID | $2,144-$3,116/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $1,707-$2,916/wk | Jan 1 |

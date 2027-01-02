@@ -11,20 +11,26 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Eatontown](../cities/eatontown-nj.md) (10), [Vineland](../cities/vineland-nj.md) (9), [Oakland](../cities/oakland-nj.md) (8), [Freehold](../cities/freehold-nj.md) (7), [Morristown](../cities/morristown-nj.md) (7), [Somerset](../cities/somerset-nj.md) (6), [Trenton](../cities/trenton-nj.md) (6), [West Orange Township](../cities/west-orange-township-nj.md) (6), [Newton](../cities/newton-nj.md) (5), [Tinton Falls](../cities/tinton-falls-nj.md) (5)
+By city: [Eatontown](../cities/eatontown-nj.md) (10), [Oakland](../cities/oakland-nj.md) (8), [Vineland](../cities/vineland-nj.md) (8), [Freehold](../cities/freehold-nj.md) (7), [Morristown](../cities/morristown-nj.md) (7), [Trenton](../cities/trenton-nj.md) (7), [Somerset](../cities/somerset-nj.md) (6), [West Orange Township](../cities/west-orange-township-nj.md) (6), [Newton](../cities/newton-nj.md) (5), [Tinton Falls](../cities/tinton-falls-nj.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (636), [Physical therapist assistants](#physical-therapist-assistants) (224), [Occupational therapists](#occupational-therapists) (239), [Occupational therapy assistants](#occupational-therapy-assistants) (65), [Speech-language pathologists](#speech-language-pathologists) (189)
 
 ## Physical therapists
 
-**636 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $52.50 and $78.36, with $57.68 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
+**636 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $52.50 and $78.36, with $57.68 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-jersey?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ |  | Dec 4 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Delran Township, NJ |  | Dec 31 |
-| LifePoint Health | [Physical Therapist (PT)- FT- Lifepoint Rehabilitation at Inspira Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-ft-lifepoint-rehabilitation-at-inspira-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Bridgeton and Vineland, NJ |  | Oct 29 |
 | CompHealth | [Traveling Job in NJ for Physical Therapist - Berlin, NJ](https://carejobs.now/jobs/comphealth/traveling-job-in-nj-for-physical-therapist-berlin-nj?utm_source=github&utm_medium=therapy-jobs-list) | Berlin, NJ | $2087-$2338/wk | Dec 15 |
+| Trinity Rehab | [Physical Therapist](https://carejobs.now/jobs/trinity-rehab/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Woodbridge Township, Shrewsbury and 8 more, NJ | $85,000-$130,000/yr | Oct 1 |
+| Trinity Rehab | [Physical Therapist - Clark, NJ](https://carejobs.now/jobs/trinity-rehab/physical-therapist-clark-nj?utm_source=github&utm_medium=therapy-jobs-list) | Clark Township, NJ | $85,000 - $130,000/year | Sep 15 |
+| Trinity Rehab | [Physical Therapist / Full Time / Warren](https://carejobs.now/jobs/trinity-rehab/physical-therapist-full-time-warren?utm_source=github&utm_medium=therapy-jobs-list) | Warren, NJ | $85,000 - $130,000/year | Sep 3 |
+| Trinity Rehab | [Physical Therapist / Full Time / Hamilton](https://carejobs.now/jobs/trinity-rehab/physical-therapist-full-time-hamilton?utm_source=github&utm_medium=therapy-jobs-list) | Trenton, NJ | $85,000 - $130,000/year | Sep 2 |
+| Trinity Rehab | [Physical Therapist 10K sign on Manalapan](https://carejobs.now/jobs/trinity-rehab/physical-therapist-10k-sign-on-manalapan?utm_source=github&utm_medium=therapy-jobs-list) | Manalapan Township, NJ | $95,000 - $110,000/year | Aug 12 |
+| Trinity Rehab | [Physical Therapist - Full Time - Toms River](https://carejobs.now/jobs/trinity-rehab/physical-therapist-full-time-toms-river?utm_source=github&utm_medium=therapy-jobs-list) | Toms River Township, NJ | $85,000 - $130,000/year | Jul 2 |
+| Trinity Rehab | [Physical Therapist – Brick, NJ – $85K–$130K + $15K Sign-On](https://carejobs.now/jobs/trinity-rehab/physical-therapist-brick-nj-85k-130k-15k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Brick Township, NJ | $85,000 - $130,000/year | Jul 2 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pennington, NJ |  | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Willingboro Township, Bridgeton and 2 more, NJ |  | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Trenton and Freehold, NJ | $1,529-$3,289/wk | Jan 1 |
@@ -63,7 +69,6 @@ Jump to: [Physical therapists](#physical-therapists) (636), [Physical therapist 
 | Homestead Rehab & Health Care Center | [Physical Therapist](https://carejobs.now/jobs/homestead-rehab-and-health-care-center/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newton, NJ |  | Dec 30 |
 | iDEAL Hire | [Physical Therapist - Ewing Township, NJ](https://carejobs.now/jobs/ideal-hire/physical-therapist-ewing-township-nj?utm_source=github&utm_medium=therapy-jobs-list) | Ewing Township, NJ |  | Dec 30 |
 | iDEAL Hire | [Physical Therapist - Lebanon, NJ](https://carejobs.now/jobs/ideal-hire/physical-therapist-lebanon-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NJ |  | Dec 30 |
-| Pioneer Healthcare Services | [Travel Physical Therapist - Somers Point, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-somers-point-nj?utm_source=github&utm_medium=therapy-jobs-list) | Somers Point, NJ | $2217.24-$2285.81/wk | Dec 30 |
 
 ## Physical therapist assistants
 

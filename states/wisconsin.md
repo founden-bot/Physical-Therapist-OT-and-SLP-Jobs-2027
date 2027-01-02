@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wausau](../cities/wausau-wi.md) (15), [Milwaukee](../cities/milwaukee-wi.md) (12), [Appleton](../cities/appleton-wi.md) (9), [Madison](../cities/madison-wi.md) (9), [Fond du Lac](../cities/fond-du-lac-wi.md) (8), [Rice Lake](../cities/rice-lake-wi.md) (8), [Eau Claire](../cities/eau-claire-wi.md) (7), [Chippewa Falls](../cities/chippewa-falls-wi.md) (6), [Kenosha](../cities/kenosha-wi.md) (5), [Medford](../cities/medford-wi.md) (5), [Oak Creek](../cities/oak-creek-wi.md) (5)
+By city: [Wausau](../cities/wausau-wi.md) (15), [Milwaukee](../cities/milwaukee-wi.md) (13), [Appleton](../cities/appleton-wi.md) (9), [Madison](../cities/madison-wi.md) (9), [Fond du Lac](../cities/fond-du-lac-wi.md) (8), [Rice Lake](../cities/rice-lake-wi.md) (8), [Eau Claire](../cities/eau-claire-wi.md) (7), [Chippewa Falls](../cities/chippewa-falls-wi.md) (6), [Kenosha](../cities/kenosha-wi.md) (5), [Medford](../cities/medford-wi.md) (5), [Oak Creek](../cities/oak-creek-wi.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (320), [Physical therapist assistants](#physical-therapist-assistants) (110), [Occupational therapists](#occupational-therapists) (216), [Occupational therapy assistants](#occupational-therapy-assistants) (112), [Speech-language pathologists](#speech-language-pathologists) (159)
 
@@ -37,10 +37,6 @@ Jump to: [Physical therapists](#physical-therapists) (320), [Physical therapist 
 | Advocate Health | [Physical Therapist (PT) - Peds/Ortho - $20,000 Sign-on Bonus](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-peds-ortho-20-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Two Rivers, WI | $41.1-$61.65/hr | Aug 25 |
 | Advocate Health | [Physical Therapist (PT) - Pelvic Health - $20,000 Sign-on Bonus](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-pelvic-health-20-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Manitowoc, WI | $41.1-$61.65/hr | Jun 9 |
 | CORA Physical Therapy | [Physical Therapist - Milwaukee, WI](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-milwaukee-wi?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Nov 5 |
-| ThedaCare | [Physical Therapist - Sign on Bonus Eligible!!!!!](https://carejobs.now/jobs/thedacare/physical-therapist-sign-on-bonus-eligible?utm_source=github&utm_medium=therapy-jobs-list) | Wild Rose, Berlin and 1 more, WI |  | Dec 16 |
-| ThedaCare | [Physical Therapist - Home Care](https://carejobs.now/jobs/thedacare/physical-therapist-home-care?utm_source=github&utm_medium=therapy-jobs-list) | Appleton, WI |  | Dec 11 |
-| ThedaCare | [Physical Therapist - Cancer Center](https://carejobs.now/jobs/thedacare/physical-therapist-cancer-center?utm_source=github&utm_medium=therapy-jobs-list) | Oshkosh, WI |  | Dec 8 |
-| ThedaCare | [Physical Therapist - Thedacare at Work](https://carejobs.now/jobs/thedacare/physical-therapist-thedacare-at-work?utm_source=github&utm_medium=therapy-jobs-list) | Oshkosh, WI |  | Dec 7 |
 | AHS Staffing | [Physical Therapist - General](https://carejobs.now/jobs/ahs-staffing/physical-therapist-general?utm_source=github&utm_medium=therapy-jobs-list) | Medford, WI | $26.44-$36.88/hr | Jan 1 |
 | AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Racine and Fond du Lac, WI |  | Jan 1 |
 | AHS Staffing | [PT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pt-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Fond du Lac, WI | $18-$39.54/hr | Jan 1 |
@@ -69,6 +65,10 @@ Jump to: [Physical therapists](#physical-therapists) (320), [Physical therapist 
 | Aspirus Health | [Physical Therapist - Medford Home Health](https://carejobs.now/jobs/aspirus/physical-therapist-medford-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Medford, WI |  | Dec 30 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Antigo, Eagle River and 2 more, WI |  | Dec 30 |
 | Dove Healthcare | [Physical Therapist - St Croix Falls, WI](https://carejobs.now/jobs/dove-healthcare/physical-therapist-st-croix-falls-wi?utm_source=github&utm_medium=therapy-jobs-list) | St. Croix Falls, WI |  | Dec 30 |
+| iDEAL Hire | [Physical Therapist - Amery, WI](https://carejobs.now/jobs/ideal-hire/physical-therapist-amery-wi?utm_source=github&utm_medium=therapy-jobs-list) | Amery, WI |  | Dec 30 |
+| ThedaCare | [Physical Therapist](https://carejobs.now/jobs/thedacare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Appleton, New London and 1 more, WI |  | Dec 30 |
+| Wellspring One | [Travel Allied: Physical Therapist - Milwaukee, WI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-milwaukee-wi?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $2168/wk | Dec 30 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Fitchburg, WI |  | Dec 29 |
 
 ## Physical therapist assistants
 

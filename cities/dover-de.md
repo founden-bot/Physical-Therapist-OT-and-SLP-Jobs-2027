@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Dover, DE (2027)"
-description: "26 open therapy jobs in Dover, Delaware, with the pay each posting states. Updated every day."
+description: "25 open therapy jobs in Dover, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Dover, DE (2027)
 
-**26 open therapy jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**25 open therapy jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "26 open therapy jobs in Dover, Delaware, with the pay each posting
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
 | UnitedHealth Group | [Occupational Therapist - FT/PT/PRN New Castle County](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ft-pt-prn-new-castle-county?utm_source=github&utm_medium=therapy-jobs-list) | $82,640 - $123,960/year | Oct 28 |
 | BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | BAYADA Home Health Care | [Physical Therapist](https://carejobs.now/jobs/bayada/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |

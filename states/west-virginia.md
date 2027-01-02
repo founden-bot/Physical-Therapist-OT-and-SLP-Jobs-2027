@@ -21,6 +21,7 @@ Jump to: [Physical therapists](#physical-therapists) (96), [Physical therapist a
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, Parkersburg and 1 more, WV |  | Dec 30 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ripley, WV |  | Jan 1 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV |  | Jan 1 |
 | Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shepherdstown, WV | $1,594-$3,554/wk | Jan 1 |
@@ -39,7 +40,6 @@ Jump to: [Physical therapists](#physical-therapists) (96), [Physical therapist a
 | Pioneer Healthcare Services | [Travel Physical Therapist - Parkersburg, WV](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-parkersburg-wv?utm_source=github&utm_medium=therapy-jobs-list) | Parkersburg, WV |  | Dec 31 |
 | Pioneer Healthcare Services | [Travel Physical Therapist - Shepherdstown, WV](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-shepherdstown-wv?utm_source=github&utm_medium=therapy-jobs-list) | Shepherdstown, WV |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Point Pleasant, WV |  | Dec 31 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morgantown, Parkersburg and 1 more, WV |  | Dec 30 |
 | Encompass Health | [Physical Therapist, Senior](https://carejobs.now/jobs/encompass-health/physical-therapist-senior?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV |  | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, Shepherdstown and 1 more, WV |  | Dec 30 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Ellenboro and Vienna, WV |  | Dec 30 |

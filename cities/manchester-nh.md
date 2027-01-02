@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Manchester, NH (2027)"
-description: "19 open therapy jobs in Manchester, New Hampshire, with the pay each posting states. Updated every day."
+description: "20 open therapy jobs in Manchester, New Hampshire, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Manchester, NH (2027)
 
-**19 open therapy jobs in Manchester, NH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Hampshire: [physical therapists](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**20 open therapy jobs in Manchester, NH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Hampshire: [physical therapists](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "19 open therapy jobs in Manchester, New Hampshire, with the pay ea
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Physical Therapist - Manchester, NH](https://carejobs.now/jobs/epic-travel-staffing/travel-physical-therapist-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | $2286-$2536/wk | Nov 27 |
 | AHS Staffing | [OT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/ot-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | $18-$36.63/hr | Jan 1 |
 | AHS Staffing | [PT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pt-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | $18-$39.54/hr | Jan 1 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

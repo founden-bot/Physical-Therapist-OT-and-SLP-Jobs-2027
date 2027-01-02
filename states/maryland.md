@@ -11,26 +11,20 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (45), [Waldorf](../cities/waldorf-md.md) (19), [Frederick](../cities/frederick-md.md) (18), [Annapolis](../cities/annapolis-md.md) (14), [Leonardtown](../cities/leonardtown-md.md) (13), [Salisbury](../cities/salisbury-md.md) (11), [Aberdeen](../cities/aberdeen-md.md) (8), [Hagerstown](../cities/hagerstown-md.md) (8), [Gaithersburg](../cities/gaithersburg-md.md) (7), [Glen Burnie](../cities/glen-burnie-md.md) (7), [Lanham](../cities/lanham-md.md) (7), [Silver Spring](../cities/silver-spring-md.md) (7), [Towson](../cities/towson-md.md) (7), [Bel Air](../cities/bel-air-md.md) (6), [Bowie](../cities/bowie-md.md) (6), [Clinton](../cities/clinton-md.md) (6), [Columbia](../cities/columbia-md.md) (6), [La Plata](../cities/la-plata-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (38), [Waldorf](../cities/waldorf-md.md) (19), [Frederick](../cities/frederick-md.md) (18), [Annapolis](../cities/annapolis-md.md) (13), [Leonardtown](../cities/leonardtown-md.md) (13), [Salisbury](../cities/salisbury-md.md) (12), [Aberdeen](../cities/aberdeen-md.md) (8), [Hagerstown](../cities/hagerstown-md.md) (8), [Bowie](../cities/bowie-md.md) (7), [Gaithersburg](../cities/gaithersburg-md.md) (7), [Glen Burnie](../cities/glen-burnie-md.md) (7), [Lanham](../cities/lanham-md.md) (7), [Silver Spring](../cities/silver-spring-md.md) (7), [Bel Air](../cities/bel-air-md.md) (6), [Clinton](../cities/clinton-md.md) (6), [Towson](../cities/towson-md.md) (6), [Columbia](../cities/columbia-md.md) (5), [La Plata](../cities/la-plata-md.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist assistants](#physical-therapist-assistants) (161), [Occupational therapists](#occupational-therapists) (226), [Occupational therapy assistants](#occupational-therapy-assistants) (85), [Speech-language pathologists](#speech-language-pathologists) (181)
 
 ## Physical therapists
 
-**396 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.63 and $60.00, with $54.14 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/maryland?utm_source=github&utm_medium=therapy-jobs-list).
+**396 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.63 and $60.00, with $54.14 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/maryland?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Physical Therapist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/physical-therapist-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $34.62-$37.02/hr | Dec 14 |
-| Johns Hopkins Medicine | [Physical Therapist Outpatient - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/physical-therapist-outpatient-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $34.62/hour | Sep 10 |
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, MD |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Annapolis, MD | $39.45-$72.32/hr | Dec 24 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Rosedale, MD |  | Oct 24 |
 | UnitedHealth Group | [Home Health Physical Therapist - Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Annapolis, Baltimore and 2 more, MD | $46.02-$82.84/hr | Oct 12 |
 | CompHealth | [Traveling Job in MD for Physical Therapist - Owings Mills, MD](https://carejobs.now/jobs/comphealth/traveling-job-in-md-for-physical-therapist-owings-mills-md?utm_source=github&utm_medium=therapy-jobs-list) | Owings Mills, MD | $2403-$2529/wk | Nov 7 |
-| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 31 |
-| BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Glen Burnie, Elkton and 10 more, MD |  | Dec 30 |
-| BAYADA Home Health Care | [Physical Therapist - New Gradudate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-gradudate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Cockeysville, Towson and 1 more, MD | $82,680 - $98,280/year | Nov 25 |
 | AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Glen Burnie, La Plata and 4 more, MD |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - School](https://carejobs.now/jobs/ahs-staffing/physical-therapist-school?utm_source=github&utm_medium=therapy-jobs-list) | Leonardtown, MD | up to $56 per hour | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Forest Hill, MD | $36.83-$85.35/hr | Jan 1 |
@@ -51,12 +45,14 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Cockeysville, MD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-cockeysville-md?utm_source=github&utm_medium=therapy-jobs-list) | Cockeysville, MD | $2287/wk | Jan 1 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Leonardtown, MD | $1,550-$3,395/wk | Dec 31 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bel Air, Rising Sun and 3 more, MD |  | Dec 31 |
+| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 31 |
 | Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) | Bel Air, Hickory and 2 more, MD |  | Dec 31 |
 | Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Leonardtown, MD |  | Dec 31 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Silver Spring, MD | $57,600-$166,400/yr | Dec 31 |
 | iDEAL Hire | [Physical Therapist - District Heights, MD](https://carejobs.now/jobs/ideal-hire/physical-therapist-district-heights-md?utm_source=github&utm_medium=therapy-jobs-list) | District Heights, MD | $2520/wk | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Forest Hill, MD](https://carejobs.now/jobs/ideal-hire/physical-therapist-forest-hill-md?utm_source=github&utm_medium=therapy-jobs-list) | Forest Hill, MD |  | Dec 31 |
 | Stadium Place Nursing & Rehab Center | [Physical Therapist PT](https://carejobs.now/jobs/stadium-place-nursing-and-rehab-center/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $43-$53/hr | Dec 31 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, MD |  | Dec 31 |
 | University of Maryland Medical System | [Physical Therapist I, Traumatic Brain Injury Unit](https://carejobs.now/jobs/university-of-maryland-medical-system/physical-therapist-i-traumatic-brain-injury-unit?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 31 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Pasadena, MD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-pasadena-md?utm_source=github&utm_medium=therapy-jobs-list) | Pasadena, MD | $2530/wk | Dec 31 |
 | BAYADA Home Health Care | [Home Health Physical Therapist](https://carejobs.now/jobs/bayada/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lusby, Kennedyville and 1 more, MD |  | Dec 30 |
@@ -66,16 +62,16 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 | Concentric Healthcare Solutions | [Perm Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/perm-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lanham, MD |  | Dec 30 |
 | Upstream Rehabilitation | [Physical Therapist - Ortho Pelvic](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-ortho-pelvic?utm_source=github&utm_medium=therapy-jobs-list) | Hickory and Bel Air, MD | $78,000 - $95,000 / year | Dec 30 |
 | Drayer Physical Therapy | [Physical Therapist - Ortho Pelvic](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist-ortho-pelvic?utm_source=github&utm_medium=therapy-jobs-list) | Hickory and Bel Air, MD | $78,000 - $95,000 / year | Dec 30 |
+| BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Glen Burnie, Elkton and 10 more, MD |  | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Westminster and Rockville, MD | $49.55-$80.65/hr | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gaithersburg, Leonardtown and 2 more, MD |  | Dec 30 |
 
 ## Physical therapist assistants
 
-**161 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.72 and $39.00, with $35.74 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/maryland?utm_source=github&utm_medium=therapy-jobs-list).
+**161 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.72 and $39.00, with $35.74 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/maryland?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Physical Therapist Assistant II Anne Arundel County - Annapolis, MD](https://carejobs.now/jobs/johns-hopkins-medicine/physical-therapist-assistant-ii-anne-arundel-county-annapolis-md?utm_source=github&utm_medium=therapy-jobs-list) | Annapolis, MD | $28.39/hour | Sep 8 |
 | UnitedHealth Group | [Physical Therapist Assistant LPTA](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-lpta?utm_source=github&utm_medium=therapy-jobs-list) | Salisbury and Largo, MD | $28-$44.10/hr | Jul 21 |
 | AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, Baltimore and 6 more, MD |  | Jan 1 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Waldorf, Lanham and 1 more, MD |  | Jan 1 |
@@ -120,16 +116,12 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 
 ## Occupational therapists
 
-**226 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $48.00 and $58.26, with $55.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/maryland?utm_source=github&utm_medium=therapy-jobs-list).
+**226 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $48.00 and $58.26, with $55.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/maryland?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Occupational Therapist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/occupational-therapist-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $37.02/hour | Dec 3 |
-| Johns Hopkins Medicine | [Occupational Therapist Outpatient - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/occupational-therapist-outpatient-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $37.02/hour | Nov 16 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cambridge and Annapolis, MD |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Upper Marlboro and Clinton, MD |  | Dec 23 |
-| BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Westminster, Gaithersburg and 10 more, MD |  | Dec 30 |
-| University of Maryland Medical System | [Occupational Therapist II, Stroke Unit](https://carejobs.now/jobs/university-of-maryland-medical-system/occupational-therapist-ii-stroke-unit?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Jul 24 |
 | AHS Staffing | [Occupational Therapist - Early Intervention](https://carejobs.now/jobs/ahs-staffing/occupational-therapist-early-intervention?utm_source=github&utm_medium=therapy-jobs-list) | Leonardtown, MD | $57.51/hr | Jan 1 |
 | AHS Staffing | [Occupational Therapist - School](https://carejobs.now/jobs/ahs-staffing/occupational-therapist-school?utm_source=github&utm_medium=therapy-jobs-list) | Leonardtown, MD | $57.51/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bowie and Baltimore, MD |  | Jan 1 |
@@ -149,6 +141,7 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Sandy Spring, MD](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-sandy-spring-md?utm_source=github&utm_medium=therapy-jobs-list) | Sandy Spring, MD | $1,533-$1,561/wk | Dec 31 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Wheaton, MD](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-wheaton-md?utm_source=github&utm_medium=therapy-jobs-list) | Wheaton, MD | $2179/wk | Dec 31 |
 | Ascension | [Occupational Therapist Outpatient](https://carejobs.now/jobs/ascension/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 30 |
+| BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Westminster, Gaithersburg and 10 more, MD |  | Dec 30 |
 | Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 30 |
 | Stadium Place Nursing & Rehab Center | [Occupational Therapist OT](https://carejobs.now/jobs/stadium-place-nursing-and-rehab-center/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $43-$53/hr | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapist - Baltimore, MD](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $2,039-$2,270/wk | Dec 30 |
@@ -175,7 +168,6 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Occupational Therapist Assistant Acute Care - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/occupational-therapist-assistant-acute-care-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $26.58/hour | Dec 3 |
 | UnitedHealth Group | [Occupational Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Germantown, MD | $21.83-$50.95/hr | Dec 9 |
 | AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, Annapolis and 3 more, MD |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel COTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-snf?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, Clinton and 3 more, MD | $1,178-$1,801/wk | Jan 1 |
@@ -210,6 +202,7 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 | Ridgeway Rehab Center | [Certified Occupational Therapist Assistant PRN](https://carejobs.now/jobs/ridgeway-rehab-center/certified-occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Catonsville, MD | $38-$40/hr | Dec 16 |
 | EmpowerMe Wellness | [Licensed Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Gaithersburg, MD |  | Dec 10 |
 | FutureCare | [Certified Occupational Therapist Assistant - COTA](https://carejobs.now/jobs/futurecare/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Arnold, MD | $32.75- $41.47/HR | Dec 10 |
+| Johns Hopkins Medicine | [Occupational Therapist Assistant Acute Care - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/occupational-therapist-assistant-acute-care-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $26.58/hour | Dec 3 |
 | Genesis HealthCare | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/genesis-healthcare/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Lanham, Timonium and 11 more, MD |  | Dec 1 |
 | University of Maryland Medical System | [Occupational Therapy Assistant I - Inpatient PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/occupational-therapy-assistant-i-inpatient-prn?utm_source=github&utm_medium=therapy-jobs-list) | La Plata, MD |  | Nov 24 |
 | GLC Group (GLC On-The-Go) | [COTA - Rehabilitation - Glen Burnie, MD](https://carejobs.now/jobs/glc-on-the-go/cota-rehabilitation-glen-burnie-md?utm_source=github&utm_medium=therapy-jobs-list) | Glen Burnie, MD |  | Nov 20 |
@@ -218,17 +211,14 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 
 ## Speech-language pathologists
 
-**181 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.17 and $60.00, with $55.00 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/maryland?utm_source=github&utm_medium=therapy-jobs-list).
+**181 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.17 and $60.00, with $55.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/maryland?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Speech Pathologist II - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/speech-pathologist-ii-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $37.02/hour | Dec 22 |
-| Johns Hopkins Medicine | [Speech Language Pathologist II - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/speech-language-pathologist-ii-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $37.02/hour | Dec 15 |
-| Johns Hopkins Medicine | [Speech Pathologist Acute Care - Columbia, MD](https://carejobs.now/jobs/johns-hopkins-medicine/speech-pathologist-acute-care-columbia-md?utm_source=github&utm_medium=therapy-jobs-list) | Columbia, MD | $37.02/hour | Dec 2 |
-| Johns Hopkins Medicine | [Speech Language Pathologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/speech-language-pathologist-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $37.02/hour | Aug 14 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Annapolis and Easton, MD |  | Dec 23 |
 | UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Westminster and Columbia, MD |  | Oct 14 |
 | UnitedHealth Group | [Speech Therapist - Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Chestertown, MD | $78,800 - $118,320/year | Nov 9 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Salisbury and Bowie, MD |  | Oct 21 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Hagerstown, Salisbury and 4 more, MD | $12-$25.51/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Elkton, MD |  | Jan 1 |
 | Concentric Healthcare Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/concentric-healthcare-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Waldorf, MD |  | Jan 1 |
@@ -265,6 +255,7 @@ Jump to: [Physical therapists](#physical-therapists) (396), [Physical therapist 
 | CompHealth | [Facility in MD Is Seeking a Traveling Speech Language Pathologist - Bethesda, MD](https://carejobs.now/jobs/comphealth/facility-in-md-is-seeking-a-traveling-speech-language-pathologist-bethesda-md?utm_source=github&utm_medium=therapy-jobs-list) | Bethesda, MD | $2246-$2402/wk | Dec 23 |
 | CompHealth | [Traveling Job Opportunity in MD for Speech Language Pathologist - Baltimore, MD](https://carejobs.now/jobs/comphealth/traveling-job-opportunity-in-md-for-speech-language-pathologist-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $1676-$2098/wk | Dec 23 |
 | Erickson Senior Living | [Speech Language Pathologist](https://carejobs.now/jobs/erickson-senior-living/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Silver Spring, MD |  | Dec 23 |
+| Johns Hopkins Medicine | [Speech Pathologist II - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/speech-pathologist-ii-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $37.02/hour | Dec 22 |
 | University of Maryland Medical System | [Speech Language Pathologist I, Stroke Unit](https://carejobs.now/jobs/university-of-maryland-medical-system/speech-language-pathologist-i-stroke-unit?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD |  | Dec 22 |
 | BAYADA Home Health Care | [Speech Language Pathologist-Home Health Visits](https://carejobs.now/jobs/bayada/speech-language-pathologist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Gaithersburg, Eldersburg and 2 more, MD |  | Dec 21 |
 

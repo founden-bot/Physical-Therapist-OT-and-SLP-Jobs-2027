@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Denver, CO (2027)"
-description: "30 open therapy jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "28 open therapy jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Denver, CO (2027)
 
-**30 open therapy jobs in Denver, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**28 open therapy jobs in Denver, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -17,8 +17,6 @@ description: "30 open therapy jobs in Denver, Colorado, with the pay each postin
 | AdventHealth | [Oncology Physical Therapist - Outpatient Full-Time Days](https://carejobs.now/jobs/adventhealth/oncology-physical-therapist-outpatient-full-time-days?utm_source=github&utm_medium=therapy-jobs-list) | $36.14 - $67.21/hour | Nov 21 |
 | BrightSpring Health Services | [COTA / Certified Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/brightspring-health-services/cota-certified-occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 21 |
 | Care Options for Kids | [Speech Language Pathologist (SLP) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | $100000.00 - $169000.00 / year | Nov 13 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kindred Hospital Denver ARU](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kindred-hospital-denver-aru?utm_source=github&utm_medium=therapy-jobs-list) | $40-55 Per Hour | Jul 21 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred Hospital Aurora LTACH](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred-hospital-aurora-ltach?utm_source=github&utm_medium=therapy-jobs-list) | $40-$50 per hour | Jan 15, 2026 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 31 |
 | Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$105,000/yr | Dec 31 |
 | Malone Healthcare | [Occupational Therapist - Denver, CO](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-denver-co?utm_source=github&utm_medium=therapy-jobs-list) | $2,004.1/week | Dec 31 |

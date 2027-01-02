@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Jamestown, ND (2027)"
-description: "8 open therapy jobs in Jamestown, North Dakota, with the pay each posting states. Updated every day."
+description: "9 open therapy jobs in Jamestown, North Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Jamestown, ND (2027)
 
-**8 open therapy jobs in Jamestown, ND, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Jamestown, ND, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "8 open therapy jobs in Jamestown, North Dakota, with the pay each 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| OneStaff Medical | [Travel Occupational Therapist - Jamestown, ND](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-jamestown-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2533.85/wk | Dec 20 |
 | ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Jan 1 |
 | Anne Carlsen Center | [Physical Therapist (PT) - EI Jamestown](https://carejobs.now/jobs/anne-carlsen-center/physical-therapist-pt-ei-jamestown?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | Anne Carlsen Center | [Speech Language Pathologist (SLP)- EI Jamestown](https://carejobs.now/jobs/anne-carlsen-center/speech-language-pathologist-slp-ei-jamestown?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |

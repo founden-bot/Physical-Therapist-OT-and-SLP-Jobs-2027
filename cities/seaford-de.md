@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Seaford, DE (2027)"
-description: "17 open therapy jobs in Seaford, Delaware, with the pay each posting states. Updated every day."
+description: "16 open therapy jobs in Seaford, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Seaford, DE (2027)
 
-**17 open therapy jobs in Seaford, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**16 open therapy jobs in Seaford, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "17 open therapy jobs in Seaford, Delaware, with the pay each posti
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Addus HomeCare | [PRN Home Care Physical Therapist](https://carejobs.now/jobs/addus-homecare/prn-home-care-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

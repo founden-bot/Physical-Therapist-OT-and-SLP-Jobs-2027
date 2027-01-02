@@ -5,7 +5,7 @@ description: "Open therapy jobs at iDEAL Hire, with the pay each posting states.
 
 # iDEAL Hire: therapy jobs (2027)
 
-**234 open therapy jobs at iDEAL Hire on this list. Updated Jan 1, 2027.** [iDEAL Hire on CareJobs.Now](https://carejobs.now/employers/ideal-hire?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**236 open therapy jobs at iDEAL Hire on this list. Updated Jan 1, 2027.** [iDEAL Hire on CareJobs.Now](https://carejobs.now/employers/ideal-hire?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -164,6 +164,7 @@ description: "Open therapy jobs at iDEAL Hire, with the pay each posting states.
 | [Occupational Therapy Assistant - Doylestown, PA](https://carejobs.now/jobs/ideal-hire/occupational-therapy-assistant-doylestown-pa?utm_source=github&utm_medium=therapy-jobs-list) | Doylestown, PA |  | Dec 30 |
 | [Occupational Therapy Assistant - Libertyville, IL](https://carejobs.now/jobs/ideal-hire/occupational-therapy-assistant-libertyville-il?utm_source=github&utm_medium=therapy-jobs-list) | Libertyville, IL | $1274/wk | Dec 30 |
 | [Physical Therapist - Alexandria, LA](https://carejobs.now/jobs/ideal-hire/physical-therapist-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1571/wk | Dec 30 |
+| [Physical Therapist - Amery, WI](https://carejobs.now/jobs/ideal-hire/physical-therapist-amery-wi?utm_source=github&utm_medium=therapy-jobs-list) | Amery, WI |  | Dec 30 |
 | [Physical Therapist - Andalusia, AL](https://carejobs.now/jobs/ideal-hire/physical-therapist-andalusia-al?utm_source=github&utm_medium=therapy-jobs-list) | Andalusia, AL | $1788/wk | Dec 30 |
 | [Physical Therapist - Ewing Township, NJ](https://carejobs.now/jobs/ideal-hire/physical-therapist-ewing-township-nj?utm_source=github&utm_medium=therapy-jobs-list) | Ewing Township, NJ |  | Dec 30 |
 | [Physical Therapist - Lebanon, NJ](https://carejobs.now/jobs/ideal-hire/physical-therapist-lebanon-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NJ |  | Dec 30 |
@@ -178,6 +179,7 @@ description: "Open therapy jobs at iDEAL Hire, with the pay each posting states.
 | [Physical Therapy Assistant - Ewing Township, NJ](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-ewing-township-nj?utm_source=github&utm_medium=therapy-jobs-list) | Ewing Township, NJ |  | Dec 30 |
 | [Physical Therapy Assistant - Hillsboro, OR](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-hillsboro-or?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, OR | $1680/wk | Dec 30 |
 | [Physical Therapy Assistant - Sundance, WY](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-sundance-wy?utm_source=github&utm_medium=therapy-jobs-list) | Sundance, WY | $1652/wk | Dec 30 |
+| [Physical Therapy Assistant - Tampa, FL](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-tampa-fl?utm_source=github&utm_medium=therapy-jobs-list) | Tampa, FL | $1470/wk | Dec 30 |
 | [Physical Therapy Assistant - Washington, DC](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-washington-dc?utm_source=github&utm_medium=therapy-jobs-list) | Washington, DC |  | Dec 30 |
 | [Physical Therapy Assistant - West Memphis, AR](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-west-memphis-ar?utm_source=github&utm_medium=therapy-jobs-list) | West Memphis, AR | $1470/wk | Dec 30 |
 | [School- Speech Language Pathologist - Mattapan, MS](https://carejobs.now/jobs/ideal-hire/school-speech-language-pathologist-mattapan-ms?utm_source=github&utm_medium=therapy-jobs-list) | Mattapan, MS | $75/hr | Dec 30 |
@@ -211,5 +213,3 @@ description: "Open therapy jobs at iDEAL Hire, with the pay each posting states.
 | [Physical Therapist - Williamantic, CT](https://carejobs.now/jobs/ideal-hire/physical-therapist-williamantic-ct?utm_source=github&utm_medium=therapy-jobs-list) | Williamantic, CT | $2296/wk | Dec 29 |
 | [Physical Therapy Assistant - Charleston, WV](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-charleston-wv?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV | $1680/wk | Dec 29 |
 | [Physical Therapy Assistant - Danvers, MS](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-danvers-ms?utm_source=github&utm_medium=therapy-jobs-list) | Danvers, MS |  | Dec 29 |
-| [Physical Therapy Assistant - Framingham, MS](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-framingham-ms?utm_source=github&utm_medium=therapy-jobs-list) | Framingham, MS | $1470/wk | Dec 29 |
-| [Physical Therapy Assistant - Groton, CT](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-groton-ct?utm_source=github&utm_medium=therapy-jobs-list) | Groton, CT |  | Dec 29 |

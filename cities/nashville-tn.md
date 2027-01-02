@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Nashville, TN (2027)"
-description: "28 open therapy jobs in Nashville, Tennessee, with the pay each posting states. Updated every day."
+description: "29 open therapy jobs in Nashville, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Nashville, TN (2027)
 
-**28 open therapy jobs in Nashville, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [physical therapists](https://carejobs.now/occupations/physical-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/tennessee?utm_source=github&utm_medium=therapy-jobs-list).
+**29 open therapy jobs in Nashville, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [physical therapists](https://carejobs.now/occupations/physical-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/tennessee?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/tennessee?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ description: "28 open therapy jobs in Nashville, Tennessee, with the pay each po
 |---|---|---|---|
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Ascension | [Occupational Therapist](https://carejobs.now/jobs/ascension/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $24-$47.88/hr | Dec 31 |
 | Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Ahava Therapy Services | [Physical Therapy Assistant](https://carejobs.now/jobs/ahava-therapy-services/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

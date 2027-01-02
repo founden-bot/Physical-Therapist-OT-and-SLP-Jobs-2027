@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in North Carolina (2027)"
-description: "1,422 open therapy jobs in North Carolina, at Advocate Health, UnitedHealth Group, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "1,422 open therapy jobs in North Carolina, at Advocate Health, UnitedHealth Group, Liberty Healthcare Management and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in North Carolina (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Charlotte](../cities/charlotte-nc.md) (21), [Asheville](../cities/asheville-nc.md) (19), [Winston-Salem](../cities/winston-salem-nc.md) (18), [Raleigh](../cities/raleigh-nc.md) (15), [Fayetteville](../cities/fayetteville-nc.md) (12), [Mount Olive](../cities/mount-olive-nc.md) (11), [Durham](../cities/durham-nc.md) (9), [High Point](../cities/high-point-nc.md) (9), [Shelby](../cities/shelby-nc.md) (8), [Belmont](../cities/belmont-nc.md) (7), [Gastonia](../cities/gastonia-nc.md) (6), [Greenville](../cities/greenville-nc.md) (6), [Albemarle](../cities/albemarle-nc.md) (5), [Sylva](../cities/sylva-nc.md) (5)
+By city: [Charlotte](../cities/charlotte-nc.md) (22), [Asheville](../cities/asheville-nc.md) (19), [Winston-Salem](../cities/winston-salem-nc.md) (18), [Raleigh](../cities/raleigh-nc.md) (15), [Fayetteville](../cities/fayetteville-nc.md) (12), [Mount Olive](../cities/mount-olive-nc.md) (11), [Durham](../cities/durham-nc.md) (9), [High Point](../cities/high-point-nc.md) (8), [Shelby](../cities/shelby-nc.md) (8), [Belmont](../cities/belmont-nc.md) (7), [Gastonia](../cities/gastonia-nc.md) (6), [Greenville](../cities/greenville-nc.md) (6), [Sylva](../cities/sylva-nc.md) (6), [Albemarle](../cities/albemarle-nc.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist assistants](#physical-therapist-assistants) (256), [Occupational therapists](#occupational-therapists) (223), [Occupational therapy assistants](#occupational-therapy-assistants) (131), [Speech-language pathologists](#speech-language-pathologists) (233)
 
@@ -30,6 +30,7 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Raleigh, NC | $80,864-$127,680/yr | Dec 29 |
 | UnitedHealth Group | [Physical Therapist $7500 Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-7500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mooresville, NC | $85,120 - $127,680/year | Oct 14 |
 | UnitedHealth Group | [Physical Therapist Home Health- New Bern NC](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-new-bern-nc?utm_source=github&utm_medium=therapy-jobs-list) | Snow Hill, NC | $86,184.00 - $105,336.00/year | Nov 2 |
+| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Sylva, NC |  | Dec 29 |
 | Advocate Health | [Physical Therapist l - Hospital at Home](https://carejobs.now/jobs/advocate-health/physical-therapist-l-hospital-at-home?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Dec 10 |
 | Advocate Health | [Physical Therapist - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, Salisbury and 7 more, NC | $35.50-$61.65/hr | Dec 9 |
 | Advocate Health | [Physical Therapist - Outpatient Ortho](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Concord, NC | $35.5-$53.25/hr | Dec 8 |
@@ -38,9 +39,6 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 | Advocate Health | [Physical Therapist, Acute Care](https://carejobs.now/jobs/advocate-health/physical-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | High Point, Winston-Salem and 1 more, NC | $38.2-$57.3/hr | Nov 27 |
 | Advocate Health | [Physical Therapist I - Outpatient Ortho](https://carejobs.now/jobs/advocate-health/physical-therapist-i-outpatient-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Cornelius, Denver and 1 more, NC | $35.5-$53.25/hr | Nov 18 |
 | Advocate Health | [Physical Therapist I - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-i-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $35.50-$61.65/hr | Nov 16 |
-| CORA Physical Therapy | [Physical Therapist - Fuquay Varina, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-fuquay-varina-nc?utm_source=github&utm_medium=therapy-jobs-list) | Fuquay-Varina, NC |  | Nov 12 |
-| CORA Physical Therapy | [Physical Therapist - Dunn, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-dunn-nc?utm_source=github&utm_medium=therapy-jobs-list) | Dunn, NC |  | Nov 11 |
-| CORA Physical Therapy | [Physical Therapist - Home Health - Nashville, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-home-health-nashville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Nashville, NC |  | Nov 6 |
 | CORA Physical Therapy | [Physical Therapist - Greenville, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-greenville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, NC |  | Nov 4 |
 | LifePoint Health | [Physical Therapist (PT), Outpatient](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Sanford, Henderson and 3 more, NC |  | Oct 21 |
 | LifePoint Health | [Physical Therapist (PT), Acute](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-acute?utm_source=github&utm_medium=therapy-jobs-list) | Clyde and Sylva, NC |  | Oct 16 |
@@ -64,15 +62,17 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 | Advocate Health | [Physical Therapist, Orthopedics/Sport](https://carejobs.now/jobs/advocate-health/physical-therapist-orthopedics-sport?utm_source=github&utm_medium=therapy-jobs-list) | Kernersville, NC | $38.2-$57.3/hr | Jul 5 |
 | Advocate Health | [Physical Therapist, Outpatient Orthopedics](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | High Point and Winston-Salem, NC | $38.2-$57.3/hr | Jul 2 |
 | Advocate Health | [Physical Therapist, Lymphedema](https://carejobs.now/jobs/advocate-health/physical-therapist-lymphedema?utm_source=github&utm_medium=therapy-jobs-list) | Winston-Salem, NC | $38.2-$57.3/hr | Jun 26 |
+| Advocate Health | [Physical Therapist l - Outpatient Neuro](https://carejobs.now/jobs/advocate-health/physical-therapist-l-outpatient-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Concord, NC | $35.5-$53.25/hr | May 12 |
 | Advocate Health | [Physical Therapist- Outpatient Ortho/Neuro](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient-ortho-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Lincolnton, NC | $35.5-$53.25/hr | May 7 |
-| Advocate Health | [Physical Therapist, Pelvic Health](https://carejobs.now/jobs/advocate-health/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | High Point, NC | $38.2-$57.3/hr | May 1 |
 | CORA Physical Therapy | [Physical Therapist - Louisburg, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-louisburg-nc?utm_source=github&utm_medium=therapy-jobs-list) | Louisburg, NC |  | Nov 5 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Maria Parham Health](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-maria-parham-health?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NC |  | Dec 15 |
-| LifePoint Health | [Physical Therapist](https://carejobs.now/jobs/lifepoint-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilson, NC |  | Nov 24 |
+| OneStaff Medical | [Travel Physical Therapist - Henderson, NC](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-henderson-nc?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NC | $2311.85/wk | Dec 10 |
+| Liberty Healthcare Management | [Travel Physical Therapist](https://carejobs.now/jobs/liberty-healthcare-management/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, NC |  | Oct 29 |
+| Sevita | [Rehabilitation Physical Therapist](https://carejobs.now/jobs/sevita/rehabilitation-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $50.00/hour - $60.00 per hour | Dec 1 |
+| CORA Physical Therapy | [Physical Therapist - Chapel Hill, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-chapel-hill-nc?utm_source=github&utm_medium=therapy-jobs-list) | Chapel Hill, NC |  | Nov 7 |
 
 ## Physical therapist assistants
 
-**256 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.72 and $36.50, with $33.38 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
+**256 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.72 and $36.50, with $33.38 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -81,7 +81,6 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 | UnitedHealth Group | [PTA Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC |  | Nov 24 |
 | UnitedHealth Group | [PTA Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, NC | $26.60 - $39.90 hourly | Oct 12 |
 | CORA Physical Therapy | [Physical Therapist Assistant - Greenville, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-greenville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, NC |  | Nov 4 |
-| CORA Physical Therapy | [Physical Therapist Assistant - Apex, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-apex-nc?utm_source=github&utm_medium=therapy-jobs-list) | Apex, NC |  | Nov 18 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mount Olive and High Point, NC |  | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville and High Point, NC | $1,157-$1,900/wk | Jan 1 |
 | Prime Healthcare Staffing | [Travel PTA - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Kannapolis and Fayetteville, NC | $1,229-$2,025/wk | Jan 1 |
@@ -240,8 +239,6 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 | Advocate Health | [Speech Language Pathologist - Outpatient, Atrium Health University, Full-time](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-outpatient-atrium-health-university-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Jul 23 |
 | Advocate Health | [Pediatric Speech Language Pathologist – Atrium Health Outpatient At Home Therapy, Charlotte](https://carejobs.now/jobs/advocate-health/pediatric-speech-language-pathologist-atrium-health-outpatient-at-home-therapy-charlotte?utm_source=github&utm_medium=therapy-jobs-list) | Huntersville, NC | $33.05-$49.6/hr | Jul 8 |
 | Advocate Health | [Speech Language Pathologist - Therapy Float Team](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-therapy-float-team?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Jul 2 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Frye Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-frye-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hickory, NC |  | Dec 14 |
-| BrightSpring Health Services | [Speech Language Pathologist / PRN](https://carejobs.now/jobs/brightspring-health-services/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Mount, Statesville and 1 more, NC | $53-$58/hr | Nov 12 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Raleigh, NC | $12-$25.51/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Asheville and Mount Olive, NC |  | Jan 1 |
 | Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mount Olive, NC | $2,144-$3,116/wk | Jan 1 |
@@ -279,4 +276,6 @@ Jump to: [Physical therapists](#physical-therapists) (579), [Physical therapist 
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Asheville, NC](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-asheville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Asheville, NC | $1674/wk | Dec 27 |
 | CompHealth | [Speech Language Pathologist Is Wanted for Traveling Help - Asheville, NC](https://carejobs.now/jobs/comphealth/speech-language-pathologist-is-wanted-for-traveling-help-asheville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Asheville, NC | $1596-$1868/wk | Dec 25 |
 | Ignite Medical Resorts | [Speech Language Pathologist PRN](https://carejobs.now/jobs/ignite-medical-resorts/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Shelby, NC | $45-$55/hr | Dec 24 |
+| Limitlessli | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/limitlessli/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Holly Springs, NC |  | Dec 24 |
+| Cross Country Healthcare | [Travel Speech Language Pathologist ACUTE - Tarboro, NC](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-acute-tarboro-nc?utm_source=github&utm_medium=therapy-jobs-list) | Tarboro, NC | $2290/wk | Dec 23 |
 

@@ -11,18 +11,16 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Davenport](../cities/davenport-ia.md) (20), [Cedar Rapids](../cities/cedar-rapids-ia.md) (16), [Dubuque](../cities/dubuque-ia.md) (15), [Iowa City](../cities/iowa-city-ia.md) (13), [Ottumwa](../cities/ottumwa-ia.md) (11), [Sioux City](../cities/sioux-city-ia.md) (11), [Des Moines](../cities/des-moines-ia.md) (10), [West Burlington](../cities/west-burlington-ia.md) (10), [Ames](../cities/ames-ia.md) (6), [Coralville](../cities/coralville-ia.md) (6), [Fort Dodge](../cities/fort-dodge-ia.md) (6), [Algona](../cities/algona-ia.md) (5), [New Hampton](../cities/new-hampton-ia.md) (5), [Sac City](../cities/sac-city-ia.md) (5)
+By city: [Davenport](../cities/davenport-ia.md) (20), [Dubuque](../cities/dubuque-ia.md) (15), [Cedar Rapids](../cities/cedar-rapids-ia.md) (14), [Iowa City](../cities/iowa-city-ia.md) (13), [Sioux City](../cities/sioux-city-ia.md) (11), [Des Moines](../cities/des-moines-ia.md) (10), [West Burlington](../cities/west-burlington-ia.md) (10), [Ottumwa](../cities/ottumwa-ia.md) (9), [Ames](../cities/ames-ia.md) (6), [Coralville](../cities/coralville-ia.md) (6), [Fort Dodge](../cities/fort-dodge-ia.md) (6), [Algona](../cities/algona-ia.md) (5), [New Hampton](../cities/new-hampton-ia.md) (5), [Sac City](../cities/sac-city-ia.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (230), [Physical therapist assistants](#physical-therapist-assistants) (97), [Occupational therapists](#occupational-therapists) (103), [Occupational therapy assistants](#occupational-therapy-assistants) (46), [Speech-language pathologists](#speech-language-pathologists) (101)
 
 ## Physical therapists
 
-**230 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.13 and $49.75, with $47.69 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**230 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.13 and $49.75, with $47.69 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT), Lifepoint Rehabilitation at Mercy Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-mercy-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Oct 21 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Ottumwa Regional Health Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-ottumwa-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA |  | Jun 24, 2025 |
 | LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Nov 6 |
 | AHS Staffing | [CWHH-Physical Therapist](https://carejobs.now/jobs/ahs-staffing/cwhh-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Urbandale, IA | $41.35/hr | Jan 1 |
 | AHS Staffing | [LPNT HCS (Knight) - Travel: Physical Therapist (PT) - Mercy Med Ctr Cedar Rapids - Cedar Rapids, IA](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-knight-travel-physical-therapist-pt-mercy-med-ctr-cedar-rapids-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $20.85/hr | Jan 1 |
@@ -114,16 +112,14 @@ Jump to: [Physical therapists](#physical-therapists) (230), [Physical therapist 
 
 ## Occupational therapists
 
-**103 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.67 and $45.00, with $44.47 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**103 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.67 and $45.00, with $44.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 30 |
-| LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at Mercy Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-mercy-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Jul 8 |
-| LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at Ottumwa Regional Health Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-ottumwa-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Ottumwa, IA |  | Feb 26, 2026 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids and Ottumwa, IA |  | Jan 1 |
 | Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Dec 31 |
 | AHS Staffing | [Travel Occupational Therapist - SNF](https://carejobs.now/jobs/ahs-staffing/travel-occupational-therapist-snf?utm_source=github&utm_medium=therapy-jobs-list) | Iowa Falls, IA |  | Dec 30 |
+| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Davenport, IA |  | Dec 30 |
 | Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA |  | Dec 30 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Cedar Rapids, IA](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Rapids, IA | $2307/wk | Dec 30 |
 | LifePoint Health | [Occupational Therapist (OT) PRN, Inpatient Rehabilitation](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-prn-inpatient-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Coralville, IA |  | Dec 29 |

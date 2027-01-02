@@ -5,7 +5,7 @@ description: "Open therapy jobs at Lucid Staffing Solutions, with the pay each p
 
 # Lucid Staffing Solutions: therapy jobs (2027)
 
-**46 open therapy jobs at Lucid Staffing Solutions on this list. Updated Jan 1, 2027.** [Lucid Staffing Solutions on CareJobs.Now](https://carejobs.now/employers/lucid-staffing-solutions?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**45 open therapy jobs at Lucid Staffing Solutions on this list. Updated Jan 1, 2027.** [Lucid Staffing Solutions on CareJobs.Now](https://carejobs.now/employers/lucid-staffing-solutions?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -24,7 +24,6 @@ description: "Open therapy jobs at Lucid Staffing Solutions, with the pay each p
 | [Travel Physical Therapist (PT): General - Madison, MS](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-general-madison-ms?utm_source=github&utm_medium=therapy-jobs-list) | Madison, MS | $2378.20/week | Dec 31 |
 | [Travel Physical Therapist (PT): General - Oklahoma City, OK](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-general-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2646.60/week | Dec 31 |
 | [Travel Physical Therapist (PT): Home Health/Hospice - Littleton, NH](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-home-health-hospice-littleton-nh?utm_source=github&utm_medium=therapy-jobs-list) | Littleton, NH | $2994.00/week | Dec 31 |
-| [Travel Physical Therapist (PT): Home Health/Hospice - Woodland, CA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-home-health-hospice-woodland-ca?utm_source=github&utm_medium=therapy-jobs-list) | Woodland, CA | $2643.60/week | Dec 31 |
 | [Travel Physical Therapist (PT): Outpatient Rehab - Peterborough, NH](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-outpatient-rehab-peterborough-nh?utm_source=github&utm_medium=therapy-jobs-list) | Peterborough, NH | $2435.20/week | Dec 31 |
 | [Travel Physical Therapist (PT): Outpatient Rehab - Saint Ignace, MI](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-outpatient-rehab-saint-ignace-mi?utm_source=github&utm_medium=therapy-jobs-list) | St. Ignace, MI | $2664.00/week | Dec 31 |
 | [Travel Physical Therapist (PT): Outpatient Rehab - San Antonio, TX](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-outpatient-rehab-san-antonio-tx?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $2403.80/week | Dec 31 |

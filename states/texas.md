@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Texas (2027)"
-description: "3,313 open therapy jobs in Texas, at UnitedHealth Group, AHS Staffing, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "3,313 open therapy jobs in Texas, at UnitedHealth Group, AHS Staffing, Prime Healthcare Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Texas (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Dallas](../cities/dallas-tx.md) (25), [San Antonio](../cities/san-antonio-tx.md) (20), [Fort Worth](../cities/fort-worth-tx.md) (15), [Hamlin](../cities/hamlin-tx.md) (14), [Houston](../cities/houston-tx.md) (11), [Austin](../cities/austin-tx.md) (8), [Arlington](../cities/arlington-tx.md) (7), [Temple](../cities/temple-tx.md) (7), [Navasota](../cities/navasota-tx.md) (6), [Palestine](../cities/palestine-tx.md) (6), [Ranger](../cities/ranger-tx.md) (6), [Brownwood](../cities/brownwood-tx.md) (5), [Bryan](../cities/bryan-tx.md) (5), [Caldwell](../cities/caldwell-tx.md) (5), [Corpus Christi](../cities/corpus-christi-tx.md) (5), [Longview](../cities/longview-tx.md) (5), [Lufkin](../cities/lufkin-tx.md) (5), [Webster](../cities/webster-tx.md) (5)
+By city: [Dallas](../cities/dallas-tx.md) (26), [San Antonio](../cities/san-antonio-tx.md) (20), [Fort Worth](../cities/fort-worth-tx.md) (15), [Hamlin](../cities/hamlin-tx.md) (14), [Houston](../cities/houston-tx.md) (11), [Austin](../cities/austin-tx.md) (8), [Arlington](../cities/arlington-tx.md) (7), [Temple](../cities/temple-tx.md) (7), [Navasota](../cities/navasota-tx.md) (6), [Palestine](../cities/palestine-tx.md) (6), [Ranger](../cities/ranger-tx.md) (6), [Brownwood](../cities/brownwood-tx.md) (5), [Bryan](../cities/bryan-tx.md) (5), [Caldwell](../cities/caldwell-tx.md) (5), [Corpus Christi](../cities/corpus-christi-tx.md) (5), [El Paso](../cities/el-paso-tx.md) (5), [Longview](../cities/longview-tx.md) (5), [Lufkin](../cities/lufkin-tx.md) (5), [Plano](../cities/plano-tx.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapist assistants](#physical-therapist-assistants) (634), [Occupational therapists](#occupational-therapists) (598), [Occupational therapy assistants](#occupational-therapy-assistants) (377), [Speech-language pathologists](#speech-language-pathologists) (609)
 
@@ -32,14 +32,11 @@ Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapis
 | University Health System - San Antonio | [Physical Therapist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $45-$64/hr | Nov 12 |
 | University Health System - San Antonio | [Physical Therapist](https://carejobs.now/jobs/university-health-system-san-antonio/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $39-$60/hr | Jun 9 |
 | VitalCaring | [Physical Therapist - Home Health - FT](https://carejobs.now/jobs/vitalcaring/physical-therapist-home-health-ft?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, TX |  | Apr 9 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kindred Hospital - Houston Medical Center Acute Rehab Unit (ARU)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kindred-hospital-houston-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Houston, TX |  | Nov 30 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kindred Hospital - Clear Lake](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kindred-hospital-clear-lake?utm_source=github&utm_medium=therapy-jobs-list) | Webster, TX |  | May 11 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Paris Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-paris-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Paris, TX |  | Jun 19, 2025 |
 | VitalCaring | [Physical Therapist, PT - Home Health - FT](https://carejobs.now/jobs/vitalcaring/physical-therapist-pt-home-health-ft?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, Fort Worth and 1 more, TX |  | Dec 10 |
 | VitalCaring | [Physical Therapist, Home Health](https://carejobs.now/jobs/vitalcaring/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sulphur Springs, TX |  | Oct 2 |
 | ARMStaffing | [Travel PT Physical Therapist - Dallas, TX - $1947 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-dallas-tx-1947-est-wkly-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX | $1947.5/wk | Dec 20 |
 | BenchMark Physical Therapy | [Physical Therapist National Traveler](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) | Wylie, TX |  | Dec 17, 2025 |
-| UTMB Health | [Physical Therapist or Senior PT - PCP Galveston – Outpatient Experience (Neuro Exp. Preferred)](https://carejobs.now/jobs/utmb-health/physical-therapist-or-senior-pt-pcp-galveston-outpatient-experience-neuro-exp-preferred?utm_source=github&utm_medium=therapy-jobs-list) | Galveston, TX |  | Dec 14 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wichita Falls, Prosper and 20 more, TX |  | Dec 30 |
 | AHS Staffing | [LPNT HCS (Cortes) - Travel: Physical Therapist (PT) - RSH Tarrant County Arlington - Arlington, TX](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-cortes-travel-physical-therapist-pt-rsh-tarrant-county-arlington-arlington-tx?utm_source=github&utm_medium=therapy-jobs-list) | Arlington, TX |  | Jan 1 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Terrell and Sherman, TX |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - 19315](https://carejobs.now/jobs/ahs-staffing/physical-therapist-19315?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, TX |  | Jan 1 |
@@ -69,6 +66,9 @@ Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapis
 | Upstream Rehabilitation | [Physical Therapist - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Southpark Meadows, TX | $75,000-$100,000/yr | Dec 31 |
 | Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, Plano and 2 more, TX |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Physical Therapist (PT): Outpatient Rehab - San Antonio, TX](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-outpatient-rehab-san-antonio-tx?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $2403.80/week | Dec 31 |
+| Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, Houston and 3 more, TX |  | Dec 31 |
+| Creative Solutions in Healthcare | [Physical Therapist - PRN](https://carejobs.now/jobs/creative-solutions-in-healthcare/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Richardson, El Paso and 21 more, TX |  | Dec 31 |
+| The Plaza at Richardson | [Physical Therapist - PRN](https://carejobs.now/jobs/the-plaza-at-richardson/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Richardson, TX |  | Dec 31 |
 
 ## Physical therapist assistants
 
@@ -140,10 +140,9 @@ Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapis
 | University Health System - San Antonio | [Occupational Therapist](https://carejobs.now/jobs/university-health-system-san-antonio/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $37-$58/hr | Jul 6 |
 | UnitedHealth Group | [Occupational Therapist - Bonus Available](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Weatherford, TX |  | Jun 25 |
 | UnitedHealth Group | [Occupational Therapist - Lufkin TX](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-lufkin-tx?utm_source=github&utm_medium=therapy-jobs-list) | Lufkin, TX |  | Jun 9 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at St. Luke's Hospital-Brazosport](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-st-luke-s-hospital-brazosport?utm_source=github&utm_medium=therapy-jobs-list) | Lake Jackson, TX |  | Oct 7 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred Hospital - San Antonio Central](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred-hospital-san-antonio-central?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX |  | Jun 26 |
 | VitalCaring | [Occupational Therapist (OT) - Home Health - Full Time](https://carejobs.now/jobs/vitalcaring/occupational-therapist-ot-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Madisonville, TX |  | Aug 17 |
 | LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred Hospital Tarrant County-Fort Worth Southwest](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred-hospital-tarrant-county?utm_source=github&utm_medium=therapy-jobs-list) | Arlington, TX |  | Jul 9 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Plano, Sugar Land and 22 more, TX |  | Oct 21 |
 | AHS Staffing | [Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lufkin, TX | $18-$36.45/hr | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ranger, TX | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, Brownwood and 2 more, TX |  | Jan 1 |
@@ -178,6 +177,7 @@ Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapis
 | Talking Tadpoles | [Occupational Therapist](https://carejobs.now/jobs/talking-tadpoles/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, TX |  | Dec 30 |
 | Talking Tadpoles | [Pediatric Occupational Therapist - outpatient](https://carejobs.now/jobs/talking-tadpoles/pediatric-occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Arlington, TX |  | Dec 30 |
 | AHS Staffing | [Occupational Therapist I OT I FT I Traveler-Days](https://carejobs.now/jobs/ahs-staffing/occupational-therapist-i-ot-i-ft-i-traveler-days?utm_source=github&utm_medium=therapy-jobs-list) | Pampa, TX | $21.07/hr | Dec 30 |
+| AHS Staffing | [Travel Occupational Therapist - Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/travel-occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Angelo, TX | $2,593-$2,626/wk | Dec 30 |
 
 ## Occupational therapy assistants
 
@@ -230,7 +230,7 @@ Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapis
 
 ## Speech-language pathologists
 
-**609 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.00 and $60.00, with $50.50 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
+**609 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.00 and $60.00, with $50.50 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -241,6 +241,7 @@ Jump to: [Physical therapists](#physical-therapists) (1,095), [Physical therapis
 | University Health System - San Antonio | [NICU Speech Pathologist](https://carejobs.now/jobs/university-health-system-san-antonio/nicu-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX | $37-$54/hr | Jul 13 |
 | VitalCaring | [Speech Therapist, SLP - Home Health - FT](https://carejobs.now/jobs/vitalcaring/speech-therapist-slp-home-health-ft?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, TX |  | Aug 3 |
 | Elara Caring | [PRN SLP Home Health](https://carejobs.now/jobs/elara-caring/prn-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX |  | Dec 23 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, Conroe and 13 more, TX |  | Oct 21 |
 | White Glove Placement | [Speech Therapist - Giddings, TX](https://carejobs.now/jobs/white-glove-placement/speech-therapist-giddings-tx?utm_source=github&utm_medium=therapy-jobs-list) | Giddings, TX | $2466-$2541/wk | Jan 1 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, Temple and 2 more, TX | $12-$25.51/hr | Jan 1 |
 | AHS Staffing | [Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Hearne and Bryan, TX | $18-$36.40/hr | Jan 1 |

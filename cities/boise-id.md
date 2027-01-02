@@ -13,6 +13,7 @@ description: "36 open therapy jobs in Boise, Idaho, with the pay each posting st
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $1,707-$2,916/wk | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | THP Healthcare Staffing | [Travel Speech Therapy - Speech Language Pathologist (SLP)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-speech-therapy-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | $1,870-$2,610/wk | Jan 1 |
@@ -20,7 +21,6 @@ description: "36 open therapy jobs in Boise, Idaho, with the pay each posting st
 | Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Therapeutic Associates Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/therapeutic-associates-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Malone Healthcare | [Speech Language Pathologist - Therapist - Boise, ID](https://carejobs.now/jobs/malone-healthcare/speech-language-pathologist-therapist-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | $2,199.51/week | Dec 30 |
 | Trustaff | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/trustaff/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | $1,672-$4,056/wk | Dec 30 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |

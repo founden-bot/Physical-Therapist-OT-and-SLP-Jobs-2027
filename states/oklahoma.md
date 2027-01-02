@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (69), [Ada](../cities/ada-ok.md) (25), [Tulsa](../cities/tulsa-ok.md) (20), [Waurika](../cities/waurika-ok.md) (15), [Lawton](../cities/lawton-ok.md) (14), [Ardmore](../cities/ardmore-ok.md) (11), [Muskogee](../cities/muskogee-ok.md) (9), [Duncan](../cities/duncan-ok.md) (8), [Owasso](../cities/owasso-ok.md) (8), [Bartlesville](../cities/bartlesville-ok.md) (7), [Shawnee](../cities/shawnee-ok.md) (6), [Broken Arrow](../cities/broken-arrow-ok.md) (5), [Norman](../cities/norman-ok.md) (5)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (70), [Ada](../cities/ada-ok.md) (24), [Tulsa](../cities/tulsa-ok.md) (20), [Waurika](../cities/waurika-ok.md) (15), [Lawton](../cities/lawton-ok.md) (14), [Ardmore](../cities/ardmore-ok.md) (11), [Duncan](../cities/duncan-ok.md) (8), [Muskogee](../cities/muskogee-ok.md) (8), [Owasso](../cities/owasso-ok.md) (8), [Bartlesville](../cities/bartlesville-ok.md) (7), [Shawnee](../cities/shawnee-ok.md) (6), [Broken Arrow](../cities/broken-arrow-ok.md) (5), [Norman](../cities/norman-ok.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (229), [Physical therapist assistants](#physical-therapist-assistants) (158), [Occupational therapists](#occupational-therapists) (148), [Occupational therapy assistants](#occupational-therapy-assistants) (62), [Speech-language pathologists](#speech-language-pathologists) (104)
 
@@ -123,7 +123,7 @@ Jump to: [Physical therapists](#physical-therapists) (229), [Physical therapist 
 
 ## Occupational therapists
 
-**148 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.22 and $57.00, with $54.41 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**148 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.22 and $57.00, with $54.41 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -133,6 +133,7 @@ Jump to: [Physical therapists](#physical-therapists) (229), [Physical therapist 
 | Mercy | [Acute Therapy - Occupational Therapist (Flex)](https://carejobs.now/jobs/mercy/acute-therapy-occupational-therapist-flex?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 21 |
 | Mercy | [Occupational Therapist - Full Time Acute Care Sign On](https://carejobs.now/jobs/mercy/occupational-therapist-full-time-acute-care-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Sep 21 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bartlesville, Oklahoma City and 1 more, OK |  | Dec 28 |
+| OneStaff Medical | [Travel Occupational Therapist - Oklahoma City, OK](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $2,174-$2,822/wk | Dec 23 |
 | AHS Staffing | [Therapy/Rehabilitation - OT Inpatient Rehab @ Duncan Regional Hospital](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-ot-inpatient-rehab-duncan-regional-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Duncan, OK | $27.04/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waurika, Oklahoma City and 3 more, OK |  | Jan 1 |
 | Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1,185-$2,859/wk | Jan 1 |
@@ -223,15 +224,13 @@ Jump to: [Physical therapists](#physical-therapists) (229), [Physical therapist 
 
 ## Speech-language pathologists
 
-**104 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.25 and $58.50, with $50.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**104 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.25 and $58.50, with $50.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Speech Therapist (Part-time) Ardmore, OK](https://carejobs.now/jobs/mercy/speech-therapist-part-time-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Dec 2 |
 | Mercy | [Speech Therapist (PRN) Ardmore](https://carejobs.now/jobs/mercy/speech-therapist-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Aug 4 |
 | UnitedHealth Group | [Speech Therapist Per Diem](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Ponca City, OK |  | Dec 23 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Mercy Hospital Ada](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-mercy-hospital-ada?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK |  | Nov 19 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Cornerstone Specialty Hospitals](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-cornerstone-specialty-hospitals?utm_source=github&utm_medium=therapy-jobs-list) | Muskogee, OK |  | Nov 11 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK |  | Jan 1 |
 | Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $2,144-$3,116/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Ada, OK | $1,707-$2,916/wk | Jan 1 |

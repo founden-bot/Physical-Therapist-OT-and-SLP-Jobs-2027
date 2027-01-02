@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Pennsylvania (2027)"
-description: "1,676 open therapy jobs in Pennsylvania, at Jefferson Health, UnitedHealth Group, Ivy Rehab and others, with the pay each posting states. Updated every day."
+description: "1,676 open therapy jobs in Pennsylvania, at Jefferson Health, Ivy Rehab, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Pennsylvania (2027)
@@ -11,22 +11,20 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Lancaster](../cities/lancaster-pa.md) (13), [Allentown](../cities/allentown-pa.md) (9), [Wyncote](../cities/wyncote-pa.md) (7), [Carlisle](../cities/carlisle-pa.md) (5), [Easton](../cities/easton-pa.md) (5), [Mechanicsburg](../cities/mechanicsburg-pa.md) (5), [Pittsburgh](../cities/pittsburgh-pa.md) (5), [Roslyn](../cities/roslyn-pa.md) (5), [York](../cities/york-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (25), [Lancaster](../cities/lancaster-pa.md) (13), [Allentown](../cities/allentown-pa.md) (9), [Wyncote](../cities/wyncote-pa.md) (7), [Pittsburgh](../cities/pittsburgh-pa.md) (6), [Carlisle](../cities/carlisle-pa.md) (5), [Easton](../cities/easton-pa.md) (5), [Mechanicsburg](../cities/mechanicsburg-pa.md) (5), [Roslyn](../cities/roslyn-pa.md) (5), [York](../cities/york-pa.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (810), [Physical therapist assistants](#physical-therapist-assistants) (249), [Occupational therapists](#occupational-therapists) (258), [Occupational therapy assistants](#occupational-therapy-assistants) (133), [Speech-language pathologists](#speech-language-pathologists) (226)
 
 ## Physical therapists
 
-**810 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.42 and $55.00, with $49.00 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/pennsylvania?utm_source=github&utm_medium=therapy-jobs-list).
+**810 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.42 and $55.00, with $49.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/pennsylvania?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | State College, PA |  | Dec 31 |
-| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Williamsport, Palmerton and 11 more, PA |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist (York County/Dover Area)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-york-county-dover-area?utm_source=github&utm_medium=therapy-jobs-list) | Lancaster, PA | $85,120 - $127,680/year | Nov 6 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kindred Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kindred-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, PA |  | Dec 28 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Conemaugh Memorial Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-conemaugh-memorial-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Johnstown, PA |  | Dec 7 |
-| UnitedHealth Group | [Physical Therapist, Mifflin County](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-mifflin-county?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, Huntingdon and 1 more, PA | $80,864 - $121,296/year | Nov 20 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sewickley, Pittsburgh and 10 more, PA |  | Dec 30 |
+| Trinity Rehab | [Physical Therapist](https://carejobs.now/jobs/trinity-rehab/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dresher, Newtown and 1 more, PA | $85,000-$130,000/yr | Oct 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Carlisle, Shippensburg and 1 more, PA | $36.83-$85.35/hr | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, Dallastown and 4 more, PA |  | Jan 1 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Selinsgrove, Lewistown and 1 more, PA |  | Jan 1 |
@@ -118,14 +116,13 @@ Jump to: [Physical therapists](#physical-therapists) (810), [Physical therapist 
 
 ## Occupational therapists
 
-**258 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.59 and $55.00, with $47.02 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/pennsylvania?utm_source=github&utm_medium=therapy-jobs-list).
+**258 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.59 and $55.00, with $47.02 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/pennsylvania?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ebensburg, Bedford and 1 more, PA |  | Dec 28 |
 | UnitedHealth Group | [Home Health Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/home-health-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Williamsport, PA |  | Dec 22 |
 | UnitedHealth Group | [Occupational Therapist - $7,500 Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-7-500-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Hermitage and Meyersdale, PA | $36.54-$65.77/hr | Sep 8 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Conemaugh Memorial Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-conemaugh-memorial-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Meyersdale, PA |  | Apr 23 |
 | Allegheny Health Network | [Occupational Therapist - Casual - Erie, PA](https://carejobs.now/jobs/allegheny-health-network/occupational-therapist-casual-erie-pa?utm_source=github&utm_medium=therapy-jobs-list) | Erie, PA |  | Dec 31 |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Bloomsburg and Sunbury, PA |  | Dec 31 |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Chambersburg, PA |  | Dec 31 |
@@ -215,12 +212,11 @@ Jump to: [Physical therapists](#physical-therapists) (810), [Physical therapist 
 
 ## Speech-language pathologists
 
-**226 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.55 and $61.25, with $52.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/pennsylvania?utm_source=github&utm_medium=therapy-jobs-list).
+**226 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.55 and $61.25, with $52.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/pennsylvania?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Therapist](https://carejobs.now/jobs/unitedhealth-group/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | State College, PA |  | Oct 14 |
-| LifePoint Health | [Speech Language Pathologist (SLP)-FT-Lifepoint Rehabilitation at Guthrie Towanda](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-ft-lifepoint-rehabilitation-at-guthrie-towanda?utm_source=github&utm_medium=therapy-jobs-list) | Towanda, PA |  | Oct 13 |
 | Care Options for Kids | [School-Based Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/care-options-for-kids/school-based-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Drexel Hill, Palmyra and 1 more, PA | $47-$60/hr | Dec 22 |
 | St. Luke's University Health Network | [Speech Language Pathologist- Per Diem, Acute Care](https://carejobs.now/jobs/st-lukes-university-health-network/speech-language-pathologist-per-diem-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Quakertown, PA |  | Jan 1 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Laporte, PA | $12-$25.51/hr | Jan 1 |

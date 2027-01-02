@@ -38,6 +38,7 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/aus
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/avon-ct.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/avondale-az.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/baker-city-or.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bakersfield-ca.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/baltimore-md.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bangor-me.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/barre-vt.html
@@ -56,7 +57,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bel
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/belmont-nc.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/belton-mo.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bemidji-mn.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bend-or.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bennington-vt.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bentonville-ar.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bethel-ak.html
@@ -74,10 +74,10 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bos
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/boulder-city-nv.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bowie-md.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bowling-green-ky.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bradenton-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/brandon-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/brattleboro-vt.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/brighton-co.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bristol-va.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/brockton-ma.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/broken-arrow-ok.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/bronx-ny.html
@@ -139,7 +139,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/col
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/columbus-oh.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/concord-ma.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/concord-nh.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/conway-sc.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/cookeville-tn.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/cooperstown-ny.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/coralville-ia.html
@@ -181,6 +180,8 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/eas
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/easton-pa.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/eatontown-nj.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/eau-claire-wi.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/edgewood-ky.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/el-paso-tx.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/elba-al.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/elizabethtown-ky.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/elkins-wv.html
@@ -225,10 +226,10 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/gar
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/gastonia-nc.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/geneva-oh.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/georgetown-de.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/germantown-tn.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/gilbert-az.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/gillette-wy.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/glen-burnie-md.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/glendale-az.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/glendive-mt.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/glenville-wv.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/gloucester-va.html
@@ -320,7 +321,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/laf
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lake-charles-la.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lake-city-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lake-city-tn.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lake-havasu-city-az.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lakeland-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lancaster-pa.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/lancaster-sc.html
@@ -494,9 +494,9 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/pig
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/pittsburgh-pa.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/pittsfield-ma.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/pittsfield-me.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/plano-tx.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/plymouth-ma.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/pocatello-id.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/port-charlotte-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/port-st-lucie-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/port-townsend-wa.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/portage-in.html
@@ -533,7 +533,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/roc
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rock-springs-wy.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rockford-il.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rocky-hill-ct.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rocky-mount-va.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rogers-ar.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rome-ga.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/rome-ny.html
@@ -550,7 +549,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/sal
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/salt-lake-city-ut.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/san-antonio-tx.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/san-diego-ca.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/san-leandro-ca.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/santa-clara-ca.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/santa-fe-nm.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/santa-maria-ca.html
@@ -616,6 +614,7 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/tao
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/tempe-az.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/temple-tx.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/terre-haute-in.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/the-dalles-or.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/thermopolis-wy.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/thomasville-ga.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/thornton-co.html
@@ -660,8 +659,8 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/wau
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/waycross-ga.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/webster-ma.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/webster-sd.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/webster-tx.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/wenatchee-wa.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/wesley-chapel-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/west-burlington-ia.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/west-liberty-ky.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/west-memphis-ar.html
@@ -685,7 +684,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/win
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/winston-salem-nc.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/winter-haven-fl.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/woodburn-or.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/woodland-ca.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/woonsocket-ri.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/worcester-ma.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/cities/worland-wy.html
@@ -813,7 +811,6 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/intermountain-health.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/ivy-rehab.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/jefferson-health.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/johns-hopkins-medicine.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/key-rehabilitation.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/kidscare-home-health.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/kootenai-health.html
@@ -822,11 +819,11 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/liberty-healthcare-management.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/life-care-centers-of-america.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/lifepoint-health.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/limitlessli.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/lucid-staffing-solutions.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/malone-healthcare.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/mass-general-brigham.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/medstar-health.html
-https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/memorial-healthcare-system.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/mercy.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/methodist-le-bonheur-healthcare.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/monument-health.html
@@ -838,6 +835,7 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/nurse-next-door-coeur-dalene-id.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/ochsner-health.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/ohana-pacific-health.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/onestaff-medical.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/optimal-care-evergreen.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/ovation-rehabilitation-services.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/pacs-group.html
@@ -867,6 +865,7 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/sevita.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/sigma-health-rehab.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/skyline-med-staff.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/spear-physical-therapy.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/spg-therapy-education.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/ssm-health.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/stadium-place-nursing-and-rehab-center.html
@@ -880,6 +879,7 @@ https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/tlc-nursing-associates.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/topaz-fiscal-services.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/trinity-health.html
+https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/trinity-rehab.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/trs-healthcare.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/trustaff.html
 https://founden-bot.github.io/Physical-Therapist-OT-and-SLP-Jobs-2027/employers/uab-medicine.html

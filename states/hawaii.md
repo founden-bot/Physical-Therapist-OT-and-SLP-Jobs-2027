@@ -68,6 +68,8 @@ Jump to: [Physical therapists](#physical-therapists) (66), [Physical therapist a
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $27.89-$46.33/hr | Oct 20 |
+| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | May 11 |
 | Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 31 |
 | Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Moanalua](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-moanalua?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 30 |
 | Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Aina Haina](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-aina-haina?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 29 |
@@ -82,10 +84,8 @@ Jump to: [Physical therapists](#physical-therapists) (66), [Physical therapist a
 | Kaiser Permanente | [Physical Therapist Assistant](https://carejobs.now/jobs/kaiser-permanente/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $25.09-$32.47/hr | Nov 20 |
 | Adventist Health | [Physical Therapist Assistant (Outpatient), Full-time, Day shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | Nov 17 |
 | Genesis HealthCare | [PT Assistant](https://carejobs.now/jobs/genesis-healthcare/pt-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $25-$55/hr | Nov 9 |
-| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $27.89-$46.33/hr | Oct 20 |
 | REHAB Hospital of the Pacific | [\*Physical Therapist Assistant - Inpatient (Regular Full/Part-Time and Call-In)](https://carejobs.now/jobs/rehab-hospital-of-the-pacific/physical-therapist-assistant-inpatient-regular-full-part-time-and-call-in?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $30.16 per hour | Oct 19 |
 | REHAB Hospital of the Pacific | [\*PHYSICAL THERAPIST ASSISTANT (Outpatient Nuuanu - Full/Part-Time and Call-In)](https://carejobs.now/jobs/rehab-hospital-of-the-pacific/physical-therapist-assistant-outpatient-nuuanu-full-part-time-and-call-in?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $30.16 per hour | Oct 19 |
-| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | May 11 |
 | Hale Ho Aloha Nursing Home | [Physical Therapist Assistant](https://carejobs.now/jobs/hale-ho-aloha-nursing-home/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $29-$32/hr | Mar 31 |
 
 ## Occupational therapists

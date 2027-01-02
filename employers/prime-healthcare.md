@@ -14,7 +14,7 @@ description: "Open therapy jobs at Prime Healthcare, with the pay each posting s
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Occupational Therapist](https://carejobs.now/jobs/prime-healthcare/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Woonsocket, RI |  | Dec 16 |
-| [Speech Therapist](https://carejobs.now/jobs/prime-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Riverdale, GA |  | Dec 16 |
+| [Speech Therapist](https://carejobs.now/jobs/prime-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Chicago, Elgin and 1 more, IL |  | Dec 16 |
 | [Physical Therapist](https://carejobs.now/jobs/prime-healthcare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV |  | Dec 15 |
 | [Speech Pathology](https://carejobs.now/jobs/prime-healthcare/speech-pathology?utm_source=github&utm_medium=therapy-jobs-list) | Denville Township, NJ |  | Dec 15 |
 | [Physical Therapy Assistant](https://carejobs.now/jobs/prime-healthcare/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Kansas City, KS |  | Dec 12 |

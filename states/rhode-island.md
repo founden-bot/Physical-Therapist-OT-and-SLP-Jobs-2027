@@ -11,20 +11,19 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (34), [Warwick](../cities/warwick-ri.md) (30), [North Providence](../cities/north-providence-ri.md) (17), [East Providence](../cities/east-providence-ri.md) (10), [Cranston](../cities/cranston-ri.md) (9), [Westerly](../cities/westerly-ri.md) (9), [Johnston](../cities/johnston-ri.md) (7), [Pawtucket](../cities/pawtucket-ri.md) (7), [Coventry](../cities/coventry-ri.md) (6), [Woonsocket](../cities/woonsocket-ri.md) (6), [Smithfield](../cities/smithfield-ri.md) (5)
+By city: [Providence](../cities/providence-ri.md) (34), [Warwick](../cities/warwick-ri.md) (29), [North Providence](../cities/north-providence-ri.md) (17), [East Providence](../cities/east-providence-ri.md) (10), [Cranston](../cities/cranston-ri.md) (9), [Westerly](../cities/westerly-ri.md) (9), [Johnston](../cities/johnston-ri.md) (7), [Pawtucket](../cities/pawtucket-ri.md) (7), [Coventry](../cities/coventry-ri.md) (6), [Woonsocket](../cities/woonsocket-ri.md) (6), [Smithfield](../cities/smithfield-ri.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (84), [Physical therapist assistants](#physical-therapist-assistants) (54), [Occupational therapists](#occupational-therapists) (28), [Occupational therapy assistants](#occupational-therapy-assistants) (16), [Speech-language pathologists](#speech-language-pathologists) (33)
 
 ## Physical therapists
 
-**84 open in Rhode Island. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.67 and $56.13, with $55.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**84 open in Rhode Island. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.67 and $56.13, with $55.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist, Prior OASIS Experience Require](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-prior-oasis-experience-require?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $89,376 - $134,064/year | Oct 23 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kent Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kent-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $39-$49/hr | Sep 10 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, Westerly and 2 more, RI | $1,529-$3,289/wk | Jan 1 |
 | Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | North Providence, RI |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Providence, RI | $1,711-$2,899/wk | Jan 1 |

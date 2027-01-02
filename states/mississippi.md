@@ -22,7 +22,6 @@ Jump to: [Physical therapists](#physical-therapists) (144), [Physical therapist 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kosciusko and Gulfport, MS |  | Dec 31 |
-| UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS |  | Dec 18 |
 | Baptist Memorial Health Care | [Therapist-Physical II - Outpatient](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-physical-ii-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Oxford, MS |  | Jul 31, 2025 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS |  | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jackson, MS |  | Jan 1 |
@@ -60,6 +59,7 @@ Jump to: [Physical therapists](#physical-therapists) (144), [Physical therapist 
 | BenchMark Physical Therapy | [Physical Therapist PRN](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ocean Springs, MS |  | Dec 22 |
 | North Mississippi Health Services | [Physical Therapist- Ortho](https://carejobs.now/jobs/north-mississippi-health-services/physical-therapist-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Tupelo, MS | $83,179.20 - $103,979.20/year | Dec 22 |
 | CHS (Community Health Systems) | [Physical Therapist - $10,000 Sign-On Bonus](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-10-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Vicksburg, MS |  | Dec 18 |
+| UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, MS |  | Dec 18 |
 | Reliant Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Holly Springs, Shelby and 7 more, MS |  | Dec 17 |
 | Select Medical | [Physical Therapist - Per Diem](https://carejobs.now/jobs/select-medical/physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Gulfport, MS |  | Dec 17 |
 

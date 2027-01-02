@@ -11,20 +11,19 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Keene](../cities/keene-nh.md) (19), [Manchester](../cities/manchester-nh.md) (19), [Portsmouth](../cities/portsmouth-nh.md) (19), [Lebanon](../cities/lebanon-nh.md) (16), [Laconia](../cities/laconia-nh.md) (14), [Nashua](../cities/nashua-nh.md) (14), [Bedford](../cities/bedford-nh.md) (13), [Claremont](../cities/claremont-nh.md) (12), [Littleton](../cities/littleton-nh.md) (12), [New London](../cities/new-london-nh.md) (10), [Milford](../cities/milford-nh.md) (8), [Concord](../cities/concord-nh.md) (6), [Peterborough](../cities/peterborough-nh.md) (6), [Winchester](../cities/winchester-nh.md) (6), [Derry](../cities/derry-nh.md) (5), [Rochester](../cities/rochester-nh.md) (5)
+By city: [Manchester](../cities/manchester-nh.md) (20), [Keene](../cities/keene-nh.md) (19), [Portsmouth](../cities/portsmouth-nh.md) (19), [Lebanon](../cities/lebanon-nh.md) (15), [Laconia](../cities/laconia-nh.md) (14), [Bedford](../cities/bedford-nh.md) (13), [Nashua](../cities/nashua-nh.md) (13), [Claremont](../cities/claremont-nh.md) (12), [Littleton](../cities/littleton-nh.md) (12), [New London](../cities/new-london-nh.md) (10), [Milford](../cities/milford-nh.md) (8), [Concord](../cities/concord-nh.md) (6), [Peterborough](../cities/peterborough-nh.md) (6), [Winchester](../cities/winchester-nh.md) (6), [Derry](../cities/derry-nh.md) (5), [Rochester](../cities/rochester-nh.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (251), [Physical therapist assistants](#physical-therapist-assistants) (64), [Occupational therapists](#occupational-therapists) (77), [Occupational therapy assistants](#occupational-therapy-assistants) (24), [Speech-language pathologists](#speech-language-pathologists) (85)
 
 ## Physical therapists
 
-**251 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.88 and $55.00, with $45.92 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
+**251 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.88 and $55.00, with $45.92 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-hampshire?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, NH |  | Dec 31 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Physical Therapist - Manchester, NH](https://carejobs.now/jobs/epic-travel-staffing/travel-physical-therapist-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $2286-$2536/wk | Nov 27 |
 | CompHealth | [Traveling Job in NH for Physical Therapist - Hanover, NH](https://carejobs.now/jobs/comphealth/traveling-job-in-nh-for-physical-therapist-hanover-nh?utm_source=github&utm_medium=therapy-jobs-list) | Hanover, NH | $1898-$2179/wk | Sep 8 |
-| BAYADA Home Health Care | [Physical Therapist- Home Health](https://carejobs.now/jobs/bayada/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Bow, Windham and 1 more, NH |  | Dec 23 |
-| BAYADA Home Health Care | [Physical Therapist- New Grad PT - Home Health](https://carejobs.now/jobs/bayada/physical-therapist-new-grad-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Nashua and Lebanon, NH |  | Nov 27 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Claremont and Milford, NH |  | Jan 1 |
 | AHS Staffing | [PT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pt-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $18-$39.54/hr | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Peterborough, Littleton and 2 more, NH | $36.83-$85.35/hr | Jan 1 |
@@ -119,7 +118,6 @@ Jump to: [Physical therapists](#physical-therapists) (251), [Physical therapist 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Concord and Keene, NH |  | Dec 23 |
 | AHS Staffing | [OT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/ot-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $18-$36.63/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon and Laconia, NH |  | Jan 1 |
 | Amergis Healthcare Staffing | [Occupational Therapist (OT)](https://carejobs.now/jobs/amergis/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, NH |  | Jan 1 |
@@ -144,6 +142,7 @@ Jump to: [Physical therapists](#physical-therapists) (251), [Physical therapist 
 | Concord Hospital | [Occupational Therapist Inpatient / Per Diem / Day](https://carejobs.now/jobs/concord-hospital/occupational-therapist-inpatient-per-diem-day?utm_source=github&utm_medium=therapy-jobs-list) | Laconia and Franklin, NH |  | Dec 29 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Manchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-manchester-nh?utm_source=github&utm_medium=therapy-jobs-list) | Manchester, NH | $2413/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - North Haverhill, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-north-haverhill-nh?utm_source=github&utm_medium=therapy-jobs-list) | North Haverhill, NH | $2706/wk | Dec 23 |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Concord and Keene, NH |  | Dec 23 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Derry, NH |  | Dec 17 |
 | Covenant Health (New England) | [Occupational Therapist- Rehab- 20 Hours Weekly](https://carejobs.now/jobs/covenant-health-new-england/occupational-therapist-rehab-20-hours-weekly?utm_source=github&utm_medium=therapy-jobs-list) | Nashua, NH |  | Dec 17 |
 | BrightSpring Health Services | [Occupational Therapist / OT](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Keene, Concord and 1 more, NH |  | Dec 16 |

@@ -17,7 +17,7 @@ Jump to: [Physical therapists](#physical-therapists) (460), [Physical therapist 
 
 ## Physical therapists
 
-**460 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.50 and $52.50, with $50.02 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/indiana?utm_source=github&utm_medium=therapy-jobs-list).
+**460 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.50 and $52.50, with $50.02 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/indiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,6 +25,8 @@ Jump to: [Physical therapists](#physical-therapists) (460), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Richmond, IN |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist- Sign on Bonus $10,000](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus-10-000?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis, IN |  | Dec 7 |
 | LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at St. Catherine Rehab Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-st-catherine-rehab-center?utm_source=github&utm_medium=therapy-jobs-list) | East Chicago, IN |  | Sep 11 |
+| OneStaff Medical | [Travel Physical Therapist - Rensselaer, IN](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-rensselaer-in?utm_source=github&utm_medium=therapy-jobs-list) | Rensselaer, IN | $2399.05/wk | Apr 27 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newburgh, IN |  | Dec 30 |
 | AHS Staffing | [Physical Therapist - 26811](https://carejobs.now/jobs/ahs-staffing/physical-therapist-26811?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, IN | $22.37/hr | Jan 1 |
 | AHS Staffing | [Physical Therapist - 27268](https://carejobs.now/jobs/ahs-staffing/physical-therapist-27268?utm_source=github&utm_medium=therapy-jobs-list) | Valparaiso, IN |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - General](https://carejobs.now/jobs/ahs-staffing/physical-therapist-general?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, IN | $26.44-$36.88/hr | Jan 1 |
@@ -56,7 +58,6 @@ Jump to: [Physical therapists](#physical-therapists) (460), [Physical therapist 
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Evansville, IN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-evansville-in?utm_source=github&utm_medium=therapy-jobs-list) | Evansville, IN | $2,367-$2,527/wk | Dec 31 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Kokomo, IN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-kokomo-in?utm_source=github&utm_medium=therapy-jobs-list) | Kokomo, IN | $2367/wk | Dec 31 |
 | Ascension | [Outpatient Pediatric Physical Therapist](https://carejobs.now/jobs/ascension/outpatient-pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis, IN | $38.62-$56.48/hr | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newburgh, IN |  | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Physical Therapist](https://carejobs.now/jobs/health-carousel/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | East Chicago, IN | $2,257-$3,127/wk | Dec 30 |
 | Drayer Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lawrenceburg, IN |  | Dec 30 |
 | BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Fort Wayne, IN |  | Dec 30 |
@@ -114,7 +115,7 @@ Jump to: [Physical therapists](#physical-therapists) (460), [Physical therapist 
 
 ## Occupational therapists
 
-**245 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $53.00, with $50.75 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/indiana?utm_source=github&utm_medium=therapy-jobs-list).
+**245 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $53.00, with $50.75 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/indiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -124,7 +125,6 @@ Jump to: [Physical therapists](#physical-therapists) (460), [Physical therapist 
 | UnitedHealth Group | [Occupational Therapist -$10,000 Relocation Assistance](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-10-000-relocation-assistance?utm_source=github&utm_medium=therapy-jobs-list) | Wabash, IN | $36.54 to $54.81 per hour | Oct 1 |
 | UnitedHealth Group | [Occupational Therapist- Sign On Bonus $10,000](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-sign-on-bonus-10-000?utm_source=github&utm_medium=therapy-jobs-list) | Logansport and Rochester, IN |  | Dec 7 |
 | UnitedHealth Group | [Occupational Therapist- $7500 Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-7500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis, IN | $40.60 - $60.90 hourly | Aug 26 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at St Mary Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-st-mary-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hobart, IN |  | Oct 21 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Crown Point, IN |  | Jan 1 |
 | Amergis Healthcare Staffing | [Occupational Therapist (OT)](https://carejobs.now/jobs/amergis/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis and Portage, IN |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel OT - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Evansville, IN | $1,510-$2,607/wk | Jan 1 |

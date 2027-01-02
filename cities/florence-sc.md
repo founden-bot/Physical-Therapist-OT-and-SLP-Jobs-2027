@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Florence, SC (2027)"
-description: "36 open therapy jobs in Florence, South Carolina, with the pay each posting states. Updated every day."
+description: "37 open therapy jobs in Florence, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Florence, SC (2027)
 
-**36 open therapy jobs in Florence, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/south-carolina?utm_source=github&utm_medium=therapy-jobs-list).
+**37 open therapy jobs in Florence, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/south-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/south-carolina?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -29,6 +29,7 @@ description: "36 open therapy jobs in Florence, South Carolina, with the pay eac
 | ARMStaffing | [Travel OT Occupational Therapist - Florence, SC - $2119 Est. Wkly - Florence, SC](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-florence-sc-2119-est-wkly-florence-sc?utm_source=github&utm_medium=therapy-jobs-list) | $2119/wk | Dec 31 |
 | Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $57,600-$166,400/yr | Dec 31 |
+| PruittHealth | [Physical Therapist Home Health](https://carejobs.now/jobs/pruitthealth/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
 | Wellspring One | [Travel Allied: Occupational Therapist - Florence, SC](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-florence-sc?utm_source=github&utm_medium=therapy-jobs-list) | $2307/wk | Dec 31 |
 | Advantis Medical | [Travel Occupational Therapist - Florence, SC](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-florence-sc?utm_source=github&utm_medium=therapy-jobs-list) | $2175/wk | Dec 30 |

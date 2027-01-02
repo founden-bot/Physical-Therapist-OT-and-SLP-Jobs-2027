@@ -11,13 +11,13 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (32), [Vancouver](../cities/vancouver-wa.md) (21), [Everett](../cities/everett-wa.md) (15), [Tacoma](../cities/tacoma-wa.md) (14), [Yakima](../cities/yakima-wa.md) (14), [Montesano](../cities/montesano-wa.md) (13), [Longview](../cities/longview-wa.md) (11), [Moses Lake](../cities/moses-lake-wa.md) (10), [Kennewick](../cities/kennewick-wa.md) (9), [Centralia](../cities/centralia-wa.md) (8), [Federal Way](../cities/federal-way-wa.md) (8), [Pasco](../cities/pasco-wa.md) (8), [Aberdeen](../cities/aberdeen-wa.md) (7), [Puyallup](../cities/puyallup-wa.md) (7), [Kent](../cities/kent-wa.md) (6), [Port Townsend](../cities/port-townsend-wa.md) (6), [Bellevue](../cities/bellevue-wa.md) (5), [Lacey](../cities/lacey-wa.md) (5), [Lynnwood](../cities/lynnwood-wa.md) (5), [Spokane](../cities/spokane-wa.md) (5), [Walla Walla](../cities/walla-walla-wa.md) (5), [Wenatchee](../cities/wenatchee-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (32), [Vancouver](../cities/vancouver-wa.md) (21), [Everett](../cities/everett-wa.md) (17), [Yakima](../cities/yakima-wa.md) (14), [Montesano](../cities/montesano-wa.md) (13), [Tacoma](../cities/tacoma-wa.md) (13), [Longview](../cities/longview-wa.md) (11), [Moses Lake](../cities/moses-lake-wa.md) (10), [Kennewick](../cities/kennewick-wa.md) (9), [Centralia](../cities/centralia-wa.md) (8), [Federal Way](../cities/federal-way-wa.md) (8), [Pasco](../cities/pasco-wa.md) (8), [Aberdeen](../cities/aberdeen-wa.md) (7), [Kent](../cities/kent-wa.md) (6), [Port Townsend](../cities/port-townsend-wa.md) (6), [Puyallup](../cities/puyallup-wa.md) (6), [Wenatchee](../cities/wenatchee-wa.md) (6), [Bellevue](../cities/bellevue-wa.md) (5), [Lacey](../cities/lacey-wa.md) (5), [Lynnwood](../cities/lynnwood-wa.md) (5), [Spokane](../cities/spokane-wa.md) (5), [Walla Walla](../cities/walla-walla-wa.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (526), [Physical therapist assistants](#physical-therapist-assistants) (143), [Occupational therapists](#occupational-therapists) (294), [Occupational therapy assistants](#occupational-therapy-assistants) (85), [Speech-language pathologists](#speech-language-pathologists) (153)
 
 ## Physical therapists
 
-**526 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $55.00 and $63.25, with $57.50 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list).
+**526 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $55.00 and $63.25, with $57.50 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,8 +26,9 @@ Jump to: [Physical therapists](#physical-therapists) (526), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist Home Health $10K SIGN ON BONUS AVAILABLE](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-10k-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Renton, Ephrata and 10 more, WA | $110,000-$157,259/yr | Nov 6 |
 | UnitedHealth Group | [Physical Therapist - Home Health $10K Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Centralia and Aberdeen, WA |  | Sep 30 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Port Townsend, Federal Way and 3 more, WA |  | Jan 1 |
+| OneStaff Medical | [Travel Physical Therapist - Monroe, WA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-monroe-wa?utm_source=github&utm_medium=therapy-jobs-list) | Monroe, WA | $2248.45/wk | Dec 7 |
+| OneStaff Medical | [Travel Physical Therapist - Everett, WA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-everett-wa?utm_source=github&utm_medium=therapy-jobs-list) | Everett, WA | $2,440-$2,535/wk | Nov 5 |
 | ATI Physical Therapy | [Travel Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seattle, WA | $100,000/year | Oct 19 |
-| UnitedHealth Group | [Home Health Physical Therapist - $10K SIGN ON BONUS AVAILABLE](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist-10k-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Puyallup and Tacoma, WA | $110,000 - $157,259/year | Oct 14 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Yakima, Montesano and 1 more, WA |  | Jan 1 |
 | AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Kirkland, WA |  | Jan 1 |
 | AHS Staffing | [PT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pt-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Walla Walla and Kennewick, WA | $18-$39.54/hr | Jan 1 |
@@ -118,7 +119,7 @@ Jump to: [Physical therapists](#physical-therapists) (526), [Physical therapist 
 
 ## Occupational therapists
 
-**294 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $53.34 and $61.35, with $55.88 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list).
+**294 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $53.34 and $61.35, with $55.88 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,6 +127,9 @@ Jump to: [Physical therapists](#physical-therapists) (526), [Physical therapist 
 | UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Puyallup, Ephrata and 8 more, WA |  | Dec 23 |
 | UnitedHealth Group | [Occupational Therapist-Home Health $10K Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Olympia and Centralia, WA |  | Sep 30 |
 | UnitedHealth Group | [Occupational Therapist-$5K Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-5k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Longview, WA | $42.63 - $63.94 hourly | Oct 1 |
+| OneStaff Medical | [Travel Occupational Therapist - Everett, WA](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-everett-wa?utm_source=github&utm_medium=therapy-jobs-list) | Everett, WA | $1,799-$2,535/wk | Dec 15 |
+| OneStaff Medical | [Travel Occupational Therapist - Monroe, WA](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-monroe-wa?utm_source=github&utm_medium=therapy-jobs-list) | Monroe, WA | $2248.45/wk | Dec 7 |
+| OneStaff Medical | [Travel Occupational Therapist - Wenatchee, WA](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-wenatchee-wa?utm_source=github&utm_medium=therapy-jobs-list) | Wenatchee, WA | $2542.25/wk | Nov 7 |
 | Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seattle, Colville and 1 more, WA | $41.65-$75.74/hr | Dec 31 |
 | AHS Staffing | [LPNT IRF INCREASETravel: Occupational Therapist (OT)- Virginia Mason Franciscan Health Reh...](https://carejobs.now/jobs/ahs-staffing/lpnt-irf-increasetravel-occupational-therapist-ot-virginia-mason-franciscan-health-reh?utm_source=github&utm_medium=therapy-jobs-list) | Tacoma, WA | $18/hr | Jan 1 |
 | AHS Staffing | [Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lynnwood, WA | $18-$36.45/hr | Jan 1 |

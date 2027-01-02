@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in California (2027)"
-description: "3,923 open therapy jobs in California, at LifePoint Health, AHS Staffing, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "3,923 open therapy jobs in California, at Adventist Health, AHS Staffing, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in California (2027)
@@ -11,13 +11,13 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oakland](../cities/oakland-ca.md) (16), [Los Angeles](../cities/los-angeles-ca.md) (14), [Salinas](../cities/salinas-ca.md) (12), [San Diego](../cities/san-diego-ca.md) (11), [Hayward](../cities/hayward-ca.md) (10), [Fremont](../cities/fremont-ca.md) (9), [Santa Clara](../cities/santa-clara-ca.md) (9), [Santa Maria](../cities/santa-maria-ca.md) (9), [Stockton](../cities/stockton-ca.md) (9), [Merced](../cities/merced-ca.md) (8), [Culver City](../cities/culver-city-ca.md) (7), [Yuba City](../cities/yuba-city-ca.md) (7), [San Leandro](../cities/san-leandro-ca.md) (6), [Santa Rosa](../cities/santa-rosa-ca.md) (6), [Crescent City](../cities/crescent-city-ca.md) (5), [Monterey](../cities/monterey-ca.md) (5), [Sunnyvale](../cities/sunnyvale-ca.md) (5), [Woodland](../cities/woodland-ca.md) (5)
+By city: [Oakland](../cities/oakland-ca.md) (16), [Los Angeles](../cities/los-angeles-ca.md) (14), [Salinas](../cities/salinas-ca.md) (12), [San Diego](../cities/san-diego-ca.md) (11), [Hayward](../cities/hayward-ca.md) (10), [Fremont](../cities/fremont-ca.md) (9), [Santa Clara](../cities/santa-clara-ca.md) (9), [Santa Maria](../cities/santa-maria-ca.md) (9), [Yuba City](../cities/yuba-city-ca.md) (9), [Bakersfield](../cities/bakersfield-ca.md) (8), [Merced](../cities/merced-ca.md) (8), [Stockton](../cities/stockton-ca.md) (8), [Culver City](../cities/culver-city-ca.md) (7), [Santa Rosa](../cities/santa-rosa-ca.md) (6), [Crescent City](../cities/crescent-city-ca.md) (5), [Monterey](../cities/monterey-ca.md) (5), [Sunnyvale](../cities/sunnyvale-ca.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapist assistants](#physical-therapist-assistants) (516), [Occupational therapists](#occupational-therapists) (909), [Occupational therapy assistants](#occupational-therapy-assistants) (394), [Speech-language pathologists](#speech-language-pathologists) (676)
 
 ## Physical therapists
 
-**1,428 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $58.46 and $71.23, with $63.65 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/california?utm_source=github&utm_medium=therapy-jobs-list).
+**1,428 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $58.46 and $71.23, with $63.65 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/california?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,7 +25,14 @@ Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapis
 | UnitedHealth Group | [Physical Therapist - Sign On Bonus - Redding CA](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus-redding-ca?utm_source=github&utm_medium=therapy-jobs-list) | Redding, CA | $89,376 - $134,064/year | Oct 6 |
 | UnitedHealth Group | [Physical Therapist- $10,000 Sign on Bonus - Sacramento CA](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus-sacramento-ca?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento, CA | $97,888 - $146,832/year | Sep 4 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Pleasanton, Crescent City and 4 more, CA |  | Jan 1 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Arroyo Grande Community Hospital ARU](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-arroyo-grande-community-hospital-aru?utm_source=github&utm_medium=therapy-jobs-list) | Arroyo Grande, CA | $36.38-$64.00 per hour | Sep 17 |
+| OneStaff Medical | [Travel Physical Therapist - Tustin, CA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-tustin-ca?utm_source=github&utm_medium=therapy-jobs-list) | Tustin, CA | $2884.2/wk | Dec 15 |
+| OneStaff Medical | [Travel Physical Therapist - Joshua Tree, CA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-joshua-tree-ca?utm_source=github&utm_medium=therapy-jobs-list) | Joshua Tree, CA | $2137.37/wk | Jul 6 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Modesto and Murrieta, CA |  | Dec 30 |
+| Adventist Health | [Physical Therapist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Sonora, Lodi and 4 more, CA | $46.67-$75.71/hr | Dec 28 |
+| Adventist Health | [Physical Therapist (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/physical-therapist-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Lodi, Lower Lake and 3 more, CA | $43.98-$70.07/hr | Dec 7 |
+| Adventist Health | [Physical Therapist (Home Health), Part-Time](https://carejobs.now/jobs/adventist-health/physical-therapist-home-health-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Bakersfield, Yuba City and 2 more, CA | $46.67-$69.94/hr | Jul 14 |
+| Adventist Health | [Physical Therapist, Physical Therapy (Full-Time, Day Shift)](https://carejobs.now/jobs/adventist-health/physical-therapist-physical-therapy-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Delano, CA | $52.62-$72.18/hr | Jun 22 |
+| Adventist Health | [Physical Therapist, Ergonomics & Wound Care, Full-Time, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-ergonomics-wound-care-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Clearlake, CA | $56.89-$85.26/hr | Mar 2, 2026 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salinas, Los Angeles and 2 more, CA |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - 27374](https://carejobs.now/jobs/ahs-staffing/physical-therapist-27374?utm_source=github&utm_medium=therapy-jobs-list) | Marina del Rey, CA | $24/hr | Jan 1 |
 | AHS Staffing | [Physical Therapist (PT)- Home Health- Alameda County](https://carejobs.now/jobs/ahs-staffing/physical-therapist-pt-home-health-alameda-county?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, CA | $45.91/hr | Jan 1 |
@@ -62,16 +69,15 @@ Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapis
 | Remedy Home Health Care | [Home Health Physical Therapist](https://carejobs.now/jobs/remedy-home-health-care/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West LA and Surrounding Areas and Cypress, CA | $120-$150 per hour | Dec 31 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Santa Clara, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-santa-clara-ca?utm_source=github&utm_medium=therapy-jobs-list) | Santa Clara, CA | $2,556-$2,650/wk | Dec 31 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Vallejo, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-vallejo-ca?utm_source=github&utm_medium=therapy-jobs-list) | Vallejo, CA | $2,384-$2,607/wk | Dec 31 |
-| Cross Country Healthcare | [Travel Physical Therapist SNF - Stockton, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-stockton-ca?utm_source=github&utm_medium=therapy-jobs-list) | Stockton, CA | $2,242-$2,659/wk | Dec 31 |
-| Lucid Staffing Solutions | [Travel Physical Therapist (PT): Home Health/Hospice - Woodland, CA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapist-pt-home-health-hospice-woodland-ca?utm_source=github&utm_medium=therapy-jobs-list) | Woodland, CA | $2643.60/week | Dec 31 |
-| Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Ana, Chatsworth and 4 more, CA |  | Dec 31 |
 
 ## Physical therapist assistants
 
-**516 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.00 and $47.35, with $42.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/california?utm_source=github&utm_medium=therapy-jobs-list).
+**516 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.00 and $47.35, with $42.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/california?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Physical Therapist Assistant (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Yuba City and Bakersfield, CA | $31.84-$44.98/hr | Nov 28 |
+| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sonora, CA | $27.89-$46.33/hr | Oct 20 |
 | AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Newman, Yuba City and 5 more, CA |  | Jan 1 |
 | AHS Staffing | [PTA Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pta-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Alameda, CA | $14.36-$24/hr | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Santa Maria and Rancho Cordova, CA | $36.83-$51.03/hr | Jan 1 |
@@ -115,18 +121,18 @@ Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapis
 
 ## Occupational therapists
 
-**909 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $56.12 and $68.66, with $62.80 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/california?utm_source=github&utm_medium=therapy-jobs-list).
+**909 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $56.12 and $68.66, with $62.80 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/california?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hayward and Pleasant Hill, CA |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Pleasant Hill, CA | $78,508-$154,950/yr | Nov 18 |
 | Amergis Healthcare Staffing | [Occupational Therapist (OT)](https://carejobs.now/jobs/amergis/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Stockton, Modesto and 4 more, CA |  | Jan 1 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Sunnyvale, Escondido and 1 more, CA |  | Dec 31 |
 | LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Henry Mayo Newhall Hospital](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-henry-mayo-newhall-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Valencia, CA | $45-$55 per hour | Aug 20 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | San Leandro, CA |  | Oct 27 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred Hospital South Bay](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred-hospital-south-bay?utm_source=github&utm_medium=therapy-jobs-list) | Gardena, CA | $36.36-$64.00 per hour | Sep 15 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Arroyo Grande Community Hospital ARU](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-arroyo-grande-community-hospital-aru?utm_source=github&utm_medium=therapy-jobs-list) | Arroyo Grande, CA | $36.36-$64.00 per hour | May 6 |
+| Adventist Health | [Occupational Therapist (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/occupational-therapist-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Bakersfield, Sonora and 1 more, CA | $44.07-$64.13/hr | Dec 22 |
+| Adventist Health | [Occupational Therapist (Full-Time, Day Shift)](https://carejobs.now/jobs/adventist-health/occupational-therapist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Hanford, Delano and 2 more, CA | $48.55-$77.22/hr | Dec 8 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tustin, Murrieta and 2 more, CA |  | Oct 21 |
+| Adventist Health | [Occupational Therapist, Full-Time, Day Shift (SEIU)](https://carejobs.now/jobs/adventist-health/occupational-therapist-full-time-day-shift-seiu?utm_source=github&utm_medium=therapy-jobs-list) | San Luis Obispo, CA | $48.55-$72.77/hr | Jul 27 |
 | AHS Staffing | [Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Petaluma, CA | $18-$36.45/hr | Jan 1 |
 | AHS Staffing | [Occupational Therapist (OT)- Home Health- Solano County](https://carejobs.now/jobs/ahs-staffing/occupational-therapist-ot-home-health-solano-county?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, CA | $25/hr | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Maria, San Jose and 1 more, CA | $41.92-$74.95/hr | Jan 1 |
@@ -153,6 +159,7 @@ Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapis
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Fremont, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-fremont-ca?utm_source=github&utm_medium=therapy-jobs-list) | Fremont, CA | $2,242-$2,588/wk | Dec 31 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Salinas, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-salinas-ca?utm_source=github&utm_medium=therapy-jobs-list) | Salinas, CA | $1,842-$2,588/wk | Dec 31 |
 | Providence | [Occupational Therapist](https://carejobs.now/jobs/providence/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Monica, CA | $41.65-$75.74/hr | Dec 31 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Sunnyvale, Escondido and 1 more, CA |  | Dec 31 |
 | Malone Healthcare | [Occupational Therapist - Watsonville, CA](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-watsonville-ca?utm_source=github&utm_medium=therapy-jobs-list) | Watsonville, CA | $2,160-$2,426/wk | Dec 31 |
 | Malone Healthcare | [Occupational Therapist - Hayward, CA](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-hayward-ca?utm_source=github&utm_medium=therapy-jobs-list) | Hayward, CA | $2,501.6/week | Dec 31 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Los Angeles, Elk Grove and 2 more, CA |  | Dec 31 |
@@ -168,10 +175,11 @@ Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapis
 
 ## Occupational therapy assistants
 
-**394 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.00 and $47.50, with $42.46 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/california?utm_source=github&utm_medium=therapy-jobs-list).
+**394 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.00 and $47.50, with $42.46 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/california?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Occupational Therapy Assistant, Home Health, Clearlake](https://carejobs.now/jobs/adventist-health/occupational-therapy-assistant-home-health-clearlake?utm_source=github&utm_medium=therapy-jobs-list) | Lower Lake, CA | $30.01-$41.16/hr | Feb 27, 2026 |
 | AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Yuba City, Concord and 2 more, CA |  | Jan 1 |
 | AHS Staffing | [Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/ahs-staffing/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Los Angeles, CA |  | Jan 1 |
 | AHS Staffing | [Therapy/Rehabilitation - COTA SNF @ River Valley Care Center - Therapy](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-cota-snf-river-valley-care-center-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Live Oak, CA | $24/hr | Jan 1 |
@@ -215,19 +223,21 @@ Jump to: [Physical therapists](#physical-therapists) (1,428), [Physical therapis
 
 ## Speech-language pathologists
 
-**676 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.50 and $68.82, with $61.50 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/california?utm_source=github&utm_medium=therapy-jobs-list).
+**676 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.50 and $68.82, with $61.50 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/california?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist - Part-time](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Campbell, CA |  | Nov 11 |
 | LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Henry Mayo Newhall Hospital](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-henry-mayo-newhall-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Valencia, CA | $37.60-$63.00 Per Hour | Dec 10 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | San Leandro, CA |  | Oct 12 |
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at Kindred Hospital Riverside](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-kindred-hospital-riverside?utm_source=github&utm_medium=therapy-jobs-list) | Perris, CA | $37.60-$63.00 per hour | Sep 15 |
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at Dominican Outpatient Rehabilitation Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-dominican-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Santa Cruz, CA | $37.60-$63.00 per hour | Jul 15, 2025 |
-| Amergis Healthcare Staffing | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/amergis/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Bakersfield, CA |  | Jan 1 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Modesto and Bakersfield, CA |  | Oct 21 |
+| Adventist Health | [Sr. Speech Pathologist Full-Time, Day Shift](https://carejobs.now/jobs/adventist-health/sr-speech-pathologist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Glendale and Lodi, CA | $47.60-$72.18/hr | Sep 27 |
+| Adventist Health | [Speech Pathologist (Home Health), Part-Time](https://carejobs.now/jobs/adventist-health/speech-pathologist-home-health-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Bakersfield and Hanford, CA | $39.05-$62.26/hr | Aug 24 |
+| Adventist Health | [Speech Pathologist (Home Health)](https://carejobs.now/jobs/adventist-health/speech-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sonora, CA | $41.54-$56.98/hr | May 22 |
+| Adventist Health | [Speech Therapist, Part time, Day shift](https://carejobs.now/jobs/adventist-health/speech-therapist-part-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Templeton, CA | $48.55-$72.77/hr | Mar 2, 2026 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Santa Rosa, Yuba City and 1 more, CA | $12-$25.51/hr | Jan 1 |
 | Voca Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/voca-healthcare/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Maria and Merced, CA | $58.48-$80.62/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | San Leandro, Stockton and 8 more, CA |  | Jan 1 |
+| Amergis Healthcare Staffing | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/amergis/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Bakersfield, CA |  | Jan 1 |
 | Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Oakland, Crescent City and 2 more, CA | $2,144-$3,116/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Maria and Santa Rosa, CA | $1,707-$2,916/wk | Jan 1 |
 | Convergence Medical Staffing | [Travel Speech Language Pathologist - Speech Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-speech-language-pathologist-speech-therapy?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA | $1,663-$2,878/wk | Jan 1 |

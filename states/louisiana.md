@@ -11,21 +11,18 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Shreveport](../cities/shreveport-la.md) (43), [Alexandria](../cities/alexandria-la.md) (22), [Houma](../cities/houma-la.md) (14), [New Orleans](../cities/new-orleans-la.md) (13), [Baton Rouge](../cities/baton-rouge-la.md) (11), [Lafayette](../cities/lafayette-la.md) (9), [Lake Charles](../cities/lake-charles-la.md) (9), [Zachary](../cities/zachary-la.md) (8), [Jefferson](../cities/jefferson-la.md) (6), [Hammond](../cities/hammond-la.md) (5), [Morgan City](../cities/morgan-city-la.md) (5), [Natchitoches](../cities/natchitoches-la.md) (5)
+By city: [Shreveport](../cities/shreveport-la.md) (43), [Alexandria](../cities/alexandria-la.md) (22), [Houma](../cities/houma-la.md) (14), [New Orleans](../cities/new-orleans-la.md) (13), [Baton Rouge](../cities/baton-rouge-la.md) (11), [Lafayette](../cities/lafayette-la.md) (9), [Lake Charles](../cities/lake-charles-la.md) (9), [Zachary](../cities/zachary-la.md) (7), [Jefferson](../cities/jefferson-la.md) (6), [Hammond](../cities/hammond-la.md) (5), [Morgan City](../cities/morgan-city-la.md) (5), [Natchitoches](../cities/natchitoches-la.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist assistants](#physical-therapist-assistants) (71), [Occupational therapists](#occupational-therapists) (87), [Occupational therapy assistants](#occupational-therapy-assistants) (27), [Speech-language pathologists](#speech-language-pathologists) (64)
 
 ## Physical therapists
 
-**200 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.50 and $65.10, with $57.71 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**200 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.50 and $65.10, with $57.71 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, DeRidder and 3 more, LA |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist PT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Nov 17 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Lady of the Sea General Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-lady-of-the-sea-general-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Cut Off, LA |  | Jul 16 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at West Jefferson Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-west-jefferson-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Marrero, LA |  | Jul 13 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Lane Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-lane-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Jun 23 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Galliano, LA |  | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bogalusa, LA | $36.83-$85.35/hr | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,529-$3,289/wk | Jan 1 |
@@ -117,15 +114,13 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 
 ## Occupational therapists
 
-**87 open in Louisiana. Updated Jan 1, 2027.** The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**87 open in Louisiana. Updated Jan 1, 2027.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Mansfield, LA |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Gretna, LA | $78,508-$154,950/yr | Nov 18 |
 | UnitedHealth Group | [Occupational Therapist OT](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 9 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Lane Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-lane-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Nov 12 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at West Jefferson Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-west-jefferson-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Marrero, LA |  | Sep 24 |
 | Lake Charles Memorial Health System | [Occupational Therapist](https://carejobs.now/jobs/lake-charles-memorial-health-system/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Jan 1 |
 | Upstream Rehabilitation | [Occupational Therapist - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Dec 30 |
 | CHRISTUS Health | [Occupational Therapist - Physical Therapy Multi - Shreveport, LA](https://carejobs.now/jobs/christus-health/occupational-therapist-physical-therapy-multi-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 30 |
@@ -153,6 +148,7 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 | FOX Rehabilitation | [Occupational Therapist – Baton Rouge, LA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-baton-rouge-la?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 17 |
 | Ochsner Health | [Occupational Therapist - CHT (Outpatient) - Ochsner Therapy & Wellness - Baptist](https://carejobs.now/jobs/ochsner-health/occupational-therapist-cht-outpatient-ochsner-therapy-wellness-baptist?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Nov 16 |
 | LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Lane Regional Medical Center, PRN](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-lane-regional-medical-center-prn?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Nov 12 |
+| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Lane Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-lane-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA |  | Nov 12 |
 | Seaside Health System | [PRN Occupational Therapist](https://carejobs.now/jobs/seaside-health-system/prn-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 11 |
 | FOX Rehabilitation | [Occupational Therapist – Thibodaux, LA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-thibodaux-la?utm_source=github&utm_medium=therapy-jobs-list) | Louisiana |  | Nov 11 |
 | Moreau Physical Therapy | [Occupational Therapist - New Orleans, LA](https://carejobs.now/jobs/moreau-physical-therapy/occupational-therapist-new-orleans-la?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Nov 10 |

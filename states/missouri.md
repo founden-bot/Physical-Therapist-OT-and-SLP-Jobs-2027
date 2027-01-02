@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (32), [Springfield](../cities/springfield-mo.md) (26), [West Plains](../cities/west-plains-mo.md) (19), [Humansville](../cities/humansville-mo.md) (12), [Marshfield](../cities/marshfield-mo.md) (12), [Potosi](../cities/potosi-mo.md) (11), [Joplin](../cities/joplin-mo.md) (9), [Hermann](../cities/hermann-mo.md) (8), [Kansas City](../cities/kansas-city-mo.md) (8), [Washington](../cities/washington-mo.md) (7), [Fairfax](../cities/fairfax-mo.md) (6), [Florissant](../cities/florissant-mo.md) (6), [Independence](../cities/independence-mo.md) (6), [Belton](../cities/belton-mo.md) (5), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5), [Chesterfield](../cities/chesterfield-mo.md) (5), [Harrisonville](../cities/harrisonville-mo.md) (5), [Lebanon](../cities/lebanon-mo.md) (5), [Oak Grove](../cities/oak-grove-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (31), [Springfield](../cities/springfield-mo.md) (26), [West Plains](../cities/west-plains-mo.md) (19), [Humansville](../cities/humansville-mo.md) (12), [Marshfield](../cities/marshfield-mo.md) (12), [Potosi](../cities/potosi-mo.md) (11), [Joplin](../cities/joplin-mo.md) (9), [Hermann](../cities/hermann-mo.md) (8), [Kansas City](../cities/kansas-city-mo.md) (8), [Washington](../cities/washington-mo.md) (7), [Fairfax](../cities/fairfax-mo.md) (6), [Florissant](../cities/florissant-mo.md) (6), [Independence](../cities/independence-mo.md) (6), [Belton](../cities/belton-mo.md) (5), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5), [Chesterfield](../cities/chesterfield-mo.md) (5), [Harrisonville](../cities/harrisonville-mo.md) (5), [Lebanon](../cities/lebanon-mo.md) (5), [Oak Grove](../cities/oak-grove-mo.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (395), [Physical therapist assistants](#physical-therapist-assistants) (188), [Occupational therapists](#occupational-therapists) (222), [Occupational therapy assistants](#occupational-therapy-assistants) (93), [Speech-language pathologists](#speech-language-pathologists) (229)
 
@@ -33,6 +33,7 @@ Jump to: [Physical therapists](#physical-therapists) (395), [Physical therapist 
 | Mercy | [Physical Therapist- Mercy Washington- FT Days](https://carejobs.now/jobs/mercy/physical-therapist-mercy-washington-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 4 |
 | Mercy | [Physical Therapist - Full Time - Mercy St. Robert](https://carejobs.now/jobs/mercy/physical-therapist-full-time-mercy-st-robert?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 29 |
 | Mercy | [Physical Therapist - weekend/PT Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapist-weekend-pt-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Oct 29 |
+| Mercy | [Physical Therapist - Full-Time - $10K Sign On Bonus - Mercy Ortho Hospital](https://carejobs.now/jobs/mercy/physical-therapist-full-time-10k-sign-on-bonus-mercy-ortho-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Ozark, MO |  | Oct 8 |
 | Mercy | [Physical Therapist (Lebanon-Full Time)](https://carejobs.now/jobs/mercy/physical-therapist-lebanon-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, MO |  | Sep 18 |
 | Mercy | [Physical Therapist-Flex/Per Diem](https://carejobs.now/jobs/mercy/physical-therapist-flex-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Sep 1 |
 | Mercy | [Physical Therapist (Outpatient - Lebanon)](https://carejobs.now/jobs/mercy/physical-therapist-outpatient-lebanon?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, MO |  | Sep 1 |
@@ -44,8 +45,6 @@ Jump to: [Physical therapists](#physical-therapists) (395), [Physical therapist 
 | UnitedHealth Group | [Home Health Physical Therapist $10,000 Sign On](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist-10-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Lake Ozark, MO |  | Aug 20 |
 | UnitedHealth Group | [Physical Therapist - Home Health $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Eldon, MO | $47.34- $71.00 hourly | Jul 6 |
 | UnitedHealth Group | [Full-Time Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/full-time-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lee's Summit, MO | $80,864 - $121,296/year | Nov 11 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Health at Phelps Health Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-health-at-phelps-health-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Rolla, MO |  | Sep 11 |
-| LifePoint Health | [Physical Therapist (PT) PRN Lifepoint Rehabilitation at Mosaic Life Care](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-prn-lifepoint-rehabilitation-at-mosaic-life-care?utm_source=github&utm_medium=therapy-jobs-list) | St. Joseph, MO |  | Mar 9 |
 | AHS Staffing | [PT - Acute Care Therapy - DAYS](https://carejobs.now/jobs/ahs-staffing/pt-acute-care-therapy-days?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO | $25.02/hr | Jan 1 |
 | AHS Staffing | [Travel: Physical Therapist - Outpatient Clinic - Days](https://carejobs.now/jobs/ahs-staffing/travel-physical-therapist-outpatient-clinic-days?utm_source=github&utm_medium=therapy-jobs-list) | Lebanon, MO | $19.50/hr | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sullivan, Harrisonville and 1 more, MO | $36.83-$85.35/hr | Jan 1 |
@@ -69,6 +68,7 @@ Jump to: [Physical therapists](#physical-therapists) (395), [Physical therapist 
 | Humana | [Home Health Physical Therapist, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Cape Girardeau, MO | $83,700-$153,600/yr | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Hollister, MO](https://carejobs.now/jobs/ideal-hire/physical-therapist-hollister-mo?utm_source=github&utm_medium=therapy-jobs-list) | Hollister, MO |  | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Mount Vernon, MO](https://carejobs.now/jobs/ideal-hire/physical-therapist-mount-vernon-mo?utm_source=github&utm_medium=therapy-jobs-list) | Mount Vernon, MO |  | Dec 31 |
+| Ivy Rehab | [Licensed Physical Therapist (ATR) - Town & Country, MO](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-atr-town-country-mo?utm_source=github&utm_medium=therapy-jobs-list) | Town and Country, MO |  | Dec 31 |
 
 ## Physical therapist assistants
 
@@ -127,20 +127,19 @@ Jump to: [Physical therapists](#physical-therapists) (395), [Physical therapist 
 
 ## Occupational therapists
 
-**222 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.50 and $52.01, with $47.00 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
+**222 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.50 and $52.01, with $47.00 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Occupational Therapist (Non-Exempt)](https://carejobs.now/jobs/mercy/occupational-therapist-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [Occupational Therapist (Full Time)](https://carejobs.now/jobs/mercy/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Ozark, MO |  | Dec 22 |
 | Mercy | [Occupational Therapist - Per Diem- IP/OP Float](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-ip-op-float?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Dec 17 |
 | Mercy | [Occupational Therapist/Full-Time/Mercy Kids](https://carejobs.now/jobs/mercy/occupational-therapist-full-time-mercy-kids?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 25 |
 | Mercy | [Occupational Therapist - Per Diem](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Nov 11 |
 | Mercy | [Occupational Therapist/Per Diem NICU - Mercy Hospital STL](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-nicu-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 5 |
 | Mercy | [Occupational Therapist (PRN)](https://carejobs.now/jobs/mercy/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Joplin and Cape Girardeau, MO |  | Nov 2 |
-| Mercy | [Occupational Therapist-Weekend/PT Mercy Hospital STL (Non-Exempt)](https://carejobs.now/jobs/mercy/occupational-therapist-weekend-pt-mercy-hospital-stl-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Oct 8 |
 | Mercy | [Occupational Hand Therapist/FT South County Medical Building](https://carejobs.now/jobs/mercy/occupational-hand-therapist-ft-south-county-medical-building?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Sep 2 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Osage Beach, MO |  | Dec 28 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Salem Memorial Hospital](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-salem-memorial-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Salem, MO |  | Dec 22, 2025 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marshfield, MO | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marshfield, West Plains and 3 more, MO |  | Jan 1 |
 | Talent4Health | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/talent4health/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Marshfield, MO |  | Jan 1 |

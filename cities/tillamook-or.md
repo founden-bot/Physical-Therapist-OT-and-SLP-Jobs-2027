@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Tillamook, OR (2027)"
-description: "18 open therapy jobs in Tillamook, Oregon, with the pay each posting states. Updated every day."
+description: "22 open therapy jobs in Tillamook, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Tillamook, OR (2027)
 
-**18 open therapy jobs in Tillamook, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oregon: [physical therapists](https://carejobs.now/occupations/physical-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**22 open therapy jobs in Tillamook, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oregon: [physical therapists](https://carejobs.now/occupations/physical-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oregon?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,10 @@ description: "18 open therapy jobs in Tillamook, Oregon, with the pay each posti
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Adventist Health | [Physical Therapist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | $46.67-$75.71/hr | Dec 28 |
+| Adventist Health | [Occupational Therapist (Home Health)](https://carejobs.now/jobs/adventist-health/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $39.83-$59.7/hr | Jun 23 |
+| Adventist Health | [Physical Therapist (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $42.27-$63.35/hr | Mar 24 |
+| Adventist Health | [Occupational Therapist, Per-Diem, Variable Shift](https://carejobs.now/jobs/adventist-health/occupational-therapist-per-diem-variable-shift?utm_source=github&utm_medium=therapy-jobs-list) | $43.67-$59.9/hr | Mar 2, 2026 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $1,707-$2,916/wk | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

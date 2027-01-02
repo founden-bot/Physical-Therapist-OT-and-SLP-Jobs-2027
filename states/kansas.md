@@ -11,18 +11,17 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wichita](../cities/wichita-ks.md) (34), [Topeka](../cities/topeka-ks.md) (32), [Anthony](../cities/anthony-ks.md) (23), [Overland Park](../cities/overland-park-ks.md) (18), [Hutchinson](../cities/hutchinson-ks.md) (13), [Salina](../cities/salina-ks.md) (11), [Kansas City](../cities/kansas-city-ks.md) (10), [Liberal](../cities/liberal-ks.md) (10), [Lenexa](../cities/lenexa-ks.md) (9), [Mulvane](../cities/mulvane-ks.md) (8), [Colby](../cities/colby-ks.md) (6), [Spring Hill](../cities/spring-hill-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (35), [Topeka](../cities/topeka-ks.md) (32), [Anthony](../cities/anthony-ks.md) (23), [Overland Park](../cities/overland-park-ks.md) (18), [Hutchinson](../cities/hutchinson-ks.md) (13), [Salina](../cities/salina-ks.md) (11), [Kansas City](../cities/kansas-city-ks.md) (10), [Liberal](../cities/liberal-ks.md) (10), [Lenexa](../cities/lenexa-ks.md) (9), [Mulvane](../cities/mulvane-ks.md) (8), [Colby](../cities/colby-ks.md) (6), [Spring Hill](../cities/spring-hill-ks.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (254), [Physical therapist assistants](#physical-therapist-assistants) (123), [Occupational therapists](#occupational-therapists) (177), [Occupational therapy assistants](#occupational-therapy-assistants) (82), [Speech-language pathologists](#speech-language-pathologists) (85)
 
 ## Physical therapists
 
-**254 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.88 and $54.25, with $47.51 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**254 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.88 and $54.25, with $47.51 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at St. Catherine Hospital Garden City](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-st-catherine-hospital-garden-city?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS |  | Sep 24 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at St. Catherine Hospital Dodge City](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-st-catherine-hospital-dodge-city?utm_source=github&utm_medium=therapy-jobs-list) | Dodge City, KS |  | Sep 26, 2025 |
+| Mercy | [Physical Therapist](https://carejobs.now/jobs/mercy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Galena, KS |  | Nov 20 |
 | LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Salina Regional Health Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-salina-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Salina, KS |  | Aug 29, 2025 |
 | Care Options for Kids | [School-Based Physical Therapist](https://carejobs.now/jobs/care-options-for-kids/school-based-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Leavenworth, KS | $44-$51/hr | Dec 22 |
 | AHS Staffing | [Physical Therapist - General](https://carejobs.now/jobs/ahs-staffing/physical-therapist-general?utm_source=github&utm_medium=therapy-jobs-list) | Phillipsburg, KS | $26.44-$36.88/hr | Jan 1 |
@@ -116,12 +115,11 @@ Jump to: [Physical therapists](#physical-therapists) (254), [Physical therapist 
 
 ## Occupational therapists
 
-**177 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.00 and $51.25, with $46.14 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**177 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.00 and $51.25, with $46.14 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at St. Catherine Hospital Garden City](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-st-catherine-hospital-garden-city?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS |  | Mar 25 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Hays Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-hays-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Hays, KS |  | Aug 29, 2025 |
+| OneStaff Medical | [Travel Occupational Therapist - Wichita, KS](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-wichita-ks?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS | $2,068-$2,349/wk | Oct 28 |
 | LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Salina Regional Health Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-salina-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) | Salina, KS |  | Mar 10 |
 | AHS Staffing | [Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lenexa, KS | $18-$36.45/hr | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS | $41.92-$74.95/hr | Jan 1 |
@@ -213,11 +211,10 @@ Jump to: [Physical therapists](#physical-therapists) (254), [Physical therapist 
 
 ## Speech-language pathologists
 
-**85 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.41 and $45.85, with $45.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**85 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.41 and $45.85, with $45.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at St. Catherine Hospital Garden City](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-st-catherine-hospital-garden-city?utm_source=github&utm_medium=therapy-jobs-list) | Garden City, KS |  | Oct 3, 2025 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Hutchinson, KS | $12-$25.51/hr | Jan 1 |
 | Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Hutchinson, KS | $1,822-$2,616/wk | Jan 1 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wichita, KS |  | Dec 31 |

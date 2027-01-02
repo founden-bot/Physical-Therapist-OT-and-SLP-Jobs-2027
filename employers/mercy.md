@@ -5,7 +5,7 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 
 # Mercy: therapy jobs (2027)
 
-**71 open therapy jobs at Mercy on this list. Updated Jan 1, 2027.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**72 open therapy jobs at Mercy on this list. Updated Jan 1, 2027.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 |---|---|---|---|
 | [Occupational Therapist (Non-Exempt)](https://carejobs.now/jobs/mercy/occupational-therapist-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 30 |
 | [Acute Physical Therapy - Flex](https://carejobs.now/jobs/mercy/acute-physical-therapy-flex?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 23 |
+| [Occupational Therapist (Full Time)](https://carejobs.now/jobs/mercy/occupational-therapist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Ozark, MO |  | Dec 22 |
 | [Occupational Therapist - Per Diem- IP/OP Float](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-ip-op-float?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Dec 17 |
 | [Physical Therapist-Home Care Services-PRN](https://carejobs.now/jobs/mercy/physical-therapist-home-care-services-prn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 17 |
 | [Acute Occupational Therapist - Full Time Sign On](https://carejobs.now/jobs/mercy/acute-occupational-therapist-full-time-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 14 |
@@ -56,7 +57,7 @@ description: "Open therapy jobs at Mercy, with the pay each posting states. Upda
 | [PTA- FT Days](https://carejobs.now/jobs/mercy/pta-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Oct 27 |
 | [Occupational Therapist - Per Diem - Mercy Hospital Kingfisher](https://carejobs.now/jobs/mercy/occupational-therapist-per-diem-mercy-hospital-kingfisher?utm_source=github&utm_medium=therapy-jobs-list) | Kingfisher, OK |  | Oct 19 |
 | [Cert Occupational Therapy Assistant - Full Time](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 14 |
-| [Occupational Therapist-Weekend/PT Mercy Hospital STL (Non-Exempt)](https://carejobs.now/jobs/mercy/occupational-therapist-weekend-pt-mercy-hospital-stl-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Oct 8 |
+| [Physical Therapist - Full-Time - $10K Sign On Bonus - Mercy Ortho Hospital](https://carejobs.now/jobs/mercy/physical-therapist-full-time-10k-sign-on-bonus-mercy-ortho-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Ozark, MO |  | Oct 8 |
 | [Speech Therapist- Per Diem](https://carejobs.now/jobs/mercy/speech-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Oct 7 |
 | [Physical Therapy Assistant - Full-time - Mercy Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-mercy-springfield?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 1 |
 | [Physical Therapy Assistant-Full Time-Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-springfield?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 1 |

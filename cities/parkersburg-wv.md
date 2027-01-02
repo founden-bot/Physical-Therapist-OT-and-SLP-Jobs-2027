@@ -13,6 +13,7 @@ description: "19 open therapy jobs in Parkersburg, West Virginia, with the pay e
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Jan 1 |
 | TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
@@ -22,7 +23,6 @@ description: "19 open therapy jobs in Parkersburg, West Virginia, with the pay e
 | Pioneer Healthcare Services | [Travel Physical Therapist - Parkersburg, WV](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-parkersburg-wv?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Parkersburg, WV](https://carejobs.now/jobs/ideal-hire/physical-therapist-parkersburg-wv?utm_source=github&utm_medium=therapy-jobs-list) | $1936/wk | Dec 31 |
 | Bonsai Rehab | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Humana | [Occupational Therapist Home Health-Per Diem](https://carejobs.now/jobs/humana/occupational-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | $76,900-$141,000/yr | Dec 29 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |

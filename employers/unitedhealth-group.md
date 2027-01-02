@@ -5,7 +5,7 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 
 # UnitedHealth Group: therapy jobs (2027)
 
-**229 open therapy jobs at UnitedHealth Group on this list. Updated Jan 1, 2027.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**227 open therapy jobs at UnitedHealth Group on this list. Updated Jan 1, 2027.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -76,7 +76,6 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [Physical Therapist - $10K Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Clackamas, Grants Pass and 1 more, OR |  | Nov 24 |
 | [Physical Therapist PT $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Tucson, AZ | $80,864 - $121,296/year | Nov 24 |
 | [Physical Therapist - Home Health Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Ocoee, FL |  | Nov 20 |
-| [Physical Therapist, Mifflin County](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-mifflin-county?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, Huntingdon and 1 more, PA | $80,864 - $121,296/year | Nov 20 |
 | [Occupational Therapist - $10,000 Sign-on](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-10-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Greenwich, CT | $44.66 - $66.99 hourly | Nov 19 |
 | [Occupational Therapist - $5000 Sign-On Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-5000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Dayton, OH | $40.60 - $60.90 hourly | Nov 19 |
 | [Physical Therapist - Bonus Available](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Gilmer, Burleson and 6 more, TX |  | Nov 19 |
@@ -135,7 +134,6 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [SLP-Home Health](https://carejobs.now/jobs/unitedhealth-group/slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Kennewick, WA | $82,824 - $124,236/year | Oct 21 |
 | [Speech Pathologist $5K Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-5k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Lake Zurich, IL | $82,824 - $124,236/year | Oct 21 |
 | [Occupational Therapy Assistant - Bonus Available](https://carejobs.now/jobs/unitedhealth-group/occupational-therapy-assistant-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Weatherford, TX |  | Oct 20 |
-| [Home Health Physical Therapist - $10K SIGN ON BONUS AVAILABLE](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist-10k-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Puyallup and Tacoma, WA | $110,000 - $157,259/year | Oct 14 |
 | [Occupational Therapy Assistant- Per Diem (Fort Morgan)](https://carejobs.now/jobs/unitedhealth-group/occupational-therapy-assistant-per-diem-fort-morgan?utm_source=github&utm_medium=therapy-jobs-list) | Fort Morgan, CO | $25.35 to $38.05 per hour | Oct 14 |
 | [Physical Therapist $7500 Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-7500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mooresville, NC | $85,120 - $127,680/year | Oct 14 |
 | [Physical Therapist \*$15,000 Sign On Bonus (Kissimmee)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-15-000-sign-on-bonus-kissimmee?utm_source=github&utm_medium=therapy-jobs-list) | Kissimmee, FL | $80,864 - $121,296/year | Oct 14 |
@@ -213,3 +211,5 @@ description: "Open therapy jobs at UnitedHealth Group, with the pay each posting
 | [PTA Physical Therapy Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Americus, GA | $25.20-$39.90/hr | Dec 30 |
 | [Speech Therapist (SLP) - PRN](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Forrest City and Mountain Home, AR |  | Dec 30 |
 | [PRN Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Opp, AL |  | Dec 29 |
+| [Speech Therapist PRN (Berkley Home Health - Aurora)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-prn-berkley-home-health-aurora?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, CO | $86,768 - $130,152/year | Dec 29 |
+| [Speech Therapist Per Diem - Senior Living](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Hillsborough Township and West Orange Township, NJ |  | Dec 28 |

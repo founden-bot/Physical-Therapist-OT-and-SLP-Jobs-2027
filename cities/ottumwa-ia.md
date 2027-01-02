@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Ottumwa, IA (2027)"
-description: "11 open therapy jobs in Ottumwa, Iowa, with the pay each posting states. Updated every day."
+description: "9 open therapy jobs in Ottumwa, Iowa, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Ottumwa, IA (2027)
 
-**11 open therapy jobs in Ottumwa, IA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Iowa: [physical therapists](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Ottumwa, IA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Iowa: [physical therapists](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,6 @@ description: "11 open therapy jobs in Ottumwa, Iowa, with the pay each posting s
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at Ottumwa Regional Health Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-ottumwa-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Feb 26, 2026 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Ottumwa Regional Health Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-ottumwa-regional-health-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Jun 24, 2025 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Elara Caring | [Physical Therapist](https://carejobs.now/jobs/elara-caring/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | CompHealth | [An Iowa Facility Needs a Traveling Occupational Therapist - Ottumwa, IA](https://carejobs.now/jobs/comphealth/an-iowa-facility-needs-a-traveling-occupational-therapist-ottumwa-ia?utm_source=github&utm_medium=therapy-jobs-list) | $2152-$2277/wk | Dec 28 |

@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Wichita, KS (2027)"
-description: "34 open therapy jobs in Wichita, Kansas, with the pay each posting states. Updated every day."
+description: "35 open therapy jobs in Wichita, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Wichita, KS (2027)
 
-**34 open therapy jobs in Wichita, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**35 open therapy jobs in Wichita, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "34 open therapy jobs in Wichita, Kansas, with the pay each posting
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| OneStaff Medical | [Travel Occupational Therapist - Wichita, KS](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-wichita-ks?utm_source=github&utm_medium=therapy-jobs-list) | $2,068-$2,349/wk | Oct 28 |
 | ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Jan 1 |
 | AHS Staffing | [Physical Therapy Assistant - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapy-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | AHS Staffing | [Travel Physical Therapist-Acute Inpatient](https://carejobs.now/jobs/ahs-staffing/travel-physical-therapist-acute-inpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

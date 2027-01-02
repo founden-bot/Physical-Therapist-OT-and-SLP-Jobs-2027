@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Newark, DE (2027)"
-description: "14 open therapy jobs in Newark, Delaware, with the pay each posting states. Updated every day."
+description: "13 open therapy jobs in Newark, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Newark, DE (2027)
 
-**14 open therapy jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**13 open therapy jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [physical therapists](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "14 open therapy jobs in Newark, Delaware, with the pay each postin
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Occupational Therapist- Pediatric Visits](https://carejobs.now/jobs/bayada/occupational-therapist-pediatric-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
 | BAYADA Home Health Care | [Outpatient Occupational Therapist, (OT) - Senior Living](https://carejobs.now/jobs/bayada/outpatient-occupational-therapist-ot-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Ivy Rehab | [PRN Physical Therapist - Newark, DE](https://carejobs.now/jobs/ivy-rehab/prn-physical-therapist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | $50-$60/hr | Dec 24 |
 | ChristianaCare | [Occupational Therapist / Outpatient](https://carejobs.now/jobs/christianacare/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $36.10 - $57.76/hour | Dec 23 |

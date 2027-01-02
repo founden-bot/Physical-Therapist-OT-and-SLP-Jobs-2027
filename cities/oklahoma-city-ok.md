@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Oklahoma City, OK (2027)"
-description: "69 open therapy jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "70 open therapy jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Oklahoma City, OK (2027)
 
-**69 open therapy jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**70 open therapy jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ description: "69 open therapy jobs in Oklahoma City, Oklahoma, with the pay each
 |---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Mercy | [Acute Physical Therapy - Flex](https://carejobs.now/jobs/mercy/acute-physical-therapy-flex?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
+| OneStaff Medical | [Travel Occupational Therapist - Oklahoma City, OK](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2,174-$2,822/wk | Dec 23 |
 | Mercy | [Acute Occupational Therapist - Full Time Sign On](https://carejobs.now/jobs/mercy/acute-occupational-therapist-full-time-sign-on?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
 | Mercy | [Physical Therapist-PRN (Non-Exempt)](https://carejobs.now/jobs/mercy/physical-therapist-prn-non-exempt?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 25 |
 | UnitedHealth Group | [Physical Therapist Assistant - 5K Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-5k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $25.20 - $37.80 hourly | Nov 5 |

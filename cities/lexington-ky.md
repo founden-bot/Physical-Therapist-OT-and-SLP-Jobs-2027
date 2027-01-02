@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Lexington, KY (2027)"
-description: "31 open therapy jobs in Lexington, Kentucky, with the pay each posting states. Updated every day."
+description: "32 open therapy jobs in Lexington, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Lexington, KY (2027)
 
-**31 open therapy jobs in Lexington, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [physical therapists](https://carejobs.now/occupations/physical-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
+**32 open therapy jobs in Lexington, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [physical therapists](https://carejobs.now/occupations/physical-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ description: "31 open therapy jobs in Lexington, Kentucky, with the pay each pos
 |---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Senior Living Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/senior-living-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $25.20 - $37.80 hourly | Oct 30 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $997-$3,314/wk | Jan 1 |
 | Malone Healthcare | [Physical Therapist - Lexington, KY](https://carejobs.now/jobs/malone-healthcare/physical-therapist-lexington-ky?utm_source=github&utm_medium=therapy-jobs-list) | $2,086.44/week | Jan 1 |
 | Prime Healthcare Staffing | [Travel PT - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $1,752-$3,008/wk | Jan 1 |

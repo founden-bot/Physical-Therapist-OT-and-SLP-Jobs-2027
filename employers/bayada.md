@@ -5,7 +5,7 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 
 # BAYADA Home Health Care: therapy jobs (2027)
 
-**59 open therapy jobs at BAYADA Home Health Care on this list. Updated Jan 1, 2027.** [BAYADA Home Health Care on CareJobs.Now](https://carejobs.now/employers/bayada?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**54 open therapy jobs at BAYADA Home Health Care on this list. Updated Jan 1, 2027.** [BAYADA Home Health Care on CareJobs.Now](https://carejobs.now/employers/bayada?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,13 +13,6 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Occupational Therapist- Pediatric Visits](https://carejobs.now/jobs/bayada/occupational-therapist-pediatric-visits?utm_source=github&utm_medium=therapy-jobs-list) | Newark and Millsboro, DE |  | Dec 2 |
-| [Pediatric Physical Therapist](https://carejobs.now/jobs/bayada/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Castle and Milton, DE |  | Dec 2 |
-| [Pediatric Speech Therapist](https://carejobs.now/jobs/bayada/pediatric-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Smyrna, DE |  | Dec 2 |
-| [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 2 |
-| [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown and Greenville, DE |  | Dec 2 |
-| [Physical Therapist- New Grad PT - Home Health](https://carejobs.now/jobs/bayada/physical-therapist-new-grad-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Nashua and Lebanon, NH |  | Nov 27 |
-| [Physical Therapist - New Gradudate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-gradudate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Cockeysville, Towson and 1 more, MD | $82,680 - $98,280/year | Nov 25 |
 | [Certified Occupational Therapy Assistant, COTA - Home Health Visits](https://carejobs.now/jobs/bayada/certified-occupational-therapy-assistant-cota-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Fort Collins, CO |  | Dec 31 |
 | [Occupational Therapist - Home Health OT](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-ot?utm_source=github&utm_medium=therapy-jobs-list) | Fort Collins, CO |  | Dec 31 |
 | [Occupational Therapist, OT - Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Red Rock, AZ |  | Dec 31 |
@@ -72,3 +65,5 @@ description: "Open therapy jobs at BAYADA Home Health Care, with the pay each po
 | [Certified Occupational Therapy Assistant, COTA - Home Health](https://carejobs.now/jobs/bayada/certified-occupational-therapy-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Laurinburg, NC |  | Dec 11 |
 | [Full-Time Home Health Physical Therapist](https://carejobs.now/jobs/bayada/full-time-home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | East Providence, RI |  | Dec 11 |
 | [Home Health SOC/Admissions Physical Therapist](https://carejobs.now/jobs/bayada/home-health-soc-admissions-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI |  | Dec 11 |
+| [Pediatric Speech Therapist](https://carejobs.now/jobs/bayada/pediatric-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Smyrna, DE |  | Dec 2 |
+| [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown and Greenville, DE |  | Dec 2 |

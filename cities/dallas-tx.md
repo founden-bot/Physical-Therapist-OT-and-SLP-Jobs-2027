@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Dallas, TX (2027)"
-description: "25 open therapy jobs in Dallas, Texas, with the pay each posting states. Updated every day."
+description: "26 open therapy jobs in Dallas, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Dallas, TX (2027)
 
-**25 open therapy jobs in Dallas, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
+**26 open therapy jobs in Dallas, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ description: "25 open therapy jobs in Dallas, Texas, with the pay each posting s
 |---|---|---|---|
 | Elara Caring | [PRN SLP Home Health](https://carejobs.now/jobs/elara-caring/prn-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | ARMStaffing | [Travel PT Physical Therapist - Dallas, TX - $1947 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-pt-physical-therapist-dallas-tx-1947-est-wkly-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | $1947.5/wk | Dec 20 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | UnitedHealth Group | [Licensed Physical Therapist Assistant - Bonus Available](https://carejobs.now/jobs/unitedhealth-group/licensed-physical-therapist-assistant-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) |  | Sep 30 |
 | ARMStaffing | [Travel OT Occupational Therapist - Dallas, TX - $2006 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-dallas-tx-2006-est-wkly-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | $2006.5/wk | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

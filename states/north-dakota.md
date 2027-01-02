@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fargo](../cities/fargo-nd.md) (54), [Grand Forks](../cities/grand-forks-nd.md) (13), [Dickinson](../cities/dickinson-nd.md) (12), [Minot](../cities/minot-nd.md) (11), [Jamestown](../cities/jamestown-nd.md) (8), [Bismarck](../cities/bismarck-nd.md) (7), [Garrison](../cities/garrison-nd.md) (7), [Williston](../cities/williston-nd.md) (6), [Devils Lake](../cities/devils-lake-nd.md) (5)
+By city: [Fargo](../cities/fargo-nd.md) (54), [Grand Forks](../cities/grand-forks-nd.md) (13), [Dickinson](../cities/dickinson-nd.md) (12), [Minot](../cities/minot-nd.md) (11), [Jamestown](../cities/jamestown-nd.md) (9), [Bismarck](../cities/bismarck-nd.md) (7), [Garrison](../cities/garrison-nd.md) (7), [Williston](../cities/williston-nd.md) (6), [Devils Lake](../cities/devils-lake-nd.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (81), [Physical therapist assistants](#physical-therapist-assistants) (16), [Occupational therapists](#occupational-therapists) (41), [Occupational therapy assistants](#occupational-therapy-assistants) (14), [Speech-language pathologists](#speech-language-pathologists) (34)
 
@@ -87,10 +87,11 @@ Jump to: [Physical therapists](#physical-therapists) (81), [Physical therapist a
 
 ## Occupational therapists
 
-**41 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.75 and $42.25, with $38.75 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**41 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.75 and $42.25, with $38.75 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| OneStaff Medical | [Travel Occupational Therapist - Jamestown, ND](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-jamestown-nd?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND | $2533.85/wk | Dec 20 |
 | ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Jamestown, ND | $1,410-$3,719/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Minot, ND | $1,185-$2,859/wk | Jan 1 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Fargo and Grand Forks, ND |  | Dec 31 |

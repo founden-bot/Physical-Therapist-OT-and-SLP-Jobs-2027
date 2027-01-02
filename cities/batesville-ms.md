@@ -13,7 +13,6 @@ description: "15 open therapy jobs in Batesville, Mississippi, with the pay each
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
 | ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,529-$3,289/wk | Jan 1 |
 | Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,752-$2,608/wk | Jan 1 |
@@ -25,6 +24,7 @@ description: "15 open therapy jobs in Batesville, Mississippi, with the pay each
 | Advantis Medical | [Travel Occupational Therapist - Batesville, MS](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | $1939/wk | Dec 21 |
 | Alegiant Healthcare Staffing | [Travel Occupational Therapy:OT Inpatient Rehab,07:00:00-15:30:00 - Batesville, MS](https://carejobs.now/jobs/alegiant-healthcare-staffing/travel-occupational-therapy-ot-inpatient-rehab-07-00-00-15-30-00-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | GLC Group (GLC On-The-Go) | [Occupational Therapist - Rehabilitation - Batesville, MS](https://carejobs.now/jobs/glc-on-the-go/occupational-therapist-rehabilitation-batesville-ms?utm_source=github&utm_medium=therapy-jobs-list) | $1,868 - $1,966/week | Dec 21 |
+| UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
 | Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | UnitedHealth Group | [Occupational Therapist, PRN](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 8 |
 | AccentCare | [Physical Therapist Assistant / PTA, Home Health](https://carejobs.now/jobs/accentcare/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $57,900-$109,000/yr | Dec 4 |

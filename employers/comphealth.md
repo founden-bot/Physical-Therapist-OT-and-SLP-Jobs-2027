@@ -5,7 +5,7 @@ description: "Open therapy jobs at CompHealth, with the pay each posting states.
 
 # CompHealth: therapy jobs (2027)
 
-**152 open therapy jobs at CompHealth on this list. Updated Jan 1, 2027.** [CompHealth on CareJobs.Now](https://carejobs.now/employers/comphealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**151 open therapy jobs at CompHealth on this list. Updated Jan 1, 2027.** [CompHealth on CareJobs.Now](https://carejobs.now/employers/comphealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -53,7 +53,6 @@ description: "Open therapy jobs at CompHealth, with the pay each posting states.
 | [Occupational Therapist Is Wanted for Traveling Coverage - Anthony, KS](https://carejobs.now/jobs/comphealth/occupational-therapist-is-wanted-for-traveling-coverage-anthony-ks?utm_source=github&utm_medium=therapy-jobs-list) | Anthony, KS | $2152-$2277/wk | Dec 29 |
 | [Traveling Speech Language Pathologist Is Needed - Soldotna, AK](https://carejobs.now/jobs/comphealth/traveling-speech-language-pathologist-is-needed-soldotna-ak?utm_source=github&utm_medium=therapy-jobs-list) | Soldotna, AK | $2007-$2139/wk | Dec 29 |
 | [VA Facility Is Searching for a Traveling Occupational Therapist - Lawrenceville, VA](https://carejobs.now/jobs/comphealth/va-facility-is-searching-for-a-traveling-occupational-therapist-lawrenceville-va?utm_source=github&utm_medium=therapy-jobs-list) | Lawrenceville, VA | $1786-$2065/wk | Dec 29 |
-| [A Colorado Facility Is Seeking a Traveling Occupational Therapist - Colorado Springs, CO](https://carejobs.now/jobs/comphealth/a-colorado-facility-is-seeking-a-traveling-occupational-therapist-colorado-springs-co?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $1786-$2065/wk | Dec 28 |
 | [A Facility in ME Is Looking for a Traveling Occupational Therapist - Damariscotta, ME](https://carejobs.now/jobs/comphealth/a-facility-in-me-is-looking-for-a-traveling-occupational-therapist-damariscotta-me?utm_source=github&utm_medium=therapy-jobs-list) | Damariscotta, ME | $2277-$2403/wk | Dec 28 |
 | [A Facility in South Dakota Seeks a Traveling Physical Therapist - Webster, SD](https://carejobs.now/jobs/comphealth/a-facility-in-south-dakota-seeks-a-traveling-physical-therapist-webster-sd?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $2403-$2655/wk | Dec 28 |
 | [A Traveling Occupational Therapist Is Wanted in Ohio - Springfield, OH](https://carejobs.now/jobs/comphealth/a-traveling-occupational-therapist-is-wanted-in-ohio-springfield-oh?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OH | $1786-$2065/wk | Dec 28 |

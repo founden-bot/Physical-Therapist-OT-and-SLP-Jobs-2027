@@ -11,26 +11,28 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wareham](../cities/wareham-ma.md) (20), [Pittsfield](../cities/pittsfield-ma.md) (16), [Worcester](../cities/worcester-ma.md) (16), [Haverhill](../cities/haverhill-ma.md) (15), [Concord](../cities/concord-ma.md) (13), [Northampton](../cities/northampton-ma.md) (10), [Brockton](../cities/brockton-ma.md) (8), [Great Barrington](../cities/great-barrington-ma.md) (8), [Lowell](../cities/lowell-ma.md) (8), [Boston](../cities/boston-ma.md) (7), [Easton](../cities/easton-ma.md) (7), [Plymouth](../cities/plymouth-ma.md) (7), [Marlborough](../cities/marlborough-ma.md) (6), [Webster](../cities/webster-ma.md) (6), [Lawrence](../cities/lawrence-ma.md) (5), [Oak Bluffs](../cities/oak-bluffs-ma.md) (5)
+By city: [Wareham](../cities/wareham-ma.md) (20), [Worcester](../cities/worcester-ma.md) (17), [Pittsfield](../cities/pittsfield-ma.md) (16), [Haverhill](../cities/haverhill-ma.md) (15), [Concord](../cities/concord-ma.md) (13), [Northampton](../cities/northampton-ma.md) (10), [Brockton](../cities/brockton-ma.md) (8), [Great Barrington](../cities/great-barrington-ma.md) (8), [Lowell](../cities/lowell-ma.md) (8), [Boston](../cities/boston-ma.md) (7), [Easton](../cities/easton-ma.md) (7), [Plymouth](../cities/plymouth-ma.md) (7), [Marlborough](../cities/marlborough-ma.md) (6), [Webster](../cities/webster-ma.md) (6), [Lawrence](../cities/lawrence-ma.md) (5), [Oak Bluffs](../cities/oak-bluffs-ma.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (718), [Physical therapist assistants](#physical-therapist-assistants) (274), [Occupational therapists](#occupational-therapists) (219), [Occupational therapy assistants](#occupational-therapy-assistants) (118), [Speech-language pathologists](#speech-language-pathologists) (229)
 
 ## Physical therapists
 
-**718 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.50 and $55.00, with $50.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/massachusetts?utm_source=github&utm_medium=therapy-jobs-list).
+**718 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.50 and $55.00, with $50.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/massachusetts?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Braintree, Duxbury and 6 more, MA |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Boxford and West Bridgewater, MA |  | Oct 24 |
-| Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Barnstable, Falmouth and 3 more, MA |  | Jan 1 |
 | Sevita | [Pediatric Physical Therapist](https://carejobs.now/jobs/sevita/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brockton, Leominster and 2 more, MA |  | Dec 16 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Framingham, Braintree and 5 more, MA |  | Dec 30 |
+| Thom Child & Family Services | [Physical Therapist](https://carejobs.now/jobs/thom-child-and-family-services/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Worcester, Norwood and 3 more, MA |  | Dec 30 |
 | Element Care | [Physical Therapist](https://carejobs.now/jobs/element-care/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Beverly, MA | $81900-$117000/yr | Dec 8 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gloucester, MA |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - 21164](https://carejobs.now/jobs/ahs-staffing/physical-therapist-21164?utm_source=github&utm_medium=therapy-jobs-list) | Concord, MA |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - 21197](https://carejobs.now/jobs/ahs-staffing/physical-therapist-21197?utm_source=github&utm_medium=therapy-jobs-list) | Auburn, MA |  | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oak Bluffs, Northampton and 2 more, MA | $36.83-$85.35/hr | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Bedford, Concord and 10 more, MA |  | Jan 1 |
+| Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Barnstable, Falmouth and 3 more, MA |  | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newton, Rockland and 15 more, MA | $1,529-$3,289/wk | Jan 1 |
 | Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lowell and Easton, MA | $1,594-$3,554/wk | Jan 1 |
 | Pulse Healthcare Services | [Travel Allied Technician - Physical Therapist](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lowell and Easton, MA | $41.05-$87.35/hr | Jan 1 |
@@ -58,7 +60,6 @@ Jump to: [Physical therapists](#physical-therapists) (718), [Physical therapist 
 | Pioneer Healthcare Services | [Travel Physical Therapist - Williamstown, MA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-williamstown-ma?utm_source=github&utm_medium=therapy-jobs-list) | Williamstown, MA |  | Dec 31 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Concord, MA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-concord-ma?utm_source=github&utm_medium=therapy-jobs-list) | Concord, MA | $2,043-$2,726/wk | Dec 31 |
 | BAYADA Home Health Care | [Home Health Physical Therapist](https://carejobs.now/jobs/bayada/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hanson, Plymouth and 6 more, MA |  | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Framingham, Braintree and 5 more, MA |  | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Physical Therapist](https://carejobs.now/jobs/health-carousel/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marlborough and Rochdale, MA | $2,257-$3,127/wk | Dec 30 |
 | Health Advocates Network | [Physical Therapist - Rehab](https://carejobs.now/jobs/health-advocates-network/physical-therapist-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Pittsfield and Great Barrington, MA |  | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boston and Oak Bluffs, MA |  | Dec 30 |
@@ -118,12 +119,14 @@ Jump to: [Physical therapists](#physical-therapists) (718), [Physical therapist 
 
 ## Occupational therapists
 
-**219 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.50 and $51.26, with $49.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/massachusetts?utm_source=github&utm_medium=therapy-jobs-list).
+**219 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.50 and $51.26, with $49.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/massachusetts?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Holyoke, Easton and 3 more, MA |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist Per Diem - Senior Living](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-per-diem-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Quincy, MA | $56.02 - $84.04 hourly | Dec 8 |
+| Thom Child & Family Services | [Occupational Therapist](https://carejobs.now/jobs/thom-child-and-family-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Westfield, Worcester and 2 more, MA |  | Dec 30 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Braintree, Ludlow and 4 more, MA |  | Oct 21 |
 | AHS Staffing | [Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | North Adam, MA | $18-$36.45/hr | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newton Lower Falls and Concord, MA | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brookline, Concord and 2 more, MA |  | Jan 1 |
@@ -155,7 +158,6 @@ Jump to: [Physical therapists](#physical-therapists) (718), [Physical therapist 
 | Concentric Healthcare Solutions | [Therapy - Occupational Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Plymouth, MA |  | Dec 30 |
 | Amare Medical Network | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/amare-medical-network/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Wareham, MA | $46.35-$72.15/hr | Dec 30 |
 | Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wareham, MA |  | Dec 30 |
-| Thom Child & Family Services | [Occupational Therapist](https://carejobs.now/jobs/thom-child-and-family-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Westfield, Worcester and 2 more, MA |  | Dec 30 |
 | Thom Child & Family Services | [Occupational Therapist - Early Intervention](https://carejobs.now/jobs/thom-child-and-family-services/occupational-therapist-early-intervention?utm_source=github&utm_medium=therapy-jobs-list) | Marlborough, MA | $66000-$71000/yr | Dec 30 |
 | Advantis Medical | [Travel Occupational Therapist - Plymouth, MA](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-plymouth-ma?utm_source=github&utm_medium=therapy-jobs-list) | Plymouth, MA | $2529/wk | Dec 30 |
 | Favorite Staffing | [Occupational Therapist - Concord, MA](https://carejobs.now/jobs/favorite-staffing/occupational-therapist-concord-ma?utm_source=github&utm_medium=therapy-jobs-list) | Concord, MA | $2000-$2428/wk | Dec 30 |

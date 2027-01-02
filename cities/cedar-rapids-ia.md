@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Cedar Rapids, IA (2027)"
-description: "16 open therapy jobs in Cedar Rapids, Iowa, with the pay each posting states. Updated every day."
+description: "14 open therapy jobs in Cedar Rapids, Iowa, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Cedar Rapids, IA (2027)
 
-**16 open therapy jobs in Cedar Rapids, IA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Iowa: [physical therapists](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
+**14 open therapy jobs in Cedar Rapids, IA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Iowa: [physical therapists](https://carejobs.now/occupations/physical-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/iowa?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/iowa?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/iowa?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,6 @@ description: "16 open therapy jobs in Cedar Rapids, Iowa, with the pay each post
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT), Lifepoint Rehabilitation at Mercy Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-mercy-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
-| LifePoint Health | [Occupational Therapist (OT), Lifepoint Rehabilitation at Mercy Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-mercy-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Jul 8 |
 | AHS Staffing | [LPNT HCS (Knight) - Travel: Physical Therapist (PT) - Mercy Med Ctr Cedar Rapids - Cedar Rapids, IA](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-knight-travel-physical-therapist-pt-mercy-med-ctr-cedar-rapids-cedar-rapids-ia?utm_source=github&utm_medium=therapy-jobs-list) | $20.85/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |

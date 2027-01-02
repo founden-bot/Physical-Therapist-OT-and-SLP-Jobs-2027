@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Tacoma, WA (2027)"
-description: "14 open therapy jobs in Tacoma, Washington, with the pay each posting states. Updated every day."
+description: "13 open therapy jobs in Tacoma, Washington, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Tacoma, WA (2027)
 
-**14 open therapy jobs in Tacoma, WA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Washington: [physical therapists](https://carejobs.now/occupations/physical-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/washington?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/washington?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/washington?utm_source=github&utm_medium=therapy-jobs-list).
+**13 open therapy jobs in Tacoma, WA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Washington: [physical therapists](https://carejobs.now/occupations/physical-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/washington?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/washington?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/washington?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/washington?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "14 open therapy jobs in Tacoma, Washington, with the pay each post
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Home Health Physical Therapist - $10K SIGN ON BONUS AVAILABLE](https://carejobs.now/jobs/unitedhealth-group/home-health-physical-therapist-10k-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $110,000 - $157,259/year | Oct 14 |
 | ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,410-$3,719/wk | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,529-$3,289/wk | Jan 1 |
 | AHS Staffing | [LPNT IRF INCREASETravel: Occupational Therapist (OT)- Virginia Mason Franciscan Health Reh...](https://carejobs.now/jobs/ahs-staffing/lpnt-irf-increasetravel-occupational-therapist-ot-virginia-mason-franciscan-health-reh?utm_source=github&utm_medium=therapy-jobs-list) | $18/hr | Jan 1 |

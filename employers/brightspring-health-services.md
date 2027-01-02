@@ -5,7 +5,7 @@ description: "Open therapy jobs at BrightSpring Health Services, with the pay ea
 
 # BrightSpring Health Services: therapy jobs (2027)
 
-**35 open therapy jobs at BrightSpring Health Services on this list. Updated Jan 1, 2027.** [BrightSpring Health Services on CareJobs.Now](https://carejobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**34 open therapy jobs at BrightSpring Health Services on this list. Updated Jan 1, 2027.** [BrightSpring Health Services on CareJobs.Now](https://carejobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open therapy jobs at BrightSpring Health Services, with the pay ea
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Speech Language Pathologist / PRN](https://carejobs.now/jobs/brightspring-health-services/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Mount, Statesville and 1 more, NC | $53-$58/hr | Nov 12 |
 | [OT / Occupational Therapist - Home Health (PRN)](https://carejobs.now/jobs/brightspring-health-services/ot-occupational-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, Cartersville and 1 more, GA |  | Dec 17 |
 | [Occupational Therapist](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas and Reno, NV |  | Dec 17 |
 | [PT / Physical Therapist - Home Health - $20k Sign On](https://carejobs.now/jobs/brightspring-health-services/pt-physical-therapist-home-health-20k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Bluefield, Beckley and 3 more, WV |  | Dec 17 |

@@ -13,8 +13,8 @@ description: "5 open therapy jobs in Lima, Ohio, with the pay each posting state
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Prime Healthcare Staffing | [Travel COTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,178-$1,801/wk | Jan 1 |
 | Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,752-$2,608/wk | Jan 1 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Concept Rehab | [Speech Language Pathologist (SLP) - Skilled Nursing - PRN](https://carejobs.now/jobs/concept-rehab/speech-language-pathologist-slp-skilled-nursing-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Reliant Rehabilitation | [Occupational Therapy Assistant](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

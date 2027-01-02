@@ -17,10 +17,11 @@ Jump to: [Physical therapists](#physical-therapists) (115), [Physical therapist 
 
 ## Physical therapists
 
-**115 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.69 and $51.11, with $49.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**115 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.69 and $51.11, with $49.75 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| OneStaff Medical | [Travel Physical Therapist - Grand Island, NE](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-grand-island-ne?utm_source=github&utm_medium=therapy-jobs-list) | Grand Island, NE | $2838.65/wk | Sep 6 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Ogallala, Gordon and 1 more, NE |  | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, Valentine and 3 more, NE | $1,529-$3,289/wk | Jan 1 |
 | Pulse Healthcare Services | [Travel Allied Technician - Physical Therapist](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Valentine, NE | $41.05-$87.35/hr | Jan 1 |

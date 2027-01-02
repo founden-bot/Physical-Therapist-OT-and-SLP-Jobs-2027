@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Charlotte, NC (2027)"
-description: "21 open therapy jobs in Charlotte, North Carolina, with the pay each posting states. Updated every day."
+description: "22 open therapy jobs in Charlotte, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Charlotte, NC (2027)
 
-**21 open therapy jobs in Charlotte, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
+**22 open therapy jobs in Charlotte, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -17,6 +17,7 @@ description: "21 open therapy jobs in Charlotte, North Carolina, with the pay ea
 | Advocate Health | [Physical Therapist l - Hospital at Home](https://carejobs.now/jobs/advocate-health/physical-therapist-l-hospital-at-home?utm_source=github&utm_medium=therapy-jobs-list) | $38.2-$57.3/hr | Dec 10 |
 | Advocate Health | [Physical Therapist - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $35.50-$61.65/hr | Dec 9 |
 | Advocate Health | [Physical Therapist - Outpatient Neuro](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient-neuro?utm_source=github&utm_medium=therapy-jobs-list) | $35.5-$53.25/hr | Dec 3 |
+| Sevita | [Rehabilitation Physical Therapist](https://carejobs.now/jobs/sevita/rehabilitation-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $50.00/hour - $60.00 per hour | Dec 1 |
 | UnitedHealth Group | [PTA Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
 | Advocate Health | [Physical Therapist I - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-i-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $35.50-$61.65/hr | Nov 16 |
 | Advocate Health | [Speech Language Pathologist (SLP) - Home Health](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $38.2-$57.3/hr | Nov 7 |

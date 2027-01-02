@@ -13,9 +13,9 @@ description: "6 open therapy jobs in Kaneohe, Hawaii, with the pay each posting 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $27.89-$46.33/hr | Oct 20 |
+| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | $23.37-$32.05/hr | May 11 |
 | Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Kaneohe](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-kaneohe?utm_source=github&utm_medium=therapy-jobs-list) | $100000-$120000/yr | Dec 26 |
 | Adventist Health | [Physical Therapist (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/physical-therapist-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | $43.98-$70.07/hr | Dec 7 |
 | Adventist Health | [Physical Therapist Assistant (Outpatient), Full-time, Day shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | $23.37-$32.05/hr | Nov 17 |
-| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $27.89-$46.33/hr | Oct 20 |
 | Adventist Health | [Occupational Therapy Assistant (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/occupational-therapy-assistant-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | $27.89-$41.80/hr | Oct 9 |
-| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | $23.37-$32.05/hr | May 11 |

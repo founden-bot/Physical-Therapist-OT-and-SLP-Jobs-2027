@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Nashville](../cities/nashville-tn.md) (28), [Memphis](../cities/memphis-tn.md) (22), [Murfreesboro](../cities/murfreesboro-tn.md) (18), [Cookeville](../cities/cookeville-tn.md) (12), [Chattanooga](../cities/chattanooga-tn.md) (10), [Etowah](../cities/etowah-tn.md) (10), [Knoxville](../cities/knoxville-tn.md) (8), [Clarksville](../cities/clarksville-tn.md) (7), [Ducktown](../cities/ducktown-tn.md) (7), [Winchester](../cities/winchester-tn.md) (7), [Lynchburg](../cities/lynchburg-tn.md) (6), [Tiptonville](../cities/tiptonville-tn.md) (6), [Bartlett](../cities/bartlett-tn.md) (5), [Columbia](../cities/columbia-tn.md) (5), [Franklin](../cities/franklin-tn.md) (5), [Germantown](../cities/germantown-tn.md) (5), [La Follette](../cities/la-follette-tn.md) (5), [Lake City](../cities/lake-city-tn.md) (5), [Martin](../cities/martin-tn.md) (5)
+By city: [Nashville](../cities/nashville-tn.md) (29), [Memphis](../cities/memphis-tn.md) (22), [Murfreesboro](../cities/murfreesboro-tn.md) (18), [Cookeville](../cities/cookeville-tn.md) (12), [Etowah](../cities/etowah-tn.md) (10), [Chattanooga](../cities/chattanooga-tn.md) (9), [Knoxville](../cities/knoxville-tn.md) (8), [Clarksville](../cities/clarksville-tn.md) (7), [Ducktown](../cities/ducktown-tn.md) (7), [Winchester](../cities/winchester-tn.md) (7), [Lynchburg](../cities/lynchburg-tn.md) (6), [Tiptonville](../cities/tiptonville-tn.md) (6), [Bartlett](../cities/bartlett-tn.md) (5), [Columbia](../cities/columbia-tn.md) (5), [Franklin](../cities/franklin-tn.md) (5), [La Follette](../cities/la-follette-tn.md) (5), [Lake City](../cities/lake-city-tn.md) (5), [Martin](../cities/martin-tn.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (358), [Physical therapist assistants](#physical-therapist-assistants) (120), [Occupational therapists](#occupational-therapists) (127), [Occupational therapy assistants](#occupational-therapy-assistants) (106), [Speech-language pathologists](#speech-language-pathologists) (143)
 
@@ -32,7 +32,6 @@ Jump to: [Physical therapists](#physical-therapists) (358), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist PT Weekends](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson City and Cleveland, TN | $76,608 - $114,912/year | Nov 9 |
 | UnitedHealth Group | [Physical Therapist PT Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Newport, TN | $72,352 - $108,528/year | Oct 30 |
 | UnitedHealth Group | [Physical Therapist PT Part Time Weekends](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-part-time-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Athens, TN | $76,608 - $114,912/year | Oct 30 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Germantown, Chattanooga and 1 more, TN |  | Dec 29 |
 | UnitedHealth Group | [Full-Time Physical Therapist Winchester, TN](https://carejobs.now/jobs/unitedhealth-group/full-time-physical-therapist-winchester-tn?utm_source=github&utm_medium=therapy-jobs-list) | Winchester, TN | $109,000 - $117,000/year | Dec 21 |
 | LifePoint Health | [Physical Therapist (PT), Pelvic Health/Ortho](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-pelvic-health-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Athens, TN |  | Jul 17 |
 | Baptist Memorial Health Care | [Pediatric Physical Therapist](https://carejobs.now/jobs/baptist-memorial-health-care/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Union City, TN |  | Oct 15 |
@@ -69,6 +68,7 @@ Jump to: [Physical therapists](#physical-therapists) (358), [Physical therapist 
 | Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kingsport and Jackson, TN | $83,700-$153,600/yr | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Atoka, TN](https://carejobs.now/jobs/ideal-hire/physical-therapist-atoka-tn?utm_source=github&utm_medium=therapy-jobs-list) | Atoka, TN |  | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Bartlett, TN](https://carejobs.now/jobs/ideal-hire/physical-therapist-bartlett-tn?utm_source=github&utm_medium=therapy-jobs-list) | Bartlett, TN |  | Dec 31 |
+| PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brownsville, Nashville and 1 more, TN |  | Dec 31 |
 
 ## Physical therapist assistants
 

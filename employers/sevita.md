@@ -5,7 +5,7 @@ description: "Open therapy jobs at Sevita, with the pay each posting states. Upd
 
 # Sevita: therapy jobs (2027)
 
-**18 open therapy jobs at Sevita on this list. Updated Jan 1, 2027.** [Sevita on CareJobs.Now](https://carejobs.now/employers/sevita?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**19 open therapy jobs at Sevita on this list. Updated Jan 1, 2027.** [Sevita on CareJobs.Now](https://carejobs.now/employers/sevita?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -20,6 +20,7 @@ description: "Open therapy jobs at Sevita, with the pay each posting states. Upd
 | [Small Steps Speech Language Pathologist](https://carejobs.now/jobs/sevita/small-steps-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | East Greenwich, RI |  | Dec 17 |
 | [Pediatric Physical Therapist](https://carejobs.now/jobs/sevita/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brockton, Leominster and 2 more, MA |  | Dec 16 |
 | [Speech Language Patholgist](https://carejobs.now/jobs/sevita/speech-language-patholgist?utm_source=github&utm_medium=therapy-jobs-list) | Blacksburg, VA |  | Dec 3 |
+| [Rehabilitation Physical Therapist](https://carejobs.now/jobs/sevita/rehabilitation-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $50.00/hour - $60.00 per hour | Dec 1 |
 | [Rehabilitation Speech Pathologist](https://carejobs.now/jobs/sevita/rehabilitation-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL |  | Nov 18 |
 | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert and Tucson, AZ |  | Dec 31 |
 | [Speech-Language Pathologist](https://carejobs.now/jobs/sevita/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Littleton and Brighton, CO |  | Dec 30 |

@@ -21,7 +21,6 @@ Jump to: [Physical therapists](#physical-therapists) (519), [Physical therapist 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seven Hills, OH |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist $7,500 Sign on Bonus!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-7-500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Madison and Columbus, OH |  | Dec 22 |
 | UnitedHealth Group | [Physical Therapist - $20,000 Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-20-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | McCarthur, Wellston and 3 more, OH | $39.45-$65.74/hr | Dec 1 |
 | UnitedHealth Group | [Physical Therapist - $10,000 Sign-on Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Chillicothe, OH |  | Nov 13 |
@@ -62,6 +61,7 @@ Jump to: [Physical therapists](#physical-therapists) (519), [Physical therapist 
 | PACS Group | [Full Time Physical Therapist](https://carejobs.now/jobs/pacs-group/full-time-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Marietta, OH |  | Dec 31 |
 | PACS Group | [Physical Therapist](https://carejobs.now/jobs/pacs-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati and Mentor, OH |  | Dec 31 |
 | PACS Group | [Physical Therapist - PRN](https://carejobs.now/jobs/pacs-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | North Royalton, Barberton and 2 more, OH |  | Dec 31 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seven Hills, OH |  | Dec 31 |
 | University Hospitals | [Physical Therapist Inpatient PRN](https://carejobs.now/jobs/university-hospitals/physical-therapist-inpatient-prn?utm_source=github&utm_medium=therapy-jobs-list) | Willoughby, Beachwood and 1 more, OH |  | Dec 31 |
 | AHS Staffing | [LPNT HCS (Cortes) - Travel: Physical Therapist (PT) - RHB Southern Ohio MC (OP) - Portsmouth, OH](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-cortes-travel-physical-therapist-pt-rhb-southern-ohio-mc-op-portsmouth-oh?utm_source=github&utm_medium=therapy-jobs-list) | Portsmouth, OH | $23.20/hr | Dec 30 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Westerville and Toledo, OH |  | Dec 30 |
@@ -124,7 +124,6 @@ Jump to: [Physical therapists](#physical-therapists) (519), [Physical therapist 
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati, OH |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - $5000 Sign-On Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-5000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Dayton, OH | $40.60 - $60.90 hourly | Nov 19 |
 | UnitedHealth Group | [Occupational Therapist $7,500 Sign-on Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-7-500-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Canton, OH | $38.57- $57.85 hourly | Jul 6 |
-| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Lucasville, Lima and 3 more, OH |  | Dec 31 |
 | Care Options for Kids | [School-Based Occupational Therapist (OT)](https://carejobs.now/jobs/care-options-for-kids/school-based-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Toledo, OH | $43-48/per hour | Dec 22 |
 | ADN Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OH | $1,410-$3,719/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati, OH | $1,185-$2,859/wk | Jan 1 |
@@ -136,6 +135,7 @@ Jump to: [Physical therapists](#physical-therapists) (519), [Physical therapist 
 | Compassus | [Home Health Occupational Therapist - PPV](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Youngstown and Marion, OH |  | Dec 31 |
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Elyria, OH |  | Dec 31 |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Medina, Independence and 1 more, OH |  | Dec 31 |
+| LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Lucasville, Lima and 3 more, OH |  | Dec 31 |
 | Cleveland Clinic | [Occupational Therapist - Neonatal](https://carejobs.now/jobs/cleveland-clinic/occupational-therapist-neonatal?utm_source=github&utm_medium=therapy-jobs-list) | Akron, OH |  | Dec 31 |
 | PACS Group | [Occupational Therapist](https://carejobs.now/jobs/pacs-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati and Marion, OH |  | Dec 31 |
 | PACS Group | [Occupational Therapist $5,000 BONUS](https://carejobs.now/jobs/pacs-group/occupational-therapist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Willoughby, OH |  | Dec 31 |

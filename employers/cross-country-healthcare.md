@@ -5,7 +5,7 @@ description: "Open therapy jobs at Cross Country Healthcare, with the pay each p
 
 # Cross Country Healthcare: therapy jobs (2027)
 
-**231 open therapy jobs at Cross Country Healthcare on this list. Updated Jan 1, 2027.** [Cross Country Healthcare on CareJobs.Now](https://carejobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**232 open therapy jobs at Cross Country Healthcare on this list. Updated Jan 1, 2027.** [Cross Country Healthcare on CareJobs.Now](https://carejobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -54,7 +54,6 @@ description: "Open therapy jobs at Cross Country Healthcare, with the pay each p
 | [Travel Physical Therapist SNF - Santa Clara, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-santa-clara-ca?utm_source=github&utm_medium=therapy-jobs-list) | Santa Clara, CA | $2,556-$2,650/wk | Dec 31 |
 | [Travel Physical Therapist SNF - Seaford, DE](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2,359-$2,688/wk | Dec 31 |
 | [Travel Physical Therapist SNF - Shepherdstown, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-shepherdstown-wv?utm_source=github&utm_medium=therapy-jobs-list) | Shepherdstown, WV | $1898/wk | Dec 31 |
-| [Travel Physical Therapist SNF - Stockton, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-stockton-ca?utm_source=github&utm_medium=therapy-jobs-list) | Stockton, CA | $2,242-$2,659/wk | Dec 31 |
 | [Travel Physical Therapist SNF - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK | $1,885-$2,071/wk | Dec 31 |
 | [Travel Physical Therapist SNF - Vallejo, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-vallejo-ca?utm_source=github&utm_medium=therapy-jobs-list) | Vallejo, CA | $2,384-$2,607/wk | Dec 31 |
 | [Travel Physical Therapist SNF - Waterville, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-waterville-me?utm_source=github&utm_medium=therapy-jobs-list) | Waterville, ME | $2,349-$2,679/wk | Dec 31 |
@@ -87,6 +86,7 @@ description: "Open therapy jobs at Cross Country Healthcare, with the pay each p
 | [Travel Physical Therapist Outpatient - Blaine, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-blaine-mn?utm_source=github&utm_medium=therapy-jobs-list) | Blaine, MN | $1982/wk | Dec 30 |
 | [Travel Physical Therapist Outpatient - Cresskill, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-cresskill-nj?utm_source=github&utm_medium=therapy-jobs-list) | Cresskill, NJ | $1533/wk | Dec 30 |
 | [Travel Physical Therapist Outpatient - Fergus Falls, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-fergus-falls-mn?utm_source=github&utm_medium=therapy-jobs-list) | Fergus Falls, MN | $2600/wk | Dec 30 |
+| [Travel Physical Therapist Outpatient - Greenville, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-greenville-sc?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, SC | $2232/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Physical Therapist Inpatient - Bowling Green, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-inpatient-bowling-green-ky?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY | $2105/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Physical Therapist Outpatient - Belmont, NC](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-outpatient-belmont-nc?utm_source=github&utm_medium=therapy-jobs-list) | Belmont, NC | $1499/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Physical Therapist Outpatient - Hillsboro, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-outpatient-hillsboro-or?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, OR | $1496/wk | Dec 30 |
@@ -139,6 +139,7 @@ description: "Open therapy jobs at Cross Country Healthcare, with the pay each p
 | [Travel Occupational Therapist Inpatient - Highland Park, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-highland-park-il?utm_source=github&utm_medium=therapy-jobs-list) | Highland Park, IL | $2008/wk | Dec 23 |
 | [Travel Occupational Therapist SNF - Athens, TN](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-athens-tn?utm_source=github&utm_medium=therapy-jobs-list) | Athens, TN | $1976/wk | Dec 23 |
 | [Travel Occupational Therapist SNF - North Haverhill, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-north-haverhill-nh?utm_source=github&utm_medium=therapy-jobs-list) | North Haverhill, NH | $2706/wk | Dec 23 |
+| [Travel Speech Language Pathologist ACUTE - Tarboro, NC](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-acute-tarboro-nc?utm_source=github&utm_medium=therapy-jobs-list) | Tarboro, NC | $2290/wk | Dec 23 |
 | [Travel Speech Language Pathologist Outpatient - Marshall, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-outpatient-marshall-mn?utm_source=github&utm_medium=therapy-jobs-list) | Marshall, MN | $2056/wk | Dec 23 |
 | [Travel Occupational Therapist Assistant SNF - Farmington, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-assistant-snf-farmington-me?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, ME | $1466/wk | Dec 22 |
 | [Travel Physical Therapist Inpatient - Webster, SD](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-inpatient-webster-sd?utm_source=github&utm_medium=therapy-jobs-list) | Webster, SD | $2899/wk | Dec 22 |
@@ -212,4 +213,3 @@ description: "Open therapy jobs at Cross Country Healthcare, with the pay each p
 | [Travel Occupational Therapist Inpatient - Damariscotta, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-damariscotta-me?utm_source=github&utm_medium=therapy-jobs-list) | Damariscotta, ME | $2471/wk | Dec 14 |
 | [Travel Occupational Therapist Inpatient - Ketchum, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-ketchum-id?utm_source=github&utm_medium=therapy-jobs-list) | Ketchum, ID | $2923/wk | Dec 14 |
 | [Travel Occupational Therapist SNF - Deer Lodge, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-deer-lodge-mt?utm_source=github&utm_medium=therapy-jobs-list) | Deer Lodge, MT | $2279/wk | Dec 14 |
-| [Travel Physical Therapy Assistant - Physical Therapist SNF - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-snf-reno-nv?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $1394/wk | Dec 14 |

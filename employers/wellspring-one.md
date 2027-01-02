@@ -5,7 +5,7 @@ description: "Open therapy jobs at Wellspring One, with the pay each posting sta
 
 # Wellspring One: therapy jobs (2027)
 
-**182 open therapy jobs at Wellspring One on this list. Updated Jan 1, 2027.** [Wellspring One on CareJobs.Now](https://carejobs.now/employers/wellspring-one?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**183 open therapy jobs at Wellspring One on this list. Updated Jan 1, 2027.** [Wellspring One on CareJobs.Now](https://carejobs.now/employers/wellspring-one?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -111,6 +111,7 @@ description: "Open therapy jobs at Wellspring One, with the pay each posting sta
 | [Travel Allied: Physical Therapist - Elkins, WV](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-elkins-wv?utm_source=github&utm_medium=therapy-jobs-list) | Elkins, WV | $2037/wk | Dec 30 |
 | [Travel Allied: Physical Therapist - Home Health - Portland, ME](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-home-health-portland-me?utm_source=github&utm_medium=therapy-jobs-list) | Portland, ME | $2781/wk | Dec 30 |
 | [Travel Allied: Physical Therapist - Laurel, MT](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-laurel-mt?utm_source=github&utm_medium=therapy-jobs-list) | Laurel, MT | $2387/wk | Dec 30 |
+| [Travel Allied: Physical Therapist - Milwaukee, WI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-milwaukee-wi?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $2168/wk | Dec 30 |
 | [Travel Allied: Physical Therapist - Minneapolis, MN](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-minneapolis-mn?utm_source=github&utm_medium=therapy-jobs-list) | Minneapolis, MN | $2315/wk | Dec 30 |
 | [Travel Allied: Physical Therapist - Mitchell, SD](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-mitchell-sd?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, SD | $2379/wk | Dec 30 |
 | [Travel Allied: Physical Therapist - Out Patient - Albuquerque, NM](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-out-patient-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $2356/wk | Dec 30 |

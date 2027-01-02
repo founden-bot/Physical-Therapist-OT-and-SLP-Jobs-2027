@@ -5,7 +5,7 @@ description: "Open therapy jobs at AHS Staffing, with the pay each posting state
 
 # AHS Staffing: therapy jobs (2027)
 
-**179 open therapy jobs at AHS Staffing on this list. Updated Jan 1, 2027.** [AHS Staffing on CareJobs.Now](https://carejobs.now/employers/ahs-staffing?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**182 open therapy jobs at AHS Staffing on this list. Updated Jan 1, 2027.** [AHS Staffing on CareJobs.Now](https://carejobs.now/employers/ahs-staffing?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -45,6 +45,7 @@ description: "Open therapy jobs at AHS Staffing, with the pay each posting state
 | [Physical Therapist - 26811](https://carejobs.now/jobs/ahs-staffing/physical-therapist-26811?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, IN | $22.37/hr | Jan 1 |
 | [Physical Therapist - 27268](https://carejobs.now/jobs/ahs-staffing/physical-therapist-27268?utm_source=github&utm_medium=therapy-jobs-list) | Valparaiso, IN |  | Jan 1 |
 | [Physical Therapist - 27374](https://carejobs.now/jobs/ahs-staffing/physical-therapist-27374?utm_source=github&utm_medium=therapy-jobs-list) | Marina del Rey, CA | $24/hr | Jan 1 |
+| [Physical Therapist - 50706](https://carejobs.now/jobs/ahs-staffing/physical-therapist-50706?utm_source=github&utm_medium=therapy-jobs-list) | Royal Palm Beach, FL |  | Jan 1 |
 | [Physical Therapist - 50726](https://carejobs.now/jobs/ahs-staffing/physical-therapist-50726?utm_source=github&utm_medium=therapy-jobs-list) | Suwanee, GA |  | Jan 1 |
 | [Physical Therapist - 50831](https://carejobs.now/jobs/ahs-staffing/physical-therapist-50831?utm_source=github&utm_medium=therapy-jobs-list) | Centennial, CO |  | Jan 1 |
 | [Physical Therapist - 54939](https://carejobs.now/jobs/ahs-staffing/physical-therapist-54939?utm_source=github&utm_medium=therapy-jobs-list) | Columbus, OH |  | Jan 1 |
@@ -63,6 +64,7 @@ description: "Open therapy jobs at AHS Staffing, with the pay each posting state
 | [Therapy/Rehabilitation - COTA SNF @ River Valley Care Center - Therapy](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-cota-snf-river-valley-care-center-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Live Oak, CA | $24/hr | Jan 1 |
 | [Therapy/Rehabilitation - OT Acute Care Hospital @ Providence Saint Vincent Medical Center](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-ot-acute-care-hospital-providence-saint-vincent-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $18/hr | Jan 1 |
 | [Therapy/Rehabilitation - OT Inpatient Rehab @ Duncan Regional Hospital](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-ot-inpatient-rehab-duncan-regional-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Duncan, OK | $27.04/hr | Jan 1 |
+| [Therapy/Rehabilitation - PT Home Health @ BayCare HomeCare Inc. - Dunedin, Pinellas County](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-pt-home-health-baycare-homecare-inc-dunedin-pinellas-county?utm_source=github&utm_medium=therapy-jobs-list) | Dunedin, FL | $18.62/hr | Jan 1 |
 | [Therapy/Rehabilitation - PTA Home Health @ Amedisys Home Health - Gray](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-pta-home-health-amedisys-home-health-gray?utm_source=github&utm_medium=therapy-jobs-list) | Gray, GA | $1529.51/week | Jan 1 |
 | [Travel - Occupational Therapist (766) - 8am-4:30pm](https://carejobs.now/jobs/ahs-staffing/travel-occupational-therapist-766-8am-4-30pm?utm_source=github&utm_medium=therapy-jobs-list) | Port Charlotte, FL | $18/hr | Jan 1 |
 | [Travel - PT - Physical Therapy (774) - Colleton MC / 7:00AM - 4:30PM](https://carejobs.now/jobs/ahs-staffing/travel-pt-physical-therapy-774-colleton-mc-7-00am-4-30pm?utm_source=github&utm_medium=therapy-jobs-list) | Walterboro, SC |  | Jan 1 |
@@ -181,6 +183,7 @@ description: "Open therapy jobs at AHS Staffing, with the pay each posting state
 | [Travel - Speech Therapist (759) - HCA Florida Northwest - 8:30AM- 5:00PM](https://carejobs.now/jobs/ahs-staffing/travel-speech-therapist-759-hca-florida-northwest-8-30am-5-00pm?utm_source=github&utm_medium=therapy-jobs-list) | Margate, FL | $18/hr | Dec 30 |
 | [Travel Certified Occupational Therapy Assistant - Occupational Therapy Assistant](https://carejobs.now/jobs/ahs-staffing/travel-certified-occupational-therapy-assistant-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $12/hr | Dec 30 |
 | [Travel Certified Occupational Therapy Assistant - SNF](https://carejobs.now/jobs/ahs-staffing/travel-certified-occupational-therapy-assistant-snf?utm_source=github&utm_medium=therapy-jobs-list) | Hayfield, MN | $1,393-$1,423/wk | Dec 30 |
+| [Travel Occupational Therapist - Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/travel-occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | San Angelo, TX | $2,593-$2,626/wk | Dec 30 |
 | [Travel Occupational Therapist - SNF](https://carejobs.now/jobs/ahs-staffing/travel-occupational-therapist-snf?utm_source=github&utm_medium=therapy-jobs-list) | Iowa Falls, IA |  | Dec 30 |
 | [Travel Physical Therapist - Home Health](https://carejobs.now/jobs/ahs-staffing/travel-physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Dickinson, ND | $2255.20/week | Dec 30 |
 | [Travel Physical Therapist - SNF](https://carejobs.now/jobs/ahs-staffing/travel-physical-therapist-snf?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,220-$2,457/wk | Dec 30 |

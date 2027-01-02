@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Las Vegas, NV (2027)"
-description: "98 open therapy jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "95 open therapy jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Las Vegas, NV (2027)
 
-**98 open therapy jobs in Las Vegas, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [physical therapists](https://carejobs.now/occupations/physical-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
+**95 open therapy jobs in Las Vegas, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [physical therapists](https://carejobs.now/occupations/physical-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,9 +14,7 @@ description: "98 open therapy jobs in Las Vegas, Nevada, with the pay each posti
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 27 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 12 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Scion](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-scion?utm_source=github&utm_medium=therapy-jobs-list) |  | Jun 20, 2025 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $1,157-$1,900/wk | Jan 1 |
 | Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,367-$3,394/wk | Jan 1 |
 | Skyline Med Staff | [Travel Therapy - PTA](https://carejobs.now/jobs/skyline-med-staff/travel-therapy-pta?utm_source=github&utm_medium=therapy-jobs-list) | $1,296-$1,919/wk | Jan 1 |
@@ -33,7 +31,6 @@ description: "98 open therapy jobs in Las Vegas, Nevada, with the pay each posti
 | Adaptive Home Health | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/adaptive-home-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | BAYADA Home Health Care | [Speech Language Pathologist, (SLP) - Home Health](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Clear Choice Resources | [Travel Therapy - PTA](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-pta?utm_source=github&utm_medium=therapy-jobs-list) | $850-$1,886/wk | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Physical Therapy Assistant (PTA) PRN Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Comfort Hospice Care | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/comfort-hospice-care/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Cornerstone Healthcare | [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/cornerstone-healthcare/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |

@@ -13,9 +13,9 @@ description: "6 open therapy jobs in Clinton, Maryland, with the pay each postin
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel COTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,178-$1,801/wk | Jan 1 |
+| UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Clinton, MD](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-clinton-md?utm_source=github&utm_medium=therapy-jobs-list) | $1599/wk | Dec 30 |

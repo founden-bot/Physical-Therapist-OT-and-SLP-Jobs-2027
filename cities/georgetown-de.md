@@ -13,10 +13,10 @@ description: "7 open therapy jobs in Georgetown, Delaware, with the pay each pos
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
 | UnitedHealth Group | [Speech Pathologist - Part-time Sussex County](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time-sussex-county?utm_source=github&utm_medium=therapy-jobs-list) | $78,880 - $118,320/year | Oct 30 |
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Sunny Days | [Occupational Therapist](https://carejobs.now/jobs/sunny-days/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 19 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Georgetown Rehab](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-georgetown-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | PAM Health | [Speech Language Pathologist (SLP) - FT Days / Georgetown Rehab](https://carejobs.now/jobs/pam-health/speech-language-pathologist-slp-ft-days-georgetown-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | PAM Health | [Occupational Therapist (OT) PRN Days / Georgetown Rehab](https://carejobs.now/jobs/pam-health/occupational-therapist-ot-prn-days-georgetown-rehab?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 3 |
+| BAYADA Home Health Care | [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |

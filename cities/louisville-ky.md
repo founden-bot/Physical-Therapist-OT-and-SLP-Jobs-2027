@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Louisville, KY (2027)"
-description: "39 open therapy jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
+description: "41 open therapy jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Louisville, KY (2027)
 
-**39 open therapy jobs in Louisville, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [physical therapists](https://carejobs.now/occupations/physical-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
+**41 open therapy jobs in Louisville, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [physical therapists](https://carejobs.now/occupations/physical-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,10 @@ description: "39 open therapy jobs in Louisville, Kentucky, with the pay each po
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | AHS Staffing | [Physical Therapy Assistant - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapy-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $1,403-$3,348/wk | Jan 1 |
@@ -24,7 +27,6 @@ description: "39 open therapy jobs in Louisville, Kentucky, with the pay each po
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Sevita | [Speech-Language Pathologist](https://carejobs.now/jobs/sevita/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Aegis Therapies | [Physical Therapy Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | UofL Health | [Outpatient Occupational Therapist, Frazier Rehab Institute, Pediatric NeuroRecovery, 8a-4:30p, $4,500 sign on bonus available - Louisville, KY](https://carejobs.now/jobs/uofl-health/outpatient-occupational-therapist-frazier-rehab-institute-pediatric-neurorecovery-8a-4?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |

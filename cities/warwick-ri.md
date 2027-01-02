@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Warwick, RI (2027)"
-description: "30 open therapy jobs in Warwick, Rhode Island, with the pay each posting states. Updated every day."
+description: "29 open therapy jobs in Warwick, Rhode Island, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Warwick, RI (2027)
 
-**30 open therapy jobs in Warwick, RI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Rhode Island: [physical therapists](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**29 open therapy jobs in Warwick, RI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Rhode Island: [physical therapists](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -18,7 +18,6 @@ description: "30 open therapy jobs in Warwick, Rhode Island, with the pay each p
 | UnitedHealth Group | [Physical Therapist Assistant PTA - Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $25.20-$52.92/hr | Dec 10 |
 | UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist, Prior OASIS Experience Require](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-prior-oasis-experience-require?utm_source=github&utm_medium=therapy-jobs-list) | $89,376 - $134,064/year | Oct 23 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kent Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kent-hospital?utm_source=github&utm_medium=therapy-jobs-list) | $39-$49/hr | Sep 10 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | CompHealth | [Traveling Position in RI for Physical Therapy Assistant - Warwick, RI](https://carejobs.now/jobs/comphealth/traveling-position-in-ri-for-physical-therapy-assistant-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | $1333-$1588/wk | Dec 30 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Warwick, RI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | $1677/wk | Dec 26 |

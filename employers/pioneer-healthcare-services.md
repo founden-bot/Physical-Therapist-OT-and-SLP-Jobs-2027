@@ -5,7 +5,7 @@ description: "Open therapy jobs at Pioneer Healthcare Services, with the pay eac
 
 # Pioneer Healthcare Services: therapy jobs (2027)
 
-**84 open therapy jobs at Pioneer Healthcare Services on this list. Updated Jan 1, 2027.** [Pioneer Healthcare Services on CareJobs.Now](https://carejobs.now/employers/pioneer-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**86 open therapy jobs at Pioneer Healthcare Services on this list. Updated Jan 1, 2027.** [Pioneer Healthcare Services on CareJobs.Now](https://carejobs.now/employers/pioneer-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -37,6 +37,7 @@ description: "Open therapy jobs at Pioneer Healthcare Services, with the pay eac
 | [Travel Physical Therapist - Bradford, PA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-bradford-pa?utm_source=github&utm_medium=therapy-jobs-list) | Bradford, PA |  | Dec 31 |
 | [Travel Physical Therapist - Claremont, NH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-claremont-nh?utm_source=github&utm_medium=therapy-jobs-list) | Claremont, NH |  | Dec 31 |
 | [Travel Physical Therapist - Easton, PA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-easton-pa?utm_source=github&utm_medium=therapy-jobs-list) | Easton, PA |  | Dec 31 |
+| [Travel Physical Therapist - Greenville, SC](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-greenville-sc?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, SC |  | Dec 31 |
 | [Travel Physical Therapist - Lancaster, NH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-lancaster-nh?utm_source=github&utm_medium=therapy-jobs-list) | Lancaster, NH |  | Dec 31 |
 | [Travel Physical Therapist - Milford, NH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-milford-nh?utm_source=github&utm_medium=therapy-jobs-list) | Milford, NH |  | Dec 31 |
 | [Travel Physical Therapist - Montesano, WA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-montesano-wa?utm_source=github&utm_medium=therapy-jobs-list) | Montesano, WA |  | Dec 31 |
@@ -78,15 +79,16 @@ description: "Open therapy jobs at Pioneer Healthcare Services, with the pay eac
 | [Travel Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/pioneer-healthcare-services/travel-occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Dec 30 |
 | [Travel Occupational Therapist - Woodburn, OR](https://carejobs.now/jobs/pioneer-healthcare-services/travel-occupational-therapist-woodburn-or?utm_source=github&utm_medium=therapy-jobs-list) | Woodburn, OR | $1998.18-$2059.98/wk | Dec 30 |
 | [Travel Physical Therapist - Sidney, MT](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-sidney-mt?utm_source=github&utm_medium=therapy-jobs-list) | Sidney, MT | $2592.08-$2672.25/wk | Dec 30 |
-| [Travel Physical Therapist - Somers Point, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-somers-point-nj?utm_source=github&utm_medium=therapy-jobs-list) | Somers Point, NJ | $2217.24-$2285.81/wk | Dec 30 |
 | [Travel Physical Therapist - Topeka, KS](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-topeka-ks?utm_source=github&utm_medium=therapy-jobs-list) | Topeka, KS |  | Dec 30 |
 | [Travel Physical Therapy Assistant - Batesville, AR](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-batesville-ar?utm_source=github&utm_medium=therapy-jobs-list) | Batesville, AR | $1564.16-$1612.54/wk | Dec 30 |
+| [Travel Physical Therapy Assistant - Bonita Springs, FL](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-bonita-springs-fl?utm_source=github&utm_medium=therapy-jobs-list) | Bonita Springs, FL | $1617.71-$1667.74/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Cincinnati, OH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-cincinnati-oh?utm_source=github&utm_medium=therapy-jobs-list) | Cincinnati, OH | $1207.49-$1244.83/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Clifton, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-clifton-nj?utm_source=github&utm_medium=therapy-jobs-list) | Clifton, NJ | $1378.21-$1420.84/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Colonial Beach, VA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-colonial-beach-va?utm_source=github&utm_medium=therapy-jobs-list) | Colonial Beach, VA |  | Dec 30 |
 | [Travel Physical Therapy Assistant - Cordova, AK](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-cordova-ak?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK |  | Dec 30 |
 | [Travel Physical Therapy Assistant - Lacey, WA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-lacey-wa?utm_source=github&utm_medium=therapy-jobs-list) | Lacey, WA | $1704.15-$1756.86/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Livonia, MI](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-livonia-mi?utm_source=github&utm_medium=therapy-jobs-list) | Livonia, MI | $1207.49-$1244.83/wk | Dec 30 |
+| [Travel Physical Therapy Assistant - Tampa, FL](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-tampa-fl?utm_source=github&utm_medium=therapy-jobs-list) | Tampa, FL |  | Dec 30 |
 | [Travel Physical Therapy Assistant - Woodburn, OR](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-woodburn-or?utm_source=github&utm_medium=therapy-jobs-list) | Woodburn, OR | $1393.48-$1436.58/wk | Dec 30 |
 | [Travel Physical Therapy Assistant - Ypsilanti, MI](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-ypsilanti-mi?utm_source=github&utm_medium=therapy-jobs-list) | Ypsilanti, MI | $1726.55-$1779.95/wk | Dec 30 |
 | [Travel Speech Language Pathologist - Fairfax, MO](https://carejobs.now/jobs/pioneer-healthcare-services/travel-speech-language-pathologist-fairfax-mo?utm_source=github&utm_medium=therapy-jobs-list) | Fairfax, MO | $2381.47-$2455.12/wk | Dec 30 |

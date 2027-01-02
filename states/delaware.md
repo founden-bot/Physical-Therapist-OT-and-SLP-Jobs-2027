@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Delaware (2027)"
-description: "252 open therapy jobs in Delaware, at BAYADA Home Health Care, FOX Rehabilitation, PAM Health and others, with the pay each posting states. Updated every day."
+description: "252 open therapy jobs in Delaware, at FOX Rehabilitation, BAYADA Home Health Care, PAM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Delaware (2027)
@@ -11,19 +11,16 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (47), [Dover](../cities/dover-de.md) (26), [Milford](../cities/milford-de.md) (17), [Seaford](../cities/seaford-de.md) (17), [Millsboro](../cities/millsboro-de.md) (16), [Newark](../cities/newark-de.md) (14), [Georgetown](../cities/georgetown-de.md) (7), [Hockessin](../cities/hockessin-de.md) (5), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
+By city: [Wilmington](../cities/wilmington-de.md) (47), [Dover](../cities/dover-de.md) (25), [Milford](../cities/milford-de.md) (17), [Seaford](../cities/seaford-de.md) (16), [Millsboro](../cities/millsboro-de.md) (15), [Newark](../cities/newark-de.md) (13), [Georgetown](../cities/georgetown-de.md) (7), [Hockessin](../cities/hockessin-de.md) (5), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist assistants](#physical-therapist-assistants) (31), [Occupational therapists](#occupational-therapists) (39), [Occupational therapy assistants](#occupational-therapy-assistants) (18), [Speech-language pathologists](#speech-language-pathologists) (64)
 
 ## Physical therapists
 
-**100 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**100 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Addus HomeCare | [PRN Home Care Physical Therapist](https://carejobs.now/jobs/addus-homecare/prn-home-care-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown and Seaford, DE |  | Nov 5 |
-| BAYADA Home Health Care | [Physical Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/physical-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 2 |
-| BAYADA Home Health Care | [Pediatric Physical Therapist](https://carejobs.now/jobs/bayada/pediatric-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | New Castle and Milton, DE |  | Dec 2 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington and Seaford, DE |  | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rehoboth Beach and Smyrna, DE | $997-$3,314/wk | Jan 1 |
 | Concentric Healthcare Solutions | [Allied Health Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/allied-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rehoboth Beach, DE |  | Jan 1 |
@@ -104,12 +101,11 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 
 ## Occupational therapists
 
-**39 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.63, with $50.14 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**39 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.63, with $50.14 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist - FT/PT/PRN New Castle County](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ft-pt-prn-new-castle-county?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $82,640 - $123,960/year | Oct 28 |
-| BAYADA Home Health Care | [Occupational Therapist- Pediatric Visits](https://carejobs.now/jobs/bayada/occupational-therapist-pediatric-visits?utm_source=github&utm_medium=therapy-jobs-list) | Newark and Millsboro, DE |  | Dec 2 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Jan 1 |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 31 |
 | BAYADA Home Health Care | [Outpatient Occupational Therapist, (OT) - Senior Living](https://carejobs.now/jobs/bayada/outpatient-occupational-therapist-ot-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE |  | Dec 30 |
@@ -176,8 +172,6 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist - Part-time Sussex County](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time-sussex-county?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE | $78,880 - $118,320/year | Oct 30 |
-| BAYADA Home Health Care | [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown and Greenville, DE |  | Dec 2 |
-| BAYADA Home Health Care | [Pediatric Speech Therapist](https://carejobs.now/jobs/bayada/pediatric-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Smyrna, DE |  | Dec 2 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington and Millsboro, DE | $12-$25.51/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Wilmington and 1 more, DE |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Lewes and Wilmington, DE | $1,822-$2,616/wk | Jan 1 |
@@ -203,6 +197,8 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 | CompHealth | [Speech Language Pathologist Is Wanted for Traveling Help - Odessa, DE](https://carejobs.now/jobs/comphealth/speech-language-pathologist-is-wanted-for-traveling-help-odessa-de?utm_source=github&utm_medium=therapy-jobs-list) | Odessa, DE | $1987-$2133/wk | Dec 7 |
 | Wilmington Nursing and Rehabilitation Center | [Speech Language Pathologist SLP](https://carejobs.now/jobs/wilmington-nursing-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $42-$60/hr | Dec 4 |
 | Strides Therapy and Educational Services | [School-Based Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/strides-therapy-and-educational-services/school-based-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | New Castle and Wyoming, DE | $50-$70/hr | Dec 3 |
+| BAYADA Home Health Care | [Speech Therapist – Flexible Scheduling](https://carejobs.now/jobs/bayada/speech-therapist-flexible-scheduling?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown and Greenville, DE |  | Dec 2 |
+| BAYADA Home Health Care | [Pediatric Speech Therapist](https://carejobs.now/jobs/bayada/pediatric-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Smyrna, DE |  | Dec 2 |
 | ChristianaCare | [Speech Pathologist / Per Diem](https://carejobs.now/jobs/christianacare/speech-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $59.00/hour | Dec 2 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Wilmington and 5 more, DE |  | Dec 1 |
 | ChristianaCare | [Speech Pathologist](https://carejobs.now/jobs/christianacare/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $36.10 - $57.76/hour | Nov 30 |

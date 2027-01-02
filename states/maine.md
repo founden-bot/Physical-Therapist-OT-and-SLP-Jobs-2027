@@ -17,11 +17,12 @@ Jump to: [Physical therapists](#physical-therapists) (179), [Physical therapist 
 
 ## Physical therapists
 
-**179 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.35 and $47.97, with $44.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list).
+**179 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.35 and $47.97, with $44.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/maine?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Portland and Augusta, ME |  | Dec 31 |
+| OneStaff Medical | [Travel Physical Therapist - Bridgton, ME](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-bridgton-me?utm_source=github&utm_medium=therapy-jobs-list) | Bridgton, ME | $2,682-$3,193/wk | Dec 18 |
 | AHS Staffing | [FMH - Travel: Physical Therapist - Acute Care Outpatient - Backfill -Days](https://carejobs.now/jobs/ahs-staffing/fmh-travel-physical-therapist-acute-care-outpatient-backfill-days?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, ME | $30.30/hr | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, Waterville and 4 more, ME |  | Jan 1 |
 | Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Belfast, ME | $1,594-$3,554/wk | Jan 1 |

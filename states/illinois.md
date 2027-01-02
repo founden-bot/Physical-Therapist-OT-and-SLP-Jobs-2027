@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rockford](../cities/rockford-il.md) (13), [Mattoon](../cities/mattoon-il.md) (11), [Aurora](../cities/aurora-il.md) (9), [Chicago](../cities/chicago-il.md) (9), [Highland Park](../cities/highland-park-il.md) (9), [Springfield](../cities/springfield-il.md) (9), [Urbana](../cities/urbana-il.md) (9), [Macomb](../cities/macomb-il.md) (7), [Champaign](../cities/champaign-il.md) (6), [Danville](../cities/danville-il.md) (6), [Joliet](../cities/joliet-il.md) (6), [Galesburg](../cities/galesburg-il.md) (5), [Libertyville](../cities/libertyville-il.md) (5), [McHenry](../cities/mchenry-il.md) (5)
+By city: [Rockford](../cities/rockford-il.md) (12), [Mattoon](../cities/mattoon-il.md) (11), [Aurora](../cities/aurora-il.md) (9), [Chicago](../cities/chicago-il.md) (9), [Springfield](../cities/springfield-il.md) (9), [Urbana](../cities/urbana-il.md) (9), [Highland Park](../cities/highland-park-il.md) (8), [Macomb](../cities/macomb-il.md) (7), [Champaign](../cities/champaign-il.md) (6), [Danville](../cities/danville-il.md) (6), [Joliet](../cities/joliet-il.md) (6), [Galesburg](../cities/galesburg-il.md) (5), [Libertyville](../cities/libertyville-il.md) (5), [McHenry](../cities/mchenry-il.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (714), [Physical therapist assistants](#physical-therapist-assistants) (242), [Occupational therapists](#occupational-therapists) (353), [Occupational therapy assistants](#occupational-therapy-assistants) (147), [Speech-language pathologists](#speech-language-pathologists) (260)
 
@@ -24,8 +24,9 @@ Jump to: [Physical therapists](#physical-therapists) (714), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Metropolis, IL |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist - Home Health 10k Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health-10k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Mount Carmel, IL | $76,608 - $114,912/year | Dec 2 |
 | UnitedHealth Group | [Physical Therapist 10,000 sign on!](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10-000-sign-on?utm_source=github&utm_medium=therapy-jobs-list) | Fairview Heights, IL |  | Nov 9 |
+| Endeavor Health | [Lymphedema Physical Therapist - Outpatient- Days/Evenings](https://carejobs.now/jobs/endeavor-health/lymphedema-physical-therapist-outpatient-days-evenings?utm_source=github&utm_medium=therapy-jobs-list) | Elmhurst, IL | $43.38 - $67.24/hour | Nov 2 |
+| Endeavor Health | [Physical Therapist II - Outpatient - lymphedema/oncology rehabilitation - Days/Evenings](https://carejobs.now/jobs/endeavor-health/physical-therapist-ii-outpatient-lymphedema-oncology-rehabilitation-days-evenings?utm_source=github&utm_medium=therapy-jobs-list) | Rolling Meadows, IL | $43.38 - $67.24/hour | Sep 29 |
 | Advocate Health | [Physical Therapist (PT) - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, Downers Grove and 3 more, IL | $41.1-$61.65/hr | Dec 29 |
-| CORA Physical Therapy | [Digital Health Specialist - Physical Therapist - Hybrid - Rockford, IL](https://carejobs.now/jobs/cora-physical-therapy/digital-health-specialist-physical-therapist-hybrid-rockford-il?utm_source=github&utm_medium=therapy-jobs-list) | Rockford, IL |  | Dec 15 |
 | Advocate Health | [Physical Therapist (PT)- Outpatient Gurnee](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-gurnee?utm_source=github&utm_medium=therapy-jobs-list) | Gurnee, IL | $41.1-$61.65/hr | Sep 22 |
 | Advocate Health | [Physical Therapist (PT)- Men's Pelvic and Ortho](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-men-s-pelvic-and-ortho?utm_source=github&utm_medium=therapy-jobs-list) | Chicago, IL | $41.1-$61.65/hr | Sep 20 |
 | Advocate Health | [Physical Therapist (PT)- Acute Care Rehabilitation](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-acute-care-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Libertyville, IL | $41.1-$61.65/hr | Sep 18 |
@@ -68,15 +69,13 @@ Jump to: [Physical therapists](#physical-therapists) (714), [Physical therapist 
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Dixon, Rockford and 2 more, IL |  | Dec 30 |
 | Elara Caring | [Physical Therapist - $15k Sign-On Bonus](https://carejobs.now/jobs/elara-caring/physical-therapist-15k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Litchfield, IL | $98,000 - $130,000/year | Dec 30 |
 | Goldwater Care Pontiac | [– Physical Therapist](https://carejobs.now/jobs/goldwater-care-pontiac/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pontiac, IL | $40-$60/hr | Dec 30 |
-| Memorial Health (Illinois) | [Physical Therapist Assist (823P) - Jacksonville, IL](https://carejobs.now/jobs/memorial-health-illinois/physical-therapist-assist-823p-jacksonville-il?utm_source=github&utm_medium=therapy-jobs-list) | Jacksonville, IL | $24.04-$37.26/hr | Dec 30 |
 
 ## Physical therapist assistants
 
-**242 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.11 and $35.50, with $32.92 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list).
+**242 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.11 and $35.50, with $32.92 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/illinois?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CORA Physical Therapy | [Physical Therapist Assistant - Sterling, IL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-sterling-il?utm_source=github&utm_medium=therapy-jobs-list) | Sterling, IL |  | Nov 4 |
 | AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Springfield and Carlinville, IL |  | Jan 1 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mattoon, IL |  | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Mattoon, IL | $1,157-$1,900/wk | Jan 1 |
@@ -120,11 +119,10 @@ Jump to: [Physical therapists](#physical-therapists) (714), [Physical therapist 
 
 ## Occupational therapists
 
-**353 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.71 and $51.38, with $48.30 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list).
+**353 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.71 and $51.38, with $48.30 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/illinois?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Endeavor Health | [Occupational Therapist II - Inpatient - Day](https://carejobs.now/jobs/endeavor-health/occupational-therapist-ii-inpatient-day?utm_source=github&utm_medium=therapy-jobs-list) | Highland Park, IL | $39.44 - $61.13/hour | Oct 26 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Breese and Carbondale, IL |  | Dec 28 |
 | UnitedHealth Group | [Occupational Therapist - Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Champaign, IL |  | Dec 23 |
 | UnitedHealth Group | [Home Health Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/home-health-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mount Vernon, IL |  | Dec 22 |

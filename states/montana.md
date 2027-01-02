@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Billings](../cities/billings-mt.md) (50), [Butte](../cities/butte-mt.md) (25), [Clancy](../cities/clancy-mt.md) (19), [Glendive](../cities/glendive-mt.md) (18), [Sidney](../cities/sidney-mt.md) (17), [Helena](../cities/helena-mt.md) (12), [Laurel](../cities/laurel-mt.md) (12), [Missoula](../cities/missoula-mt.md) (10), [Great Falls](../cities/great-falls-mt.md) (9), [Lewistown](../cities/lewistown-mt.md) (7), [Big Sandy](../cities/big-sandy-mt.md) (6), [Anaconda](../cities/anaconda-mt.md) (5)
+By city: [Billings](../cities/billings-mt.md) (50), [Butte](../cities/butte-mt.md) (25), [Clancy](../cities/clancy-mt.md) (19), [Glendive](../cities/glendive-mt.md) (18), [Sidney](../cities/sidney-mt.md) (17), [Helena](../cities/helena-mt.md) (12), [Laurel](../cities/laurel-mt.md) (12), [Great Falls](../cities/great-falls-mt.md) (9), [Missoula](../cities/missoula-mt.md) (9), [Lewistown](../cities/lewistown-mt.md) (7), [Big Sandy](../cities/big-sandy-mt.md) (6), [Anaconda](../cities/anaconda-mt.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (162), [Physical therapist assistants](#physical-therapist-assistants) (65), [Occupational therapists](#occupational-therapists) (101), [Occupational therapy assistants](#occupational-therapy-assistants) (53), [Speech-language pathologists](#speech-language-pathologists) (43)
 
@@ -21,7 +21,7 @@ Jump to: [Physical therapists](#physical-therapists) (162), [Physical therapist 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Community Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-community-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Missoula, MT |  | Oct 15 |
+| Beartooth Billings Clinic | [Physical Therapist I](https://carejobs.now/jobs/beartooth-billings-clinic/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Joliet and Red Lodge, MT | $48.08-$61.24/hr | Nov 5 |
 | AHS Staffing | [LPNT IRF Travel: Physcial Therapist (PT) Rehabilitation Hospital Montana - BILLINGS, MT](https://carejobs.now/jobs/ahs-staffing/lpnt-irf-travel-physcial-therapist-pt-rehabilitation-hospital-montana-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $26.36/hr | Jan 1 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Miles City, MT |  | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lewistown and Sidney, MT | $36.83-$85.35/hr | Jan 1 |

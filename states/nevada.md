@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Vegas](../cities/las-vegas-nv.md) (98), [Henderson](../cities/henderson-nv.md) (27), [Reno](../cities/reno-nv.md) (27), [Pahrump](../cities/pahrump-nv.md) (11), [Carson City](../cities/carson-city-nv.md) (10), [Fernley](../cities/fernley-nv.md) (10), [North Las Vegas](../cities/north-las-vegas-nv.md) (8), [Boulder City](../cities/boulder-city-nv.md) (7), [Gardnerville](../cities/gardnerville-nv.md) (7)
+By city: [Las Vegas](../cities/las-vegas-nv.md) (95), [Henderson](../cities/henderson-nv.md) (27), [Reno](../cities/reno-nv.md) (27), [Pahrump](../cities/pahrump-nv.md) (11), [Carson City](../cities/carson-city-nv.md) (10), [Fernley](../cities/fernley-nv.md) (10), [North Las Vegas](../cities/north-las-vegas-nv.md) (8), [Boulder City](../cities/boulder-city-nv.md) (7), [Gardnerville](../cities/gardnerville-nv.md) (7)
 
 Jump to: [Physical therapists](#physical-therapists) (97), [Physical therapist assistants](#physical-therapist-assistants) (51), [Occupational therapists](#occupational-therapists) (62), [Occupational therapy assistants](#occupational-therapy-assistants) (26), [Speech-language pathologists](#speech-language-pathologists) (62)
 
@@ -23,6 +23,7 @@ Jump to: [Physical therapists](#physical-therapists) (97), [Physical therapist a
 |---|---|---|---|---|
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV |  | Dec 31 |
 | Life Care Centers of America | [Physical Therapist (PT) We offer $10K sign on bonus](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt-we-offer-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $45-$60/hr | Dec 10 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson and Las Vegas, NV |  | Dec 30 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pahrump, NV | $1,529-$3,289/wk | Jan 1 |
 | Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV | $1,594-$3,554/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV | $997-$3,314/wk | Jan 1 |
@@ -30,7 +31,6 @@ Jump to: [Physical therapists](#physical-therapists) (97), [Physical therapist a
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV | $1,550-$3,395/wk | Dec 31 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Carson City and Fernley, NV | $57,600-$166,400/yr | Dec 31 |
 | AHS Staffing | [Physical Therapist - 27134](https://carejobs.now/jobs/ahs-staffing/physical-therapist-27134?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV | $38.10/hr | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson and Las Vegas, NV |  | Dec 30 |
 | Work Right NW | [Physical Therapist](https://carejobs.now/jobs/work-right-nw/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $59 per hour | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Physical Therapist](https://carejobs.now/jobs/health-carousel/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Henderson, NV | $2,257-$3,127/wk | Dec 30 |
 | Adaptive Home Health | [Physical Therapist (PT)](https://carejobs.now/jobs/adaptive-home-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 30 |
@@ -112,12 +112,11 @@ Jump to: [Physical therapists](#physical-therapists) (97), [Physical therapist a
 
 ## Occupational therapists
 
-**62 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.96 and $52.55, with $50.56 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
+**62 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.96 and $52.55, with $50.56 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 31 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Oct 27 |
 | Talent4Health | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/talent4health/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Jan 1 |
 | TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV | $1,211-$3,001/wk | Jan 1 |
 | Renown Health | [Occupational Therapist](https://carejobs.now/jobs/renown-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $39.81-$54.11/hr | Dec 31 |
@@ -192,14 +191,12 @@ Jump to: [Physical therapists](#physical-therapists) (97), [Physical therapist a
 
 ## Speech-language pathologists
 
-**62 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.50 and $69.20, with $58.49 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
+**62 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.50 and $69.20, with $58.49 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Therapist- Per Diem (Saint Mary's Homecare-Reno)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-saint-mary-s-homecare-reno?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $78,880 - $118,320/year | Sep 23 |
 | Sevita | [Speech-Language Pathologist](https://carejobs.now/jobs/sevita/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV |  | Dec 30 |
-| LifePoint Health | [Speech Pathologist (SLP) Lifepoint Rehabilitation at Kindred](https://carejobs.now/jobs/lifepoint-health/speech-pathologist-slp-lifepoint-rehabilitation-at-kindred?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Oct 12 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at Scion](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-scion?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Jun 20, 2025 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | North Las Vegas, NV | $12-$25.51/hr | Jan 1 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 31 |
 | Evolve Therapy Services | [Speech Language Pathologist (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/speech-language-pathologist-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Boulder City, NV |  | Dec 31 |

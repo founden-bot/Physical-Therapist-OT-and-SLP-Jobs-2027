@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (39), [Lexington](../cities/lexington-ky.md) (31), [Bowling Green](../cities/bowling-green-ky.md) (26), [Hopkinsville](../cities/hopkinsville-ky.md) (9), [Paducah](../cities/paducah-ky.md) (9), [Somerset](../cities/somerset-ky.md) (9), [Ashland](../cities/ashland-ky.md) (8), [West Liberty](../cities/west-liberty-ky.md) (7), [Elizabethtown](../cities/elizabethtown-ky.md) (6), [Lebanon](../cities/lebanon-ky.md) (6), [Hazard](../cities/hazard-ky.md) (5), [Murray](../cities/murray-ky.md) (5), [Shelbyville](../cities/shelbyville-ky.md) (5)
+By city: [Louisville](../cities/louisville-ky.md) (41), [Lexington](../cities/lexington-ky.md) (32), [Bowling Green](../cities/bowling-green-ky.md) (26), [Hopkinsville](../cities/hopkinsville-ky.md) (9), [Paducah](../cities/paducah-ky.md) (9), [Somerset](../cities/somerset-ky.md) (9), [Ashland](../cities/ashland-ky.md) (8), [West Liberty](../cities/west-liberty-ky.md) (7), [Elizabethtown](../cities/elizabethtown-ky.md) (6), [Lebanon](../cities/lebanon-ky.md) (6), [Edgewood](../cities/edgewood-ky.md) (5), [Hazard](../cities/hazard-ky.md) (5), [Murray](../cities/murray-ky.md) (5), [Shelbyville](../cities/shelbyville-ky.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (376), [Physical therapist assistants](#physical-therapist-assistants) (136), [Occupational therapists](#occupational-therapists) (124), [Occupational therapy assistants](#occupational-therapy-assistants) (89), [Speech-language pathologists](#speech-language-pathologists) (106)
 
@@ -25,6 +25,7 @@ Jump to: [Physical therapists](#physical-therapists) (376), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist - Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Russellville, Campbellsville and 1 more, KY |  | Dec 4 |
 | UnitedHealth Group | [Physical Therapist PT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Shelbyville, KY |  | Nov 17 |
 | LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at UK King's Daughters Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-uk-king-s-daughters-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Ashland, KY |  | Aug 19 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, Edgewood and 2 more, KY |  | Dec 30 |
 | AHS Staffing | [PT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pt-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Paducah, KY | $18-$39.54/hr | Jan 1 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Burkesville, KY |  | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Erlanger and Lexington, KY | $997-$3,314/wk | Jan 1 |
@@ -60,7 +61,6 @@ Jump to: [Physical therapists](#physical-therapists) (376), [Physical therapist 
 | PACS Group | [Physical Therapist - PRN](https://carejobs.now/jobs/pacs-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Louisville and Lexington, KY |  | Dec 31 |
 | AHS Staffing | [Physical Therapist - 04168](https://carejobs.now/jobs/ahs-staffing/physical-therapist-04168?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY | $25.21/hr | Dec 30 |
 | AHS Staffing | [Physical Therapist - 04176](https://carejobs.now/jobs/ahs-staffing/physical-therapist-04176?utm_source=github&utm_medium=therapy-jobs-list) | Owensboro, KY | $21.54/hr | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, Edgewood and 2 more, KY |  | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Physical Therapist](https://carejobs.now/jobs/health-carousel/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY | $2,257-$3,127/wk | Dec 30 |
 | Drayer Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/drayer-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lexington and Winchester, KY |  | Dec 30 |
 | Results Physiotherapy | [Physical Therapist - Pelvic Health](https://carejobs.now/jobs/results-physiotherapy/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Lexington, KY | $78,000-$100,000/yr | Dec 30 |
@@ -115,11 +115,12 @@ Jump to: [Physical therapists](#physical-therapists) (376), [Physical therapist 
 
 ## Occupational therapists
 
-**124 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.50 and $63.36, with $57.97 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
+**124 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.50 and $63.36, with $57.97 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Russellville and Frankfort, KY |  | Dec 28 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Edgewood, Louisville and 2 more, KY |  | Oct 21 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Somerset, KY | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Somerset, KY |  | Jan 1 |
 | Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Somerset, KY | $1,185-$2,859/wk | Jan 1 |
@@ -209,11 +210,12 @@ Jump to: [Physical therapists](#physical-therapists) (376), [Physical therapist 
 
 ## Speech-language pathologists
 
-**106 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.38 and $57.49, with $52.62 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
+**106 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.38 and $57.49, with $52.62 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Language Pathologist SLP Part Time](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-slp-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Middlesborough, KY | $67,048 - $100,572/year | Oct 28 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Louisville, Lexington and 1 more, KY |  | Oct 21 |
 | THP Healthcare Staffing | [Travel Speech Therapy - Speech Language Pathologist (SLP)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-speech-therapy-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | West Liberty, KY | $1,870-$2,610/wk | Jan 1 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | La Center, Paducah and 1 more, KY |  | Dec 31 |
 | Malone Healthcare | [Speech Language Pathologist - Therapist - West Liberty, KY](https://carejobs.now/jobs/malone-healthcare/speech-language-pathologist-therapist-west-liberty-ky?utm_source=github&utm_medium=therapy-jobs-list) | West Liberty, KY | $2,389.63/week | Dec 31 |

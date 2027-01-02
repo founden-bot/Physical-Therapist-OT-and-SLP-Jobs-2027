@@ -13,9 +13,9 @@ description: "8 open therapy jobs in Newburgh, Indiana, with the pay each postin
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Aegis Therapies | [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Encompass Health | [Physical Therapist Assistant](https://carejobs.now/jobs/encompass-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Newburgh, IN](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-newburgh-in?utm_source=github&utm_medium=therapy-jobs-list) | $1,608-$1,835/wk | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |

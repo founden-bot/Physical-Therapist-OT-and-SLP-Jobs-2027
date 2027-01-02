@@ -5,7 +5,7 @@ description: "Open therapy jobs at Ivy Rehab, with the pay each posting states. 
 
 # Ivy Rehab: therapy jobs (2027)
 
-**58 open therapy jobs at Ivy Rehab on this list. Updated Jan 1, 2027.** [Ivy Rehab on CareJobs.Now](https://carejobs.now/employers/ivy-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**59 open therapy jobs at Ivy Rehab on this list. Updated Jan 1, 2027.** [Ivy Rehab on CareJobs.Now](https://carejobs.now/employers/ivy-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -25,6 +25,7 @@ description: "Open therapy jobs at Ivy Rehab, with the pay each posting states. 
 | [Pediatric Speech-Language Pathologist - Virginia Beach, VA](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-virginia-beach-va?utm_source=github&utm_medium=therapy-jobs-list) | Virginia Beach, VA | $66420.57-$108997/yr | Jan 1 |
 | [Physical therapist - Keego Harbor, MI](https://carejobs.now/jobs/ivy-rehab/physical-therapist-keego-harbor-mi?utm_source=github&utm_medium=therapy-jobs-list) | Keego Harbor, MI | $40-$55/hr | Jan 1 |
 | [Licensed Pelvic Physical Therapist - Muskegon, MI](https://carejobs.now/jobs/ivy-rehab/licensed-pelvic-physical-therapist-muskegon-mi?utm_source=github&utm_medium=therapy-jobs-list) | Muskegon, MI |  | Dec 31 |
+| [Licensed Physical Therapist (ATR) - Town & Country, MO](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-atr-town-country-mo?utm_source=github&utm_medium=therapy-jobs-list) | Town and Country, MO |  | Dec 31 |
 | [Licensed Physical Therapist - Bala Cynwyd, PA](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-bala-cynwyd-pa?utm_source=github&utm_medium=therapy-jobs-list) | Bala Cynwyd, PA |  | Dec 31 |
 | [Licensed Physical Therapist - Fenton, MI](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-fenton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Fenton, MI |  | Dec 31 |
 | [Pediatric Occupational Therapist - Canton, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-canton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Canton Township, MI |  | Dec 31 |

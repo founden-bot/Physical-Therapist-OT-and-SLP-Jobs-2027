@@ -13,10 +13,10 @@ description: "7 open therapy jobs in Glen Burnie, Maryland, with the pay each po
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,367-$3,394/wk | Jan 1 |
 | TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| BAYADA Home Health Care | [Physical Therapist- Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://carejobs.now/jobs/bayada/home-health-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | FOX Rehabilitation | [Occupational Therapy Assistant- Glen Burnie, MD](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-glen-burnie-md?utm_source=github&utm_medium=therapy-jobs-list) | $21.63 - $31.25/hour | Dec 22 |
 | GLC Group (GLC On-The-Go) | [COTA - Rehabilitation - Glen Burnie, MD](https://carejobs.now/jobs/glc-on-the-go/cota-rehabilitation-glen-burnie-md?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 20 |

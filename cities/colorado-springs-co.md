@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Colorado Springs, CO (2027)"
-description: "46 open therapy jobs in Colorado Springs, Colorado, with the pay each posting states. Updated every day."
+description: "47 open therapy jobs in Colorado Springs, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Colorado Springs, CO (2027)
 
-**46 open therapy jobs in Colorado Springs, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
+**47 open therapy jobs in Colorado Springs, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Colorado: [physical therapists](https://carejobs.now/occupations/physical-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/colorado?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/colorado?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/colorado?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -28,6 +28,8 @@ description: "46 open therapy jobs in Colorado Springs, Colorado, with the pay e
 | Woven Care | [Physical Therapist Assistant (PTA) - New Grad](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-new-grad?utm_source=github&utm_medium=therapy-jobs-list) | $29-30/hour | Nov 30 |
 | Care Options for Kids | [Occupational Therapist (OT) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/occupational-therapist-ot-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | $100,000-$169,000/yr | Nov 12 |
 | Care Options for Kids | [Physical Therapist (PT) - Up to $5,000 Sign On Bonus - Immediate Caseload](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-up-to-5-000-sign-on-bonus-immediate-caseload?utm_source=github&utm_medium=therapy-jobs-list) | $123500.00 - $150800.00 / year | Oct 21 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | UnitedHealth Group | [Occupational Therapy Assistant (At Home Healthcare-Colorado Springs)](https://carejobs.now/jobs/unitedhealth-group/occupational-therapy-assistant-at-home-healthcare-colorado-springs?utm_source=github&utm_medium=therapy-jobs-list) | $25.73 - $38.60 hourly | Jul 21 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
@@ -49,7 +51,6 @@ description: "46 open therapy jobs in Colorado Springs, Colorado, with the pay e
 | Advantis Medical | [Travel Occupational Therapist - Colorado Springs, CO](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-colorado-springs-co?utm_source=github&utm_medium=therapy-jobs-list) | $2,153-$2,398/wk | Dec 29 |
 | Humana | [Occupational Therapist Home Health-Per Diem](https://carejobs.now/jobs/humana/occupational-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | $76,900-$141,000/yr | Dec 29 |
 | Malone Healthcare | [Occupational Therapist - Colorado Springs, CO](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-colorado-springs-co?utm_source=github&utm_medium=therapy-jobs-list) | $2,035.54/week | Dec 29 |
-| CompHealth | [A Colorado Facility Is Seeking a Traveling Occupational Therapist - Colorado Springs, CO](https://carejobs.now/jobs/comphealth/a-colorado-facility-is-seeking-a-traveling-occupational-therapist-colorado-springs-co?utm_source=github&utm_medium=therapy-jobs-list) | $1786-$2065/wk | Dec 28 |
 | Human Touch Health Care | [Physical Therapist Assistant](https://carejobs.now/jobs/human-touch-health-care/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | BrightSpring Health Services | [Speech Language Pathologist](https://carejobs.now/jobs/brightspring-health-services/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Select Medical | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

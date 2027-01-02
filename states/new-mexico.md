@@ -11,18 +11,17 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Albuquerque](../cities/albuquerque-nm.md) (73), [Santa Fe](../cities/santa-fe-nm.md) (22), [Las Cruces](../cities/las-cruces-nm.md) (19), [Farmington](../cities/farmington-nm.md) (16), [Clovis](../cities/clovis-nm.md) (10), [Los Alamos](../cities/los-alamos-nm.md) (10), [Carlsbad](../cities/carlsbad-nm.md) (9), [Rio Rancho](../cities/rio-rancho-nm.md) (9), [Alamogordo](../cities/alamogordo-nm.md) (8), [Taos](../cities/taos-nm.md) (8), [Silver City](../cities/silver-city-nm.md) (7), [Socorro](../cities/socorro-nm.md) (5)
+By city: [Albuquerque](../cities/albuquerque-nm.md) (73), [Santa Fe](../cities/santa-fe-nm.md) (22), [Las Cruces](../cities/las-cruces-nm.md) (19), [Farmington](../cities/farmington-nm.md) (13), [Clovis](../cities/clovis-nm.md) (10), [Los Alamos](../cities/los-alamos-nm.md) (10), [Carlsbad](../cities/carlsbad-nm.md) (9), [Rio Rancho](../cities/rio-rancho-nm.md) (9), [Alamogordo](../cities/alamogordo-nm.md) (8), [Taos](../cities/taos-nm.md) (8), [Silver City](../cities/silver-city-nm.md) (7), [Socorro](../cities/socorro-nm.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (153), [Physical therapist assistants](#physical-therapist-assistants) (67), [Occupational therapists](#occupational-therapists) (78), [Occupational therapy assistants](#occupational-therapy-assistants) (56), [Speech-language pathologists](#speech-language-pathologists) (60)
 
 ## Physical therapists
 
-**153 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.50 and $63.42, with $55.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**153 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.50 and $63.42, with $55.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist - Albuquerque, NM ( Sign-on bonus)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-albuquerque-nm-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $85,120 - $127,680/year | Dec 16 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at San Juan Regional Rehabilitation Hospital](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-san-juan-regional-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, NM |  | Sep 21 |
 | AHS Staffing | [GRMC - Travel: Physical Therapist](https://carejobs.now/jobs/ahs-staffing/grmc-travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Silver City, NM | $32.67/hr | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM | $36.83-$85.35/hr | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, Albuquerque and 2 more, NM |  | Jan 1 |
@@ -114,11 +113,10 @@ Jump to: [Physical therapists](#physical-therapists) (153), [Physical therapist 
 
 ## Occupational therapists
 
-**78 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.88 and $57.73, with $52.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**78 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.88 and $57.73, with $52.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at San Juan Regional Rehabilitation Hospital](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-san-juan-regional-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, NM |  | Jun 20, 2025 |
 | AHS Staffing | [52216 - Travel: Occupational Therapist](https://carejobs.now/jobs/ahs-staffing/52216-travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM | $34.18/hr | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alamogordo, NM | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Grants, Alamogordo and 2 more, NM |  | Jan 1 |
@@ -209,11 +207,10 @@ Jump to: [Physical therapists](#physical-therapists) (153), [Physical therapist 
 
 ## Speech-language pathologists
 
-**60 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.21 and $50.45, with $43.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
+**60 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.21 and $50.45, with $43.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/new-mexico?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at San Juan Regional Rehabilitation Hospital](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-san-juan-regional?utm_source=github&utm_medium=therapy-jobs-list) | Farmington, NM |  | Sep 21 |
 | LifePoint Health | [Speech-Language Pathologist (SLP) Lifepoint Rehabilitation at Kindred Hospital Albuquerque](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-kindred-hospital-albuquerque?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM |  | Jan 6, 2026 |
 | AHS Staffing | [Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Clara, NM | $18-$36.40/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque and Bloomfield, NM |  | Jan 1 |

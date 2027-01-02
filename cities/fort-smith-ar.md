@@ -14,13 +14,13 @@ description: "15 open therapy jobs in Fort Smith, Arkansas, with the pay each po
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Mercy | [Physical Therapist (Exempt)](https://carejobs.now/jobs/mercy/physical-therapist-exempt?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 23 |
 | Mercy | [Physical Therapist (Fort Smith & Surrounding Areas)](https://carejobs.now/jobs/mercy/physical-therapist-fort-smith-surrounding-areas?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 19 |
 | Mercy | [Physical Therapist Home Health- Fort Smith](https://carejobs.now/jobs/mercy/physical-therapist-home-health-fort-smith?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | LifePoint Health | [Occupational Therapist (OT)](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Physical Therapist NonExempt](https://carejobs.now/jobs/lifepoint-health/physical-therapist-nonexempt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | All Med Search | [Speech Language Pathologist - Fort Smith, AR](https://carejobs.now/jobs/all-med-search/speech-language-pathologist-fort-smith-ar?utm_source=github&utm_medium=therapy-jobs-list) | $65520-$103251/yr | Dec 28 |
 | Enhabit Home Health & Hospice | [Certified Occupational Therapy Assistant (COTA) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |

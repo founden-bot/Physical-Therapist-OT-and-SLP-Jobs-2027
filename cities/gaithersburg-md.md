@@ -13,10 +13,10 @@ description: "7 open therapy jobs in Gaithersburg, Maryland, with the pay each p
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Convergence Medical Staffing | [Travel Occupational Therapist - Occupational Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-occupational-therapist-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| BAYADA Home Health Care | [Occupational Therapist - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | BAYADA Home Health Care | [Speech Language Pathologist-Home Health Visits](https://carejobs.now/jobs/bayada/speech-language-pathologist-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | EmpowerMe Wellness | [Licensed Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |

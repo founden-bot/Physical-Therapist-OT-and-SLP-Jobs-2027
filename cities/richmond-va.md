@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Richmond, VA (2027)"
-description: "19 open therapy jobs in Richmond, Virginia, with the pay each posting states. Updated every day."
+description: "20 open therapy jobs in Richmond, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Richmond, VA (2027)
 
-**19 open therapy jobs in Richmond, VA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Virginia: [physical therapists](https://carejobs.now/occupations/physical-therapist/virginia?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/virginia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/virginia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/virginia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/virginia?utm_source=github&utm_medium=therapy-jobs-list).
+**20 open therapy jobs in Richmond, VA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Virginia: [physical therapists](https://carejobs.now/occupations/physical-therapist/virginia?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/virginia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/virginia?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/virginia?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/virginia?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "19 open therapy jobs in Richmond, Virginia, with the pay each post
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| OneStaff Medical | [Travel Physical Therapist - Richmond, VA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-richmond-va?utm_source=github&utm_medium=therapy-jobs-list) | $1909.85/wk | Dec 17 |
 | UnitedHealth Group | [Speech Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Convergence Medical Staffing | [Travel Occupational Therapist - Occupational Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-occupational-therapist-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

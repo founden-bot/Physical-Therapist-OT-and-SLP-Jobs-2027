@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Brooklyn](../cities/brooklyn-ny.md) (22), [Bronx](../cities/bronx-ny.md) (17), [Rochester](../cities/rochester-ny.md) (12), [New York](../cities/new-york-ny.md) (10), [Cooperstown](../cities/cooperstown-ny.md) (9), [White Plains](../cities/white-plains-ny.md) (9), [Lowville](../cities/lowville-ny.md) (8), [Syracuse](../cities/syracuse-ny.md) (8), [Granville](../cities/granville-ny.md) (7), [Schenectady](../cities/schenectady-ny.md) (6), [Queensbury](../cities/queensbury-ny.md) (5), [Rome](../cities/rome-ny.md) (5)
+By city: [Brooklyn](../cities/brooklyn-ny.md) (22), [Bronx](../cities/bronx-ny.md) (17), [Rochester](../cities/rochester-ny.md) (12), [Cooperstown](../cities/cooperstown-ny.md) (9), [White Plains](../cities/white-plains-ny.md) (9), [Lowville](../cities/lowville-ny.md) (8), [Syracuse](../cities/syracuse-ny.md) (8), [Granville](../cities/granville-ny.md) (7), [New York](../cities/new-york-ny.md) (7), [Schenectady](../cities/schenectady-ny.md) (6), [Queensbury](../cities/queensbury-ny.md) (5), [Rome](../cities/rome-ny.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (651), [Physical therapist assistants](#physical-therapist-assistants) (260), [Occupational therapists](#occupational-therapists) (437), [Occupational therapy assistants](#occupational-therapy-assistants) (208), [Speech-language pathologists](#speech-language-pathologists) (348)
 
@@ -45,7 +45,6 @@ Jump to: [Physical therapists](#physical-therapists) (651), [Physical therapist 
 | Sigma Health Rehab | [Physical Therapist (PT) Part Time-Hope Center](https://carejobs.now/jobs/sigma-health-rehab/physical-therapist-pt-part-time-hope-center?utm_source=github&utm_medium=therapy-jobs-list) | Bronx, NY | $40-$48/hr | Oct 29 |
 | Sigma Health Rehab | [Physical Therapist (PT)- Per Diem- Slate Valley](https://carejobs.now/jobs/sigma-health-rehab/physical-therapist-pt-per-diem-slate-valley?utm_source=github&utm_medium=therapy-jobs-list) | Granville, NY | $50-$60/hr | Oct 29 |
 | Sigma Health Rehab | [Physical Therapist (PT)- Williamsbridge](https://carejobs.now/jobs/sigma-health-rehab/physical-therapist-pt-williamsbridge?utm_source=github&utm_medium=therapy-jobs-list) | Bronx, NY | $40-$48/hr | Oct 29 |
-| The Riverside Premier Rehabilitation and Healing Center | [Physical Therapist (PT)](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY | $37-$46/hr | Oct 29 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Schenectady, NY |  | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rush, Rochester and 2 more, NY |  | Jan 1 |
 | Amergis Healthcare Staffing | [Physical Therapist (PT)](https://carejobs.now/jobs/amergis/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Lynbrook, White Plains and 1 more, NY |  | Jan 1 |
@@ -69,6 +68,7 @@ Jump to: [Physical therapists](#physical-therapists) (651), [Physical therapist 
 | U.S. Physical Therapy | [Vestibular Physical Therapist- Outpatient](https://carejobs.now/jobs/us-physical-therapy/vestibular-physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | East Meadow and Bethpage, NY | $85000 - $105000/year | Dec 30 |
 | Oswego Health | [Physical Therapist, Oswego Hospital, Per Diem](https://carejobs.now/jobs/oswego-health/physical-therapist-oswego-hospital-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Oswego, NY | $50/hr | Dec 30 |
 | Spear Physical Therapy | [Physical Therapist - Mill Basin](https://carejobs.now/jobs/spear-physical-therapy/physical-therapist-mill-basin?utm_source=github&utm_medium=therapy-jobs-list) | Brooklyn, NY | $91000-120000 per year | Dec 30 |
+| Spear Physical Therapy | [Physical Therapist - Upper West Side Manhattan (W75th St)](https://carejobs.now/jobs/spear-physical-therapy/physical-therapist-upper-west-side-manhattan-w75th-st?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY | $91000-120000 per year | Dec 30 |
 
 ## Physical therapist assistants
 
@@ -144,7 +144,7 @@ Jump to: [Physical therapists](#physical-therapists) (651), [Physical therapist 
 | Sigma Health Rehab | [Occupational Therapist (OT)- Slate Valley](https://carejobs.now/jobs/sigma-health-rehab/occupational-therapist-ot-slate-valley?utm_source=github&utm_medium=therapy-jobs-list) | Granville, NY | $44-$52/hr | Oct 29 |
 | Sigma Health Rehab | [Occupational Therapist (OT)- University $5,000 Sign-On Bonus](https://carejobs.now/jobs/sigma-health-rehab/occupational-therapist-ot-university-5-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Bronx, NY | $45-$53/hr | Oct 29 |
 | UnitedHealth Group | [Occupational Therapist $10,000 Sign-On Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-10-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Kingston, NY | $43.27 to $61.15 per hour | Oct 8 |
-| The Riverside Premier Rehabilitation and Healing Center | [Occupational Therapist (OT)](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY |  | Oct 29 |
+| Crouse-Community Center | [Full Time Occupational Therapist](https://carejobs.now/jobs/crouse-community-center/full-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Morrisville, NY | $35-$55/hr | Nov 2 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cooperstown and Highland, NY |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel OT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-snf?utm_source=github&utm_medium=therapy-jobs-list) | Brooklyn, NY | $1,752-$2,608/wk | Jan 1 |
 | ARMStaffing | [Travel OT Occupational Therapist - Cooperstown, NY - $2539 Est. Wkly - Cooperstown, NY](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-cooperstown-ny-2539-est-wkly-cooperstown-ny?utm_source=github&utm_medium=therapy-jobs-list) | Cooperstown, NY | $2539/wk | Jan 1 |
@@ -198,8 +198,6 @@ Jump to: [Physical therapists](#physical-therapists) (651), [Physical therapist 
 | Sigma Health Rehab | [Occupational Therapy Assistant (COTA)- Northern Manor](https://carejobs.now/jobs/sigma-health-rehab/occupational-therapy-assistant-cota-northern-manor?utm_source=github&utm_medium=therapy-jobs-list) | Nanuet, NY | $33-$38/hr | Oct 29 |
 | Sigma Health Rehab | [Occupational Therapy Assistant (COTA) -$4,000 Sign-On Bonus- Concord](https://carejobs.now/jobs/sigma-health-rehab/occupational-therapy-assistant-cota-4-000-sign-on-bonus-concord?utm_source=github&utm_medium=therapy-jobs-list) | Brooklyn, NY | $36-$40/hr | Oct 29 |
 | Sigma Health Rehab | [Occupational Therapy Assistant (COTA)- $5,000 Sign-On Bonus -University](https://carejobs.now/jobs/sigma-health-rehab/occupational-therapy-assistant-cota-5-000-sign-on-bonus-university?utm_source=github&utm_medium=therapy-jobs-list) | Bronx, NY | $38-$42/hr | Oct 29 |
-| The Riverside Premier Rehabilitation and Healing Center | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY | $32-$35/hr | Oct 29 |
-| The Riverside Premier Rehabilitation and Healing Center | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | New York, NY | $27 - $34/hour | Oct 29 |
 | Prime Healthcare Staffing | [Travel COTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-cota-snf?utm_source=github&utm_medium=therapy-jobs-list) | Brooklyn, NY | $1,178-$1,801/wk | Jan 1 |
 | Health Advocates Network | [Certified Occupational Therapy Asst](https://carejobs.now/jobs/health-advocates-network/certified-occupational-therapy-asst?utm_source=github&utm_medium=therapy-jobs-list) | Gloversville, NY |  | Dec 30 |
 | Evolve Therapy Services | [Occupational Therapy Assistant (In House Therapy Team)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapy-assistant-in-house-therapy-team?utm_source=github&utm_medium=therapy-jobs-list) | Rome, NY |  | Dec 30 |
@@ -226,6 +224,8 @@ Jump to: [Physical therapists](#physical-therapists) (651), [Physical therapist 
 | TheraCare of New York | [Certified Occupational Therapy Assistant (COTA) - Staten Island, NY](https://carejobs.now/jobs/theracare-of-new-york/certified-occupational-therapy-assistant-cota-staten-island-ny?utm_source=github&utm_medium=therapy-jobs-list) | Staten Island, NY | $48-$52/hr | Dec 2 |
 | Homeside Rehab | [Occupational Therapist / COTA](https://carejobs.now/jobs/homeside-rehab/occupational-therapist-cota?utm_source=github&utm_medium=therapy-jobs-list) | Kenoza Lake, NY | $75-$100/hr | Nov 30 |
 | FOX Rehabilitation | [Occupational Therapy Assistant - Riverdale, NY](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-riverdale-ny?utm_source=github&utm_medium=therapy-jobs-list) | Riverdale, NY | $24.04 - $36.06/hour | Nov 25 |
+| Vestal Park Rehabilitation and Nursing Center | [COTA](https://carejobs.now/jobs/vestal-park-rehabilitation-and-nursing-center/cota?utm_source=github&utm_medium=therapy-jobs-list) | Vestal, NY | $27-$35/hr | Nov 24 |
+| FOX Rehabilitation | [Occupational Therapy Assistant - Yonkers, NY](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-yonkers-ny?utm_source=github&utm_medium=therapy-jobs-list) | Yonkers, NY | $24.04 - $36.06/hour | Nov 19 |
 
 ## Speech-language pathologists
 

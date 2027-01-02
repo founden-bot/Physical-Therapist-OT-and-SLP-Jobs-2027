@@ -11,20 +11,22 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (29), [Roseburg](../cities/roseburg-or.md) (20), [Salem](../cities/salem-or.md) (19), [Eugene](../cities/eugene-or.md) (18), [Medford](../cities/medford-or.md) (18), [Tillamook](../cities/tillamook-or.md) (18), [Grants Pass](../cities/grants-pass-or.md) (11), [Pendleton](../cities/pendleton-or.md) (10), [Hillsboro](../cities/hillsboro-or.md) (9), [McMinnville](../cities/mcminnville-or.md) (9), [Bend](../cities/bend-or.md) (7), [Woodburn](../cities/woodburn-or.md) (7), [Albany](../cities/albany-or.md) (6), [Oregon City](../cities/oregon-city-or.md) (6), [Baker City](../cities/baker-city-or.md) (5), [Tigard](../cities/tigard-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (29), [Tillamook](../cities/tillamook-or.md) (22), [Roseburg](../cities/roseburg-or.md) (20), [Salem](../cities/salem-or.md) (19), [Eugene](../cities/eugene-or.md) (18), [Medford](../cities/medford-or.md) (18), [Grants Pass](../cities/grants-pass-or.md) (11), [Pendleton](../cities/pendleton-or.md) (10), [Hillsboro](../cities/hillsboro-or.md) (9), [McMinnville](../cities/mcminnville-or.md) (9), [Woodburn](../cities/woodburn-or.md) (7), [Albany](../cities/albany-or.md) (6), [Oregon City](../cities/oregon-city-or.md) (6), [Baker City](../cities/baker-city-or.md) (5), [The Dalles](../cities/the-dalles-or.md) (5), [Tigard](../cities/tigard-or.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (281), [Physical therapist assistants](#physical-therapist-assistants) (105), [Occupational therapists](#occupational-therapists) (171), [Occupational therapy assistants](#occupational-therapy-assistants) (43), [Speech-language pathologists](#speech-language-pathologists) (91)
 
 ## Physical therapists
 
-**281 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $53.51 and $61.19, with $57.65 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**281 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $53.51 and $61.19, with $57.65 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Roseburg, OR |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist - $10K Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Clackamas, Grants Pass and 1 more, OR |  | Nov 24 |
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Nov 16 |
 | Providence | [Physical Therapist](https://carejobs.now/jobs/providence/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Central Point, Medford and 3 more, OR | $37.87-$80.84/hr | Dec 28 |
+| Adventist Health | [Physical Therapist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $46.67-$75.71/hr | Dec 28 |
+| Adventist Health | [Physical Therapist](https://carejobs.now/jobs/adventist-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | The Dalles, OR | $43.11-$75.71/hr | Oct 12 |
+| Adventist Health | [Physical Therapist (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $42.27-$63.35/hr | Mar 24 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Jan 1 |
 | AHS Staffing | [Physical Therapist Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salem, OR |  | Jan 1 |
 | AHS Staffing | [PT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pt-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $18-$39.54/hr | Jan 1 |
@@ -116,7 +118,7 @@ Jump to: [Physical therapists](#physical-therapists) (281), [Physical therapist 
 
 ## Occupational therapists
 
-**171 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.57 and $59.19, with $54.00 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
+**171 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.57 and $59.19, with $54.00 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/oregon?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -125,8 +127,9 @@ Jump to: [Physical therapists](#physical-therapists) (281), [Physical therapist 
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | McMinnville, OR |  | Dec 31 |
 | UnitedHealth Group | [Occupational Therapist $10K Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Grants Pass, OR | $37.95 to $56.95 per hour | May 29 |
 | UnitedHealth Group | [Occupational Therapist- $7500K Bonus Home Health](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-7500k-bonus-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $90,904 - $136,356/year | Jul 27 |
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Nov 12 |
 | Care Options for Kids | [School-Based Occupational Therapist](https://carejobs.now/jobs/care-options-for-kids/school-based-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, OR | $46-$58/hr | Dec 22 |
+| Adventist Health | [Occupational Therapist (Home Health)](https://carejobs.now/jobs/adventist-health/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $39.83-$59.7/hr | Jun 23 |
+| Adventist Health | [Occupational Therapist, Per-Diem, Variable Shift](https://carejobs.now/jobs/adventist-health/occupational-therapist-per-diem-variable-shift?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, OR | $43.67-$59.9/hr | Mar 2, 2026 |
 | AHS Staffing | [OT Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/ot-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Salem and Portland, OR | $18-$36.63/hr | Jan 1 |
 | AHS Staffing | [Therapy/Rehabilitation - OT Acute Care Hospital @ Providence Saint Vincent Medical Center](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-ot-acute-care-hospital-providence-saint-vincent-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Portland, OR | $18/hr | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pendleton and Portland, OR | $41.92-$74.95/hr | Jan 1 |
@@ -218,8 +221,8 @@ Jump to: [Physical therapists](#physical-therapists) (281), [Physical therapist 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR |  | Dec 17 |
-| LifePoint Health | [Speech Language Pathologist (SLP) Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR |  | Jul 7 |
 | Care Options for Kids | [School-Based Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/care-options-for-kids/school-based-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sandy and Salem, OR | $47-$60/hr | Dec 22 |
+| Adventist Health | [Speech Pathologist (Home Health), Part-Time](https://carejobs.now/jobs/adventist-health/speech-pathologist-home-health-part-time?utm_source=github&utm_medium=therapy-jobs-list) | The Dalles, OR | $39.05-$62.26/hr | Aug 24 |
 | Gifted Healthcare | [Local Speech Language Pathologist - Eugene, OR](https://carejobs.now/jobs/gifted-healthcare/local-speech-language-pathologist-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR |  | Jan 1 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Roseburg, OR | $12-$25.51/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Tillamook, Portland and 1 more, OR |  | Jan 1 |

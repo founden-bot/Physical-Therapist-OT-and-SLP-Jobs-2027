@@ -5,7 +5,7 @@ description: "Open therapy jobs at Ventura MedStaff, with the pay each posting s
 
 # Ventura MedStaff: therapy jobs (2027)
 
-**325 open therapy jobs at Ventura MedStaff on this list. Updated Jan 1, 2027.** [Ventura MedStaff on CareJobs.Now](https://carejobs.now/employers/ventura-medstaff?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**327 open therapy jobs at Ventura MedStaff on this list. Updated Jan 1, 2027.** [Ventura MedStaff on CareJobs.Now](https://carejobs.now/employers/ventura-medstaff?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -58,6 +58,7 @@ description: "Open therapy jobs at Ventura MedStaff, with the pay each posting s
 | [Travel Physical Therapist (PT) - Concord, MA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-concord-ma?utm_source=github&utm_medium=therapy-jobs-list) | Concord, MA | $2,043-$2,726/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Evansville, IN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-evansville-in?utm_source=github&utm_medium=therapy-jobs-list) | Evansville, IN | $2,367-$2,527/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Grants Pass, OR](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-grants-pass-or?utm_source=github&utm_medium=therapy-jobs-list) | Grants Pass, OR | $1,843-$2,047/wk | Dec 31 |
+| [Travel Physical Therapist (PT) - Hardeeville, SC](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-hardeeville-sc?utm_source=github&utm_medium=therapy-jobs-list) | Hardeeville, SC | $2384/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Kokomo, IN](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-kokomo-in?utm_source=github&utm_medium=therapy-jobs-list) | Kokomo, IN | $2367/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Lincoln Park, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-lincoln-park-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln Park, NJ | $2556/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Montesano, WA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-montesano-wa?utm_source=github&utm_medium=therapy-jobs-list) | Montesano, WA | $2694/wk | Dec 31 |
@@ -70,6 +71,7 @@ description: "Open therapy jobs at Ventura MedStaff, with the pay each posting s
 | [Travel Physical Therapist (PT) - Totowa, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-totowa-nj?utm_source=github&utm_medium=therapy-jobs-list) | Totowa, NJ | $2552/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Traverse City, MI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-traverse-city-mi?utm_source=github&utm_medium=therapy-jobs-list) | Traverse City, MI | $2162/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Tulsa, OK](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK | $2,107-$2,527/wk | Dec 31 |
+| [Travel Physical Therapist (PT) - Woodstock, GA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-woodstock-ga?utm_source=github&utm_medium=therapy-jobs-list) | Woodstock, GA | $2,395-$2,575/wk | Dec 31 |
 | [Travel Physical Therapist (PT) - Wyoming, MI](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-wyoming-mi?utm_source=github&utm_medium=therapy-jobs-list) | Wyoming, MI | $2160/wk | Dec 31 |
 | [Travel Physical Therapist Assistant (PTA) - Annapolis, MD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-annapolis-md?utm_source=github&utm_medium=therapy-jobs-list) | Annapolis, MD | $1580/wk | Dec 31 |
 | [Travel Physical Therapist Assistant (PTA) - Bowling Green, KY](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-bowling-green-ky?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY | $1867/wk | Dec 31 |
@@ -211,5 +213,3 @@ description: "Open therapy jobs at Ventura MedStaff, with the pay each posting s
 | [Travel Certified Occupational Therapy Assistant (COTA) - Wenatchee, WA](https://carejobs.now/jobs/ventura-medstaff/travel-certified-occupational-therapy-assistant-cota-wenatchee-wa?utm_source=github&utm_medium=therapy-jobs-list) | Wenatchee, WA | $1678/wk | Dec 19 |
 | [Travel Occupational Therapist (OT) - Butte, MT](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-butte-mt?utm_source=github&utm_medium=therapy-jobs-list) | Butte, MT | $2,247-$2,547/wk | Dec 19 |
 | [Travel Physical Therapist Assistant (PTA) - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-billings-mt?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT | $1,290-$1,987/wk | Dec 19 |
-| [Travel Physical Therapist Assistant (PTA) - Tukwila, WA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-tukwila-wa?utm_source=github&utm_medium=therapy-jobs-list) | Tukwila, WA | $1,750-$1,997/wk | Dec 19 |
-| [Travel Speech-Language Pathologist (SLP) - Phoenix, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $3,079-$3,080/wk | Dec 19 |

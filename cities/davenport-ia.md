@@ -13,11 +13,11 @@ description: "20 open therapy jobs in Davenport, Iowa, with the pay each posting
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 6 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | AHS Staffing | [LPNT HCS (Knight) - Travel: Physical Therapy (PT) - Genesis Medical Center Davenport - Davenport, IA](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-knight-travel-physical-therapy-pt-genesis-medical-center-davenport-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| LifePoint Health | [Occupational Therapist (OT) Lifepoint Rehabilitation at Genesis Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-lifepoint-rehabilitation-at-genesis-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Davenport, IA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) | $2106/wk | Dec 26 |
 | GLC Group (GLC On-The-Go) | [Physical Therapy Assistant (PTA) - Rehabilitation - Davenport, IA](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-pta-rehabilitation-davenport-ia?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Select Medical | [Certified Occupational Therapy Assistant (COTA) - Per Diem](https://carejobs.now/jobs/select-medical/certified-occupational-therapy-assistant-cota-per-diem?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

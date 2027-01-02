@@ -13,7 +13,7 @@ description: "6 open therapy jobs in Savannah, Georgia, with the pay each postin
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CORA Physical Therapy | [Physical Therapist - Full-Time - Outpatient- $10K SIGN ON BONUS- Savannah, GA - Savannah, GA](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-full-time-outpatient-10k-sign-on-bonus-savannah-ga-savannah-ga?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 6 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | $1,157-$1,900/wk | Jan 1 |
 | Collage Rehabilitation Partners | [Occupational Therapist-Neuro-PRN](https://carejobs.now/jobs/collage-rehabilitation-partners/occupational-therapist-neuro-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Aegis Therapies | [Occupational Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |

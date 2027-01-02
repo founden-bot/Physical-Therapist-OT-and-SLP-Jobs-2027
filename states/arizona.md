@@ -1,6 +1,6 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Arizona (2027)"
-description: "864 open therapy jobs in Arizona, at UnitedHealth Group, Cross Country Healthcare, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "864 open therapy jobs in Arizona, at UnitedHealth Group, Cross Country Healthcare, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Arizona (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (48), [Tucson](../cities/tucson-az.md) (28), [Sierra Vista](../cities/sierra-vista-az.md) (26), [Tuba City](../cities/tuba-city-az.md) (21), [Yuma](../cities/yuma-az.md) (16), [Scottsdale](../cities/scottsdale-az.md) (14), [Flagstaff](../cities/flagstaff-az.md) (12), [Mesa](../cities/mesa-az.md) (11), [Gilbert](../cities/gilbert-az.md) (10), [Avondale](../cities/avondale-az.md) (9), [Prescott](../cities/prescott-az.md) (9), [Oro Valley](../cities/oro-valley-az.md) (7), [Chandler](../cities/chandler-az.md) (6), [Surprise](../cities/surprise-az.md) (6), [Tempe](../cities/tempe-az.md) (6), [Lake Havasu City](../cities/lake-havasu-city-az.md) (5), [Payson](../cities/payson-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (48), [Tucson](../cities/tucson-az.md) (29), [Sierra Vista](../cities/sierra-vista-az.md) (26), [Tuba City](../cities/tuba-city-az.md) (21), [Yuma](../cities/yuma-az.md) (17), [Scottsdale](../cities/scottsdale-az.md) (14), [Flagstaff](../cities/flagstaff-az.md) (12), [Mesa](../cities/mesa-az.md) (12), [Avondale](../cities/avondale-az.md) (10), [Gilbert](../cities/gilbert-az.md) (10), [Prescott](../cities/prescott-az.md) (9), [Oro Valley](../cities/oro-valley-az.md) (7), [Chandler](../cities/chandler-az.md) (6), [Surprise](../cities/surprise-az.md) (6), [Tempe](../cities/tempe-az.md) (6), [Glendale](../cities/glendale-az.md) (5), [Payson](../cities/payson-az.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (354), [Physical therapist assistants](#physical-therapist-assistants) (83), [Occupational therapists](#occupational-therapists) (213), [Occupational therapy assistants](#occupational-therapy-assistants) (71), [Speech-language pathologists](#speech-language-pathologists) (143)
 
@@ -32,8 +32,8 @@ Jump to: [Physical therapists](#physical-therapists) (354), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist - Central Yuma](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-central-yuma?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ | $80,864 - $121,296/year | Nov 5 |
 | UnitedHealth Group | [Physical Therapist - East Yuma (Foothills,Wellton)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-east-yuma-foothills-wellton?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, AZ | $80,864 - $121,296/year | Nov 5 |
 | Care Options for Kids | [Physical Therapist (PT) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/physical-therapist-pt-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert and Phoenix, AZ | $98,000-$110,000/year | Oct 1 |
-| LifePoint Health | [Physical Therapist (PT) Med/Surg Lifepoint Rehabilitation at Havasu Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-med-surg-lifepoint-rehabilitation-at-havasu-regional-medical-center?utm_source=github&utm_medium=therapy-jobs-list) | Lake Havasu City, AZ |  | Oct 21 |
 | LifePoint Health | [Physical Therapist (PT) Outpatient Lifepoint Rehabilitation at Havasu Regional Medical Center](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-outpatient-lifepoint-rehabilitation-at-havasu-regional-medical?utm_source=github&utm_medium=therapy-jobs-list) | Lake Havasu City, AZ |  | Mar 26 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Glendale, Avondale and 2 more, AZ |  | Dec 30 |
 | Gifted Healthcare | [Local School Physical Therapist - Phoenix, AZ](https://carejobs.now/jobs/gifted-healthcare/local-school-physical-therapist-phoenix-az?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $48-$50 per hour | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tuba City and Prescott, AZ | $36.83-$85.35/hr | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oro Valley and Phoenix, AZ |  | Jan 1 |
@@ -128,7 +128,7 @@ Jump to: [Physical therapists](#physical-therapists) (354), [Physical therapist 
 | CommonSpirit Health | [Occupational Therapist](https://carejobs.now/jobs/commonspirit-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Gilbert, Phoenix and 1 more, AZ |  | Oct 31 |
 | LifePoint Health | [Occupational Therapist (OT), Outpatient - Lifepoint Rehabilitation at Canyon Vista Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-outpatient-lifepoint-rehabilitation-at-canyon-vista-medical?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | May 18 |
 | UnitedHealth Group | [Occupational Therapist OT - Peoria](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ot-peoria?utm_source=github&utm_medium=therapy-jobs-list) | Peoria, AZ | $40.60 - $60.90 per hour | May 18 |
-| LifePoint Health | [Occupational Therapist (OT) Outpatient Lifepoint Rehabilitation at Valley View Medical Center](https://carejobs.now/jobs/lifepoint-health/occupational-therapist-ot-outpatient-lifepoint-rehabilitation-at-valley-view-medical?utm_source=github&utm_medium=therapy-jobs-list) | Fort Mohave, AZ |  | Jun 26, 2025 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Mesa, Glendale and 4 more, AZ |  | Oct 21 |
 | Gifted Healthcare | [Local School Occupational Therapist - Maricopa, AZ](https://carejobs.now/jobs/gifted-healthcare/local-school-occupational-therapist-maricopa-az?utm_source=github&utm_medium=therapy-jobs-list) | Maricopa, AZ |  | Jan 1 |
 | Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Tuba City, AZ | $41.92-$74.95/hr | Jan 1 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista and Scottsdale, AZ |  | Jan 1 |
@@ -219,7 +219,7 @@ Jump to: [Physical therapists](#physical-therapists) (354), [Physical therapist 
 
 ## Speech-language pathologists
 
-**143 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $48.75 and $60.50, with $54.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**143 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $48.75 and $60.50, with $54.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -228,6 +228,7 @@ Jump to: [Physical therapists](#physical-therapists) (354), [Physical therapist 
 | Care Options for Kids | [Speech Language Pathologist (SLP) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix and Tucson, AZ | $90,000-$136,500/yr | Oct 1 |
 | LifePoint Health | [Speech Language Pathologist (SLP), Outpatient - Lifepoint Rehabilitation at Canyon Vista Medical Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-outpatient-lifepoint-rehabilitation-at-canyon-vista?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | Jul 16 |
 | LifePoint Health | [Speech Language Pathologist (SLP), ARU - Lifepoint Rehabilitation at Canyon Vista Medical Center](https://carejobs.now/jobs/lifepoint-health/speech-language-pathologist-slp-aru-lifepoint-rehabilitation-at-canyon-vista-medical?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista, AZ |  | May 18 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Tucson and Yuma, AZ |  | Oct 21 |
 | Voca Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/voca-healthcare/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Sierra Vista and Phoenix, AZ | $58.48-$80.62/hr | Jan 1 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Mesa and Sierra Vista, AZ |  | Jan 1 |
 | Amergis Healthcare Staffing | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/amergis/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ |  | Jan 1 |

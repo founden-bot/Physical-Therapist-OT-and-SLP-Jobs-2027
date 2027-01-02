@@ -13,7 +13,6 @@ description: "11 open therapy jobs in Houston, Texas, with the pay each posting 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Physical Therapist (PT) Lifepoint Rehabilitation at Kindred Hospital - Houston Medical Center Acute Rehab Unit (ARU)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt-lifepoint-rehabilitation-at-kindred-hospital-houston-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 30 |
 | Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel SLP - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | $1,724-$2,758/wk | Jan 1 |
 | Skyline Med Staff | [Travel Therapy - SLP, Speech](https://carejobs.now/jobs/skyline-med-staff/travel-therapy-slp-speech?utm_source=github&utm_medium=therapy-jobs-list) | $1,812-$2,847/wk | Jan 1 |
@@ -23,4 +22,5 @@ description: "11 open therapy jobs in Houston, Texas, with the pay each posting 
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Nexus Health Systems | [Occupational Therapist](https://carejobs.now/jobs/nexus-health-systems/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Dean's Professional Services | [Licensed Physical Therapy Assistant - Memorial City](https://carejobs.now/jobs/deans-professional-services/licensed-physical-therapy-assistant-memorial-city?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

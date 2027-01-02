@@ -1,11 +1,11 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Tucson, AZ (2027)"
-description: "28 open therapy jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "29 open therapy jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Tucson, AZ (2027)
 
-**28 open therapy jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
+**29 open therapy jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [physical therapists](https://carejobs.now/occupations/physical-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/arizona?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/arizona?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/arizona?utm_source=github&utm_medium=therapy-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,6 +16,7 @@ description: "28 open therapy jobs in Tucson, Arizona, with the pay each posting
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist PT $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $80,864 - $121,296/year | Nov 24 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | UnitedHealth Group | [Physical Therapist Tucson $10,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-tucson-10-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $41.64 - $62.46 hourly | Oct 8 |
 | Care Options for Kids | [Speech Language Pathologist (SLP) \*Sign On Bonus Available](https://carejobs.now/jobs/care-options-for-kids/speech-language-pathologist-slp-sign-on-bonus-available?utm_source=github&utm_medium=therapy-jobs-list) | $90,000-$136,500/yr | Oct 1 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |

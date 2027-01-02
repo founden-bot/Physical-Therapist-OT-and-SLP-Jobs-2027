@@ -5,7 +5,7 @@ description: "Open therapy jobs at Addus HomeCare, with the pay each posting sta
 
 # Addus HomeCare: therapy jobs (2027)
 
-**11 open therapy jobs at Addus HomeCare on this list. Updated Jan 1, 2027.** [Addus HomeCare on CareJobs.Now](https://carejobs.now/employers/addus-homecare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Addus HomeCare on this list. Updated Jan 1, 2027.** [Addus HomeCare on CareJobs.Now](https://carejobs.now/employers/addus-homecare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open therapy jobs at Addus HomeCare, with the pay each posting sta
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PRN Home Care Physical Therapist](https://carejobs.now/jobs/addus-homecare/prn-home-care-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown and Seaford, DE |  | Nov 5 |
 | [Occupational Therapist](https://carejobs.now/jobs/addus-homecare/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe and Silver City, NM |  | Dec 31 |
 | [(PRN) COTA](https://carejobs.now/jobs/addus-homecare/prn-cota?utm_source=github&utm_medium=therapy-jobs-list) | Bartlett, TN |  | Dec 24 |
 | [Physical Therapist](https://carejobs.now/jobs/addus-homecare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Las Vegas, NV |  | Dec 24 |

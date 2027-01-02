@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (26), [Huntsville](../cities/huntsville-al.md) (16), [Mobile](../cities/mobile-al.md) (16), [Florence](../cities/florence-al.md) (14), [Selma](../cities/selma-al.md) (12), [Elba](../cities/elba-al.md) (7), [Montgomery](../cities/montgomery-al.md) (7), [Phenix City](../cities/phenix-city-al.md) (6), [Cullman](../cities/cullman-al.md) (5), [Decatur](../cities/decatur-al.md) (5), [Dothan](../cities/dothan-al.md) (5), [Eufaula](../cities/eufaula-al.md) (5), [Muscle Shoals](../cities/muscle-shoals-al.md) (5), [Oneonta](../cities/oneonta-al.md) (5), [Rainbow City](../cities/rainbow-city-al.md) (5), [Sylacauga](../cities/sylacauga-al.md) (5), [Winfield](../cities/winfield-al.md) (5)
+By city: [Birmingham](../cities/birmingham-al.md) (26), [Huntsville](../cities/huntsville-al.md) (16), [Mobile](../cities/mobile-al.md) (16), [Florence](../cities/florence-al.md) (14), [Selma](../cities/selma-al.md) (12), [Montgomery](../cities/montgomery-al.md) (8), [Elba](../cities/elba-al.md) (7), [Phenix City](../cities/phenix-city-al.md) (6), [Cullman](../cities/cullman-al.md) (5), [Decatur](../cities/decatur-al.md) (5), [Dothan](../cities/dothan-al.md) (5), [Eufaula](../cities/eufaula-al.md) (5), [Muscle Shoals](../cities/muscle-shoals-al.md) (5), [Oneonta](../cities/oneonta-al.md) (5), [Rainbow City](../cities/rainbow-city-al.md) (5), [Sylacauga](../cities/sylacauga-al.md) (5), [Winfield](../cities/winfield-al.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (205), [Physical therapist assistants](#physical-therapist-assistants) (85), [Occupational therapists](#occupational-therapists) (87), [Occupational therapy assistants](#occupational-therapy-assistants) (56), [Speech-language pathologists](#speech-language-pathologists) (94)
 
@@ -207,7 +207,7 @@ Jump to: [Physical therapists](#physical-therapists) (205), [Physical therapist 
 
 ## Speech-language pathologists
 
-**94 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.17 and $50.00, with $46.88 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
+**94 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.17 and $50.00, with $46.88 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/alabama?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -215,6 +215,7 @@ Jump to: [Physical therapists](#physical-therapists) (205), [Physical therapist 
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Fayette and Roanoke, AL |  | Dec 17 |
 | UnitedHealth Group | [Speech-Language Pathologist - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-language-pathologist-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden, AL | $34.15 to $51.20 per hour | Oct 14 |
 | UnitedHealth Group | [Speech Therapist (SLP) - $5,000 Bonus](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-slp-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Albertville, AL | $35.00 to $62.50 per hour | Dec 31 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Montgomery, Pelham and 4 more, AL |  | Oct 21 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, AL | $12-$25.51/hr | Jan 1 |
 | AHS Staffing | [Speech Language Pathologist](https://carejobs.now/jobs/ahs-staffing/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Evergreen and Eufaula, AL | $18-$36.40/hr | Jan 1 |
 | Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Eufaula, Winfield and 1 more, AL | $1,822-$2,616/wk | Jan 1 |

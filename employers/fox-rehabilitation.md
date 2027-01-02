@@ -5,7 +5,7 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 
 # FOX Rehabilitation: therapy jobs (2027)
 
-**77 open therapy jobs at FOX Rehabilitation on this list. Updated Jan 1, 2027.** [FOX Rehabilitation on CareJobs.Now](https://carejobs.now/employers/fox-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**78 open therapy jobs at FOX Rehabilitation on this list. Updated Jan 1, 2027.** [FOX Rehabilitation on CareJobs.Now](https://carejobs.now/employers/fox-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -56,6 +56,7 @@ description: "Open therapy jobs at FOX Rehabilitation, with the pay each posting
 | [Occupational Therapist Assistant - Olive Branch, MS](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-assistant-olive-branch-ms?utm_source=github&utm_medium=therapy-jobs-list) | Mississippi | $21.63 - $31.25/hour | Nov 23 |
 | [Occupational Therapy Assistant - Greenwich, CT](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-greenwich-ct?utm_source=github&utm_medium=therapy-jobs-list) | Connecticut | $21.63 - $36.06/hour | Nov 23 |
 | [Occupational Therapy Assistant - Southaven, MS](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-southaven-ms?utm_source=github&utm_medium=therapy-jobs-list) | Southaven, MS | $21.63 - $31.25/hour | Nov 20 |
+| [Occupational Therapy Assistant - Yonkers, NY](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-yonkers-ny?utm_source=github&utm_medium=therapy-jobs-list) | Yonkers, NY | $24.04 - $36.06/hour | Nov 19 |
 | [Physical Therapist Assistant - Greater Savage, MN](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-assistant-greater-savage-mn?utm_source=github&utm_medium=therapy-jobs-list) | Savage, MN | $21.63 - $31.25/hour | Nov 19 |
 | [Speech Language Pathologist – Little Rock, AR](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-little-rock-ar?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Nov 19 |
 | [Occupational Therapy Assistant - Council Bluffs, IA](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapy-assistant-council-bluffs-ia?utm_source=github&utm_medium=therapy-jobs-list) | Iowa | $21.63 - $31.25/hour | Nov 18 |

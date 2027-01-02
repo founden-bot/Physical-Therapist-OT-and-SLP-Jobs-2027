@@ -13,8 +13,8 @@ description: "15 open therapy jobs in Morgantown, West Virginia, with the pay ea
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,178-$1,780/wk | Jan 1 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,178-$1,780/wk | Jan 1 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Morgantown, WV](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-morgantown-wv?utm_source=github&utm_medium=therapy-jobs-list) | $1519/wk | Dec 30 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Morgantown, WV](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-morgantown-wv?utm_source=github&utm_medium=therapy-jobs-list) | $1343/wk | Dec 22 |
 | GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Morgantown, WV](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-morgantown-wv?utm_source=github&utm_medium=therapy-jobs-list) | $1,307 - $1,376/week | Dec 21 |

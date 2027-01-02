@@ -5,7 +5,7 @@ description: "Open therapy jobs at Liberty Healthcare Management, with the pay e
 
 # Liberty Healthcare Management: therapy jobs (2027)
 
-**9 open therapy jobs at Liberty Healthcare Management on this list. Updated Jan 1, 2027.** [Liberty Healthcare Management on CareJobs.Now](https://carejobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Liberty Healthcare Management on this list. Updated Jan 1, 2027.** [Liberty Healthcare Management on CareJobs.Now](https://carejobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "Open therapy jobs at Liberty Healthcare Management, with the pay e
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Travel Physical Therapist](https://carejobs.now/jobs/liberty-healthcare-management/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, NC |  | Oct 29 |
 | [Certified Occupational Therapy Assistant (COTA) - Liberty Commons of Columbus County](https://carejobs.now/jobs/liberty-healthcare-management/certified-occupational-therapy-assistant-cota-liberty-commons-of-columbus-county?utm_source=github&utm_medium=therapy-jobs-list) | Whiteville, NC |  | Dec 30 |
 | [Certified Occupational Therapy Assistant (COTA) - Woodhaven](https://carejobs.now/jobs/liberty-healthcare-management/certified-occupational-therapy-assistant-cota-woodhaven?utm_source=github&utm_medium=therapy-jobs-list) | Lumberton, NC |  | Dec 30 |
 | [Physical Therapy Assistant (PTA) - Golden Years Nursing Home](https://carejobs.now/jobs/liberty-healthcare-management/physical-therapy-assistant-pta-golden-years-nursing-home?utm_source=github&utm_medium=therapy-jobs-list) | Falcon, NC |  | Dec 30 |

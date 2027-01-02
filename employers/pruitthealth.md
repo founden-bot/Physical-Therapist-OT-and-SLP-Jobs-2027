@@ -5,7 +5,7 @@ description: "Open therapy jobs at PruittHealth, with the pay each posting state
 
 # PruittHealth: therapy jobs (2027)
 
-**19 open therapy jobs at PruittHealth on this list. Updated Jan 1, 2027.** [PruittHealth on CareJobs.Now](https://carejobs.now/employers/pruitthealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**20 open therapy jobs at PruittHealth on this list. Updated Jan 1, 2027.** [PruittHealth on CareJobs.Now](https://carejobs.now/employers/pruitthealth?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "Open therapy jobs at PruittHealth, with the pay each posting state
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Physical Therapist Home Health](https://carejobs.now/jobs/pruitthealth/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Myrtle Beach and Florence, SC |  | Dec 31 |
 | [Occupational Therapist- OT Home Health](https://carejobs.now/jobs/pruitthealth/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Blue Ridge, Union City and 6 more, GA |  | Dec 28 |
 | [Speech Therapist - Buford](https://carejobs.now/jobs/pruitthealth/speech-therapist-buford?utm_source=github&utm_medium=therapy-jobs-list) | Buford, GA | up to $130,000/year | Dec 28 |
 | [COTA - ALF](https://carejobs.now/jobs/pruitthealth/cota-alf?utm_source=github&utm_medium=therapy-jobs-list) | Kennesaw, GA |  | Dec 23 |

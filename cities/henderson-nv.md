@@ -13,12 +13,12 @@ description: "27 open therapy jobs in Henderson, Nevada, with the pay each posti
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $997-$3,314/wk | Jan 1 |
 | Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,594-$3,554/wk | Jan 1 |
 | Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
 | AHS Staffing | [Physical Therapist - 27134](https://carejobs.now/jobs/ahs-staffing/physical-therapist-27134?utm_source=github&utm_medium=therapy-jobs-list) | $38.10/hr | Dec 30 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Evolve Therapy Services | [Occupational Therapist (Primary or Casual PRN)](https://carejobs.now/jobs/evolve-therapy-services/occupational-therapist-primary-or-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Physical Therapist](https://carejobs.now/jobs/health-carousel/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $2,257-$3,127/wk | Dec 30 |
 | Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,560-$3,521/wk | Dec 30 |

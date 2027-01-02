@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (14), [Rome](../cities/rome-ga.md) (13), [Macon](../cities/macon-ga.md) (12), [Marietta](../cities/marietta-ga.md) (12), [Columbus](../cities/columbus-ga.md) (10), [Augusta](../cities/augusta-ga.md) (9), [Kennesaw](../cities/kennesaw-ga.md) (8), [Buford](../cities/buford-ga.md) (7), [Savannah](../cities/savannah-ga.md) (6), [Thomasville](../cities/thomasville-ga.md) (6), [Tucker](../cities/tucker-ga.md) (6), [Calhoun](../cities/calhoun-ga.md) (5), [Cedartown](../cities/cedartown-ga.md) (5), [Covington](../cities/covington-ga.md) (5), [Cumming](../cities/cumming-ga.md) (5), [Gainesville](../cities/gainesville-ga.md) (5), [Waycross](../cities/waycross-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (14), [Rome](../cities/rome-ga.md) (13), [Macon](../cities/macon-ga.md) (12), [Marietta](../cities/marietta-ga.md) (12), [Columbus](../cities/columbus-ga.md) (10), [Augusta](../cities/augusta-ga.md) (9), [Kennesaw](../cities/kennesaw-ga.md) (8), [Buford](../cities/buford-ga.md) (7), [Cumming](../cities/cumming-ga.md) (7), [Savannah](../cities/savannah-ga.md) (6), [Thomasville](../cities/thomasville-ga.md) (6), [Tucker](../cities/tucker-ga.md) (6), [Calhoun](../cities/calhoun-ga.md) (5), [Cedartown](../cities/cedartown-ga.md) (5), [Covington](../cities/covington-ga.md) (5), [Gainesville](../cities/gainesville-ga.md) (5), [Waycross](../cities/waycross-ga.md) (5)
 
 Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist assistants](#physical-therapist-assistants) (198), [Occupational therapists](#occupational-therapists) (206), [Occupational therapy assistants](#occupational-therapy-assistants) (82), [Speech-language pathologists](#speech-language-pathologists) (171)
 
@@ -30,11 +30,9 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 | UnitedHealth Group | [Physical Therapist PT Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Dahlonega and Dalton, GA |  | Nov 12 |
 | UnitedHealth Group | [Physical Therapist Augusta GA FT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-augusta-ga-ft?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, GA | $80,864 - $121,296/year | Nov 6 |
 | UnitedHealth Group | [Physical Therapist Waycross GA FT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-waycross-ga-ft?utm_source=github&utm_medium=therapy-jobs-list) | Waycross, GA | $76,608 - $114,912/year | Nov 4 |
-| LifePoint Health | [Physical Therapist (PT)](https://carejobs.now/jobs/lifepoint-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Athens, GA |  | Dec 29 |
 | UnitedHealth Group | [Physical Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Tucker and Augusta, GA |  | Dec 18 |
 | Advocate Health | [Physical Therapist - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Milledgeville, GA | $35.50-$61.65/hr | Dec 9 |
 | Advocate Health | [Physical Therapist I - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-i-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Macon, GA | $35.50-$61.65/hr | Nov 16 |
-| CORA Physical Therapy | [Physical Therapist - Full-Time - Outpatient- $10K SIGN ON BONUS- Savannah, GA - Savannah, GA](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-full-time-outpatient-10k-sign-on-bonus-savannah-ga-savannah-ga?utm_source=github&utm_medium=therapy-jobs-list) | Savannah, GA |  | Nov 6 |
 | CORA Physical Therapy | [Physical Therapist- Telehealth- Digital Health Specialist - - Hybrid- Outpatient- Rincon, GA - Rincon, GA](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-telehealth-digital-health-specialist-hybrid-outpatient-rincon-ga?utm_source=github&utm_medium=therapy-jobs-list) | Rincon, GA |  | Nov 6 |
 | Advocate Health | [Physical Therapist](https://carejobs.now/jobs/advocate-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cedartown, GA | $38.20-$61.65/hr | Oct 5 |
 | Advocate Health | [Pelvic Physical Therapist - Outpatient](https://carejobs.now/jobs/advocate-health/pelvic-physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Rome, GA | $35.50-$61.65/hr | Jul 30 |
@@ -44,6 +42,7 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 | CORA Physical Therapy | [Physical Therapist- Digital Health Specialist- Telehealth - Hybrid- Outpatinet-Hinesville, GA - Hinesville, GA](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-digital-health-specialist-telehealth-hybrid-outpatinet-hinesville-ga?utm_source=github&utm_medium=therapy-jobs-list) | Hinesville, GA |  | Nov 5 |
 | CORA Physical Therapy | [Physical Therapist- Telehealth- Digital Health Specialist - Hybrid- Outpatient- Kingsland, GA - Kingsland, GA](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-telehealth-digital-health-specialist-hybrid-outpatient-kingsland-ga?utm_source=github&utm_medium=therapy-jobs-list) | Kingsland, GA |  | Nov 5 |
 | CORA Physical Therapy | [Clinic Manager- Physical Therapist- Full Time- Outpatient- $10K SIN ON BONUS- Rincon, GA - Rincon, GA](https://carejobs.now/jobs/cora-physical-therapy/clinic-manager-physical-therapist-full-time-outpatient-10k-sin-on-bonus-rincon-ga-rincon?utm_source=github&utm_medium=therapy-jobs-list) | Rincon, GA |  | Nov 6 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Athens, Cumming and 6 more, GA |  | Dec 30 |
 | AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Covington and Villa Rica, GA |  | Jan 1 |
 | AHS Staffing | [Physical Therapist - 50726](https://carejobs.now/jobs/ahs-staffing/physical-therapist-50726?utm_source=github&utm_medium=therapy-jobs-list) | Suwanee, GA |  | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waycross, Macon and 2 more, GA |  | Jan 1 |
@@ -69,6 +68,7 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 | Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rome and Statesboro, GA | $83,700-$153,600/yr | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Waycross, GA](https://carejobs.now/jobs/ideal-hire/physical-therapist-waycross-ga?utm_source=github&utm_medium=therapy-jobs-list) | Waycross, GA | $1820/wk | Dec 31 |
 | Trinity Health | [Physical Therapist- PRN](https://carejobs.now/jobs/trinity-health/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Greensboro, GA |  | Dec 31 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Woodstock, GA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-woodstock-ga?utm_source=github&utm_medium=therapy-jobs-list) | Woodstock, GA | $2,395-$2,575/wk | Dec 31 |
 
 ## Physical therapist assistants
 
@@ -121,7 +121,7 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 
 ## Occupational therapists
 
-**206 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.00 and $56.38, with $47.83 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/georgia?utm_source=github&utm_medium=therapy-jobs-list).
+**206 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.00 and $56.38, with $47.83 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/georgia?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -131,6 +131,7 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Augusta, GA |  | Dec 31 |
 | Advocate Health | [Occupational Therapist - Acute Rehab, Atrium Health Floyd](https://carejobs.now/jobs/advocate-health/occupational-therapist-acute-rehab-atrium-health-floyd?utm_source=github&utm_medium=therapy-jobs-list) | Rome, GA | $38.2-$57.3/hr | Nov 12 |
 | Advocate Health | [Occupational Therapist - Acute Rehab, Atrium Health Navicent](https://carejobs.now/jobs/advocate-health/occupational-therapist-acute-rehab-atrium-health-navicent?utm_source=github&utm_medium=therapy-jobs-list) | Macon, GA | $38.2-$57.3/hr | Jun 9 |
+| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Cumming, Loganville and 7 more, GA |  | Oct 21 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hapeville, GA |  | Jan 1 |
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Thomasville, GA |  | Dec 31 |
 | Shepherd Center | [Occupational Therapist-Inpatient Spinal Cord Injury - Part Time](https://carejobs.now/jobs/shepherd-center/occupational-therapist-inpatient-spinal-cord-injury-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Atlanta, GA |  | Dec 31 |
@@ -234,6 +235,7 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 | Advocate Health | [Speech Language Pathologist - Outpatient, Atrium Health Floyd](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-outpatient-atrium-health-floyd?utm_source=github&utm_medium=therapy-jobs-list) | Cartersville, GA | $38.2-$57.3/hr | Nov 23 |
 | Advocate Health | [Speech Language Pathologist - Outpatient](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Cedartown, GA | $38.2-$57.3/hr | Oct 27 |
 | Advocate Health | [Speech Language Pathologist - Inpatient Rehab, Atrium Health Navicent](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-inpatient-rehab-atrium-health-navicent?utm_source=github&utm_medium=therapy-jobs-list) | Macon, GA | $38.2-$57.3/hr | Oct 16 |
+| Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Athens, Savannah and 5 more, GA |  | Oct 21 |
 | Concentric Healthcare Solutions | [Speech Language Pathologist](https://carejobs.now/jobs/concentric-healthcare-solutions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Rome, GA |  | Jan 1 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Lawrenceville, GA |  | Dec 31 |
 | AHS Staffing | [Therapy/Rehabilitation - SLP Home Health @ Amedisys - Covington](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-slp-home-health-amedisys-covington?utm_source=github&utm_medium=therapy-jobs-list) | Covington, GA | $18.13/hr | Dec 30 |
@@ -271,5 +273,4 @@ Jump to: [Physical therapists](#physical-therapists) (673), [Physical therapist 
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Atlanta, GA |  | Dec 16 |
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) PRN or Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-prn-or-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Leesburg and Martinez, GA |  | Dec 16 |
 | Legacy Healthcare Services | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/legacy-healthcare-services/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | St. Simons, Watkinsville and 2 more, GA |  | Dec 16 |
-| Prime Healthcare | [Speech Therapist](https://carejobs.now/jobs/prime-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Riverdale, GA |  | Dec 16 |
 
