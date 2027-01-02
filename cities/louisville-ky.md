@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Louisville, KY (2027)"
-description: "41 open therapy jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
+description: "37 open therapy jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Louisville, KY (2027)
 
-**41 open therapy jobs in Louisville, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [physical therapists](https://carejobs.now/occupations/physical-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
+**37 open therapy jobs in Louisville, KY, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Kentucky: [physical therapists](https://carejobs.now/occupations/physical-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kentucky?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kentucky?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [All therapy jobs](../README.md)
 
@@ -17,16 +17,17 @@ description: "41 open therapy jobs in Louisville, Kentucky, with the pay each po
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
 | Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist - Louisville, KY](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | $1936.3-$2164.1/wk | Jan 2 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 2 |
 | AHS Staffing | [Physical Therapy Assistant - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapy-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
-| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | $1,403-$3,348/wk | Jan 1 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Aegis Therapies | [Physical Therapist](https://carejobs.now/jobs/aegis-therapies/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Cross Country Healthcare | [Travel Physical Therapist Outpatient - Louisville, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | $2,133-$2,414/wk | Dec 31 |
 | PACS Group | [Physical Therapist - PRN](https://carejobs.now/jobs/pacs-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Trustaff | [Physical Therapist](https://carejobs.now/jobs/trustaff/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $1,550-$3,395/wk | Dec 31 |
+| MedPro Healthcare Staffing | [Occupational Therapist - Louisville, KY](https://carejobs.now/jobs/medpro-healthcare-staffing/occupational-therapist-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | $2246/wk | Dec 30 |
+| OneStaff Medical | [Travel Occupational Therapist - Louisville, KY](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) | $1915.22/wk | Dec 30 |
 | Sevita | [Speech-Language Pathologist](https://carejobs.now/jobs/sevita/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Aegis Therapies | [Physical Therapy Assistant](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
 | UofL Health | [Outpatient Occupational Therapist, Frazier Rehab Institute, Pediatric NeuroRecovery, 8a-4:30p, $4,500 sign on bonus available - Louisville, KY](https://carejobs.now/jobs/uofl-health/outpatient-occupational-therapist-frazier-rehab-institute-pediatric-neurorecovery-8a-4?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
@@ -45,12 +46,7 @@ description: "41 open therapy jobs in Louisville, Kentucky, with the pay each po
 | Trilogy Health Services | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/trilogy-health-services/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | $35-$60/hr | Dec 16 |
 | PACS Group | [Occupational Therapy Assistant - PRN](https://carejobs.now/jobs/pacs-group/occupational-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Sevita | [Speech Pathologist](https://carejobs.now/jobs/sevita/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
-| Norton Healthcare | [Adult Occupational Therapist, 8a-4:30p](https://carejobs.now/jobs/norton-healthcare/adult-occupational-therapist-8a-4-30p?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
 | Trilogy Health Services | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/trilogy-health-services/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
-| UofL Health | [Outpatient Occupational Therapist, Kleinert Kutz Hand Care, PRN - Louisville, KY](https://carejobs.now/jobs/uofl-health/outpatient-occupational-therapist-kleinert-kutz-hand-care-prn-louisville-ky?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
 | Trilogy Health Services | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/trilogy-health-services/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 9 |
-| BrightSpring Health Services | [SLP / Speech Language Pathologist - Home Health - $10k Sign On](https://carejobs.now/jobs/brightspring-health-services/slp-speech-language-pathologist-home-health-10k-sign-on?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
-| Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
-| UofL Health | [Speech Language Pathologist, Inpatient or Acute Care or Outpatient, Frazier Rehab Institute, $4,500 sign on bonus - Louisville, KY](https://carejobs.now/jobs/uofl-health/speech-language-pathologist-inpatient-or-acute-care-or-outpatient-frazier-rehab-institute?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 1 |
 | BrightSpring Health Services | [COTA / Certified Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/brightspring-health-services/cota-certified-occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 21 |
 | Healthcare Therapy Services | [Licensed Occupational Therapy Assistant - OTA - Full Time](https://carejobs.now/jobs/healthcare-therapy-services/licensed-occupational-therapy-assistant-ota-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 17 |

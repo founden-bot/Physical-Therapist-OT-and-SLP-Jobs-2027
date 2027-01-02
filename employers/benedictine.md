@@ -5,14 +5,15 @@ description: "Open therapy jobs at Benedictine, with the pay each posting states
 
 # Benedictine: therapy jobs (2027)
 
-**5 open therapy jobs at Benedictine on this list. Updated Jan 1, 2027.** [Benedictine on CareJobs.Now](https://carejobs.now/employers/benedictine?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**6 open therapy jobs at Benedictine on this list. Updated Jan 2, 2027.** [Benedictine on CareJobs.Now](https://carejobs.now/employers/benedictine?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Occupational Therapist](https://carejobs.now/jobs/benedictine/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | St. Peter and Shakopee, MN | $39-$52/hr | Dec 12 |
 | [Full time PTA](https://carejobs.now/jobs/benedictine/full-time-pta?utm_source=github&utm_medium=therapy-jobs-list) | St. Paul, MN | $28-$36/hr | Dec 3 |
 | [PT Assistant](https://carejobs.now/jobs/benedictine/pt-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Peter and Cold Spring, MN | $28-$37.50/hr | Nov 21 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/benedictine/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Peter, MN | $28-$34/hr | Nov 21 |

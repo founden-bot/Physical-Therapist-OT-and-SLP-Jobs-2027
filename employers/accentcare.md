@@ -5,9 +5,9 @@ description: "Open therapy jobs at AccentCare, with the pay each posting states.
 
 # AccentCare: therapy jobs (2027)
 
-**7 open therapy jobs at AccentCare on this list. Updated Jan 1, 2027.** [AccentCare on CareJobs.Now](https://carejobs.now/employers/accentcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**6 open therapy jobs at AccentCare on this list. Updated Jan 2, 2027.** [AccentCare on CareJobs.Now](https://carejobs.now/employers/accentcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -18,5 +18,4 @@ description: "Open therapy jobs at AccentCare, with the pay each posting states.
 | [Certified Occupational Therapist Assistant/COTA, Home Health](https://carejobs.now/jobs/accentcare/certified-occupational-therapist-assistant-cota-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Buford, GA | $58,900-$81,000/yr | Dec 15 |
 | [Physical Therapy Assistant / PTA Home Health](https://carejobs.now/jobs/accentcare/physical-therapy-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Burnsville, MN | $58,000-$117,321/yr | Dec 14 |
 | [Physical Therapist Assistant / PTA, Home Health](https://carejobs.now/jobs/accentcare/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | St. Paul, MN | $57,900-$109,000/yr | Dec 4 |
-| [Certified Occupational Therapy Assistant / COTA, Home Health PRN](https://carejobs.now/jobs/accentcare/certified-occupational-therapy-assistant-cota-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kennesaw, GA | $73,000-$102,405/yr | Nov 18 |
 | [Speech Language Pathologist, Home Health, PRN](https://carejobs.now/jobs/accentcare/speech-language-pathologist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Brookhaven, MS |  | Sep 14 |

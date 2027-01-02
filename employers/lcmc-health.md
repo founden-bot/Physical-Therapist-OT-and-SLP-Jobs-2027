@@ -5,15 +5,14 @@ description: "Open therapy jobs at LCMC Health, with the pay each posting states
 
 # LCMC Health: therapy jobs (2027)
 
-**6 open therapy jobs at LCMC Health on this list. Updated Jan 1, 2027.** [LCMC Health on CareJobs.Now](https://carejobs.now/employers/lcmc-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at LCMC Health on this list. Updated Jan 2, 2027.** [LCMC Health on CareJobs.Now](https://carejobs.now/employers/lcmc-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Physical Therapist Inpatient Rehab FT](https://carejobs.now/jobs/lcmc-health/physical-therapist-inpatient-rehab-ft?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 28 |
 | [Certified Occupational Therapy Assistant - PRN Float](https://carejobs.now/jobs/lcmc-health/certified-occupational-therapy-assistant-prn-float?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 24 |
 | [Occupational Therapist Lead](https://carejobs.now/jobs/lcmc-health/occupational-therapist-lead?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 15 |
 | [Speech Pathologist - Inpatient Rehab FT](https://carejobs.now/jobs/lcmc-health/speech-pathologist-inpatient-rehab-ft?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 14 |

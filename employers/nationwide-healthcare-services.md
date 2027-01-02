@@ -5,9 +5,9 @@ description: "Open therapy jobs at Nationwide Healthcare Services, with the pay 
 
 # Nationwide Healthcare Services: therapy jobs (2027)
 
-**10 open therapy jobs at Nationwide Healthcare Services on this list. Updated Jan 1, 2027.** [Nationwide Healthcare Services on CareJobs.Now](https://carejobs.now/employers/nationwide-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Nationwide Healthcare Services on this list. Updated Jan 2, 2027.** [Nationwide Healthcare Services on CareJobs.Now](https://carejobs.now/employers/nationwide-healthcare-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 

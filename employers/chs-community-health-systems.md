@@ -5,9 +5,9 @@ description: "Open therapy jobs at CHS (Community Health Systems), with the pay 
 
 # CHS (Community Health Systems): therapy jobs (2027)
 
-**18 open therapy jobs at CHS (Community Health Systems) on this list. Updated Jan 1, 2027.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**17 open therapy jobs at CHS (Community Health Systems) on this list. Updated Jan 2, 2027.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -27,7 +27,6 @@ description: "Open therapy jobs at CHS (Community Health Systems), with the pay 
 | [Physical Therapist Assistant PRN](https://carejobs.now/jobs/chs-community-health-systems/physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Gadsden, AL |  | Dec 3 |
 | [Occupational Therapy Assistant](https://carejobs.now/jobs/chs-community-health-systems/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hattiesburg, MS |  | Nov 23 |
 | [Occupational Therapist -$10,000 Sign on Bonus](https://carejobs.now/jobs/chs-community-health-systems/occupational-therapist-10-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Hattiesburg, MS |  | Nov 17 |
-| [Occupational Therapy Assistant COTA Inpatient Rehab PRN](https://carejobs.now/jobs/chs-community-health-systems/occupational-therapy-assistant-cota-inpatient-rehab-prn?utm_source=github&utm_medium=therapy-jobs-list) | Oro Valley, AZ |  | Nov 17 |
 | [Physical Therapy Assistant PRN Weekends](https://carejobs.now/jobs/chs-community-health-systems/physical-therapy-assistant-prn-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Nov 16 |
 | [Speech Therapist - PRN](https://carejobs.now/jobs/chs-community-health-systems/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Nov 16 |
 | [Speech Pathologist - PRN](https://carejobs.now/jobs/chs-community-health-systems/speech-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Roswell, NM |  | Nov 13 |

@@ -5,15 +5,16 @@ description: "Open therapy jobs at Compassus, with the pay each posting states. 
 
 # Compassus: therapy jobs (2027)
 
-**17 open therapy jobs at Compassus on this list. Updated Jan 1, 2027.** [Compassus on CareJobs.Now](https://carejobs.now/employers/compassus?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**17 open therapy jobs at Compassus on this list. Updated Jan 2, 2027.** [Compassus on CareJobs.Now](https://carejobs.now/employers/compassus?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Home Health Occupational Therapist - PPV](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Columbia, MO |  | Dec 31 |
+| [Home Health Occupational Therapist - PPV PRN](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-ppv-prn?utm_source=github&utm_medium=therapy-jobs-list) | Bedford, IN |  | Dec 31 |
 | [Home Health Physical Therapist - PPV](https://carejobs.now/jobs/compassus/home-health-physical-therapist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis and Lafayette, IN |  | Dec 31 |
 | [Home Health Speech Language Pathologist - PPV](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv?utm_source=github&utm_medium=therapy-jobs-list) | Pendleton, IN |  | Dec 31 |
 | [Home Health Speech Language Pathologist - PPV PRN](https://carejobs.now/jobs/compassus/home-health-speech-language-pathologist-ppv-prn?utm_source=github&utm_medium=therapy-jobs-list) | Kokomo, IN |  | Dec 31 |
@@ -27,6 +28,5 @@ description: "Open therapy jobs at Compassus, with the pay each posting states. 
 | [Home Health Occupational Therapist - PRN](https://carejobs.now/jobs/compassus/home-health-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Centerville, TN |  | Dec 21 |
 | [Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/compassus/occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Gearhart, OR | $28.62 - $42.93 per hour | Dec 11 |
 | [Home Health Physical Therapist Assistant - PTA](https://carejobs.now/jobs/compassus/home-health-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Billings, MT |  | Dec 9 |
-| [Occupational Therapy Assistant - Home Health](https://carejobs.now/jobs/compassus/occupational-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Seattle, WA | $31.43 - $48.04 per hour | Dec 8 |
 | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/compassus/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Santa Fe, NM |  | Nov 19 |
 | [Certified Occupational Therapist Assistant - Home Health](https://carejobs.now/jobs/compassus/certified-occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI |  | Nov 18 |

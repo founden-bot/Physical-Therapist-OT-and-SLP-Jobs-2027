@@ -5,9 +5,9 @@ description: "Open therapy jobs at Cole Health, with the pay each posting states
 
 # Cole Health: therapy jobs (2027)
 
-**6 open therapy jobs at Cole Health on this list. Updated Jan 1, 2027.** [Cole Health on CareJobs.Now](https://carejobs.now/employers/cole-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**6 open therapy jobs at Cole Health on this list. Updated Jan 2, 2027.** [Cole Health on CareJobs.Now](https://carejobs.now/employers/cole-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 

@@ -1,21 +1,20 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Detroit, MI (2027)"
-description: "6 open therapy jobs in Detroit, Michigan, with the pay each posting states. Updated every day."
+description: "5 open therapy jobs in Detroit, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Detroit, MI (2027)
 
-**6 open therapy jobs in Detroit, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Michigan: [physical therapists](https://carejobs.now/occupations/physical-therapist/michigan?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/michigan?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/michigan?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/michigan?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/michigan?utm_source=github&utm_medium=therapy-jobs-list).
+**5 open therapy jobs in Detroit, MI, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Michigan: [physical therapists](https://carejobs.now/occupations/physical-therapist/michigan?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/michigan?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/michigan?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/michigan?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/michigan?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Michigan](../states/michigan.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist - Detroit, MI](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-detroit-mi?utm_source=github&utm_medium=therapy-jobs-list) | $2164.1-$2418.7/wk | Jan 2 |
+| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Amare Medical Network | [Travel Speech Language Pathologist (SLP)](https://carejobs.now/jobs/amare-medical-network/travel-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Ovation Rehabilitation Services | [Physical Therapist Assistant (PTA) - Full Time](https://carejobs.now/jobs/ovation-rehabilitation-services/physical-therapist-assistant-pta-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
-| Ventura MedStaff | [Travel Occupational Therapist (OT) - Detroit, MI](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-detroit-mi?utm_source=github&utm_medium=therapy-jobs-list) | $1,839-$2,099/wk | Dec 29 |
 | Select Medical | [Certified Occupational Therapy Assistant (COTA) - Per Diem](https://carejobs.now/jobs/select-medical/certified-occupational-therapy-assistant-cota-per-diem?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

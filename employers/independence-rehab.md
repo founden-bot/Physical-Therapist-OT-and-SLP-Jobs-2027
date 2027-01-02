@@ -5,9 +5,9 @@ description: "Open therapy jobs at Independence Rehab, with the pay each posting
 
 # Independence Rehab: therapy jobs (2027)
 
-**11 open therapy jobs at Independence Rehab on this list. Updated Jan 1, 2027.** [Independence Rehab on CareJobs.Now](https://carejobs.now/employers/independence-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**10 open therapy jobs at Independence Rehab on this list. Updated Jan 2, 2027.** [Independence Rehab on CareJobs.Now](https://carejobs.now/employers/independence-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -18,7 +18,6 @@ description: "Open therapy jobs at Independence Rehab, with the pay each posting
 | [Clinical Lead PTA - Alpine Way - Shelton, WA](https://carejobs.now/jobs/independence-rehab/clinical-lead-pta-alpine-way-shelton-wa?utm_source=github&utm_medium=therapy-jobs-list) | Shelton, WA | $37-$42/hr | Dec 29 |
 | [PTA - Pacific & ETCS shared - Everett, WA](https://carejobs.now/jobs/independence-rehab/pta-pacific-etcs-shared-everett-wa?utm_source=github&utm_medium=therapy-jobs-list) | Everett, WA | $36-$41/hr | Dec 29 |
 | [PTA -PRN Park Forest - Westminster, CO](https://carejobs.now/jobs/independence-rehab/pta-prn-park-forest-westminster-co?utm_source=github&utm_medium=therapy-jobs-list) | Westminster, CO | $35-$42/hr | Dec 29 |
-| [PTA PRN Eugene - Eugene, OR](https://carejobs.now/jobs/independence-rehab/pta-prn-eugene-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR | $38-$40/hr | Dec 21 |
 | [COTA - Riverwalk FT or PT - Midvale, UT](https://carejobs.now/jobs/independence-rehab/cota-riverwalk-ft-or-pt-midvale-ut?utm_source=github&utm_medium=therapy-jobs-list) | Midvale, UT | $28-$34/hr | Dec 11 |
 | [COTA PRN- Riverwalk - Midvale, UT](https://carejobs.now/jobs/independence-rehab/cota-prn-riverwalk-midvale-ut?utm_source=github&utm_medium=therapy-jobs-list) | Midvale, UT | $30-$38/hr | Dec 11 |
 | [COTA - Ponderosa Villa - Crawford, NE](https://carejobs.now/jobs/independence-rehab/cota-ponderosa-villa-crawford-ne?utm_source=github&utm_medium=therapy-jobs-list) | Crawford, NE | $30-$35.5/hr | Dec 9 |

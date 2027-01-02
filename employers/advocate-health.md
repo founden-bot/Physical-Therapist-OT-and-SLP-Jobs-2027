@@ -5,9 +5,9 @@ description: "Open therapy jobs at Advocate Health, with the pay each posting st
 
 # Advocate Health: therapy jobs (2027)
 
-**80 open therapy jobs at Advocate Health on this list. Updated Jan 1, 2027.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**82 open therapy jobs at Advocate Health on this list. Updated Jan 2, 2027.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -15,10 +15,14 @@ description: "Open therapy jobs at Advocate Health, with the pay each posting st
 |---|---|---|---|
 | [Physical Therapist (PT) - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Aurora, Downers Grove and 3 more, IL | $41.1-$61.65/hr | Dec 29 |
 | [Physical Therapist (PT) - Inpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $41.1-$61.65/hr | Dec 26 |
+| [Physical Therapist (PT) - Outpatient Orthopedics](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Hartford, WI | $41.1-$61.65/hr | Dec 23 |
 | [Physical Therapist (PT) - Outpatient (Pediatric)](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-pediatric?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, WI | $41.1-$61.65/hr | Dec 21 |
 | [Physical Therapist (PT) - Outpatient (Pelvic Health)](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-outpatient-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Marinette, Milwaukee and 2 more, WI | $41.1-$61.65/hr | Dec 21 |
 | [Occupational Therapist (OT) - Outpatient](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $38.2-$57.3/hr | Dec 18 |
 | [Physical Therapist (PT) - Acute](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-acute?utm_source=github&utm_medium=therapy-jobs-list) | Milwaukee, WI | $41.1-$61.65/hr | Dec 16 |
+| [Physical Therapist I - Outpatient Ortho/Neuro](https://carejobs.now/jobs/advocate-health/physical-therapist-i-outpatient-ortho-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Dec 15 |
+| [Physical Therapist (PT)- Pediatrics Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-pediatrics-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Naperville, IL | $41.1-$61.65/hr | Dec 11 |
+| [Speech Pathologist (SLP)- Pediatrics Outpatient](https://carejobs.now/jobs/advocate-health/speech-pathologist-slp-pediatrics-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Naperville, IL | $38.2-$57.3/hr | Dec 11 |
 | [Physical Therapist l - Hospital at Home](https://carejobs.now/jobs/advocate-health/physical-therapist-l-hospital-at-home?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Dec 10 |
 | [Physical Therapist - Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Milledgeville, GA | $35.50-$61.65/hr | Dec 9 |
 | [Physical Therapist (PT) - Home Health](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Shelby, Lincolnton and 1 more, NC | $41.1-$61.65/hr | Dec 8 |
@@ -78,6 +82,7 @@ description: "Open therapy jobs at Advocate Health, with the pay each posting st
 | [Speech Language Pathologist - Outpatient, Atrium Health University, Full-time](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-outpatient-atrium-health-university-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Jul 23 |
 | [Pelvic Physical Therapist l - Outpatient](https://carejobs.now/jobs/advocate-health/pelvic-physical-therapist-l-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Jul 15 |
 | [Pediatric Speech Language Pathologist – Atrium Health Outpatient At Home Therapy, Charlotte](https://carejobs.now/jobs/advocate-health/pediatric-speech-language-pathologist-atrium-health-outpatient-at-home-therapy-charlotte?utm_source=github&utm_medium=therapy-jobs-list) | Huntersville, NC | $33.05-$49.6/hr | Jul 8 |
+| [Physical Therapist, Acute/Outpatient, Weekends](https://carejobs.now/jobs/advocate-health/physical-therapist-acute-outpatient-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Elkin, NC | $38.2-$57.3/hr | Jul 6 |
 | [Physical Therapist, Orthopedics/Sport](https://carejobs.now/jobs/advocate-health/physical-therapist-orthopedics-sport?utm_source=github&utm_medium=therapy-jobs-list) | Kernersville, NC | $38.2-$57.3/hr | Jul 5 |
 | [Physical Therapist, Outpatient Orthopedics](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | High Point and Winston-Salem, NC | $38.2-$57.3/hr | Jul 2 |
 | [Speech Language Pathologist - Therapy Float Team](https://carejobs.now/jobs/advocate-health/speech-language-pathologist-therapy-float-team?utm_source=github&utm_medium=therapy-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Jul 2 |
@@ -85,11 +90,8 @@ description: "Open therapy jobs at Advocate Health, with the pay each posting st
 | [Occupational Therapist - Acute Rehab, Atrium Health Navicent](https://carejobs.now/jobs/advocate-health/occupational-therapist-acute-rehab-atrium-health-navicent?utm_source=github&utm_medium=therapy-jobs-list) | Macon, GA | $38.2-$57.3/hr | Jun 9 |
 | [Physical Therapist (PT) - Pelvic Health - $20,000 Sign-on Bonus](https://carejobs.now/jobs/advocate-health/physical-therapist-pt-pelvic-health-20-000-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Manitowoc, WI | $41.1-$61.65/hr | Jun 9 |
 | [Lymphedema Occupational Therapist - Outpatient, Union](https://carejobs.now/jobs/advocate-health/lymphedema-occupational-therapist-outpatient-union?utm_source=github&utm_medium=therapy-jobs-list) | Monroe, NC | $33.05-$49.6/hr | May 20 |
-| [Physical Therapist l - Outpatient Neuro](https://carejobs.now/jobs/advocate-health/physical-therapist-l-outpatient-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Concord, NC | $35.5-$53.25/hr | May 12 |
 | [Occupational Therapist, OT- Home Health](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Oak Lawn, IL | $38.2-$57.3/hr | May 7 |
-| [Physical Therapist- Outpatient Ortho/Neuro](https://carejobs.now/jobs/advocate-health/physical-therapist-outpatient-ortho-neuro?utm_source=github&utm_medium=therapy-jobs-list) | Lincolnton, NC | $35.5-$53.25/hr | May 7 |
 | [Occupational Therapist, Hand Therapy](https://carejobs.now/jobs/advocate-health/occupational-therapist-hand-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Greensboro, NC | $38.2-$57.3/hr | Apr 17 |
 | [Physical Therapist - Cedartown Outpatient](https://carejobs.now/jobs/advocate-health/physical-therapist-cedartown-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Cedartown, GA | $37.5-$56.25/hr | Dec 18, 2025 |
 | [Occupational Therapist (OT) - Acute Care - PRN](https://carejobs.now/jobs/advocate-health/occupational-therapist-ot-acute-care-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Allis, WI | $38.2-$57.3/hr | Dec 29 |
-| [PRN Physical Therapist Assistant - Inpatient](https://carejobs.now/jobs/advocate-health/prn-physical-therapist-assistant-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Belmont, NC | $32.5/hr | Dec 29 |
 | [Occupational Therapy Assistant - Atrium Health Floyd, PRN](https://carejobs.now/jobs/advocate-health/occupational-therapy-assistant-atrium-health-floyd-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rome, GA | $40/hr | Nov 20 |

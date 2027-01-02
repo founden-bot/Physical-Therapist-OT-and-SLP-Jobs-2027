@@ -5,18 +5,15 @@ description: "Open therapy jobs at Concept Rehab, with the pay each posting stat
 
 # Concept Rehab: therapy jobs (2027)
 
-**18 open therapy jobs at Concept Rehab on this list. Updated Jan 1, 2027.** [Concept Rehab on CareJobs.Now](https://carejobs.now/employers/concept-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**13 open therapy jobs at Concept Rehab on this list. Updated Jan 2, 2027.** [Concept Rehab on CareJobs.Now](https://carejobs.now/employers/concept-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Occupational Therapist (OT) – Full-Time / Owosso, MI](https://carejobs.now/jobs/concept-rehab/occupational-therapist-ot-full-time-owosso-mi?utm_source=github&utm_medium=therapy-jobs-list) | Owosso, MI |  | Dec 29 |
 | [Occupational Therapist (OT) – PRN](https://carejobs.now/jobs/concept-rehab/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Toledo, OH |  | Dec 29 |
-| [Occupational Therapist (OT) – PRN / Okemos, MI](https://carejobs.now/jobs/concept-rehab/occupational-therapist-ot-prn-okemos-mi?utm_source=github&utm_medium=therapy-jobs-list) | Okemos, MI |  | Dec 29 |
-| [Occupational Therapist (OT) – PRN / Owosso, MI](https://carejobs.now/jobs/concept-rehab/occupational-therapist-ot-prn-owosso-mi?utm_source=github&utm_medium=therapy-jobs-list) | Owosso, MI |  | Dec 29 |
 | [Occupational Therapy Assistant (OTA) – PRN / Okemos, MI](https://carejobs.now/jobs/concept-rehab/occupational-therapy-assistant-ota-prn-okemos-mi?utm_source=github&utm_medium=therapy-jobs-list) | Okemos, MI |  | Dec 29 |
 | [Physical Therapist Assistant (PTA) – Full-Time / Owosso, MI](https://carejobs.now/jobs/concept-rehab/physical-therapist-assistant-pta-full-time-owosso-mi?utm_source=github&utm_medium=therapy-jobs-list) | Owosso, MI |  | Dec 29 |
 | [Physical Therapist Assistant (PTA) – PRN](https://carejobs.now/jobs/concept-rehab/physical-therapist-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Toledo and Bryan, OH |  | Dec 29 |
@@ -29,5 +26,3 @@ description: "Open therapy jobs at Concept Rehab, with the pay each posting stat
 | [Speech Language Pathologist (SLP) - Skilled Nursing - PRN](https://carejobs.now/jobs/concept-rehab/speech-language-pathologist-slp-skilled-nursing-prn?utm_source=github&utm_medium=therapy-jobs-list) | Avon and Lima, OH |  | Dec 28 |
 | [Occupational Therapy Assistant (OTA/COTA) – Full Time / Adrian, MI](https://carejobs.now/jobs/concept-rehab/occupational-therapy-assistant-ota-cota-full-time-adrian-mi?utm_source=github&utm_medium=therapy-jobs-list) | Adrian, MI |  | Dec 23 |
 | [Occupational Therapy Assistant (OTA) – PRN](https://carejobs.now/jobs/concept-rehab/occupational-therapy-assistant-ota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cedarburg, WI |  | Dec 17 |
-| [PRN Physical Therapist Assistant (PTA) – Waterford, MI](https://carejobs.now/jobs/concept-rehab/prn-physical-therapist-assistant-pta-waterford-mi?utm_source=github&utm_medium=therapy-jobs-list) | Waterford Township, MI |  | Dec 17 |
-| [Certified Occupational Therapy Assistant (COTA) - Post-Acute Rehab (SNF) - PRN](https://carejobs.now/jobs/concept-rehab/certified-occupational-therapy-assistant-cota-post-acute-rehab-snf-prn?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, IA |  | Jun 27 |

@@ -1,83 +1,87 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Louisiana (2027)"
-description: "449 open therapy jobs in Louisiana, at Ochsner Health, UnitedHealth Group, Carpenter Health Network and others, with the pay each posting states. Updated every day."
+description: "486 open therapy jobs in Louisiana, at UnitedHealth Group, Ochsner Health, PAM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Shreveport](../cities/shreveport-la.md) (43), [Alexandria](../cities/alexandria-la.md) (22), [Houma](../cities/houma-la.md) (14), [New Orleans](../cities/new-orleans-la.md) (13), [Baton Rouge](../cities/baton-rouge-la.md) (11), [Lafayette](../cities/lafayette-la.md) (9), [Lake Charles](../cities/lake-charles-la.md) (9), [Zachary](../cities/zachary-la.md) (7), [Jefferson](../cities/jefferson-la.md) (6), [Hammond](../cities/hammond-la.md) (5), [Morgan City](../cities/morgan-city-la.md) (5), [Natchitoches](../cities/natchitoches-la.md) (5)
+By city: [Shreveport](../cities/shreveport-la.md) (53), [Alexandria](../cities/alexandria-la.md) (27), [Houma](../cities/houma-la.md) (14), [Baton Rouge](../cities/baton-rouge-la.md) (11), [New Orleans](../cities/new-orleans-la.md) (11), [Lake Charles](../cities/lake-charles-la.md) (9), [Zachary](../cities/zachary-la.md) (8), [Lafayette](../cities/lafayette-la.md) (7), [Hammond](../cities/hammond-la.md) (5), [Jefferson](../cities/jefferson-la.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist assistants](#physical-therapist-assistants) (71), [Occupational therapists](#occupational-therapists) (87), [Occupational therapy assistants](#occupational-therapy-assistants) (27), [Speech-language pathologists](#speech-language-pathologists) (64)
+Jump to: [Physical therapists](#physical-therapists) (221), [Physical therapist assistants](#physical-therapist-assistants) (80), [Occupational therapists](#occupational-therapists) (88), [Occupational therapy assistants](#occupational-therapy-assistants) (27), [Speech-language pathologists](#speech-language-pathologists) (70)
 
 ## Physical therapists
 
-**200 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.50 and $65.10, with $57.71 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**221 open in Louisiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $50.50 and $64.10, with $59.01 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, DeRidder and 3 more, LA |  | Oct 24 |
 | UnitedHealth Group | [Physical Therapist PT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Nov 17 |
-| AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Galliano, LA |  | Jan 1 |
-| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bogalusa, LA | $36.83-$85.35/hr | Jan 1 |
+| UnitedHealth Group | [Physical Therapist Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, DeRidder and 3 more, LA |  | Oct 24 |
+| All Medical Personnel | [Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, Houma and 2 more, LA |  | Jan 2 |
+| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bogalusa, LA | $36.83-$85.35/hr | Jan 2 |
+| AHS Staffing | [Physical Therapist](https://carejobs.now/jobs/ahs-staffing/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Galliano, LA |  | Jan 2 |
+| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, LA | $1,594-$3,554/wk | Jan 2 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Houma, LA | $997-$3,314/wk | Jan 2 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Houma and Alexandria, LA | $1,711-$2,899/wk | Jan 2 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, Houma and 1 more, LA |  | Jan 2 |
+| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA | $1,367-$3,394/wk | Jan 2 |
+| Malone Healthcare | [Physical Therapist - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/physical-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,215-$2,798/wk | Jan 1 |
+| Supplemental Health Care | [Physical Therapist - Rehab Facility](https://carejobs.now/jobs/supplemental-health-care/physical-therapist-rehab-facility?utm_source=github&utm_medium=therapy-jobs-list) | Zachary, LA | $1,508-$2,635/wk | Jan 1 |
+| Supplemental Health Care | [Physical Therapist – Acute Care Setting](https://carejobs.now/jobs/supplemental-health-care/physical-therapist-acute-care-setting?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, LA | $1,434-$2,706/wk | Jan 1 |
 | ADN Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,529-$3,289/wk | Jan 1 |
-| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, LA | $1,594-$3,554/wk | Jan 1 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Houma, LA | $997-$3,314/wk | Jan 1 |
 | Concentric Healthcare Solutions | [Therapy - Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/therapy-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Jan 1 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | Houma and Alexandria, LA | $1,711-$2,899/wk | Jan 1 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, Houma and 1 more, LA |  | Jan 1 |
-| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA | $1,367-$3,394/wk | Jan 1 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Jan 1 |
+| TactStaff | [Therapist - Physical Therapist](https://carejobs.now/jobs/tactstaff/therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Houma, LA |  | Jan 1 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, LA |  | Dec 31 |
 | Upstream Rehabilitation | [Physical Therapist - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA | $75,000-$100,000/yr | Dec 31 |
 | Remedy Home Health Care | [Home Health Physical Therapist](https://carejobs.now/jobs/remedy-home-health-care/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West, LA | $120-$150 per hour | Dec 31 |
+| Medical Solutions | [PT (Physical Therapist) PT (Physical Therapy)](https://carejobs.now/jobs/medical-solutions/pt-physical-therapist-pt-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 31 |
+| Stability HealthCare | [Physical Therapist Inpatient - Travel Therapy](https://carejobs.now/jobs/stability-healthcare/physical-therapist-inpatient-travel-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Raceland, LA | $1,797-$3,058/wk | Dec 31 |
+| Stability HealthCare | [Physical Therapist Outpatient - Travel Therapy](https://carejobs.now/jobs/stability-healthcare/physical-therapist-outpatient-travel-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Houma and Alexandria, LA | $1,608-$3,402/wk | Dec 31 |
 | Carpenter Health Network | [Physical Therapist](https://carejobs.now/jobs/carpenter-health-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Sibley, Shreveport and 1 more, LA |  | Dec 31 |
+| OneStaff Medical | [Travel Physical Therapist - Shreveport, LA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,513-$3,055/wk | Dec 31 |
 | CHRISTUS Health | [Physical Therapist - Physical Medicine Therapy - Alexandria, LA](https://carejobs.now/jobs/christus-health/physical-therapist-physical-medicine-therapy-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | Dec 31 |
 | Atlas MedStaff | [Physical Therapist: Physical Therapist](https://carejobs.now/jobs/atlas-medstaff/physical-therapist-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 31 |
+| CompHealth | [A Louisiana Facility Is Looking for a Traveling Physical Therapist - Shreveport, LA](https://carejobs.now/jobs/comphealth/a-louisiana-facility-is-looking-for-a-traveling-physical-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2152-$2277/wk | Dec 31 |
 | Humana | [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge and Houma, LA | $57,600-$166,400/yr | Dec 31 |
 | Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | West Monroe, LA | $83,700-$153,600/yr | Dec 31 |
+| MedPro Healthcare Staffing | [Physical Therapist - Shreveport, LA](https://carejobs.now/jobs/medpro-healthcare-staffing/physical-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,488-$3,124/wk | Dec 31 |
+| VieMed Healthcare Staffing | [Physical Therapist/PT - Physical Therapy - Shreveport, LA](https://carejobs.now/jobs/viemed-healthcare-staffing/physical-therapist-pt-physical-therapy-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $60.30/hr | Dec 31 |
 | AHS Staffing | [Travel Physical Therapist - SNF](https://carejobs.now/jobs/ahs-staffing/travel-physical-therapist-snf?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,220-$2,457/wk | Dec 30 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Dec 30 |
 | TRS Healthcare | [Travel Physical Therapist - Rehab Inpatient - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-rehab-inpatient-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2380.26/wk | Dec 30 |
 | Health Advocates Network | [Physical Therapist - Inpatient](https://carejobs.now/jobs/health-advocates-network/physical-therapist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Columbia, LA |  | Dec 30 |
-| Malone Healthcare | [Physical Therapist - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/physical-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,797.88/week | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans and Kaplan, LA | $49.55-$80.65/hr | Dec 30 |
 | Bonsai Rehab | [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Dec 30 |
+| CompHealth | [LA Facility Needs a Traveling Physical Therapist - Houma, LA](https://carejobs.now/jobs/comphealth/la-facility-needs-a-traveling-physical-therapist-houma-la?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA | $1596-$1868/wk | Dec 30 |
 | CompHealth | [Louisiana Facility Needs a Traveling Physical Therapist - Alexandria, LA](https://carejobs.now/jobs/comphealth/louisiana-facility-needs-a-traveling-physical-therapist-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1596-$1868/wk | Dec 30 |
 | iDEAL Hire | [Physical Therapist - Alexandria, LA](https://carejobs.now/jobs/ideal-hire/physical-therapist-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1571/wk | Dec 30 |
 | StaffMed Health Partners | [Physical Therapist / Injury Prevention & Wellness / Part Time - Hammond, LA](https://carejobs.now/jobs/staffmed-health-partners/physical-therapist-injury-prevention-wellness-part-time-hammond-la?utm_source=github&utm_medium=therapy-jobs-list) | Hammond, LA |  | Dec 30 |
-| iDEAL Hire | [Physical Therapist - Houma, LA](https://carejobs.now/jobs/ideal-hire/physical-therapist-houma-la?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA | $1571/wk | Dec 29 |
-| UnitedHealth Group | [PRN Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/prn-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bunkie and Jonesville, LA |  | Dec 29 |
-| LCMC Health | [Physical Therapist Inpatient Rehab FT](https://carejobs.now/jobs/lcmc-health/physical-therapist-inpatient-rehab-ft?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 28 |
-| TRS Healthcare | [Travel Physical Therapist - Home Health - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapist-home-health-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $3050.58/wk | Dec 27 |
-| Limitlessli | [Outpatient Orthopedic Physical Therapist](https://carejobs.now/jobs/limitlessli/outpatient-orthopedic-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | West, LA |  | Dec 24 |
-| CompHealth | [LA Facility Needs a Traveling Physical Therapist - Galliano, LA](https://carejobs.now/jobs/comphealth/la-facility-needs-a-traveling-physical-therapist-galliano-la?utm_source=github&utm_medium=therapy-jobs-list) | Galliano, LA | $1596-$1868/wk | Dec 24 |
-| Elara Caring | [PRN PT Home Health](https://carejobs.now/jobs/elara-caring/prn-pt-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Natchitoches, LA |  | Dec 23 |
-| Ochsner Health | [Physical Therapist - Acute Care - Full Time - Ochsner St. Mary](https://carejobs.now/jobs/ochsner-health/physical-therapist-acute-care-full-time-ochsner-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 23 |
-| Ochsner Health | [Physical Therapist - Acute Care - PRN - Ochsner St. Mary](https://carejobs.now/jobs/ochsner-health/physical-therapist-acute-care-prn-ochsner-st-mary?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 23 |
-| Ochsner Health | [Physical Therapist (Outpatient) - Full-Time - Ochsner Therapy & Wellness - ONI -](https://carejobs.now/jobs/ochsner-health/physical-therapist-outpatient-full-time-ochsner-therapy-wellness-oni?utm_source=github&utm_medium=therapy-jobs-list) | New Orleans, LA |  | Dec 23 |
-| Advantis Medical | [Travel Physical Therapist - Houma, LA](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-houma-la?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA | $1931/wk | Dec 22 |
-| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Houma, LA](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-houma-la?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA | $1495/wk | Dec 22 |
 
 ## Physical therapist assistants
 
-**71 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.28 and $39.03, with $36.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**80 open in Louisiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $34.28 and $39.03, with $36.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, LA |  | Dec 18 |
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Alexandria, LA |  | Dec 29 |
+| UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Metairie, LA |  | Dec 18 |
 | UnitedHealth Group | [Physical Therapist Assistant PTA - Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | DeRidder, LA | $25.20-$52.92/hr | Dec 10 |
+| All Medical Personnel | [Therapy - Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | Jan 2 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1,178-$1,780/wk | Jan 2 |
+| Malone Healthcare | [PTA - Therapist - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/pta-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,631.63/week | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1,157-$1,900/wk | Jan 1 |
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1,178-$1,780/wk | Jan 1 |
 | TGL MedStaff | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $736-$2,098/wk | Jan 1 |
+| TactStaff | [Therapist - Physical Therapy Assistant](https://carejobs.now/jobs/tactstaff/therapist-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA |  | Jan 1 |
 | Anders Group | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/anders-group/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 31 |
 | Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Shreveport, LA |  | Dec 31 |
+| OneStaff Medical | [Travel Physical Therapist Assistant PTA - Shreveport, LA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-assistant-pta-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1743.44/wk | Dec 31 |
 | Atlas MedStaff | [Physical Therapy Assistant: Physical Therapy Assistant](https://carejobs.now/jobs/atlas-medstaff/physical-therapy-assistant-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria and Mansfield, LA | $24-$47.88/hr | Dec 31 |
 | VieMed Healthcare Staffing | [Physical Therapy Assistant - Shreveport, LA](https://carejobs.now/jobs/viemed-healthcare-staffing/physical-therapy-assistant-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $43.55/hour | Dec 31 |
@@ -88,6 +92,7 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Sulphur, LA |  | Dec 28 |
 | iDEAL Hire | [Physical Therapy Assistant - Alexandria, LA](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1131/wk | Dec 28 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Lake Charles, LA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-lake-charles-la?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA | $1755/wk | Dec 25 |
+| OneStaff Medical | [Travel Physical Therapist Assistant PTA - Alexandria, LA](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-assistant-pta-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1012.61/wk | Dec 23 |
 | Humana | [Home Health Physical Therapist Assistant PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Houma and Lake Charles, LA | $64,000-$105,000/yr | Dec 21 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, New Iberia and 4 more, LA |  | Dec 17 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Alexandria, LA](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-alexandria-la?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $1359/wk | Dec 17 |
@@ -106,21 +111,16 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 | Moreau Physical Therapy | [Physical Therapist Assistant - Natchitoches, LA](https://carejobs.now/jobs/moreau-physical-therapy/physical-therapist-assistant-natchitoches-la?utm_source=github&utm_medium=therapy-jobs-list) | Natchitoches, LA |  | Nov 10 |
 | Ochsner Health | [Physical Therapy Assistant - Full-time - OLG MTS Dulles](https://carejobs.now/jobs/ochsner-health/physical-therapy-assistant-full-time-olg-mts-dulles?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Nov 9 |
 | Volare Health | [Physical Therapy Assistant (PTA) - New Increased Wages!](https://carejobs.now/jobs/volare-health/physical-therapy-assistant-pta-new-increased-wages?utm_source=github&utm_medium=therapy-jobs-list) | Lake Providence, LA | $33 - $40/HR | Nov 5 |
-| Volare Health | [PRN Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/volare-health/prn-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Slidell, LA | $33-$45/HR | Nov 5 |
-| Carpenter Health Network | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/carpenter-health-network/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Baton Rouge, LA |  | Nov 5 |
-| Ochsner Health | [Physical Therapy Assistant - PRN - OLG MTS Dulles](https://carejobs.now/jobs/ochsner-health/physical-therapy-assistant-prn-olg-mts-dulles?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Nov 5 |
-| Ochsner Health | [Physical Therapy Assistant (PTA) - OLGMC Physical Therapy - PRN](https://carejobs.now/jobs/ochsner-health/physical-therapy-assistant-pta-olgmc-physical-therapy-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Nov 4 |
-| Topaz Fiscal Services | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/topaz-fiscal-services/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Oct 30 |
 
 ## Occupational therapists
 
-**87 open in Louisiana. Updated Jan 1, 2027.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**88 open in Louisiana. Updated Jan 2, 2027.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Mansfield, LA |  | Dec 28 |
-| UnitedHealth Group | [Occupational Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Gretna, LA | $78,508-$154,950/yr | Nov 18 |
 | UnitedHealth Group | [Occupational Therapist OT](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City, LA |  | Dec 9 |
+| UnitedHealth Group | [Occupational Therapist - Part Time](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Gretna, LA | $78,508-$154,950/yr | Nov 18 |
 | Lake Charles Memorial Health System | [Occupational Therapist](https://carejobs.now/jobs/lake-charles-memorial-health-system/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lake Charles, LA |  | Jan 1 |
 | Upstream Rehabilitation | [Occupational Therapist - Pelvic Health](https://carejobs.now/jobs/upstream-rehabilitation/occupational-therapist-pelvic-health?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, LA |  | Dec 30 |
 | CHRISTUS Health | [Occupational Therapist - Physical Therapy Multi - Shreveport, LA](https://carejobs.now/jobs/christus-health/occupational-therapist-physical-therapy-multi-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 30 |
@@ -162,7 +162,7 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 
 ## Occupational therapy assistants
 
-**27 open in Louisiana. Updated Jan 1, 2027.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**27 open in Louisiana. Updated Jan 2, 2027.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -193,7 +193,7 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 
 ## Speech-language pathologists
 
-**64 open in Louisiana. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**70 open in Louisiana. Updated Jan 2, 2027.** The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -201,10 +201,11 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 | UnitedHealth Group | [Speech Pathologist](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 17 |
 | VitalCaring | [Speech Language Pathologist, SLP - Home Health - PRN](https://carejobs.now/jobs/vitalcaring/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Morgan City and Bossier City, LA |  | Oct 16 |
 | Elara Caring | [PRN SLP Home Health](https://carejobs.now/jobs/elara-caring/prn-slp-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Many and Natchitoches, LA |  | Dec 23 |
+| TGL MedStaff | [Travel Therapy - Speech Language Pathology](https://carejobs.now/jobs/tgl-medstaff/travel-therapy-speech-language-pathology?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,259-$2,741/wk | Jan 2 |
+| Stability HealthCare | [Speech Language Pathologist - Travel Allied](https://carejobs.now/jobs/stability-healthcare/speech-language-pathologist-travel-allied?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,367-$4,055/wk | Jan 1 |
 | Clear Choice Resources | [Travel Therapy - SLP](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-slp?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Jan 1 |
-| TGL MedStaff | [Travel Therapy - Speech Language Pathology](https://carejobs.now/jobs/tgl-medstaff/travel-therapy-speech-language-pathology?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,259-$2,741/wk | Jan 1 |
-| CHRISTUS Health | [Speech Pathologist - Physical Med Therapy Multi - Shreveport, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-med-therapy-multi-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Trustaff | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/trustaff/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,672-$4,056/wk | Dec 30 |
+| CHRISTUS Health | [Speech Pathologist - Physical Med Therapy Multi - Shreveport, LA](https://carejobs.now/jobs/christus-health/speech-pathologist-physical-med-therapy-multi-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Humana | [Home Health Speech Language Pathologist-Per Diem](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Alexandria, LA | $59,300-$141,000/yr | Dec 30 |
 | Opelousas General Health System | [Speech and Language Pathologist](https://carejobs.now/jobs/opelousas-general-health-system/speech-and-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Opelousas, LA |  | Dec 28 |
 | Legacy Nursing and Rehabilitation | [Speech-Language Pathologist (SLP) - Port Allen, LA](https://carejobs.now/jobs/legacy-nursing-and-rehabilitation/speech-language-pathologist-slp-port-allen-la?utm_source=github&utm_medium=therapy-jobs-list) | Port Allen, LA |  | Dec 28 |
@@ -220,6 +221,10 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 | Advantis Medical | [Travel Speech Language Pathologist - Shreveport, LA](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2220/wk | Dec 12 |
 | GLC Group (GLC On-The-Go) | [Speech Language Pathologist - Rehabilitation - Shreveport, LA](https://carejobs.now/jobs/glc-on-the-go/speech-language-pathologist-rehabilitation-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2,110 - $2,221/week | Dec 12 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Rehab Inpatient - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-rehab-inpatient-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2172.9/wk | Dec 12 |
+| MedPro Healthcare Staffing | [Speech Language Pathologist - Shreveport, LA](https://carejobs.now/jobs/medpro-healthcare-staffing/speech-language-pathologist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $2283/wk | Dec 12 |
+| VieMed Healthcare Staffing | [SLP Inpatient Rehab Therapy/Rehabilitation - Shreveport, LA](https://carejobs.now/jobs/viemed-healthcare-staffing/slp-inpatient-rehab-therapy-rehabilitation-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Dec 12 |
+| OneStaff Medical | [Travel Speech Language Pathologist SLP - Shreveport, LA](https://carejobs.now/jobs/onestaff-medical/travel-speech-language-pathologist-slp-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1937.05/wk | Dec 11 |
+| CompHealth | [A Speech Language Pathologist Is Needed for Traveling Coverage - Shreveport, LA](https://carejobs.now/jobs/comphealth/a-speech-language-pathologist-is-needed-for-traveling-coverage-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1879-$2152/wk | Dec 11 |
 | Ochsner Health | [Speech Language Pathologist-Inpatient](https://carejobs.now/jobs/ochsner-health/speech-language-pathologist-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Slidell, LA |  | Dec 7 |
 | UnitedHealth Group | [Speech Therapist PRN](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Abbeville, LA |  | Dec 7 |
 | RehabVisions | [Speech Language Pathologist](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Tallulah, LA |  | Dec 4 |
@@ -233,8 +238,4 @@ Jump to: [Physical therapists](#physical-therapists) (200), [Physical therapist 
 | Willis-Knighton Health System | [Speech Therapist](https://carejobs.now/jobs/willis-knighton-health-system/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA |  | Oct 23 |
 | Encompass Health | [Speech Pathologist](https://carejobs.now/jobs/encompass-health/speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport and Alexandria, LA |  | Oct 21 |
 | Select Medical | [Speech Language Pathologist (CCC) - PRN](https://carejobs.now/jobs/select-medical/speech-language-pathologist-ccc-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lacombe, LA |  | Oct 19 |
-| Select Medical | [Speech Language Pathologist (SLP - CCC) - PRN](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp-ccc-prn?utm_source=github&utm_medium=therapy-jobs-list) | Jefferson, LA | $45-$59/hr | Oct 19 |
-| Terrebonne General Health System | [Speech Therapist Resource Pool](https://carejobs.now/jobs/terrebonne-general-health-system/speech-therapist-resource-pool?utm_source=github&utm_medium=therapy-jobs-list) | Houma, LA |  | Oct 19 |
-| Moreau Physical Therapy | [Pediatric Speech Language Pathologist - Opelousas, LA](https://carejobs.now/jobs/moreau-physical-therapy/pediatric-speech-language-pathologist-opelousas-la?utm_source=github&utm_medium=therapy-jobs-list) | Opelousas, LA |  | Oct 12 |
-| Moreau Physical Therapy | [Pediatric Speech Language Pathologist - Plaquemine, LA](https://carejobs.now/jobs/moreau-physical-therapy/pediatric-speech-language-pathologist-plaquemine-la?utm_source=github&utm_medium=therapy-jobs-list) | Plaquemine, LA |  | Oct 12 |
 

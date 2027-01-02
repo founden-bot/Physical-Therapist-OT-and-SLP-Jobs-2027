@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Meridian, MS (2027)"
-description: "12 open therapy jobs in Meridian, Mississippi, with the pay each posting states. Updated every day."
+description: "11 open therapy jobs in Meridian, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Meridian, MS (2027)
 
-**12 open therapy jobs in Meridian, MS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Mississippi: [physical therapists](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**11 open therapy jobs in Meridian, MS, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Mississippi: [physical therapists](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Mississippi](../states/mississippi.md) · [All therapy jobs](../README.md)
 
@@ -18,7 +18,6 @@ description: "12 open therapy jobs in Meridian, Mississippi, with the pay each p
 | Upstream Rehabilitation | [Pediatric Occupational Therapist](https://carejobs.now/jobs/upstream-rehabilitation/pediatric-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 26 |
 | BrightSpring Health Services | [SLP / Speech Language Pathologist - Home Health](https://carejobs.now/jobs/brightspring-health-services/slp-speech-language-pathologist-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
-| Advantis Medical | [Travel Occupational Therapist - Meridian, MS](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-meridian-ms?utm_source=github&utm_medium=therapy-jobs-list) | $1985/wk | Dec 11 |
 | Upstream Rehabilitation | [Pediatric Certified Occupational Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/pediatric-certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 19 |
 | Baptist Memorial Health Care | [Therapist-Occupational I](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-occupational-i?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 5 |
 | Ochsner Health | [Speech-Language Pathologist - Outpatient Pediatrics - Ochsner Rush Medical Center](https://carejobs.now/jobs/ochsner-health/speech-language-pathologist-outpatient-pediatrics-ochsner-rush-medical-center?utm_source=github&utm_medium=therapy-jobs-list) |  | Aug 21 |

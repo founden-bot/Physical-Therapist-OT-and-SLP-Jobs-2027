@@ -5,9 +5,9 @@ description: "9 open therapy jobs in Lake Charles, Louisiana, with the pay each 
 
 # Physical Therapist, OT and SLP Jobs in Lake Charles, LA (2027)
 
-**9 open therapy jobs in Lake Charles, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Lake Charles, LA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [All therapy jobs](../README.md)
 

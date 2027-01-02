@@ -1,15 +1,15 @@
 ---
 title: "Physical Therapist Assistant (PTA) Jobs by State (2027)"
-description: "5,830 open jobs for physical therapist assistants, by state, with the pay each posting states. Updated every day."
+description: "6,360 open jobs for physical therapist assistants, by state, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist Assistant (PTA) Jobs by State (2027)
 
-**5,830 open in 50 states and Washington, DC. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $31.97 and $38.50, with $35.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list).
+**6,360 open in 50 states and Washington, DC. Updated Jan 2, 2027.** Half of the hourly pay in the postings is between $31.97 and $38.50, with $35.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) · [All therapy jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -19,57 +19,57 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
-| [Alabama](../states/alabama.md) | 85 | $30.25 to $33.00 |
-| [Alaska](../states/alaska.md) | 52 | $14.00 to $30.28 |
-| [Arizona](../states/arizona.md) | 83 | $33.25 to $37.13 |
-| [Arkansas](../states/arkansas.md) | 93 | $32.69 to $34.58 |
-| [California](../states/california.md) | 516 | $39.00 to $47.35 |
-| [Colorado](../states/colorado.md) | 149 | $32.50 to $38.00 |
-| [Connecticut](../states/connecticut.md) | 95 | $28.85 to $38.50 |
+| [Alabama](../states/alabama.md) | 89 | $30.25 to $33.00 |
+| [Alaska](../states/alaska.md) | 70 | $14.00 to $30.28 |
+| [Arizona](../states/arizona.md) | 84 | $33.25 to $37.13 |
+| [Arkansas](../states/arkansas.md) | 105 | $32.69 to $34.58 |
+| [California](../states/california.md) | 566 | $39.00 to $47.35 |
+| [Colorado](../states/colorado.md) | 168 | $32.50 to $38.00 |
+| [Connecticut](../states/connecticut.md) | 102 | $28.85 to $38.50 |
 | [Delaware](../states/delaware.md) | 31 | $31.00 to $33.00 |
-| [District of Columbia](../states/district-of-columbia.md) | 6 |  |
-| [Florida](../states/florida.md) | 630 | $33.25 to $37.50 |
-| [Georgia](../states/georgia.md) | 198 | $31.56 to $36.50 |
-| [Hawaii](../states/hawaii.md) | 80 | $36.97 to $80.00 |
-| [Idaho](../states/idaho.md) | 25 | $36.38 to $38.50 |
-| [Illinois](../states/illinois.md) | 242 | $31.11 to $35.50 |
-| [Indiana](../states/indiana.md) | 169 | $27.25 to $33.00 |
-| [Iowa](../states/iowa.md) | 97 | $29.86 to $32.63 |
-| [Kansas](../states/kansas.md) | 123 | $31.50 to $33.25 |
+| [District of Columbia](../states/district-of-columbia.md) | 8 |  |
+| [Florida](../states/florida.md) | 643 | $33.25 to $37.50 |
+| [Georgia](../states/georgia.md) | 207 | $31.56 to $36.50 |
+| [Hawaii](../states/hawaii.md) | 82 | $36.97 to $80.00 |
+| [Idaho](../states/idaho.md) | 27 | $36.38 to $38.50 |
+| [Illinois](../states/illinois.md) | 261 | $31.31 to $35.97 |
+| [Indiana](../states/indiana.md) | 174 | $27.50 to $33.00 |
+| [Iowa](../states/iowa.md) | 109 | $29.86 to $32.63 |
+| [Kansas](../states/kansas.md) | 137 | $31.50 to $33.25 |
 | [Kentucky](../states/kentucky.md) | 136 | $25.25 to $35.00 |
-| [Louisiana](../states/louisiana.md) | 71 | $34.28 to $39.03 |
-| [Maine](../states/maine.md) | 26 | $28.09 to $32.15 |
-| [Maryland](../states/maryland.md) | 161 | $31.72 to $39.00 |
-| [Massachusetts](../states/massachusetts.md) | 274 | $30.86 to $38.29 |
-| [Michigan](../states/michigan.md) | 157 | $29.00 to $33.00 |
-| [Minnesota](../states/minnesota.md) | 83 | $30.70 to $35.63 |
+| [Louisiana](../states/louisiana.md) | 80 | $34.28 to $39.03 |
+| [Maine](../states/maine.md) | 31 | $28.09 to $32.15 |
+| [Maryland](../states/maryland.md) | 196 | $31.72 to $39.00 |
+| [Massachusetts](../states/massachusetts.md) | 317 | $31.48 to $38.39 |
+| [Michigan](../states/michigan.md) | 169 | $29.03 to $33.00 |
+| [Minnesota](../states/minnesota.md) | 86 | $30.95 to $36.25 |
 | [Mississippi](../states/mississippi.md) | 52 | $32.75 to $40.75 |
-| [Missouri](../states/missouri.md) | 188 | $31.50 to $37.34 |
-| [Montana](../states/montana.md) | 65 | $21.59 to $36.75 |
-| [Nebraska](../states/nebraska.md) | 58 | $31.25 to $32.50 |
-| [Nevada](../states/nevada.md) | 51 | $23.26 to $33.01 |
-| [New Hampshire](../states/new-hampshire.md) | 64 | $35.00 to $39.00 |
-| [New Jersey](../states/new-jersey.md) | 224 | $34.00 to $39.38 |
-| [New Mexico](../states/new-mexico.md) | 67 | $36.50 to $37.63 |
-| [New York](../states/new-york.md) | 260 | $32.21 to $38.00 |
-| [North Carolina](../states/north-carolina.md) | 256 | $31.72 to $36.50 |
-| [North Dakota](../states/north-dakota.md) | 16 | $29.25 to $32.50 |
-| [Ohio](../states/ohio.md) | 235 | $30.50 to $35.00 |
-| [Oklahoma](../states/oklahoma.md) | 158 | $30.41 to $35.88 |
-| [Oregon](../states/oregon.md) | 105 | $34.66 to $40.39 |
-| [Pennsylvania](../states/pennsylvania.md) | 249 | $30.00 to $36.63 |
-| [Rhode Island](../states/rhode-island.md) | 54 | $34.00 to $38.67 |
-| [South Carolina](../states/south-carolina.md) | 148 | $30.00 to $35.00 |
-| [South Dakota](../states/south-dakota.md) | 40 | $29.11 to $31.81 |
+| [Missouri](../states/missouri.md) | 214 | $31.50 to $37.28 |
+| [Montana](../states/montana.md) | 83 | $21.59 to $36.75 |
+| [Nebraska](../states/nebraska.md) | 66 | $31.25 to $32.50 |
+| [Nevada](../states/nevada.md) | 58 | $23.26 to $33.01 |
+| [New Hampshire](../states/new-hampshire.md) | 79 | $35.00 to $39.00 |
+| [New Jersey](../states/new-jersey.md) | 259 | $34.00 to $39.50 |
+| [New Mexico](../states/new-mexico.md) | 75 | $35.00 to $37.25 |
+| [New York](../states/new-york.md) | 273 | $32.21 to $38.00 |
+| [North Carolina](../states/north-carolina.md) | 274 | $31.72 to $36.50 |
+| [North Dakota](../states/north-dakota.md) | 17 | $29.25 to $32.50 |
+| [Ohio](../states/ohio.md) | 240 | $30.50 to $35.00 |
+| [Oklahoma](../states/oklahoma.md) | 186 | $27.85 to $37.25 |
+| [Oregon](../states/oregon.md) | 122 | $34.66 to $40.39 |
+| [Pennsylvania](../states/pennsylvania.md) | 256 | $29.63 to $35.25 |
+| [Rhode Island](../states/rhode-island.md) | 60 | $34.00 to $38.67 |
+| [South Carolina](../states/south-carolina.md) | 155 | $30.00 to $35.00 |
+| [South Dakota](../states/south-dakota.md) | 46 | $29.11 to $31.81 |
 | [Tennessee](../states/tennessee.md) | 120 | $30.04 to $33.69 |
-| [Texas](../states/texas.md) | 634 | $32.13 to $40.38 |
-| [Utah](../states/utah.md) | 14 | $33.25 to $37.41 |
-| [Vermont](../states/vermont.md) | 35 | $35.00 to $42.16 |
-| [Virginia](../states/virginia.md) | 241 | $33.47 to $39.81 |
-| [Washington](../states/washington.md) | 143 | $34.65 to $41.32 |
-| [West Virginia](../states/west-virginia.md) | 55 | $35.00 to $38.24 |
-| [Wisconsin](../states/wisconsin.md) | 110 | $28.41 to $34.45 |
-| [Wyoming](../states/wyoming.md) | 39 | $31.50 to $37.38 |
+| [Texas](../states/texas.md) | 692 | $31.88 to $40.13 |
+| [Utah](../states/utah.md) | 13 | $33.25 to $37.41 |
+| [Vermont](../states/vermont.md) | 40 | $35.00 to $42.16 |
+| [Virginia](../states/virginia.md) | 266 | $33.47 to $39.81 |
+| [Washington](../states/washington.md) | 168 | $34.60 to $41.32 |
+| [West Virginia](../states/west-virginia.md) | 66 | $35.00 to $38.24 |
+| [Wisconsin](../states/wisconsin.md) | 111 | $28.41 to $34.45 |
+| [Wyoming](../states/wyoming.md) | 49 | $31.50 to $37.38 |
 
 ## Jobs
 
@@ -77,43 +77,41 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Yuma, Sierra Vista and 3 more, AZ |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Assistant - (Licensed PTA)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-licensed-pta?utm_source=github&utm_medium=therapy-jobs-list) | Marianna, AR |  | Dec 30 |
 | UnitedHealth Group | [Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Selma, AL |  | Dec 29 |
 | UnitedHealth Group | [Lead Physical Therapist Assistant - Senior Living](https://carejobs.now/jobs/unitedhealth-group/lead-physical-therapist-assistant-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Southfield, MI | $28.00 - $42.00 hourly | Dec 28 |
 | UnitedHealth Group | [Physical Therapist Assistant - Senior Living](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL | $26.60-$42/hr | Dec 22 |
 | CORA Physical Therapy | [Physical Therapist Assistant - Cutler Bay full time closing shift - Miami, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-cutler-bay-full-time-closing-shift-miami-fl?utm_source=github&utm_medium=therapy-jobs-list) | Miami, FL |  | Dec 18 |
 | UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Palm Bay, Vero Beach and 1 more, FL |  | Dec 18 |
+| VyTalent Solutions | [LTC / Physical Therapist Assistant](https://carejobs.now/jobs/vytalent-solutions/ltc-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Holmdel Township, NJ |  | Dec 18 |
 | UnitedHealth Group | [Physical Therapist Assistant PTA - Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | DeRidder, LA | $25.20-$52.92/hr | Dec 10 |
 | UnitedHealth Group | [Physical Therapist Assistant - Central Phoenix](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-central-phoenix?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, AZ | $28.00 - $42.00 hourly | Dec 9 |
 | UnitedHealth Group | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Lake City, FL | $25.20-$42/hr | Dec 8 |
 | Mercy | [Physical Therapy Assistant/Per Diem - Mercy Hospital STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-per-diem-mercy-hospital-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Dec 4 |
 | CORA Physical Therapy | [Physical Therapist Assistant PTA - St. Lucie West - Port Saint Lucie, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-pta-st-lucie-west-port-saint-lucie-fl?utm_source=github&utm_medium=therapy-jobs-list) | Port St. Lucie, FL |  | Dec 1 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant We offer $10K sign-on bonus.](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant-we-offer-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Reno, NV | $30-$40/hr | Dec 1 |
 | Woven Care | [Physical Therapist Assistant (PTA) - Early Career](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-early-career?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $31-33/hour | Nov 30 |
 | Woven Care | [Physical Therapist Assistant (PTA) - Experienced Clinician](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $33-35/hour | Nov 30 |
 | Woven Care | [Physical Therapist Assistant (PTA) - New Grad](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta-new-grad?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $29-30/hour | Nov 30 |
-| Adventist Health | [Physical Therapist Assistant (Home Health), Full-Time](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Yuba City and Bakersfield, CA | $31.84-$44.98/hr | Nov 28 |
 | CORA Physical Therapy | [Physical Therapist Assistant - Sarasota, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-sarasota-fl?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL |  | Nov 24 |
 | Mercy | [Physical Therapy Assistant (PRN)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Carthage and Cape Girardeau, MO |  | Nov 24 |
 | UnitedHealth Group | [PTA Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Duluth, Kennesaw and 8 more, GA |  | Nov 24 |
 | Optimal Home Care | [Physical Therapist Assistant](https://carejobs.now/jobs/optimal-home-care/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Loveland, Castle Rock and 3 more, CO | $43-$48/hr | Nov 23 |
 | Mercy | [Physical Therapy Assistant](https://carejobs.now/jobs/mercy/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Nov 20 |
+| CompHealth | [Traveling Job Opportunity in MN for Physical Therapist or a Physical Therapy Assistant - Saint Charles, MN](https://carejobs.now/jobs/comphealth/traveling-job-opportunity-in-mn-for-physical-therapist-or-a-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Charles, MN | $1958-$2207/wk | Nov 17 |
 | Mercy | [Physical Therapy Assistant (PRN) Ardmore](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Nov 13 |
+| UnitedHealth Group | [Part-Time Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/part-time-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Overland Park, KS | $26.60 - $39.90 hourly | Nov 13 |
 | Mercy | [Physical Therapy Assistant/FT Mercy STL](https://carejobs.now/jobs/mercy/physical-therapy-assistant-ft-mercy-stl?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO |  | Nov 12 |
 | UnitedHealth Group | [Physical Therapist Assistant (Licensed)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-licensed?utm_source=github&utm_medium=therapy-jobs-list) | Searcy and Cabot, AR |  | Nov 12 |
 | UnitedHealth Group | [Physical Therapist Assistant - Kissimmee](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-kissimmee?utm_source=github&utm_medium=therapy-jobs-list) | Kissimmee, FL | $26.60 - $39.90 hourly | Nov 12 |
 | UnitedHealth Group | [Physical Therapist Assistant - Part Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, MO | $28.00 - $42.00 hourly | Nov 11 |
+| UNM Health | [Physical Therapist Assistant Inpatient](https://carejobs.now/jobs/unm-health/physical-therapist-assistant-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $26.76-$37/hr | Nov 10 |
 | Mercy | [Physical Therapy Assistant - FT Outpatient Therapy (Ardmore, OK)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-ft-outpatient-therapy-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | Ardmore, OK |  | Nov 9 |
+| CORA Physical Therapy | [Physical Therapist Assistant - Full-Time- PRN - Outpatient- $5K SIGN ON BONUS- Jacksonville, FL - Jacksonville, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-prn-outpatient-5k-sign-on-bonus-jacksonville-fl?utm_source=github&utm_medium=therapy-jobs-list) | Jacksonville, FL |  | Nov 6 |
 | UnitedHealth Group | [Physical Therapist Assistant, PTA Part-Time](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Bellaire, TX | $29.40 - $44.10 hourly | Nov 6 |
-| CORA Physical Therapy | [Physical Therapist Assistant - Full-Time- PRN - Outpatient- $5K SIGN ON BONUS- Jacksonville, FL - Jacksonville, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-prn-outpatient-5k-sign-on-bonus-jacksonville-fl?utm_source=github&utm_medium=therapy-jobs-list) | Jacksonville, FL |  | Nov 5 |
-| CORA Physical Therapy | [Physical Therapist Assistant - Saint Petersburg, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-saint-petersburg-fl?utm_source=github&utm_medium=therapy-jobs-list) | St. Petersburg, FL |  | Nov 5 |
 | CORA Physical Therapy | [Physical Therapist Assistant PTA - Delray Beach - Delray Beach, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-pta-delray-beach-delray-beach-fl?utm_source=github&utm_medium=therapy-jobs-list) | Delray Beach, FL |  | Nov 5 |
 | CORA Physical Therapy | [Physical Therapist Assistant / Full-Time / Outpatient - West Columbia, SC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-outpatient-west-columbia-sc?utm_source=github&utm_medium=therapy-jobs-list) | West Columbia, SC |  | Nov 5 |
-| CORA Physical Therapy | [Physical Therapist Assistant-Full-Time $5K Sign-On Bonus-Outpatient Clinic-Leesburg, FL - Leesburg, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-5k-sign-on-bonus-outpatient-clinic-leesburg-fl?utm_source=github&utm_medium=therapy-jobs-list) | Leesburg, FL |  | Nov 5 |
 | CORA Physical Therapy | [Physical Therapist Assistant-Full-Time-Outpatient Clinic-$5K Sign-On Bonus- Kissimmee, FL - Kissimmee, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-full-time-outpatient-clinic-5k-sign-on-bonus-kissimmee-fl?utm_source=github&utm_medium=therapy-jobs-list) | Kissimmee, FL |  | Nov 5 |
 | UnitedHealth Group | [Physical Therapist Assistant - 5K Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-5k-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $25.20 - $37.80 hourly | Nov 5 |
-| CORA Physical Therapy | [Physical Therapist Assistant - Greenville, NC](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-greenville-nc?utm_source=github&utm_medium=therapy-jobs-list) | Greenville, NC |  | Nov 4 |
 | UnitedHealth Group | [Physical Therapist Assistant PTA Weekends](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-pta-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Knoxville, TN | $26.60-39.90 Hourly | Nov 2 |
 | UnitedHealth Group | [Senior Living Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/senior-living-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lexington, KY | $25.20 - $37.80 hourly | Oct 30 |
 | Mercy | [Physical Therapy Assistant (Full Time)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Joplin, MO |  | Oct 29 |
@@ -121,8 +119,8 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Mercy | [PTA- FT Days](https://carejobs.now/jobs/mercy/pta-ft-days?utm_source=github&utm_medium=therapy-jobs-list) | Washington, MO |  | Oct 27 |
 | UnitedHealth Group | [Physical Therapist Assistant Chester SC FT](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-chester-sc-ft?utm_source=github&utm_medium=therapy-jobs-list) | Chester, SC | $28.00 - $42.00 hourly | Oct 27 |
 | UnitedHealth Group | [Physical Therapist Assistant - Albuquerque, NM](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-albuquerque-nm?utm_source=github&utm_medium=therapy-jobs-list) | Albuquerque, NM | $28.00 - $42.00 hourly | Oct 22 |
-| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sonora, CA | $27.89-$46.33/hr | Oct 20 |
 | UnitedHealth Group | [PTA Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, NC | $26.60 - $39.90 hourly | Oct 12 |
+| Monument Health | [Physical Therapist Assistant / Home Health- Southern Hills - Rapid City, SD](https://carejobs.now/jobs/monument-health/physical-therapist-assistant-home-health-southern-hills-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $26.14 - $32.67/hour | Oct 7 |
 | UnitedHealth Group | [Physical Therapist Assistant- 5K Sign on Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-5k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Centralia, WA |  | Oct 6 |
 | Mercy | [Physical Therapy Assistant - Full-time - Mercy Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-mercy-springfield?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 1 |
 | Mercy | [Physical Therapy Assistant-Full Time-Springfield](https://carejobs.now/jobs/mercy/physical-therapy-assistant-full-time-springfield?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Oct 1 |
@@ -142,11 +140,62 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | UnitedHealth Group | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/unitedhealth-group/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Tyler, TX | $25.20- $37.80 hourly | Jul 21 |
 | UnitedHealth Group | [Physical Therapist Assistant LPTA](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-lpta?utm_source=github&utm_medium=therapy-jobs-list) | Salisbury and Largo, MD | $28-$44.10/hr | Jul 21 |
 | LifePoint Health | [Physical Therapist Assistant (PTA) Lifepoint Health at Mercy Hospital Pittsburg](https://carejobs.now/jobs/lifepoint-health/physical-therapist-assistant-pta-lifepoint-health-at-mercy-hospital-pittsburg?utm_source=github&utm_medium=therapy-jobs-list) | Pittsburg, KS |  | Jun 24 |
+| Monument Health | [Physical Therapist Assistant - Inpatient - Rapid City, SD](https://carejobs.now/jobs/monument-health/physical-therapist-assistant-inpatient-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $26.14 - $32.67/hour | Jun 19 |
 | UnitedHealth Group | [Physical Therapist Assistant - Palestine TX](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-palestine-tx?utm_source=github&utm_medium=therapy-jobs-list) | Palestine, TX |  | Jun 9 |
-| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | May 11 |
+| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Berryville and Newport, AR |  | Jan 2 |
+| AHS Staffing | [PTA Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pta-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Alameda, CA | $14.36-$24/hr | Jan 2 |
+| AHS Staffing | [PTA Outpatient Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pta-outpatient-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Waurika, OK | $1426.20/week | Jan 2 |
+| AHS Staffing | [Therapy/Rehabilitation - PTA Acute Care Hospital @ CAMC Memorial Hospital](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-pta-acute-care-hospital-camc-memorial-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV | $1490.47/week | Jan 2 |
+| All Medical Personnel | [Therapy - Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK |  | Jan 2 |
+| Always Best Care Senior Services | [Per Diem PT & PTA Oahu - $80 Per Visit, Choose Your Own Patients, Flexible Schedule](https://carejobs.now/jobs/always-best-care-senior-services/per-diem-pt-pta-oahu-80-per-visit-choose-your-own-patients-flexible-schedule?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $100000-$120000/yr | Jan 2 |
+| Axis Medical Staffing | [Therapy / Rehab - PTA](https://carejobs.now/jobs/axis-medical-staffing/therapy-rehab-pta?utm_source=github&utm_medium=therapy-jobs-list) | Alamosa, CO |  | Jan 2 |
+| Axis Medical Staffing | [Travel Therapy / Rehab - PTA](https://carejobs.now/jobs/axis-medical-staffing/travel-therapy-rehab-pta?utm_source=github&utm_medium=therapy-jobs-list) | Cordova and Anchorage, AK | $708-$1,955/wk | Jan 2 |
+| B2B Staffing Services | [Physical Therapist Assistant (PTA) - Rehab](https://carejobs.now/jobs/b2b-staffing-services/physical-therapist-assistant-pta-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Juneau and Sitka, AK |  | Jan 2 |
+| B2B Staffing Services | [Travel Physical Therapist Assistant (PTA) - Rehab](https://carejobs.now/jobs/b2b-staffing-services/travel-physical-therapist-assistant-pta-rehab?utm_source=github&utm_medium=therapy-jobs-list) | Cordova and Bethel, AK | $1,464-$2,121/wk | Jan 2 |
+| GetMed Staffing | [Travel Therapy - PTA](https://carejobs.now/jobs/getmed-staffing-inc/travel-therapy-pta?utm_source=github&utm_medium=therapy-jobs-list) | Elba and Birmingham, AL | $1,404-$1,943/wk | Jan 2 |
+| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): LTC/SNF - Vineland, NJ](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-ltc-snf-vineland-nj?utm_source=github&utm_medium=therapy-jobs-list) | Vineland, NJ | $1457.39/week | Jan 2 |
+| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): Rehab - Pampa, TX](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-rehab-pampa-tx?utm_source=github&utm_medium=therapy-jobs-list) | Pampa, TX | $1762.76/week | Jan 2 |
+| Prime Healthcare Staffing | [Travel PTA - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $1,229-$2,025/wk | Jan 2 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Newport and Hot Springs Village, AR | $1,178-$1,780/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Aberdeen, SD](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-aberdeen-sd?utm_source=github&utm_medium=therapy-jobs-list) | Aberdeen, SD | $1480.7-$1654.9/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Ahoskie, NC](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-ahoskie-nc?utm_source=github&utm_medium=therapy-jobs-list) | Ahoskie, NC | $1571.82-$1756.74/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Bend, OR](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-bend-or?utm_source=github&utm_medium=therapy-jobs-list) | Bend, OR | $1235.36-$1380.7/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Centralia, IL](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-centralia-il?utm_source=github&utm_medium=therapy-jobs-list) | Centralia, IL | $1406.67-$1572.16/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Charleston, WV](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-charleston-wv?utm_source=github&utm_medium=therapy-jobs-list) | Charleston, WV | $1366.8-$1527.6/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Dixon, IL](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-dixon-il?utm_source=github&utm_medium=therapy-jobs-list) | Dixon, IL | $1406.67-$1572.16/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Eugene, OR](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-eugene-or?utm_source=github&utm_medium=therapy-jobs-list) | Eugene, OR | $1277.96-$1428.31/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Gillette, WY](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-gillette-wy?utm_source=github&utm_medium=therapy-jobs-list) | Gillette, WY | $1549.04-$1731.28/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Hayward, CA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-hayward-ca?utm_source=github&utm_medium=therapy-jobs-list) | Hayward, CA | $1526.26-$1705.82/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Humansville, MO](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-humansville-mo?utm_source=github&utm_medium=therapy-jobs-list) | Humansville, MO | $1321.24-$1476.68/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Julesburg, CO](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-julesburg-co?utm_source=github&utm_medium=therapy-jobs-list) | Julesburg, CO | $1588.91-$1775.84/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Kennett Square, PA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-kennett-square-pa?utm_source=github&utm_medium=therapy-jobs-list) | Kennett Square, PA | $1,298-$1,731/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Kent, WA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-kent-wa?utm_source=github&utm_medium=therapy-jobs-list) | Kent, WA | $1366.8-$1527.6/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - LaGrange, GA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-lagrange-ga?utm_source=github&utm_medium=therapy-jobs-list) | LaGrange, GA | $1594.6-$1782.2/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Lacey, WA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-lacey-wa?utm_source=github&utm_medium=therapy-jobs-list) | Lacey, WA | $1549.04-$1731.28/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Laurinburg, NC](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-laurinburg-nc?utm_source=github&utm_medium=therapy-jobs-list) | Laurinburg, NC | $1480.7-$1654.9/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Lawton, OK](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-lawton-ok?utm_source=github&utm_medium=therapy-jobs-list) | Lawton, OK |  | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Little River, KS](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-little-river-ks?utm_source=github&utm_medium=therapy-jobs-list) | Little River, KS | $1514.87-$1693.09/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Lowville, NY](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-lowville-ny?utm_source=github&utm_medium=therapy-jobs-list) | Lowville, NY | $1398.96-$1554.4/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Marlborough, MA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-marlborough-ma?utm_source=github&utm_medium=therapy-jobs-list) | Marlborough, MA | $1321.24-$1476.68/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Mattoon, IL](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-mattoon-il?utm_source=github&utm_medium=therapy-jobs-list) | Mattoon, IL | $1384.34-$1547.2/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Monterey, CA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-monterey-ca?utm_source=github&utm_medium=therapy-jobs-list) | Monterey, CA | $1,412-$1,662/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Riviera Beach, FL](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-riviera-beach-fl?utm_source=github&utm_medium=therapy-jobs-list) | Riviera Beach, FL | $1093.44-$1222.08/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Santa Rosa, CA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-santa-rosa-ca?utm_source=github&utm_medium=therapy-jobs-list) | Santa Rosa, CA | $1423.08-$1581.2/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Sarasota, FL](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-sarasota-fl?utm_source=github&utm_medium=therapy-jobs-list) | Sarasota, FL | $1341.74-$1499.59/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Springfield, MO](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-springfield-mo?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO | $1366.8-$1527.6/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - St. Louis, MO](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-st-louis-mo?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis, MO | $1412.36-$1578.52/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Tulsa, OK](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-tulsa-ok?utm_source=github&utm_medium=therapy-jobs-list) | Tulsa, OK | $1480.7-$1654.9/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Waldorf, MD](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-waldorf-md?utm_source=github&utm_medium=therapy-jobs-list) | Waldorf, MD | $1480.7-$1654.9/wk | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Webster, MA](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-webster-ma?utm_source=github&utm_medium=therapy-jobs-list) | Webster, MA | $1321.24-$1476.68/wk | Jan 2 |
+| THP Healthcare Staffing | [Travel Physical Therapy - Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-physical-therapy-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,281-$2,725/wk | Jan 2 |
+| Talent4Health | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/talent4health/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bethel and Cordova, AK | $1,403-$2,092/wk | Jan 2 |
+| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Newport News, VA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-newport-news-va?utm_source=github&utm_medium=therapy-jobs-list) | Newport News, VA | $1706/wk | Jan 2 |
+| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Newtown Square, PA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-newtown-square-pa?utm_source=github&utm_medium=therapy-jobs-list) | Newtown Square, PA | $1643/wk | Jan 2 |
+| Wellspring One | [Travel Allied: Physical Therapy Assistant - Newport News, VA](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-newport-news-va?utm_source=github&utm_medium=therapy-jobs-list) | Newport News, VA | $1,578-$1,881/wk | Jan 2 |
+| White Glove Placement | [Therapist - PT Assistant - Newton, TX](https://carejobs.now/jobs/white-glove-placement/therapist-pt-assistant-newton-tx?utm_source=github&utm_medium=therapy-jobs-list) | Newton, TX | $1562-$1606/wk | Jan 2 |
+| iDEAL Hire | [Physical Therapy Assistant - Dallas, TX](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-dallas-tx?utm_source=github&utm_medium=therapy-jobs-list) | Dallas, TX | $1,421-$1,680/wk | Jan 2 |
+| iDEAL Hire | [Physical Therapy Assistant - Newport News, VA](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-newport-news-va?utm_source=github&utm_medium=therapy-jobs-list) | Newport News, VA | $1820/wk | Jan 2 |
 | AHS Staffing | [LPNT HCS (Knight) - Travel: Physical Therapy Assistant (LPTA) - RHB Community of Springfield (ARU...](https://carejobs.now/jobs/ahs-staffing/lpnt-hcs-knight-travel-physical-therapy-assistant-lpta-rhb-community-of-springfield-aru?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, OH | $11/hr | Jan 1 |
-| AHS Staffing | [PTA](https://carejobs.now/jobs/ahs-staffing/pta?utm_source=github&utm_medium=therapy-jobs-list) | Berryville and Newport, AR |  | Jan 1 |
-| AHS Staffing | [PTA Home Health Therapy/Rehabilitation](https://carejobs.now/jobs/ahs-staffing/pta-home-health-therapy-rehabilitation?utm_source=github&utm_medium=therapy-jobs-list) | Alameda, CA | $14.36-$24/hr | Jan 1 |
 | AHS Staffing | [Physical Therapist Assistant - 50583](https://carejobs.now/jobs/ahs-staffing/physical-therapist-assistant-50583?utm_source=github&utm_medium=therapy-jobs-list) | Wareham, MA | $15/hr | Jan 1 |
 | AHS Staffing | [Physical Therapy Assistant](https://carejobs.now/jobs/ahs-staffing/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Elk City, OK | $1,465-$1,650/wk | Jan 1 |
 | AHS Staffing | [Physical Therapy Assistant - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapy-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home and Orofino, ID |  | Jan 1 |
@@ -154,24 +203,55 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | AHS Staffing | [Therapy/Rehabilitation - PTA Home Health @ Amedisys Home Health - Gray](https://carejobs.now/jobs/ahs-staffing/therapy-rehabilitation-pta-home-health-amedisys-home-health-gray?utm_source=github&utm_medium=therapy-jobs-list) | Gray, GA | $1529.51/week | Jan 1 |
 | ARMStaffing | [Travel PTA Physical Therapist Assistant - Oklahoma City, OK - $1721 Est. Wkly - Oklahoma City, OK](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-oklahoma-city-ok-1721-est-wkly-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1721/wk | Jan 1 |
 | Advantis Medical | [Travel Physical Therapy Assistant - Redlands, CA](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-redlands-ca?utm_source=github&utm_medium=therapy-jobs-list) | Redlands, CA | $1377/wk | Jan 1 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | San Diego, CA |  | Jan 1 |
+| Chandler Care Center | [PTA OTA](https://carejobs.now/jobs/chandler-care-center/pta-ota?utm_source=github&utm_medium=therapy-jobs-list) | Chandler, OK | $40-$50/hr | Jan 1 |
 | Converdia Health Staffing | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham and Elba, AL | $1,157-$1,900/wk | Jan 1 |
 | Convergence Medical Staffing | [Travel PTA - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-pta-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK | $1,396-$2,067/wk | Jan 1 |
+| Favorite Staffing | [Physical Therapist Assistant - East Longmeadow, MA](https://carejobs.now/jobs/favorite-staffing/physical-therapist-assistant-east-longmeadow-ma?utm_source=github&utm_medium=therapy-jobs-list) | East Longmeadow, MA | $1270-$1542/wk | Jan 1 |
+| Favorite Staffing | [Physical Therapist Assistant - Munster, IN](https://carejobs.now/jobs/favorite-staffing/physical-therapist-assistant-munster-in?utm_source=github&utm_medium=therapy-jobs-list) | Munster, IN | $25-$34/hr | Jan 1 |
+| Favorite Staffing | [Physical Therapist Assistant - Oklahoma City, OK](https://carejobs.now/jobs/favorite-staffing/physical-therapist-assistant-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1529-$1857/wk | Jan 1 |
+| GLC Group (GLC On-The-Go) | [Physical Therapist Assistant - Rehabilitation - Oklahoma City, OK](https://carejobs.now/jobs/glc-on-the-go/physical-therapist-assistant-rehabilitation-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Jan 1 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK |  | Jan 1 |
+| Ignite Medical Resorts | [Physical Therapist Assistant](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Lisle, IL | $25-$38/hr | Jan 1 |
+| Ignite Medical Resorts | [Physical Therapist Assistant Part Time with Weekend Coverage](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapist-assistant-part-time-with-weekend-coverage?utm_source=github&utm_medium=therapy-jobs-list) | Austin, TX | $30-$40/hr | Jan 1 |
+| Ignite Medical Resorts | [Physical Therapy Assistant](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $27-$34/hr | Jan 1 |
+| Ignite Medical Resorts | [Physical Therapy Assistant PRN](https://carejobs.now/jobs/ignite-medical-resorts/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $35-$40/hr | Jan 1 |
 | Ivy Rehab | [Licensed Physical Therapist Assistant - Secaucus, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-secaucus-nj?utm_source=github&utm_medium=therapy-jobs-list) | Secaucus, NJ | $35-$40/hr | Jan 1 |
 | Ivy Rehab | [Licensed Physical Therapist Assistant - Upper Saddle River, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-upper-saddle-river-nj?utm_source=github&utm_medium=therapy-jobs-list) | Upper Saddle River, NJ | $35-$40/hr | Jan 1 |
 | Ivy Rehab | [Licensed Physical Therapist Assistant - West Orange, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-west-orange-nj?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ | $35-$40/hr | Jan 1 |
+| Malone Healthcare | [PTA - Therapist - College Park, GA](https://carejobs.now/jobs/malone-healthcare/pta-therapist-college-park-ga?utm_source=github&utm_medium=therapy-jobs-list) | College Park, GA | $1,593.06/week | Jan 1 |
+| Malone Healthcare | [PTA - Therapist - Saint Joseph, MO](https://carejobs.now/jobs/malone-healthcare/pta-therapist-saint-joseph-mo?utm_source=github&utm_medium=therapy-jobs-list) | St. Joseph, MO | $1,535.39/week | Jan 1 |
+| Malone Healthcare | [PTA - Therapist - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/pta-therapist-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $1,631.63/week | Jan 1 |
+| Malone Healthcare | [PTA - Therapist - Urbana, IL](https://carejobs.now/jobs/malone-healthcare/pta-therapist-urbana-il?utm_source=github&utm_medium=therapy-jobs-list) | Urbana, IL |  | Jan 1 |
 | Omni Therapy | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/omni-therapy/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | West Los Angeles, Mar Vista and 1 more, CA | $65-$75/hr | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Anthony, KS](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-anthony-ks?utm_source=github&utm_medium=therapy-jobs-list) | Anthony, KS |  | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Baltimore, MD](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-baltimore-md?utm_source=github&utm_medium=therapy-jobs-list) | Baltimore, MD | $1188.79-$1225.56/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Burlington, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-burlington-nj?utm_source=github&utm_medium=therapy-jobs-list) | Burlington, NJ |  | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Carneys Point Township, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-carneys-point-township-nj?utm_source=github&utm_medium=therapy-jobs-list) | Carneys Point Township, NJ | $1188.79-$1225.56/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Daly City, CA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-daly-city-ca?utm_source=github&utm_medium=therapy-jobs-list) | Daly City, CA |  | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Glen Burnie, MD](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-glen-burnie-md?utm_source=github&utm_medium=therapy-jobs-list) | Glen Burnie, MD | $1188.79-$1225.56/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Gordon, NE](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-gordon-ne?utm_source=github&utm_medium=therapy-jobs-list) | Gordon, NE |  | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Greenfield, MA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-greenfield-ma?utm_source=github&utm_medium=therapy-jobs-list) | Greenfield, MA | $1408.96-$1452.54/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Hull, IA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-hull-ia?utm_source=github&utm_medium=therapy-jobs-list) | Hull, IA | $1499.18-$1545.55/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Kensington, MD](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-kensington-md?utm_source=github&utm_medium=therapy-jobs-list) | Kensington, MD | $1378.21-$1420.84/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Louisa, VA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-louisa-va?utm_source=github&utm_medium=therapy-jobs-list) | Louisa, VA | $1334.67-$1375.95/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Oklahoma City, OK](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Pico Rivera, CA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-pico-rivera-ca?utm_source=github&utm_medium=therapy-jobs-list) | Pico Rivera, CA |  | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Ranger, TX](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-ranger-tx?utm_source=github&utm_medium=therapy-jobs-list) | Ranger, TX | $1502.98-$1549.46/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Rapid City, SD](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-rapid-city-sd?utm_source=github&utm_medium=therapy-jobs-list) | Rapid City, SD | $1,317-$1,388/wk | Jan 1 |
+| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Trenton, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-trenton-nj?utm_source=github&utm_medium=therapy-jobs-list) | Trenton, NJ |  | Jan 1 |
+| Preferred Healthcare Staffing | [Physical Therapist Assistant (PTA) - Skilled Nursing Facility](https://carejobs.now/jobs/preferred-healthcare-staffing/physical-therapist-assistant-pta-skilled-nursing-facility?utm_source=github&utm_medium=therapy-jobs-list) | Webster, MA |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel PTA - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sacramento and Santa Maria, CA | $1,610-$1,798/wk | Jan 1 |
-| Prime Healthcare Staffing | [Travel PTA - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Fairbanks, AK | $1,229-$2,025/wk | Jan 1 |
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | Newport and Hot Springs Village, AR | $1,178-$1,780/wk | Jan 1 |
 | Skyline Med Staff | [Travel Therapy - PTA](https://carejobs.now/jobs/skyline-med-staff/travel-therapy-pta?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, Cordova and 1 more, AK | $1,296-$1,919/wk | Jan 1 |
 | Snoqualmie Valley Health | [Physical Therapy Assistant](https://carejobs.now/jobs/snoqualmie-valley-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Snoqualmie, WA |  | Jan 1 |
 | TGL MedStaff | [Travel Physical Therapist Assistant](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK | $736-$2,098/wk | Jan 1 |
-| THP Healthcare Staffing | [Travel Physical Therapy - Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-physical-therapy-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage, AK | $1,281-$2,725/wk | Jan 1 |
-| Talent4Health | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/talent4health/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bethel and Cordova, AK | $1,403-$2,092/wk | Jan 1 |
+| TactStaff | [Therapist - Physical Therapy Assistant](https://carejobs.now/jobs/tactstaff/therapist-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, Juneau and 2 more, AK |  | Jan 1 |
+| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Kannapolis, NC](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-kannapolis-nc?utm_source=github&utm_medium=therapy-jobs-list) | Kannapolis, NC | $1447/wk | Jan 1 |
 | Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Tampa, FL](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-tampa-fl?utm_source=github&utm_medium=therapy-jobs-list) | Tampa, FL | $1,580-$1,659/wk | Jan 1 |
 | Voca Healthcare | [Travel Physical Therapy Assistant](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bethel and Cordova, AK | $36.83-$51.03/hr | Jan 1 |
+| VyTalent Solutions | [Physical Therapist Assistant (PTA) - Corrections - Day Shift](https://carejobs.now/jobs/vytalent-solutions/physical-therapist-assistant-pta-corrections-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Haynesville, Capron and 4 more, VA |  | Jan 1 |
 | iDEAL Hire | [- Physical Therapy Assistant - North Cape May, NJ](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-north-cape-may-nj?utm_source=github&utm_medium=therapy-jobs-list) | North Cape May, NJ |  | Jan 1 |
+| iDEAL Hire | [Physical Therapy Assistant - Santa Rosa, CA](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-santa-rosa-ca?utm_source=github&utm_medium=therapy-jobs-list) | Santa Rosa, CA | $1487/wk | Jan 1 |
 | iDEAL Hire | [Physical Therapy Assistant - Springfield, IL](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-springfield-il?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, IL | $1274/wk | Jan 1 |
 | iDEAL Hire | [Physical Therapy Assistant - Waurika, OK](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-waurika-ok?utm_source=github&utm_medium=therapy-jobs-list) | Waurika, OK | $1624/wk | Jan 1 |
 | ARMStaffing | [Travel PTA Physical Therapist Assistant - Philadelphia, MS - $1889 Est. Wkly - Philadelphia, MS](https://carejobs.now/jobs/armstaffing/travel-pta-physical-therapist-assistant-philadelphia-ms-1889-est-wkly-philadelphia-ms?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, MS | $1889/wk | Dec 31 |
@@ -187,7 +267,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cassia | [Physical Therapist Assistant PTA Float](https://carejobs.now/jobs/cassia/physical-therapist-assistant-pta-float?utm_source=github&utm_medium=therapy-jobs-list) | Clarkfield, MN | $27-$34/hr | Dec 31 |
 | CommuniCare Health Services | [PRN Home Health Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/communicare-health-services/prn-home-health-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Indiana |  | Dec 31 |
 | Concierge Home Care | [Physical Therapist Assistant (PTA) – Flexible Schedule](https://carejobs.now/jobs/concierge-home-care/physical-therapist-assistant-pta-flexible-schedule?utm_source=github&utm_medium=therapy-jobs-list) | Clearwater, Vero Beach and 3 more, FL |  | Dec 31 |
-| Cornerstone Healthcare | [Physical Therapist Assistant (PTA) - Home Health](https://carejobs.now/jobs/cornerstone-healthcare/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Thousand Oaks, Encinitas and 3 more, CA | $40-$50/hr | Dec 31 |
+| Cornerstone Healthcare | [Physical Therapist Assistant (PTA) - Home Health](https://carejobs.now/jobs/cornerstone-healthcare/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Thousand Oaks, La Mesa and 3 more, CA | $40-$50/hr | Dec 31 |
 | Creative Solutions in Healthcare | [Physical Therapy Assistant - Full-Time](https://carejobs.now/jobs/creative-solutions-in-healthcare/physical-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Longview, San Antonio and 23 more, TX |  | Dec 31 |
 | Creekside Post Acute | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/creekside-post-acute/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Hopewell, VA |  | Dec 31 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1689/wk | Dec 31 |
@@ -197,83 +277,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Elara Caring | [Physical Therapist Assistant PTA Home Health](https://carejobs.now/jobs/elara-caring/physical-therapist-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | McHenry, IL |  | Dec 31 |
 | Elara Caring | [Physical Therapy Assistant PTA Home Health](https://carejobs.now/jobs/elara-caring/physical-therapy-assistant-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Blue Ash, OH |  | Dec 31 |
 | Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) | Fayetteville, AR |  | Dec 31 |
-| Evolve Therapy Services | [Physical Therapist Assistant (Mentorship Available)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-mentorship-available?utm_source=github&utm_medium=therapy-jobs-list) | Key Largo, FL |  | Dec 31 |
-| Evolve Therapy Services | [Physical Therapist Assistant (New Grad Friendly)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-new-grad-friendly?utm_source=github&utm_medium=therapy-jobs-list) | Duck Key, FL |  | Dec 31 |
-| Evolve Therapy Services | [Physical Therapist Assistant (Relo to Key West)](https://carejobs.now/jobs/evolve-therapy-services/physical-therapist-assistant-relo-to-key-west?utm_source=github&utm_medium=therapy-jobs-list) | Miami, FL |  | Dec 31 |
-| Franciscan Health | [Physical Therapist Assistant](https://carejobs.now/jobs/franciscan-health/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rensselaer, IN |  | Dec 31 |
-| Homestead Rehab & Health Care Center | [Physical Therapy Assistant](https://carejobs.now/jobs/homestead-rehab-and-health-care-center/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Newton, NJ |  | Dec 31 |
-| Humana | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL | $57,600-$105,000/yr | Dec 31 |
-| Humana | [Home Health Physical Therapist Assistant, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Cullman, AL | $57,600-$96,300/yr | Dec 31 |
-| Kadima at Luzerne | [Physical Therapy Assistant](https://carejobs.now/jobs/kadima-at-luzerne/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Drums, PA |  | Dec 31 |
-| LifePoint Health | [Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Sunnyvale and Los Gatos, CA |  | Dec 31 |
-| LifePoint Health | [Physical Therapy Assistant (PTA), PRN](https://carejobs.now/jobs/lifepoint-health/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Chandler, AZ |  | Dec 31 |
-| Lillington Health & Rehabilitation Center | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/lillington-health-and-rehabilitation-center/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Lillington, NC | $28-$38/hr | Dec 31 |
-| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): LTC/SNF - Littleton, NH](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-ltc-snf-littleton-nh?utm_source=github&utm_medium=therapy-jobs-list) | Littleton, NH | $1786.88/week | Dec 31 |
-| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): LTC/SNF - Oklahoma City, OK](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-ltc-snf-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1779.45/week | Dec 31 |
-| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): LTC/SNF - Rancho Cordova, CA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-ltc-snf-rancho-cordova-ca?utm_source=github&utm_medium=therapy-jobs-list) | Rancho Cordova, CA | $1923.99/week | Dec 31 |
-| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): Rehab - Caldwell, TX](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-rehab-caldwell-tx?utm_source=github&utm_medium=therapy-jobs-list) | Caldwell, TX | $1334.80/week | Dec 31 |
-| Lucid Staffing Solutions | [Travel Physical Therapy Assistant (PTA): Rehab - Navasota, TX](https://carejobs.now/jobs/lucid-staffing-solutions/travel-physical-therapy-assistant-pta-rehab-navasota-tx?utm_source=github&utm_medium=therapy-jobs-list) | Navasota, TX | $1326.63/week | Dec 31 |
-| Malone Healthcare | [PTA - Therapist - Culver City, CA](https://carejobs.now/jobs/malone-healthcare/pta-therapist-culver-city-ca?utm_source=github&utm_medium=therapy-jobs-list) | Culver City, CA |  | Dec 31 |
-| Malone Healthcare | [PTA - Therapist - El Paso, TX](https://carejobs.now/jobs/malone-healthcare/pta-therapist-el-paso-tx?utm_source=github&utm_medium=therapy-jobs-list) | El Paso, TX | $1,485.36/week | Dec 31 |
-| Malone Healthcare | [PTA - Therapist - Lower Township, NJ](https://carejobs.now/jobs/malone-healthcare/pta-therapist-lower-township-nj?utm_source=github&utm_medium=therapy-jobs-list) | Lower Township, NJ |  | Dec 31 |
-| Malone Healthcare | [PTA - Therapist - Moses Lake, WA](https://carejobs.now/jobs/malone-healthcare/pta-therapist-moses-lake-wa?utm_source=github&utm_medium=therapy-jobs-list) | Moses Lake, WA |  | Dec 31 |
-| Malone Healthcare | [PTA - Therapist - Torrance, CA](https://carejobs.now/jobs/malone-healthcare/pta-therapist-torrance-ca?utm_source=github&utm_medium=therapy-jobs-list) | Torrance, CA |  | Dec 31 |
-| Medical Edge Recruitment | [Physical Therapist Assistant - Unique Opportunity - EMC/NCV Testing! - Potosi, TX](https://carejobs.now/jobs/medical-edge-recruitment/physical-therapist-assistant-unique-opportunity-emc-ncv-testing-potosi-tx?utm_source=github&utm_medium=therapy-jobs-list) | Potosi, TX | $85000/yr | Dec 31 |
-| Normandy Terrace Nursing and Rehabilitation Center | [Physical Therapy Assistant - Full-Time](https://carejobs.now/jobs/normandy-terrace-nursing-and-rehabilitation-center/physical-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | San Antonio, TX |  | Dec 31 |
-| PACS Group | [PRN Physical Therapist Assistant](https://carejobs.now/jobs/pacs-group/prn-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Fort Worth, TX |  | Dec 31 |
-| PACS Group | [Physical Therapist Assistant - Cooney](https://carejobs.now/jobs/pacs-group/physical-therapist-assistant-cooney?utm_source=github&utm_medium=therapy-jobs-list) | Helena, MT | $32-$40 per hour | Dec 31 |
-| PACS Group | [Physical Therapy Assistant $5,000 BONUS!](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant-5-000-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Willoughby, OH |  | Dec 31 |
-| PACS Group | [Physical Therapy Assistant Part-time](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Union, SC |  | Dec 31 |
-| PACS Group | [Physical Therapy Assistant- Full Time](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | San Diego and Roseville, CA |  | Dec 31 |
-| PACS Group | [Physical Therapy Assistant-PTA](https://carejobs.now/jobs/pacs-group/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Sunnyvale, Oakland and 6 more, CA |  | Dec 31 |
-| Phoenix Home Care and Hospice | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/phoenix-home-care-and-hospice/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Bolivar, Higginsville and 3 more, MO |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Belmont, NC](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-belmont-nc?utm_source=github&utm_medium=therapy-jobs-list) | Belmont, NC |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Eatontown, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-eatontown-nj?utm_source=github&utm_medium=therapy-jobs-list) | Eatontown, NJ |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Hampton, NH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-hampton-nh?utm_source=github&utm_medium=therapy-jobs-list) | Hampton, NH |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Hayward, CA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-hayward-ca?utm_source=github&utm_medium=therapy-jobs-list) | Hayward, CA |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Hillsboro, OR](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-hillsboro-or?utm_source=github&utm_medium=therapy-jobs-list) | Hillsboro, OR |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Keene, NH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-keene-nh?utm_source=github&utm_medium=therapy-jobs-list) | Keene, NH |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Moses Lake, WA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-moses-lake-wa?utm_source=github&utm_medium=therapy-jobs-list) | Moses Lake, WA |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Nashua, NH](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-nashua-nh?utm_source=github&utm_medium=therapy-jobs-list) | Nashua, NH |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Newport, VT](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-newport-vt?utm_source=github&utm_medium=therapy-jobs-list) | Newport, VT |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - North Cape May, NJ](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-north-cape-may-nj?utm_source=github&utm_medium=therapy-jobs-list) | North Cape May, NJ |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Oklahoma City, OK](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Salinas, CA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-salinas-ca?utm_source=github&utm_medium=therapy-jobs-list) | Salinas, CA |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Waldorf, MD](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-waldorf-md?utm_source=github&utm_medium=therapy-jobs-list) | Waldorf, MD |  | Dec 31 |
-| Pioneer Healthcare Services | [Travel Physical Therapy Assistant - Wyncote, PA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapy-assistant-wyncote-pa?utm_source=github&utm_medium=therapy-jobs-list) | Wyncote, PA |  | Dec 31 |
-| ProCare USA | [Travel Physical Therapy Assistant - Oklahoma City, OK](https://carejobs.now/jobs/procare-usa/travel-physical-therapy-assistant-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1712/wk | Dec 31 |
-| Remedy Home Health Care | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/remedy-home-health-care/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | West LA and Surrounding Areas, West Hollywood and 2 more, CA | $55-$70 per hour | Dec 31 |
-| SERC Physical Therapy | [Physical Therapist Assistant - Part Time, Outpatient](https://carejobs.now/jobs/serc-physical-therapy/physical-therapist-assistant-part-time-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Clinton, MO | $28.00 - $35.00/hour | Dec 31 |
-| Springtree Health & Rehabilitation Center | [Physical Therapist Assistant PTA](https://carejobs.now/jobs/springtree-health-and-rehabilitation-center/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Roanoke, VA | $35-$45/hr | Dec 31 |
-| TRS Healthcare | [Travel Physical Therapy Assistant - Rehab Inpatient - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-physical-therapy-assistant-rehab-inpatient-oklahoma-city-ok?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1698.42/wk | Dec 31 |
-| Trinity Health | [Full-Time Physical Therapy Assistant - St. Peter's Hospital](https://carejobs.now/jobs/trinity-health/full-time-physical-therapy-assistant-st-peter-s-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Albany, NY | $29.53 - $38.22/hour | Dec 31 |
-| Trinity Health | [Physical Therapy Assistant - Homecare - Part-Time](https://carejobs.now/jobs/trinity-health/physical-therapy-assistant-homecare-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Troy, NY | $29.53 - $38.22/hour | Dec 31 |
-| Trustaff | [Physical Therapy Assistant](https://carejobs.now/jobs/trustaff/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Oklahoma City, OK | $1,744-$1,995/wk | Dec 31 |
-| UnitedHealth Group | [PTA Physical Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/pta-physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Tucker, GA | $28.00 - $42.00 hourly | Dec 31 |
-| UnitedHealth Group | [Physical Therapy Assistant](https://carejobs.now/jobs/unitedhealth-group/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Torrance, CA | $24-$47.88/hr | Dec 31 |
-| Upstream Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Scottsboro, AL |  | Dec 31 |
-| Upstream Rehabilitation | [Physical Therapist Assistant $5k Sign On + Student Loan Repayment!](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant-5k-sign-on-student-loan-repayment?utm_source=github&utm_medium=therapy-jobs-list) | Union Grove, GA | $27-$36.50/hr | Dec 31 |
-| Upstream Rehabilitation | [Physical Therapist Assistant - Part Time](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Evansville East, IN | $28-$35/hr | Dec 31 |
-| Varco Hospice | [Physical Therapist Assistant](https://carejobs.now/jobs/varco-hospice/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Galveston, Fort Worth and 4 more, TX |  | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Annapolis, MD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-annapolis-md?utm_source=github&utm_medium=therapy-jobs-list) | Annapolis, MD | $1580/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Bowling Green, KY](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-bowling-green-ky?utm_source=github&utm_medium=therapy-jobs-list) | Bowling Green, KY | $1867/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Concord, MA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-concord-ma?utm_source=github&utm_medium=therapy-jobs-list) | Concord, MA | $1951/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Cupertino, CA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-cupertino-ca?utm_source=github&utm_medium=therapy-jobs-list) | Cupertino, CA | $1932/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Eatontown, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-eatontown-nj?utm_source=github&utm_medium=therapy-jobs-list) | Eatontown, NJ | $1574/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Galloway, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-galloway-nj?utm_source=github&utm_medium=therapy-jobs-list) | Galloway Township, NJ | $1636/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Greenbrae, CA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-greenbrae-ca?utm_source=github&utm_medium=therapy-jobs-list) | Greenbrae, CA | $1937/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Hayward, CA](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-hayward-ca?utm_source=github&utm_medium=therapy-jobs-list) | Hayward, CA | $1,558-$1,731/wk | Dec 31 |
-| Ventura MedStaff | [Travel Physical Therapist Assistant (PTA) - Sandy Spring, MD](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-assistant-pta-sandy-spring-md?utm_source=github&utm_medium=therapy-jobs-list) | Sandy Spring, MD | $1775/wk | Dec 31 |
-| Vertus HealthCare | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/vertus-healthcare/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | West Palm Beach, FL |  | Dec 31 |
-| VieMed Healthcare Staffing | [Physical Therapy Assistant - Shreveport, LA](https://carejobs.now/jobs/viemed-healthcare-staffing/physical-therapy-assistant-shreveport-la?utm_source=github&utm_medium=therapy-jobs-list) | Shreveport, LA | $43.55/hour | Dec 31 |
-| Virtua Health | [Physical Therapy Assistant (PTA), Acute Care - Per Diem](https://carejobs.now/jobs/virtua-health/physical-therapy-assistant-pta-acute-care-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Marlton, NJ |  | Dec 31 |
-| Visiting Rehab and Nursing Services | [Physical Therapist Assistant](https://carejobs.now/jobs/visiting-rehab-and-nursing-services/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Sandwich, South Weymouth and 12 more, MA |  | Dec 31 |
-| Wellspring One | [Travel Allied: Physical Therapy Assistant - Colonial Beach, VA](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-colonial-beach-va?utm_source=github&utm_medium=therapy-jobs-list) | Colonial Beach, VA | $1641/wk | Dec 31 |
-| Wellspring One | [Travel Allied: Physical Therapy Assistant - Cordova, AK](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-cordova-ak?utm_source=github&utm_medium=therapy-jobs-list) | Cordova, AK | $2004/wk | Dec 31 |
-| Wellspring One | [Travel Allied: Physical Therapy Assistant - Littleton, NH](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-littleton-nh?utm_source=github&utm_medium=therapy-jobs-list) | Littleton, NH | $1948/wk | Dec 31 |
-| Whispering Pines Lodge | [Physical Therapy Assistant - Full-Time](https://carejobs.now/jobs/whispering-pines-lodge/physical-therapy-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Longview, TX |  | Dec 31 |
-| Zion's Way Home Health and Hospice | [Physical Therapist Assistant](https://carejobs.now/jobs/zions-way-home-health-and-hospice/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Page, AZ |  | Dec 31 |
-| iDEAL Hire | [- Physical Therapy Assistant - Franklin, WV](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-franklin-wv?utm_source=github&utm_medium=therapy-jobs-list) | Franklin, WV |  | Dec 31 |
-| iDEAL Hire | [- Physical Therapy Assistant - Moses Lake, WA](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-moses-lake-wa?utm_source=github&utm_medium=therapy-jobs-list) | Moses Lake, WA |  | Dec 31 |
-| iDEAL Hire | [Physical Therapy Assistant - Bedford, NH](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-bedford-nh?utm_source=github&utm_medium=therapy-jobs-list) | Bedford, NH | $1519/wk | Dec 31 |
-| iDEAL Hire | [Physical Therapy Assistant - Culver City, CA](https://carejobs.now/jobs/ideal-hire/physical-therapy-assistant-culver-city-ca?utm_source=github&utm_medium=therapy-jobs-list) | Culver City, CA | $1470/wk | Dec 31 |

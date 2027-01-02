@@ -5,9 +5,9 @@ description: "Open therapy jobs at Ovation Rehabilitation Services, with the pay
 
 # Ovation Rehabilitation Services: therapy jobs (2027)
 
-**8 open therapy jobs at Ovation Rehabilitation Services on this list. Updated Jan 1, 2027.** [Ovation Rehabilitation Services on CareJobs.Now](https://carejobs.now/employers/ovation-rehabilitation-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**7 open therapy jobs at Ovation Rehabilitation Services on this list. Updated Jan 2, 2027.** [Ovation Rehabilitation Services on CareJobs.Now](https://carejobs.now/employers/ovation-rehabilitation-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -20,4 +20,3 @@ description: "Open therapy jobs at Ovation Rehabilitation Services, with the pay
 | [Certified Occupational Therapy Assistant (COTA) - PRN](https://carejobs.now/jobs/ovation-rehabilitation-services/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cynthiana and Covington, KY |  | Dec 15 |
 | [Occupational Therapy Assistant (COTA) - Part-Time](https://carejobs.now/jobs/ovation-rehabilitation-services/occupational-therapy-assistant-cota-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Holt, MI |  | Dec 8 |
 | [Speech Language Pathologist (SLP) - PRN](https://carejobs.now/jobs/ovation-rehabilitation-services/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) | Cynthiana, KY |  | Dec 8 |
-| [Certified Occupational Therapy Assistant (COTA) - Casual PRN](https://carejobs.now/jobs/ovation-rehabilitation-services/certified-occupational-therapy-assistant-cota-casual-prn?utm_source=github&utm_medium=therapy-jobs-list) | Southfield, Mayville and 3 more, MI |  | Nov 17 |

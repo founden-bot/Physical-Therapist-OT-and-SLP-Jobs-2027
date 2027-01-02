@@ -5,15 +5,14 @@ description: "Open therapy jobs at Hawaii Health Systems, with the pay each post
 
 # Hawaii Health Systems: therapy jobs (2027)
 
-**6 open therapy jobs at Hawaii Health Systems on this list. Updated Jan 1, 2027.** [Hawaii Health Systems on CareJobs.Now](https://carejobs.now/employers/hawaii-health-systems?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at Hawaii Health Systems on this list. Updated Jan 2, 2027.** [Hawaii Health Systems on CareJobs.Now](https://carejobs.now/employers/hawaii-health-systems?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Occupational Therapist III](https://carejobs.now/jobs/hawaii-health-systems/occupational-therapist-iii?utm_source=github&utm_medium=therapy-jobs-list) | Big Island and Kauai, HI |  | Dec 29 |
 | [Regional Physical Therapist IV](https://carejobs.now/jobs/hawaii-health-systems/regional-physical-therapist-iv?utm_source=github&utm_medium=therapy-jobs-list) | Big Island, HI |  | Dec 29 |
 | [Physical Therapist III](https://carejobs.now/jobs/hawaii-health-systems/physical-therapist-iii?utm_source=github&utm_medium=therapy-jobs-list) | Big Island and Kauai, HI |  | Dec 10 |
 | [Speech Pathologist III](https://carejobs.now/jobs/hawaii-health-systems/speech-pathologist-iii?utm_source=github&utm_medium=therapy-jobs-list) | Big Island, HI |  | Dec 10 |

@@ -5,9 +5,9 @@ description: "Open therapy jobs at Intermountain Health, with the pay each posti
 
 # Intermountain Health: therapy jobs (2027)
 
-**17 open therapy jobs at Intermountain Health on this list. Updated Jan 1, 2027.** [Intermountain Health on CareJobs.Now](https://carejobs.now/employers/intermountain-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**13 open therapy jobs at Intermountain Health on this list. Updated Jan 2, 2027.** [Intermountain Health on CareJobs.Now](https://carejobs.now/employers/intermountain-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -24,9 +24,5 @@ description: "Open therapy jobs at Intermountain Health, with the pay each posti
 | [Behavioral Health Occupational Therapist Assistant COTA](https://carejobs.now/jobs/intermountain-health/behavioral-health-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT | $29.43 - $45.39/hour | Dec 7 |
 | [Acute Care Certified Occupational Therapy Assistant COTA](https://carejobs.now/jobs/intermountain-health/acute-care-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Riverton and Sandy, UT | $29.43 - $45.39/hour | Nov 25 |
 | [Acute Care Occupational Therapist](https://carejobs.now/jobs/intermountain-health/acute-care-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Logan and Provo, UT | $43.09 - $66.47/hour | Nov 25 |
-| [Inpatient Occupational Therapist PRN](https://carejobs.now/jobs/intermountain-health/inpatient-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Murray and Provo, UT | $43.09 - $66.47/hour | Nov 16 |
-| [Adult Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/adult-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Burley, ID | $43.09 - $66.47/hour | Nov 10 |
 | [Inpatient Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/inpatient-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ogden, UT | $43.09 - $66.47/hour | Nov 6 |
 | [Inpatient Physical Therapist Assistant PRN](https://carejobs.now/jobs/intermountain-health/inpatient-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Ogden, UT | $29.43 - $45.39/hour | Oct 26 |
-| [Outpatient Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/outpatient-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Burley, ID | $43.09 - $66.47/hour | Sep 25 |
-| [Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Burley, ID | $43.09 - $66.47/hour | Sep 25 |

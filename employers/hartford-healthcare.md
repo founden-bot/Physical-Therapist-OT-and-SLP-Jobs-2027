@@ -5,9 +5,9 @@ description: "Open therapy jobs at Hartford HealthCare, with the pay each postin
 
 # Hartford HealthCare: therapy jobs (2027)
 
-**15 open therapy jobs at Hartford HealthCare on this list. Updated Jan 1, 2027.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**15 open therapy jobs at Hartford HealthCare on this list. Updated Jan 2, 2027.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 

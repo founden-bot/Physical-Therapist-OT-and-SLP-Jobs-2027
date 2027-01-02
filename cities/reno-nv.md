@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Reno, NV (2027)"
-description: "27 open therapy jobs in Reno, Nevada, with the pay each posting states. Updated every day."
+description: "24 open therapy jobs in Reno, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Reno, NV (2027)
 
-**27 open therapy jobs in Reno, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [physical therapists](https://carejobs.now/occupations/physical-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
+**24 open therapy jobs in Reno, NV, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Nevada: [physical therapists](https://carejobs.now/occupations/physical-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nevada?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nevada?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nevada?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Nevada](../states/nevada.md) · [All therapy jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "27 open therapy jobs in Reno, Nevada, with the pay each posting st
 | Sevita | [Physical Therapist](https://carejobs.now/jobs/sevita/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Sevita | [Speech-Language Pathologist](https://carejobs.now/jobs/sevita/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Life Care Centers of America | [Physical Therapist (PT) We offer $10K sign on bonus](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt-we-offer-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $45-$60/hr | Dec 10 |
-| Life Care Centers of America | [Licensed Physical Therapist Assistant We offer $10K sign-on bonus.](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant-we-offer-10k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) | $30-$40/hr | Dec 1 |
 | UnitedHealth Group | [Speech Therapist- Per Diem (Saint Mary's Homecare-Reno)](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-per-diem-saint-mary-s-homecare-reno?utm_source=github&utm_medium=therapy-jobs-list) | $78,880 - $118,320/year | Sep 23 |
 | Renown Health | [Occupational Therapist](https://carejobs.now/jobs/renown-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $39.81-$54.11/hr | Dec 31 |
 | Work Right NW | [Physical Therapist](https://carejobs.now/jobs/work-right-nw/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $59 per hour | Dec 30 |
@@ -29,9 +28,7 @@ description: "27 open therapy jobs in Reno, Nevada, with the pay each posting st
 | Concentra | [Physical Therapist PRN](https://carejobs.now/jobs/concentra/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | EmpowerMe Wellness | [Licensed Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/empowerme-wellness/licensed-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
 | PAM Health | [Physical Therapist (PT) - PRN / Reno LTACH](https://carejobs.now/jobs/pam-health/physical-therapist-pt-prn-reno-ltach?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
-| BrightSpring Health Services | [Physical Therapist / PT](https://carejobs.now/jobs/brightspring-health-services/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) PT / Reno LTACH](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-pt-reno-ltach?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
-| Prime Healthcare | [Physical Therapist](https://carejobs.now/jobs/prime-healthcare/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Reliant Rehabilitation | [Occupational Therapist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Cross Country Healthcare | [Travel Physical Therapy Assistant - Physical Therapist SNF - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapy-assistant-physical-therapist-snf-reno-nv?utm_source=github&utm_medium=therapy-jobs-list) | $1394/wk | Dec 14 |
 | BrightSpring Health Services | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/brightspring-health-services/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 9 |

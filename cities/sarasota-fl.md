@@ -5,9 +5,9 @@ description: "25 open therapy jobs in Sarasota, Florida, with the pay each posti
 
 # Physical Therapist, OT and SLP Jobs in Sarasota, FL (2027)
 
-**25 open therapy jobs in Sarasota, FL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Florida: [physical therapists](https://carejobs.now/occupations/physical-therapist/florida?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/florida?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/florida?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/florida?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/florida?utm_source=github&utm_medium=therapy-jobs-list).
+**25 open therapy jobs in Sarasota, FL, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Florida: [physical therapists](https://carejobs.now/occupations/physical-therapist/florida?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/florida?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/florida?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/florida?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/florida?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Florida](../states/florida.md) · [All therapy jobs](../README.md)
 
@@ -24,7 +24,8 @@ description: "25 open therapy jobs in Sarasota, Florida, with the pay each posti
 | UnitedHealth Group | [Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/unitedhealth-group/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 7 |
 | CORA Physical Therapy | [Physical Therapist Assistant - Sarasota, FL](https://carejobs.now/jobs/cora-physical-therapy/physical-therapist-assistant-sarasota-fl?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
 | Sevita | [Rehabilitation Speech Pathologist](https://carejobs.now/jobs/sevita/rehabilitation-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 18 |
-| Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |
+| All Medical Personnel | [Therapy - Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist Assistant - Sarasota, FL](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-assistant-sarasota-fl?utm_source=github&utm_medium=therapy-jobs-list) | $1341.74-$1499.59/wk | Jan 2 |
 | Convergence Medical Staffing | [Travel PTA - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-pta-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | $1,396-$2,067/wk | Jan 1 |
 | Health Advocates Network | [Physical Therapy Assistant](https://carejobs.now/jobs/health-advocates-network/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel PTA - Home Health](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-home-health?utm_source=github&utm_medium=therapy-jobs-list) | $1,610-$1,798/wk | Jan 1 |
@@ -34,7 +35,6 @@ description: "25 open therapy jobs in Sarasota, Florida, with the pay each posti
 | Harborview Health Center Sarasota | [Physical Therapist Assistant](https://carejobs.now/jobs/harborview-health-center-sarasota/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | UnitedHealth Group | [Speech Therapist (SLP) - PRN](https://carejobs.now/jobs/unitedhealth-group/speech-therapist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |
 | Aegis Therapies | [Occupational Therapy Assistant/ COTA - PRN](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |
-| Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Exalt Health Rehabilitation Hospital Sarasota | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | Exalt Health Rehabilitation Hospital Sarasota | [Certified Occupational Therapy Assistant (COTA) - PRN](https://carejobs.now/jobs/exalt-health-rehabilitation-hospital-sarasota/certified-occupational-therapy-assistant-cota-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | PAM Health | [Occupational Therapy Assistant (COTA/OTA) - PRN Days / Sarasota Specialty](https://carejobs.now/jobs/pam-health/occupational-therapy-assistant-cota-ota-prn-days-sarasota-specialty?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |

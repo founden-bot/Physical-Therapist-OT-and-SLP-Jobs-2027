@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in New Orleans, LA (2027)"
-description: "13 open therapy jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
+description: "11 open therapy jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in New Orleans, LA (2027)
 
-**13 open therapy jobs in New Orleans, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
+**11 open therapy jobs in New Orleans, LA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Louisiana: [physical therapists](https://carejobs.now/occupations/physical-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/louisiana?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/louisiana?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [All therapy jobs](../README.md)
 
@@ -15,9 +15,7 @@ description: "13 open therapy jobs in New Orleans, Louisiana, with the pay each 
 |---|---|---|---|
 | Amare Medical Network | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/amare-medical-network/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | $46.35-$72.15/hr | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | $49.55-$80.65/hr | Dec 30 |
-| LCMC Health | [Physical Therapist Inpatient Rehab FT](https://carejobs.now/jobs/lcmc-health/physical-therapist-inpatient-rehab-ft?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | LCMC Health | [Certified Occupational Therapy Assistant - PRN Float](https://carejobs.now/jobs/lcmc-health/certified-occupational-therapy-assistant-prn-float?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 24 |
-| Ochsner Health | [Physical Therapist (Outpatient) - Full-Time - Ochsner Therapy & Wellness - ONI -](https://carejobs.now/jobs/ochsner-health/physical-therapist-outpatient-full-time-ochsner-therapy-wellness-oni?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 23 |
 | LCMC Health | [Occupational Therapist Lead](https://carejobs.now/jobs/lcmc-health/occupational-therapist-lead?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | LCMC Health | [Speech Pathologist - Inpatient Rehab FT](https://carejobs.now/jobs/lcmc-health/speech-pathologist-inpatient-rehab-ft?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 14 |
 | Ochsner Health | [Occupational Therapist - CHT (Outpatient) - Ochsner Therapy & Wellness - Baptist](https://carejobs.now/jobs/ochsner-health/occupational-therapist-cht-outpatient-ochsner-therapy-wellness-baptist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 16 |

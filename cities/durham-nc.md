@@ -5,9 +5,9 @@ description: "9 open therapy jobs in Durham, North Carolina, with the pay each p
 
 # Physical Therapist, OT and SLP Jobs in Durham, NC (2027)
 
-**9 open therapy jobs in Durham, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Durham, NC, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in North Carolina: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-carolina?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in North Carolina](../states/north-carolina.md) · [All therapy jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "9 open therapy jobs in Durham, North Carolina, with the pay each p
 |---|---|---|---|
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist Assistant Home Health](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
-| Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
+| Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | Advantis Medical | [Travel Occupational Therapy Assistant - Durham, NC](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapy-assistant-durham-nc?utm_source=github&utm_medium=therapy-jobs-list) | $1501/wk | Dec 30 |
 | Clear Choice Resources | [Travel Therapy - COTA](https://carejobs.now/jobs/clear-choice-resources/travel-therapy-cota?utm_source=github&utm_medium=therapy-jobs-list) | $822-$1,693/wk | Dec 30 |
 | Aegis Therapies | [Occupational Therapist / OT](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 29 |

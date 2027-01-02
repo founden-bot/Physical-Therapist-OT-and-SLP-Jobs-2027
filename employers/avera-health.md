@@ -5,9 +5,9 @@ description: "Open therapy jobs at Avera Health, with the pay each posting state
 
 # Avera Health: therapy jobs (2027)
 
-**14 open therapy jobs at Avera Health on this list. Updated Jan 1, 2027.** [Avera Health on CareJobs.Now](https://carejobs.now/employers/avera-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**12 open therapy jobs at Avera Health on this list. Updated Jan 2, 2027.** [Avera Health on CareJobs.Now](https://carejobs.now/employers/avera-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -16,8 +16,6 @@ description: "Open therapy jobs at Avera Health, with the pay each posting state
 | [Speech Pathologist (SLP) / Nursing Home](https://carejobs.now/jobs/avera-health/speech-pathologist-slp-nursing-home?utm_source=github&utm_medium=therapy-jobs-list) | Yankton, SD | $32.25 - $48.50/hour | Aug 20 |
 | [Physical Therapist / PRN / Long Term Care](https://carejobs.now/jobs/avera-health/physical-therapist-prn-long-term-care?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Yankton, SD | $37.50 - $56.50/hour | Dec 31 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/avera-health/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Eureka and Aberdeen, SD | $24-$38.25/hr | Dec 14 |
-| [Physical Therapist (PT)](https://carejobs.now/jobs/avera-health/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell, Sioux Falls and 3 more, SD | $35.50-$59.75/hr | Dec 8 |
-| [Outpatient Physical Therapist](https://carejobs.now/jobs/avera-health/outpatient-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Brookings, SD | $36.00 - $54.00/hour | Dec 7 |
 | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/avera-health/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Mitchell and Parkston, SD | $25.75 - $38.25/hour | Nov 25 |
 | [Occupational Therapist (OT)](https://carejobs.now/jobs/avera-health/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Yankton, Mitchell and 1 more, SD | $35.83-$55.54/hr | Oct 7 |
 | [Occupational Therapist (OT) / Acute](https://carejobs.now/jobs/avera-health/occupational-therapist-ot-acute?utm_source=github&utm_medium=therapy-jobs-list) | Sioux Falls, SD | $36.00 - $54.00/hour | Oct 7 |

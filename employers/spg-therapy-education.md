@@ -5,9 +5,9 @@ description: "Open therapy jobs at SPG Therapy & Education, with the pay each po
 
 # SPG Therapy & Education: therapy jobs (2027)
 
-**5 open therapy jobs at SPG Therapy & Education on this list. Updated Jan 1, 2027.** [SPG Therapy & Education on CareJobs.Now](https://carejobs.now/employers/spg-therapy-education?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at SPG Therapy & Education on this list. Updated Jan 2, 2027.** [SPG Therapy & Education on CareJobs.Now](https://carejobs.now/employers/spg-therapy-education?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 

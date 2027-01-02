@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Ardmore, OK (2027)"
-description: "11 open therapy jobs in Ardmore, Oklahoma, with the pay each posting states. Updated every day."
+description: "12 open therapy jobs in Ardmore, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Ardmore, OK (2027)
 
-**11 open therapy jobs in Ardmore, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
+**12 open therapy jobs in Ardmore, OK, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [physical therapists](https://carejobs.now/occupations/physical-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/oklahoma?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All therapy jobs](../README.md)
 
@@ -23,4 +23,5 @@ description: "11 open therapy jobs in Ardmore, Oklahoma, with the pay each posti
 | Mercy | [Speech Therapist (PRN) Ardmore](https://carejobs.now/jobs/mercy/speech-therapist-prn-ardmore?utm_source=github&utm_medium=therapy-jobs-list) |  | Aug 4 |
 | Mercy | [Physical Therapist (Outpatient Therapy - Ardmore, OK) $20K SIGN ON BONUS!!](https://carejobs.now/jobs/mercy/physical-therapist-outpatient-therapy-ardmore-ok-20k-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) |  | Jul 24 |
 | Mercy | [Cert Occupational Therapy Assistant (PRN) Ardmore, OK](https://carejobs.now/jobs/mercy/cert-occupational-therapy-assistant-prn-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) |  | Jul 7 |
-| Ventura MedStaff | [Travel Occupational Therapist (OT) - Ardmore, OK](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-ardmore-ok?utm_source=github&utm_medium=therapy-jobs-list) | $2121/wk | Dec 26 |
+| All Medical Personnel | [Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 2 |
+| Supplemental Health Care | [Physical Therapist – Acute Care Setting](https://carejobs.now/jobs/supplemental-health-care/physical-therapist-acute-care-setting?utm_source=github&utm_medium=therapy-jobs-list) | $1,434-$2,706/wk | Jan 1 |

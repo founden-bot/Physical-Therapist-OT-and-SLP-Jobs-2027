@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Madison, WI (2027)"
-description: "9 open therapy jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
+description: "6 open therapy jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Madison, WI (2027)
 
-**9 open therapy jobs in Madison, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Wisconsin: [physical therapists](https://carejobs.now/occupations/physical-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
+**6 open therapy jobs in Madison, WI, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Wisconsin: [physical therapists](https://carejobs.now/occupations/physical-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/wisconsin?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/wisconsin?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Wisconsin](../states/wisconsin.md) · [All therapy jobs](../README.md)
 
@@ -17,8 +17,5 @@ description: "9 open therapy jobs in Madison, Wisconsin, with the pay each posti
 | UW Health | [Per Diem Occupational Therapist-Acute Care](https://carejobs.now/jobs/uw-health/per-diem-occupational-therapist-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | $51.13-$52.26/hr | Dec 30 |
 | SSM Health | [Speech Language Pathologist - Acute](https://carejobs.now/jobs/ssm-health/speech-language-pathologist-acute?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 21 |
 | Select Medical | [Physical Therapist Assistant](https://carejobs.now/jobs/select-medical/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
-| EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) Part-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
 | Select Medical | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/select-medical/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 12 |
-| Select Medical | [Speech Language Pathologist - SLP PRN-](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 12 |
-| SSM Health | [Speech Language Pathologist](https://carejobs.now/jobs/ssm-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | Bedrock Healthcare | [Occupational Therapist Assistant](https://carejobs.now/jobs/bedrock-healthcare/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |

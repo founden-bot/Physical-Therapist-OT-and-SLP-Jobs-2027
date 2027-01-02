@@ -1,0 +1,20 @@
+---
+title: "Physical Therapist, OT and SLP Jobs in Hartford, CT (2027)"
+description: "5 open therapy jobs in Hartford, Connecticut, with the pay each posting states. Updated every day."
+---
+
+# Physical Therapist, OT and SLP Jobs in Hartford, CT (2027)
+
+**5 open therapy jobs in Hartford, CT, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Connecticut: [physical therapists](https://carejobs.now/occupations/physical-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/connecticut?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/connecticut?utm_source=github&utm_medium=therapy-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
+
+[This list in Connecticut](../states/connecticut.md) · [All therapy jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist - Hartford, CT](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-hartford-ct?utm_source=github&utm_medium=therapy-jobs-list) | $1867.96-$2087.72/wk | Jan 2 |
+| Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| Sevita | [Pediatric Speech Pathologist](https://carejobs.now/jobs/sevita/pediatric-speech-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 16 |
+| Trinity Health | [Speech Language Pathologist Per Diem](https://carejobs.now/jobs/trinity-health/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 15 |
+| Connecticut Children's | [Occupational Therapist-Per Diem](https://carejobs.now/jobs/connecticut-childrens/occupational-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 9 |

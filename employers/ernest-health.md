@@ -5,9 +5,9 @@ description: "Open therapy jobs at Ernest Health, with the pay each posting stat
 
 # Ernest Health: therapy jobs (2027)
 
-**22 open therapy jobs at Ernest Health on this list. Updated Jan 1, 2027.** [Ernest Health on CareJobs.Now](https://carejobs.now/employers/ernest-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**21 open therapy jobs at Ernest Health on this list. Updated Jan 2, 2027.** [Ernest Health on CareJobs.Now](https://carejobs.now/employers/ernest-health?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -26,7 +26,6 @@ description: "Open therapy jobs at Ernest Health, with the pay each posting stat
 | [Speech Language Pathologist - Student Loan Assistance Program](https://carejobs.now/jobs/ernest-health/speech-language-pathologist-student-loan-assistance-program?utm_source=github&utm_medium=therapy-jobs-list) | Post Falls, ID | $43.00 - $51.39/Hr | Dec 16 |
 | [COTA](https://carejobs.now/jobs/ernest-health/cota?utm_source=github&utm_medium=therapy-jobs-list) | Flagstaff and Phoenix, AZ |  | Dec 15 |
 | [Speech Language Pathologist](https://carejobs.now/jobs/ernest-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 15 |
-| [Speech Language Pathologist - Per Diem (Weekends)](https://carejobs.now/jobs/ernest-health/speech-language-pathologist-per-diem-weekends?utm_source=github&utm_medium=therapy-jobs-list) | Spartanburg, SC |  | Dec 15 |
 | [Speech Language Pathologist Outpatient](https://carejobs.now/jobs/ernest-health/speech-language-pathologist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Las Cruces, NM |  | Dec 15 |
 | [COTA - Per Diem](https://carejobs.now/jobs/ernest-health/cota-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Peoria, AZ |  | Dec 14 |
 | [COTA - Student Loan Assistance](https://carejobs.now/jobs/ernest-health/cota-student-loan-assistance?utm_source=github&utm_medium=therapy-jobs-list) | Lafayette, IN |  | Dec 14 |

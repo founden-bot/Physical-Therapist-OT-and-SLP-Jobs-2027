@@ -5,18 +5,16 @@ description: "Open therapy jobs at Symbria, with the pay each posting states. Up
 
 # Symbria: therapy jobs (2027)
 
-**11 open therapy jobs at Symbria on this list. Updated Jan 1, 2027.** [Symbria on CareJobs.Now](https://carejobs.now/employers/symbria?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**9 open therapy jobs at Symbria on this list. Updated Jan 2, 2027.** [Symbria on CareJobs.Now](https://carejobs.now/employers/symbria?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Physical Therapy Assistant - PTA - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Central Falls and Warwick, RI |  | Dec 16 |
-| [Speech Language Pathologist - PRN](https://carejobs.now/jobs/symbria/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Elgin, Oak Brook and 1 more, IL |  | Dec 15 |
 | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/symbria/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Washington, PA |  | Dec 10 |
-| [Physical Therapy Assistant - PRN](https://carejobs.now/jobs/symbria/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City, IA |  | Dec 5 |
 | [⭐️ Occupational Therapy Assistant - COTA - Full Time - Full Time (Jumpstart Jackpot $) ⭐️](https://carejobs.now/jobs/symbria/occupational-therapy-assistant-cota-full-time-full-time-jumpstart-jackpot?utm_source=github&utm_medium=therapy-jobs-list) | Belleville and Harleysville, PA |  | Dec 5 |
 | [Occupational Therapist - OT - PRN](https://carejobs.now/jobs/symbria/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Avon, CT |  | Dec 4 |
 | [Team Lead Certified Occupational Therapy Assistant - Full-time - Janesville Wisconsin](https://carejobs.now/jobs/symbria/team-lead-certified-occupational-therapy-assistant-full-time-janesville-wisconsin?utm_source=github&utm_medium=therapy-jobs-list) | Janesville, WI |  | Nov 26 |

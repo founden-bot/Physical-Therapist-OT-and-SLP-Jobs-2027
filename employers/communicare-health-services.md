@@ -5,9 +5,9 @@ description: "Open therapy jobs at CommuniCare Health Services, with the pay eac
 
 # CommuniCare Health Services: therapy jobs (2027)
 
-**14 open therapy jobs at CommuniCare Health Services on this list. Updated Jan 1, 2027.** [CommuniCare Health Services on CareJobs.Now](https://carejobs.now/employers/communicare-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**13 open therapy jobs at CommuniCare Health Services on this list. Updated Jan 2, 2027.** [CommuniCare Health Services on CareJobs.Now](https://carejobs.now/employers/communicare-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open therapy jobs at CommuniCare Health Services, with the pay eac
 | [Full Time Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/communicare-health-services/full-time-certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Connersville and Greenfield, IN |  | Dec 29 |
 | [Multi-Site Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/multi-site-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Massillon and Canton, OH |  | Dec 21 |
 | [PRN Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/communicare-health-services/prn-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Greenwood, Indianapolis and 6 more, IN |  | Dec 19 |
-| [Full Time Physical Therapist (PT)](https://carejobs.now/jobs/communicare-health-services/full-time-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Wellsburg, WV |  | Dec 18 |
 | [Full Time Physical Therapy Assistant (PTA)](https://carejobs.now/jobs/communicare-health-services/full-time-physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Clarksville and Greenfield, IN |  | Dec 18 |
 | [Full Time Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/full-time-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Greenwood, Sellersburg and 2 more, IN |  | Dec 18 |
 | [Part Time Speech Language Pathologist (SLP)](https://carejobs.now/jobs/communicare-health-services/part-time-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Connersville and Elkhart, IN |  | Dec 18 |

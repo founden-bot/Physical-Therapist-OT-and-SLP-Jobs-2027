@@ -5,9 +5,9 @@ description: "Open therapy jobs at HealthPartners, with the pay each posting sta
 
 # HealthPartners: therapy jobs (2027)
 
-**6 open therapy jobs at HealthPartners on this list. Updated Jan 1, 2027.** [HealthPartners on CareJobs.Now](https://carejobs.now/employers/healthpartners?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at HealthPartners on this list. Updated Jan 2, 2027.** [HealthPartners on CareJobs.Now](https://carejobs.now/employers/healthpartners?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "Open therapy jobs at HealthPartners, with the pay each posting sta
 |---|---|---|---|
 | [Occupational Therapist - Homecare](https://carejobs.now/jobs/healthpartners/occupational-therapist-homecare?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $38.4-$57.6/hr | Dec 29 |
 | [Occupational Therapist/Occupational Therapy Assistant](https://carejobs.now/jobs/healthpartners/occupational-therapist-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | St. Paul, MN | $35.3-$52.94/hr | Dec 15 |
-| [Speech and Language Pathologist, Acute inpatient (casual position)](https://carejobs.now/jobs/healthpartners/speech-and-language-pathologist-acute-inpatient-casual-position?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $36.37-$54.55/hr | Dec 14 |
 | [Physical Therapist Assistant - Neck and Back specialty (casual position)](https://carejobs.now/jobs/healthpartners/physical-therapist-assistant-neck-and-back-specialty-casual-position?utm_source=github&utm_medium=therapy-jobs-list) | Woodbury and Roseville, MN | $27.05-$40.57/hr | Nov 20 |
 | [Physical Therapist Assistant, Per Diem](https://carejobs.now/jobs/healthpartners/physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Amery and Luck, WI | $33-$36/hr | Nov 16 |
 | [Physical Therapist Assistant - General Orthopedics](https://carejobs.now/jobs/healthpartners/physical-therapist-assistant-general-orthopedics?utm_source=github&utm_medium=therapy-jobs-list) | Woodbury, MN | $27.05-$40.57/hr | Nov 11 |

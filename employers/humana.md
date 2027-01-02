@@ -5,15 +5,15 @@ description: "Open therapy jobs at Humana, with the pay each posting states. Upd
 
 # Humana: therapy jobs (2027)
 
-**27 open therapy jobs at Humana on this list. Updated Jan 1, 2027.** [Humana on CareJobs.Now](https://carejobs.now/employers/humana?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**25 open therapy jobs at Humana on this list. Updated Jan 2, 2027.** [Humana on CareJobs.Now](https://carejobs.now/employers/humana?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Phoenix, Tucson and 1 more, AZ | $57,600-$166,400/yr | Dec 31 |
+| [Home Health Physical Therapist](https://carejobs.now/jobs/humana/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, Forrest City and 1 more, AR | $57,600-$166,400/yr | Dec 31 |
 | [Home Health Physical Therapist Assistant](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, AL | $57,600-$105,000/yr | Dec 31 |
 | [Home Health Physical Therapist Assistant, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Cullman, AL | $57,600-$96,300/yr | Dec 31 |
 | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Florence and Cullman, AL | $83,700-$153,600/yr | Dec 31 |
@@ -22,21 +22,19 @@ description: "Open therapy jobs at Humana, with the pay each posting states. Upd
 | [Home Health Occupational Therapist Assistant](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Huntsville, Fort Payne and 2 more, AL | $53,100-$105,000/yr | Dec 29 |
 | [Home Health Occupational Therapist Assistant-Per Diem](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Boynton, FL | $53,100-$96,300/yr | Dec 29 |
 | [Occupational Therapist Home Health](https://carejobs.now/jobs/humana/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Fort Payne, AL | $76,900-$141,000/yr | Dec 29 |
-| [Occupational Therapist Home Health-Per Diem](https://carejobs.now/jobs/humana/occupational-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $76,900-$141,000/yr | Dec 29 |
+| [Occupational Therapist Home Health-Per Diem](https://carejobs.now/jobs/humana/occupational-therapist-home-health-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Peachtree City and Griffin, GA | $76,900-$141,000/yr | Dec 29 |
 | [Home Health Speech Therapist](https://carejobs.now/jobs/humana/home-health-speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hauppauge, NY | $85,400-$141,000/yr | Dec 28 |
-| [Copy of Home Health Physical Therapist](https://carejobs.now/jobs/humana/copy-of-home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Princeton, WV | $83,700 - $115,200 per year | Dec 21 |
 | [Home Health Physical Therapist Assistant PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rome, GA | $64,000-$105,000/yr | Dec 21 |
 | [Occupational Therapist Assistant PRN](https://carejobs.now/jobs/humana/occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Anderson, SC | $53,100-$87,500/yr | Dec 21 |
-| [Occupational Therapist Home Health PRN](https://carejobs.now/jobs/humana/occupational-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Prescott, AZ | $85,400-$158,600/yr | Dec 21 |
+| [Occupational Therapist Home Health PRN](https://carejobs.now/jobs/humana/occupational-therapist-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Brunswick, GA | $85,400-$158,600/yr | Dec 21 |
 | [Speech Language Pathologist](https://carejobs.now/jobs/humana/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Waldron, AR | $76,900-$152,800/yr | Dec 21 |
 | [Speech Language Pathologist PRN](https://carejobs.now/jobs/humana/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Rocky Hill, CT | $85,400-$129,300/yr | Dec 21 |
 | [Occupational Therapist Assistant, Home Health](https://carejobs.now/jobs/humana/occupational-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Towson, MD | $64,000-$96,300/yr | Dec 16 |
 | [Speech Therapist, Home Health](https://carejobs.now/jobs/humana/speech-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Natchitoches, LA | $85,400-$141,000/yr | Dec 15 |
-| [Home Health Speech Language Pathologist-PRN](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lincoln, NE | $76,900-$129,300/yr | Dec 10 |
 | [Home Health Speech Language Pathologist](https://carejobs.now/jobs/humana/home-health-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Cullman and Phenix City, AL | $59,300-$141,000/yr | Dec 9 |
 | [Speech Language Pathologist, Per Diem](https://carejobs.now/jobs/humana/speech-language-pathologist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Iowa City, IA | $85,400-$129,300/yr | Nov 25 |
 | [Occupational Therapist Assistant](https://carejobs.now/jobs/humana/occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Griffin, GA | $64,000-$117,500/yr | Nov 20 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/humana/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hamden, CT | $64,200-$96,300/yr | Nov 16 |
 | [Home Health Occupational Therapist Assistant-PRN](https://carejobs.now/jobs/humana/home-health-occupational-therapist-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR | $57,600-$105,000/yr | Nov 5 |
 | [Home Health Occupational Therapist - PRN](https://carejobs.now/jobs/humana/home-health-occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $85,400 - $117,500 per year | Nov 4 |
-| [Home Health Speech Therapist – PRN](https://carejobs.now/jobs/humana/home-health-speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $59,300-$129,300/yr | Nov 2 |
+| [Home Health Speech Therapist – PRN](https://carejobs.now/jobs/humana/home-health-speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Morton, MS | $59,300-$129,300/yr | Nov 2 |

@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Grand Forks, ND (2027)"
-description: "13 open therapy jobs in Grand Forks, North Dakota, with the pay each posting states. Updated every day."
+description: "12 open therapy jobs in Grand Forks, North Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Grand Forks, ND (2027)
 
-**13 open therapy jobs in Grand Forks, ND, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
+**12 open therapy jobs in Grand Forks, ND, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in North Dakota: [physical therapists](https://carejobs.now/occupations/physical-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/north-dakota?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in North Dakota](../states/north-dakota.md) · [All therapy jobs](../README.md)
 
@@ -19,7 +19,6 @@ description: "13 open therapy jobs in Grand Forks, North Dakota, with the pay ea
 | Altru Health System | [Physical Therapist](https://carejobs.now/jobs/altru-health-system/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Encompass Health | [Occupational Therapy Assistant](https://carejobs.now/jobs/encompass-health/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | CompHealth | [ND Facility Is Seeking a Traveling Occupational Therapist - Grand Forks, ND](https://carejobs.now/jobs/comphealth/nd-facility-is-seeking-a-traveling-occupational-therapist-grand-forks-nd?utm_source=github&utm_medium=therapy-jobs-list) | $2279-$2457/wk | Dec 18 |
-| Altru Health System | [Pediatric & Pelvic Floor Outpatient Physical Therapist](https://carejobs.now/jobs/altru-health-system/pediatric-pelvic-floor-outpatient-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $37.26 - $55.89/hour | Dec 17 |
 | Altru Health System | [Pediatric Speech Language Pathologist](https://carejobs.now/jobs/altru-health-system/pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | $35.49 - $53.23/hour | Dec 17 |
 | Sevita | [Pediatric Occupational Therapist](https://carejobs.now/jobs/sevita/pediatric-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 10 |
 | Altru Health System | [Physical Therapist Assistant RTS (ND/MN)](https://carejobs.now/jobs/altru-health-system/physical-therapist-assistant-rts-nd-mn?utm_source=github&utm_medium=therapy-jobs-list) | $25.22 - $37.83/hour | Nov 30 |

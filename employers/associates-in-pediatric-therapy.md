@@ -5,9 +5,9 @@ description: "Open therapy jobs at Associates in Pediatric Therapy, with the pay
 
 # Associates in Pediatric Therapy: therapy jobs (2027)
 
-**9 open therapy jobs at Associates in Pediatric Therapy on this list. Updated Jan 1, 2027.** [Associates in Pediatric Therapy on CareJobs.Now](https://carejobs.now/employers/associates-in-pediatric-therapy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**9 open therapy jobs at Associates in Pediatric Therapy on this list. Updated Jan 2, 2027.** [Associates in Pediatric Therapy on CareJobs.Now](https://carejobs.now/employers/associates-in-pediatric-therapy?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 

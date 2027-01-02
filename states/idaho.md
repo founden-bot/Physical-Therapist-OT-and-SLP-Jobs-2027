@@ -1,38 +1,41 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Idaho (2027)"
-description: "174 open therapy jobs in Idaho, at Enhabit Home Health & Hospice, CompHealth, Vibra Healthcare and others, with the pay each posting states. Updated every day."
+description: "191 open therapy jobs in Idaho, at Enhabit Home Health & Hospice, CompHealth, Vibra Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Idaho (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (36), [Pocatello](../cities/pocatello-id.md) (18), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (15), [Lewiston](../cities/lewiston-id.md) (12), [Twin Falls](../cities/twin-falls-id.md) (11), [Post Falls](../cities/post-falls-id.md) (8), [Nampa](../cities/nampa-id.md) (7), [Meridian](../cities/meridian-id.md) (6), [Burley](../cities/burley-id.md) (5), [Caldwell](../cities/caldwell-id.md) (5)
+By city: [Boise](../cities/boise-id.md) (43), [Pocatello](../cities/pocatello-id.md) (18), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (14), [Lewiston](../cities/lewiston-id.md) (13), [Twin Falls](../cities/twin-falls-id.md) (10), [Post Falls](../cities/post-falls-id.md) (8), [Nampa](../cities/nampa-id.md) (7), [Caldwell](../cities/caldwell-id.md) (5), [Meridian](../cities/meridian-id.md) (5), [Moscow](../cities/moscow-id.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist assistants](#physical-therapist-assistants) (25), [Occupational therapists](#occupational-therapists) (31), [Occupational therapy assistants](#occupational-therapy-assistants) (13), [Speech-language pathologists](#speech-language-pathologists) (47)
+Jump to: [Physical therapists](#physical-therapists) (62), [Physical therapist assistants](#physical-therapist-assistants) (27), [Occupational therapists](#occupational-therapists) (31), [Occupational therapy assistants](#occupational-therapy-assistants) (13), [Speech-language pathologists](#speech-language-pathologists) (58)
 
 ## Physical therapists
 
-**58 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $50.51 and $58.56, with $52.28 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**62 open in Idaho. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $51.03 and $58.62, with $52.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Physical Therapist (Idaho Home Health)](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-idaho-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID | $41.64 - $62.46 hourly | Nov 16 |
-| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 30 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist - Lewiston, ID](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-lewiston-id?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID | $1822.4-$2036.8/wk | Jan 2 |
+| Supplemental Health Care | [Home Health Physical Therapist](https://carejobs.now/jobs/supplemental-health-care/home-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $1,624-$2,915/wk | Jan 1 |
 | ScionHealth | [Physical Therapist (PT) Neurological Conditions Outpatient Full-Time](https://carejobs.now/jobs/scionhealth/physical-therapist-pt-neurological-conditions-outpatient-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID |  | Jan 1 |
 | Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Post Falls, ID |  | Dec 31 |
 | Therapeutic Associates Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/therapeutic-associates-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 31 |
 | Humana | [Home Health Physical Therapist PRN](https://carejobs.now/jobs/humana/home-health-physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $83,700-$153,600/yr | Dec 31 |
 | PACS Group | [Physical Therapist - PRN](https://carejobs.now/jobs/pacs-group/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Nampa, ID |  | Dec 31 |
 | AHS Staffing | [Physical Therapist - Outpatient](https://carejobs.now/jobs/ahs-staffing/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Moscow, ID |  | Dec 30 |
+| Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 30 |
 | Concentric Healthcare Solutions | [SH 438 SH ST. JOSEPH REG MED CTR - Travel: Physical Therapist (PT) Days](https://carejobs.now/jobs/concentric-healthcare-solutions/sh-438-sh-st-joseph-reg-med-ctr-travel-physical-therapist-pt-days?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID |  | Dec 30 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Grangeville, ID | $49.55-$80.65/hr | Dec 30 |
 | Eden Health | [Home Health Physical Therapist (PT)](https://carejobs.now/jobs/eden-health/home-health-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Ponderay, ID |  | Dec 24 |
 | Ascend Health Utah | [Physical Therapist (PT) - Preston, ID](https://carejobs.now/jobs/ascend-health-utah/physical-therapist-pt-preston-id?utm_source=github&utm_medium=therapy-jobs-list) | Preston, ID |  | Dec 22 |
+| Care Options for Kids | [School-Based Physical Therapist](https://carejobs.now/jobs/care-options-for-kids/school-based-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lakewood, ID | $44-$70/hr | Dec 22 |
 | Reliant Rehabilitation | [Physical Therapist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, Boise and 1 more, ID |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Physical Therapist (PT) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/physical-therapist-pt-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Boise, Twin Falls and 3 more, ID |  | Dec 17 |
@@ -58,13 +61,10 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Nurse Next Door (Coeur d'Alene, ID) | [Physical Therapist Home Health](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/physical-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Bonners Ferry, St. Maries and 1 more, ID |  | Nov 11 |
 | Trinity Health | [PRN Inpatient Physical Therapist - Ontario](https://carejobs.now/jobs/trinity-health/prn-inpatient-physical-therapist-ontario?utm_source=github&utm_medium=therapy-jobs-list) | Fruitland, ID |  | Nov 4 |
 | Vibra Healthcare | [PT Physical Therapist Traveler](https://carejobs.now/jobs/vibra-healthcare/pt-physical-therapist-traveler?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Nov 3 |
-| Horizon Home Health and Hospice | [PRN Physical Therapist (PT) / Horizon Home Health and Hospice / Idaho City](https://carejobs.now/jobs/horizon-home-health-and-hospice/prn-physical-therapist-pt-horizon-home-health-and-hospice-idaho-city?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID |  | Oct 30 |
-| Horizon Home Health and Hospice | [Full-Time - Physical Therapist (PT) / Twin Falls / Burley ID](https://carejobs.now/jobs/horizon-home-health-and-hospice/full-time-physical-therapist-pt-twin-falls-burley-id?utm_source=github&utm_medium=therapy-jobs-list) | Twin Falls, ID |  | Oct 29 |
-| Elite Home Health and Hospice | [Physical Therapist / Full Time / Elite Home Health & Hospice (LCV)](https://carejobs.now/jobs/elite-home-health-and-hospice/physical-therapist-full-time-elite-home-health-hospice-lcv?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID | $105,000 - $135,000/year | Oct 27 |
 
 ## Physical therapist assistants
 
-**25 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.38 and $38.50, with $38.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**27 open in Idaho. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $36.38 and $38.50, with $38.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/physical-therapist-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -80,6 +80,8 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Vibra Healthcare | [Physical Therapy Assistant PTA PRN](https://carejobs.now/jobs/vibra-healthcare/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Nov 30 |
 | Horizon Home Health and Hospice | [Physical Therapist Assistant / Horizon Home Health and Hospice / Mountain Home, ID](https://carejobs.now/jobs/horizon-home-health-and-hospice/physical-therapist-assistant-horizon-home-health-and-hospice-mountain-home-id?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, ID | $38 - 42 Hourly | Nov 23 |
 | Kootenai Health | [Physical Therapy Assistant- Acute Care](https://carejobs.now/jobs/kootenai-health/physical-therapy-assistant-acute-care?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID |  | Nov 20 |
+| CompHealth | [Physical Therapy Assistant Is Needed for Traveling Help - Moscow, ID](https://carejobs.now/jobs/comphealth/physical-therapy-assistant-is-needed-for-traveling-help-moscow-id?utm_source=github&utm_medium=therapy-jobs-list) | Moscow, ID | $1516-$1636/wk | Nov 17 |
+| CompHealth | [ID Facility Is Searching for a Traveling Physical Therapy Assistant - Lewiston, ID](https://carejobs.now/jobs/comphealth/id-facility-is-searching-for-a-traveling-physical-therapy-assistant-lewiston-id?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID | $1516-$1636/wk | Nov 16 |
 | Nurse Next Door (Coeur d'Alene, ID) | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $40/visit | Nov 11 |
 | Nurse Next Door (Coeur d'Alene, ID) | [PTA](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/pta?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $35-$40/hr | Nov 11 |
 | CompHealth | [Traveling Job Opportunity in ID for Physical Therapy Assistant - Mountain Home, ID](https://carejobs.now/jobs/comphealth/traveling-job-opportunity-in-id-for-physical-therapy-assistant-mountain-home-id?utm_source=github&utm_medium=therapy-jobs-list) | Mountain Home, ID | $1516-$1700/wk | Oct 29 |
@@ -96,14 +98,15 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 
 ## Occupational therapists
 
-**31 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $53.18 and $71.25, with $62.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**31 open in Idaho. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $53.18 and $71.25, with $62.66 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist (North Idaho Home Health)](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-north-idaho-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sandpoint, ID | $34.47 - $76.15 hourly | Dec 10 |
+| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bonners Ferry, ID | $1,560-$3,521/wk | Jan 2 |
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, Sandpoint and 1 more, ID |  | Dec 31 |
-| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bonners Ferry, ID | $1,560-$3,521/wk | Dec 30 |
 | Ascend Health Idaho | [Occupational Therapist (OT) - Pocatello, ID](https://carejobs.now/jobs/ascend-health-idaho/occupational-therapist-ot-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 29 |
+| GLC Group (GLC On-The-Go) | [Occupational Therapist - Rehabilitation - Bonners Ferry, ID](https://carejobs.now/jobs/glc-on-the-go/occupational-therapist-rehabilitation-bonners-ferry-id?utm_source=github&utm_medium=therapy-jobs-list) | Bonners Ferry, ID |  | Dec 23 |
 | Ernest Health | [Occupational Therapist - Student Loan Assistance Program](https://carejobs.now/jobs/ernest-health/occupational-therapist-student-loan-assistance-program?utm_source=github&utm_medium=therapy-jobs-list) | Post Falls, ID |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Occupational Therapist (OT) - Home Health - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/occupational-therapist-ot-home-health-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Nampa, Boise and 1 more, ID |  | Dec 16 |
 | Reliant Rehabilitation | [Occupational Therapist Senior Living](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 15 |
@@ -111,7 +114,6 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Ketchum, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-ketchum-id?utm_source=github&utm_medium=therapy-jobs-list) | Ketchum, ID | $2923/wk | Dec 14 |
 | KidsCare Home Health | [Occupational Therapist](https://carejobs.now/jobs/kidscare-home-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Boise and Nampa, ID |  | Dec 8 |
 | KidsCare Home Health | [Lead Occupational Therapist](https://carejobs.now/jobs/kidscare-home-health/lead-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Caldwell, ID |  | Dec 5 |
-| GLC Group (GLC On-The-Go) | [Occupational Therapist - Rehabilitation - Bonners Ferry, ID](https://carejobs.now/jobs/glc-on-the-go/occupational-therapist-rehabilitation-bonners-ferry-id?utm_source=github&utm_medium=therapy-jobs-list) | Bonners Ferry, ID |  | Dec 3 |
 | Ventura MedStaff | [Travel Occupational Therapist (OT) - Post Falls, ID](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-post-falls-id?utm_source=github&utm_medium=therapy-jobs-list) | Post Falls, ID | $2574/wk | Nov 27 |
 | Nurse Next Door (Coeur d'Alene, ID) | [Adult Occupational Therapist (OT) for Home Health](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/adult-occupational-therapist-ot-for-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $70/hr | Nov 11 |
 | Nurse Next Door (Coeur d'Alene, ID) | [Occupational Therapist (OT) in Home Health](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/occupational-therapist-ot-in-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Sandpoint, ID | $70-$80/hr | Nov 11 |
@@ -133,7 +135,7 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 
 ## Occupational therapy assistants
 
-**13 open in Idaho. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**13 open in Idaho. Updated Jan 2, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -153,26 +155,34 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 
 ## Speech-language pathologists
 
-**47 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.30 and $54.78, with $54.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
+**58 open in Idaho. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $49.30 and $54.78, with $54.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/idaho?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Jan 1 |
+| Prime Time Healthcare | [Allied Healthcare Speech Therapist - Twin Falls, ID](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-speech-therapist-twin-falls-id?utm_source=github&utm_medium=therapy-jobs-list) | Twin Falls, ID |  | Jan 2 |
+| Prime Time Healthcare | [Allied Healthcare Speech Therapist - Boise, ID](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-speech-therapist-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2050.2-$2291.4/wk | Jan 2 |
+| Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Jan 2 |
+| Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $1,707-$3,909/wk | Jan 2 |
+| Stability HealthCare | [Speech Language Pathologist - Travel Allied](https://carejobs.now/jobs/stability-healthcare/speech-language-pathologist-travel-allied?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello and Boise, ID | $1,367-$4,055/wk | Jan 1 |
 | Talent4Health | [Travel Speech Language Pathologist](https://carejobs.now/jobs/talent4health/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello and Boise, ID | $2,144-$3,116/wk | Jan 1 |
-| Converdia Health Staffing | [Travel Speech Language Pathologist](https://carejobs.now/jobs/converdia-health-staffing/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $1,707-$2,916/wk | Jan 1 |
 | THP Healthcare Staffing | [Travel Speech Therapy - Speech Language Pathologist (SLP)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-speech-therapy-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $1,870-$2,610/wk | Jan 1 |
+| TactStaff | [Therapist - Speech Language Pathologist](https://carejobs.now/jobs/tactstaff/therapist-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Jan 1 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Sandpoint, ID |  | Dec 31 |
-| ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 30 |
+| Wellspring One | [Travel Allied: Speech Language Pathologist - Boise, ID](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2594/wk | Dec 31 |
 | Trustaff | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/trustaff/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello and Boise, ID | $1,672-$4,056/wk | Dec 30 |
+| ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Dec 30 |
 | Malone Healthcare | [Speech Language Pathologist - Therapist - Boise, ID](https://carejobs.now/jobs/malone-healthcare/speech-language-pathologist-therapist-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2,199.51/week | Dec 30 |
 | Modern Healthcare Solutions | [Travel Allied - SLP](https://carejobs.now/jobs/modern-healthcare-solutions/travel-allied-slp?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $1,471-$2,952/wk | Dec 30 |
 | Eden Health | [Home Health Speech Therapist (SLP)](https://carejobs.now/jobs/eden-health/home-health-speech-therapist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
 | Ascend Health Idaho | [SLT - Speech Language Therapist - Pocatello, ID](https://carejobs.now/jobs/ascend-health-idaho/slt-speech-language-therapist-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID |  | Dec 29 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Pocatello, ID](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $2107/wk | Dec 24 |
 | Care Options for Kids | [School-Based Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/care-options-for-kids/school-based-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Idaho | $47-$60/hr | Dec 22 |
+| White Glove Placement | [Speech Therapist - Pocatello, ID](https://carejobs.now/jobs/white-glove-placement/speech-therapist-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $2364-$2440/wk | Dec 19 |
+| CompHealth | [A Facility in Idaho Seeks a Traveling Speech Language Pathologist - Boise, ID](https://carejobs.now/jobs/comphealth/a-facility-in-idaho-seeks-a-traveling-speech-language-pathologist-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2152-$2277/wk | Dec 18 |
 | TRS Healthcare | [Travel Speech Language Pathologist - Rehab Inpatient - Boise, ID](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-rehab-inpatient-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2315.1/wk | Dec 17 |
 | GHR Healthcare | [Travel SLP Inpatient - Pocatello, ID](https://carejobs.now/jobs/ghr-healthcare-llc/travel-slp-inpatient-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $1,910 - $2,050/week | Dec 17 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Pocatello, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $2245/wk | Dec 17 |
+| MedPro Healthcare Staffing | [Speech Language Pathologist - Boise, ID](https://carejobs.now/jobs/medpro-healthcare-staffing/speech-language-pathologist-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2210/wk | Dec 17 |
 | Ernest Health | [Speech Language Pathologist - Student Loan Assistance Program](https://carejobs.now/jobs/ernest-health/speech-language-pathologist-student-loan-assistance-program?utm_source=github&utm_medium=therapy-jobs-list) | Post Falls, ID | $43.00 - $51.39/Hr | Dec 16 |
 | EmpowerMe Wellness | [Licensed Speech-Language Pathologist (SLP) Part-Time or Full-Time](https://carejobs.now/jobs/empowerme-wellness/licensed-speech-language-pathologist-slp-part-time-or-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Meridian, ID |  | Dec 16 |
 | KidsCare Home Health | [Speech Language Pathologist](https://carejobs.now/jobs/kidscare-home-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Nampa, Rexburg and 1 more, ID |  | Dec 16 |
@@ -181,6 +191,7 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Boise, ID](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2365/wk | Dec 15 |
 | Cross Country Healthcare | [Travel Speech Language Pathologist Inpatient - Boise, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-speech-language-pathologist-inpatient-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2404/wk | Dec 14 |
 | Enhabit Home Health & Hospice | [Speech Language Pathologist (SLP) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/speech-language-pathologist-slp-home-health-prn?utm_source=github&utm_medium=therapy-jobs-list) | Twin Falls, Boise and 1 more, ID |  | Dec 14 |
+| OneStaff Medical | [Travel Speech Language Pathologist SLP - Boise, ID](https://carejobs.now/jobs/onestaff-medical/travel-speech-language-pathologist-slp-boise-id?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID | $2202.43/wk | Dec 12 |
 | ARMStaffing | [Travel Speech Language Pathologist (SLP) Hospital - Pocatello, ID - $2379 Est. Wkly - Pocatello, ID](https://carejobs.now/jobs/armstaffing/travel-speech-language-pathologist-slp-hospital-pocatello-id-2379-est-wkly-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $2379/wk | Dec 10 |
 | RehabVisions | [Speech Language Pathologist](https://carejobs.now/jobs/rehabvisions/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Idaho |  | Dec 4 |
 | ScionHealth | [Speech Language Pathologist, PRN](https://carejobs.now/jobs/scionhealth/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Lewiston, ID |  | Dec 2 |
@@ -188,13 +199,4 @@ Jump to: [Physical therapists](#physical-therapists) (58), [Physical therapist a
 | Vibra Healthcare | [SLP Speech Language Pathologist Full Time](https://carejobs.now/jobs/vibra-healthcare/slp-speech-language-pathologist-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Boise, ID |  | Nov 25 |
 | Manito Home Health | [Speech Therapist (ST) / Home Health](https://carejobs.now/jobs/manito-home-health/speech-therapist-st-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $50 per hour | Nov 25 |
 | Nurse Next Door (Coeur d'Alene, ID) | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $75/hr | Nov 11 |
-| CompHealth | [Traveling Speech Language Pathologist Is Needed - Orofino, ID](https://carejobs.now/jobs/comphealth/traveling-speech-language-pathologist-is-needed-orofino-id?utm_source=github&utm_medium=therapy-jobs-list) | Orofino, ID | $1879-$2152/wk | Nov 11 |
-| Intermountain Health | [Adult Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/adult-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Burley, ID | $43.09 - $66.47/hour | Nov 10 |
-| Humana | [Home Health Speech Therapist – PRN](https://carejobs.now/jobs/humana/home-health-speech-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Coeur d'Alene, ID | $59,300-$129,300/yr | Nov 2 |
-| TRS Healthcare | [Travel Speech Language Pathologist - Rehab Inpatient - Pocatello, ID](https://carejobs.now/jobs/trs-healthcare/travel-speech-language-pathologist-rehab-inpatient-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $2177.94/wk | Oct 28 |
-| Primary Therapy Source | [Speech Language Pathologist](https://carejobs.now/jobs/primary-therapy-source/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Twin Falls, ID |  | Oct 14 |
-| CompHealth | [A Facility in ID Is Seeking a Traveling Speech Language Pathologist - Pocatello, ID](https://carejobs.now/jobs/comphealth/a-facility-in-id-is-seeking-a-traveling-speech-language-pathologist-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $1879-$2152/wk | Oct 2 |
-| Intermountain Health | [Outpatient Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/outpatient-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Burley, ID | $43.09 - $66.47/hour | Sep 25 |
-| Intermountain Health | [Speech Language Pathologist PRN](https://carejobs.now/jobs/intermountain-health/speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Burley, ID | $43.09 - $66.47/hour | Sep 25 |
-| GLC Group (GLC On-The-Go) | [Speech Language Pathologist - Rehabilitation - Pocatello, ID](https://carejobs.now/jobs/glc-on-the-go/speech-language-pathologist-rehabilitation-pocatello-id?utm_source=github&utm_medium=therapy-jobs-list) | Pocatello, ID | $2,127 - $2,239/week | Sep 23 |
 

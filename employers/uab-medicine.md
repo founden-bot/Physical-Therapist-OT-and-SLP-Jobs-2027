@@ -5,15 +5,14 @@ description: "Open therapy jobs at UAB Medicine, with the pay each posting state
 
 # UAB Medicine: therapy jobs (2027)
 
-**6 open therapy jobs at UAB Medicine on this list. Updated Jan 1, 2027.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at UAB Medicine on this list. Updated Jan 2, 2027.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PT - Physical Therapist - Acute Physical Therapy - Flexi/PRN (801)](https://carejobs.now/jobs/uab-medicine/pt-physical-therapist-acute-physical-therapy-flexi-prn-801?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL | $57.00 / hour | Dec 22 |
 | [SLP - Speech Language Pathologist - Inpatient Rehabilitation Services - PRN/Flexi (805)](https://carejobs.now/jobs/uab-medicine/slp-speech-language-pathologist-inpatient-rehabilitation-services-prn-flexi-805?utm_source=github&utm_medium=therapy-jobs-list) | Birmingham, AL | $50.00/hr | Dec 15 |
 | [OT - Occupational Therapist](https://carejobs.now/jobs/uab-medicine/ot-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta, AL |  | Dec 9 |
 | [PTA - Assistant Physical Therapist](https://carejobs.now/jobs/uab-medicine/pta-assistant-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Oneonta, AL |  | Dec 9 |

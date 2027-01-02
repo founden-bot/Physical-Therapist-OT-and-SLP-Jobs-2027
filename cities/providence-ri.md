@@ -1,21 +1,24 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Providence, RI (2027)"
-description: "34 open therapy jobs in Providence, Rhode Island, with the pay each posting states. Updated every day."
+description: "35 open therapy jobs in Providence, Rhode Island, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Providence, RI (2027)
 
-**34 open therapy jobs in Providence, RI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Rhode Island: [physical therapists](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
+**35 open therapy jobs in Providence, RI, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Rhode Island: [physical therapists](https://carejobs.now/occupations/physical-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/rhode-island?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Rhode Island](../states/rhode-island.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Sevita | [Small Steps Pediatric Occupational Therapist](https://carejobs.now/jobs/sevita/small-steps-pediatric-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 17 |
-| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Jan 1 |
-| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,178-$1,780/wk | Jan 1 |
+| All Medical Personnel | [Therapy - Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 2 |
+| All Medical Personnel | [Therapy - Speech Language Pathologist (SLP)](https://carejobs.now/jobs/all-medical-personnel/therapy-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 2 |
+| Prime Healthcare Staffing | [Travel PT - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,711-$2,899/wk | Jan 2 |
+| Prime Healthcare Staffing | [Travel PTA - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pta-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,178-$1,780/wk | Jan 2 |
+| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | $1,822-$2,616/wk | Jan 2 |
 | Wellspring One | [Travel Allied: Physical Therapist - Providence, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapist-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | $2437/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Physical Therapy Assistant - Providence, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-physical-therapy-assistant-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | $1629/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Speech Language Pathologist - Providence, RI](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | $2295/wk | Dec 30 |
@@ -35,12 +38,10 @@ description: "34 open therapy jobs in Providence, Rhode Island, with the pay eac
 | Advantis Medical | [Travel Physical Therapy Assistant - Providence, RI](https://carejobs.now/jobs/advantis-medical/travel-physical-therapy-assistant-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | $1496/wk | Dec 9 |
 | Care New England | [Occupational Therapy Assistant FT Days Partial IOP](https://carejobs.now/jobs/care-new-england/occupational-therapy-assistant-ft-days-partial-iop?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 9 |
 | GLC Group (GLC On-The-Go) | [Physical Therapy Assistant - Rehabilitation - Providence, RI](https://carejobs.now/jobs/glc-on-the-go/physical-therapy-assistant-rehabilitation-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 9 |
-| UnitedHealth Group | [Physical Therapist - Sign On Bonus](https://carejobs.now/jobs/unitedhealth-group/physical-therapist-sign-on-bonus?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 4 |
+| MedPro Healthcare Staffing | [Physical Therapy Assistant - Providence, RI](https://carejobs.now/jobs/medpro-healthcare-staffing/physical-therapy-assistant-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | $1491/wk | Dec 9 |
 | CharterCARE Health Partners | [Physical Therapist - RWMC](https://carejobs.now/jobs/chartercare-health-partners/physical-therapist-rwmc?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
 | CharterCARE Health Partners | [Speech Pathologist - Per Diem, RWMC](https://carejobs.now/jobs/chartercare-health-partners/speech-pathologist-per-diem-rwmc?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 2 |
 | CompHealth | [Physical Therapist Is Wanted for Traveling Coverage in Rhode Island - Providence, RI](https://carejobs.now/jobs/comphealth/physical-therapist-is-wanted-for-traveling-coverage-in-rhode-island-providence-ri?utm_source=github&utm_medium=therapy-jobs-list) | $1879-$2152/wk | Nov 24 |
-| Mass General Brigham | [Inpatient Physical Therapist - Spaulding RI](https://carejobs.now/jobs/mass-general-brigham/inpatient-physical-therapist-spaulding-ri?utm_source=github&utm_medium=therapy-jobs-list) | $83,200.00 - $119,787.20/year | Nov 16 |
-| AdviniaCare Providence | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/adviniacare-providence/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | AdviniaCare Providence | [Speech Language Pathologist](https://carejobs.now/jobs/adviniacare-providence/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | AdviniaCare Summit Commons | [Occupational Therapy Assistant](https://carejobs.now/jobs/adviniacare-summit-commons/occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
 | AdviniaCare Summit Commons | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/adviniacare-summit-commons/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |

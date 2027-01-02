@@ -5,9 +5,9 @@ description: "Open therapy jobs at Baptist Health (Arkansas), with the pay each 
 
 # Baptist Health (Arkansas): therapy jobs (2027)
 
-**6 open therapy jobs at Baptist Health (Arkansas) on this list. Updated Jan 1, 2027.** [Baptist Health (Arkansas) on CareJobs.Now](https://carejobs.now/employers/baptist-health-arkansas?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at Baptist Health (Arkansas) on this list. Updated Jan 2, 2027.** [Baptist Health (Arkansas) on CareJobs.Now](https://carejobs.now/employers/baptist-health-arkansas?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -17,5 +17,4 @@ description: "Open therapy jobs at Baptist Health (Arkansas), with the pay each 
 | [Occupational Therapist I](https://carejobs.now/jobs/baptist-health-arkansas/occupational-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, North Little Rock and 1 more, AR |  | Dec 24 |
 | [Physical Therapist I](https://carejobs.now/jobs/baptist-health-arkansas/physical-therapist-i?utm_source=github&utm_medium=therapy-jobs-list) | North Little Rock, Little Rock and 1 more, AR |  | Dec 24 |
 | [Occupational Therapist Agency](https://carejobs.now/jobs/baptist-health-arkansas/occupational-therapist-agency?utm_source=github&utm_medium=therapy-jobs-list) | Conway, AR |  | Dec 16 |
-| [Physical Therapist Assistant I](https://carejobs.now/jobs/baptist-health-arkansas/physical-therapist-assistant-i?utm_source=github&utm_medium=therapy-jobs-list) | Stuttgart and Little Rock, AR |  | Dec 14 |
 | [Home Health Speech Pathologist II](https://carejobs.now/jobs/baptist-health-arkansas/home-health-speech-pathologist-ii?utm_source=github&utm_medium=therapy-jobs-list) | Little Rock, AR |  | Dec 10 |

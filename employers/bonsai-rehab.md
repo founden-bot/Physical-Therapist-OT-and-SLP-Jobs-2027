@@ -5,15 +5,15 @@ description: "Open therapy jobs at Bonsai Rehab, with the pay each posting state
 
 # Bonsai Rehab: therapy jobs (2027)
 
-**6 open therapy jobs at Bonsai Rehab on this list. Updated Jan 1, 2027.** [Bonsai Rehab on CareJobs.Now](https://carejobs.now/employers/bonsai-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**6 open therapy jobs at Bonsai Rehab on this list. Updated Jan 2, 2027.** [Bonsai Rehab on CareJobs.Now](https://carejobs.now/employers/bonsai-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Anchorage and Wasilla, AK |  | Dec 30 |
+| [Physical Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Grinnell, IA |  | Dec 30 |
 | [Physical Therapist Assistant - Outpatient](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Wasilla, Palmer and 1 more, AK |  | Dec 30 |
 | [Occupational Therapist - Outpatient](https://carejobs.now/jobs/bonsai-rehab/occupational-therapist-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Warner Robins and Macon, GA |  | Dec 28 |
 | [Physical Therapist Assistant - Hospital](https://carejobs.now/jobs/bonsai-rehab/physical-therapist-assistant-hospital?utm_source=github&utm_medium=therapy-jobs-list) | Americus, Jesup and 1 more, GA |  | Dec 21 |

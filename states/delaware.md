@@ -1,70 +1,72 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Delaware (2027)"
-description: "252 open therapy jobs in Delaware, at FOX Rehabilitation, BAYADA Home Health Care, PAM Health and others, with the pay each posting states. Updated every day."
+description: "275 open therapy jobs in Delaware, at BAYADA Home Health Care, FOX Rehabilitation, PAM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (47), [Dover](../cities/dover-de.md) (25), [Milford](../cities/milford-de.md) (17), [Seaford](../cities/seaford-de.md) (16), [Millsboro](../cities/millsboro-de.md) (15), [Newark](../cities/newark-de.md) (13), [Georgetown](../cities/georgetown-de.md) (7), [Hockessin](../cities/hockessin-de.md) (5), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (5)
+By city: [Wilmington](../cities/wilmington-de.md) (48), [Dover](../cities/dover-de.md) (23), [Seaford](../cities/seaford-de.md) (18), [Milford](../cities/milford-de.md) (17), [Millsboro](../cities/millsboro-de.md) (16), [Newark](../cities/newark-de.md) (12), [Georgetown](../cities/georgetown-de.md) (7), [Rehoboth Beach](../cities/rehoboth-beach-de.md) (6), [Hockessin](../cities/hockessin-de.md) (5), [Lewes](../cities/lewes-de.md) (5), [Millville](../cities/millville-de.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist assistants](#physical-therapist-assistants) (31), [Occupational therapists](#occupational-therapists) (39), [Occupational therapy assistants](#occupational-therapy-assistants) (18), [Speech-language pathologists](#speech-language-pathologists) (64)
+Jump to: [Physical therapists](#physical-therapists) (112), [Physical therapist assistants](#physical-therapist-assistants) (31), [Occupational therapists](#occupational-therapists) (42), [Occupational therapy assistants](#occupational-therapy-assistants) (18), [Speech-language pathologists](#speech-language-pathologists) (72)
 
 ## Physical therapists
 
-**100 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**112 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.00, with $50.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ATI Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newark, Milford and 7 more, DE |  | Dec 17 |
+| Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lewes, Dover and 2 more, DE |  | Dec 17 |
+| All Medical Personnel | [Therapy - Physical Therapist (PT)](https://carejobs.now/jobs/all-medical-personnel/therapy-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Millsboro and 1 more, DE |  | Jan 2 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rehoboth Beach and Smyrna, DE | $997-$3,314/wk | Jan 2 |
+| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $1,403-$3,348/wk | Jan 2 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Rehoboth Beach and 1 more, DE |  | Jan 2 |
+| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $1,367-$3,394/wk | Jan 2 |
+| Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford and Millsboro, DE |  | Jan 2 |
+| OneStaff Medical | [Travel Physical Therapist - Millville, DE](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-millville-de?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE | $2376.05/wk | Jan 1 |
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington and Seaford, DE |  | Jan 1 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rehoboth Beach and Smyrna, DE | $997-$3,314/wk | Jan 1 |
 | Concentric Healthcare Solutions | [Allied Health Physical Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/allied-health-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Rehoboth Beach, DE |  | Jan 1 |
-| Prime Healthcare Staffing | [Travel PT - Outpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-outpatient?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $1,403-$3,348/wk | Jan 1 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Rehoboth Beach and 1 more, DE |  | Jan 1 |
-| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $1,367-$3,394/wk | Jan 1 |
 | Anders Group | [Travel Physical Therapist](https://carejobs.now/jobs/anders-group/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Jan 1 |
 | Upstream Rehabilitation | [Physical Therapist](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 31 |
 | Upstream Rehabilitation | [Physical Therapist - Float](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $75,000-$100,000/yr | Dec 31 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Seaford, DE](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2,359-$2,688/wk | Dec 31 |
 | BAYADA Home Health Care | [Physical Therapist, PT - Home Health Visits](https://carejobs.now/jobs/bayada/physical-therapist-pt-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 31 |
 | BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://carejobs.now/jobs/bayada/physical-therapist-new-graduate-opportunity?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 31 |
+| Medical Solutions | [PT (Physical Therapist) PT (Physical Therapy)](https://carejobs.now/jobs/medical-solutions/pt-physical-therapist-pt-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE |  | Dec 31 |
 | Upstream Rehabilitation | [Physical Therapist - PRN](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 31 |
 | BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 31 |
+| Stability HealthCare | [Physical Therapist Outpatient - Travel Therapy](https://carejobs.now/jobs/stability-healthcare/physical-therapist-outpatient-travel-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Rehoboth Beach and Dover, DE | $1,608-$3,402/wk | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Seaford, DE](https://carejobs.now/jobs/ideal-hire/physical-therapist-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2230/wk | Dec 31 |
 | iDEAL Hire | [Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ideal-hire/physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2184/wk | Dec 31 |
 | Pioneer Healthcare Services | [Travel Physical Therapist - Seaford, DE](https://carejobs.now/jobs/pioneer-healthcare-services/travel-physical-therapist-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE |  | Dec 31 |
 | UnitedHealth Group | [Physical Therapist](https://carejobs.now/jobs/unitedhealth-group/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE |  | Dec 31 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Seaford, DE](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2520/wk | Dec 31 |
 | Encompass Health | [Physical Therapist](https://carejobs.now/jobs/encompass-health/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown, DE |  | Dec 30 |
-| Coast Medical Service | [Rehab: Physical Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford and Millsboro, DE |  | Dec 30 |
 | Aquacare & Fitness Forum Physical Therapy | [Physical Therapist (PT), Millville, Delaware, Bonuses Available](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/physical-therapist-pt-millville-delaware-bonuses-available?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE | $80000-$90000/yr | Dec 30 |
 | iDEAL Hire | [Physical Therapist - Millsboro, DE](https://carejobs.now/jobs/ideal-hire/physical-therapist-millsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $2240/wk | Dec 30 |
-| Malone Healthcare | [Physical Therapist - Seaford, DE](https://carejobs.now/jobs/malone-healthcare/physical-therapist-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2,512.28/week | Dec 29 |
 | CompHealth | [Facility in DE Seeks a Traveling Physical Therapist - Millville, DE](https://carejobs.now/jobs/comphealth/facility-in-de-seeks-a-traveling-physical-therapist-millville-de?utm_source=github&utm_medium=therapy-jobs-list) | Millville, DE | $2277-$2403/wk | Dec 29 |
 | BenchMark Physical Therapy | [Physical Therapist - Float](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-float?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $77,000-$100,000/yr | Dec 28 |
 | Aquacare & Fitness Forum Physical Therapy | [Orthopedic Physical Therapist (PT), Milford Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/orthopedic-physical-therapist-pt-milford-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE | $82000-$100000/yr | Dec 28 |
 | Aquacare & Fitness Forum Physical Therapy | [Orthopedic Physical Therapist (PT), Millsboro, Delaware](https://carejobs.now/jobs/aquacare-and-fitness-forum-physical-therapy/orthopedic-physical-therapist-pt-millsboro-delaware?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $82000-$100000/yr | Dec 28 |
+| Ventura MedStaff | [Travel Physical Therapist (PT) - Dover, DE](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-dover-de?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $2,147-$2,227/wk | Dec 28 |
 | Ivy Rehab | [Licensed Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $80000-$97000/yr | Dec 25 |
 | Ivy Rehab | [Part Time Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ivy-rehab/part-time-physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $37-$50/hr | Dec 25 |
 | Ivy Rehab | [PRN Physical Therapist - Newark, DE](https://carejobs.now/jobs/ivy-rehab/prn-physical-therapist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $50-$60/hr | Dec 24 |
 | BAYADA Home Health Care | [Physical Therapist](https://carejobs.now/jobs/bayada/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Magnolia and Dover, DE |  | Dec 23 |
+| TLC Nursing Associates | [Travel Skilled Nursing Facility Physical Therapist - Seaford, DE](https://carejobs.now/jobs/tlc-nursing-associates/travel-skilled-nursing-facility-physical-therapist-seaford-de?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $2520/wk | Dec 23 |
 | FOX Rehabilitation | [Physical Therapist - Dagsboro, DE](https://carejobs.now/jobs/fox-rehabilitation/physical-therapist-dagsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Dec 23 |
+| OneStaff Medical | [Travel Physical Therapist - Millsboro, DE](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-millsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $1951.15/wk | Dec 22 |
 | Advantis Medical | [Travel Physical Therapist - Millsboro, DE](https://carejobs.now/jobs/advantis-medical/travel-physical-therapist-millsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $2197/wk | Dec 22 |
-| Cross Country Healthcare | [Travel Physical Therapist Outpatient - Millsboro, DE](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-outpatient-millsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $2,216-$2,219/wk | Dec 22 |
-| BenchMark Physical Therapy | [Physical Therapist PRN](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE |  | Dec 22 |
-| Sunny Days | [Physical Therapist](https://carejobs.now/jobs/sunny-days/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Clayton, Dover and 1 more, DE |  | Dec 19 |
-| Select Medical | [Physical Therapist - PRN](https://carejobs.now/jobs/select-medical/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Newark and Dover, DE |  | Dec 17 |
-| ATI Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/ati-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Newark, Milford and 7 more, DE |  | Dec 17 |
-| Athletico | [Physical Therapist](https://carejobs.now/jobs/athletico/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lewes, Dover and 2 more, DE |  | Dec 17 |
-| Nemours Children's Health | [Physical Therapist (Part-Time)](https://carejobs.now/jobs/nemours/physical-therapist-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 16 |
 
 ## Physical therapist assistants
 
-**31 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.00 and $33.00, with $33.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**31 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $31.00 and $33.00, with $33.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -101,11 +103,12 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 
 ## Occupational therapists
 
-**39 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.63, with $50.14 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**42 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $46.93 and $58.63, with $50.14 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Occupational Therapist - FT/PT/PRN New Castle County](https://carejobs.now/jobs/unitedhealth-group/occupational-therapist-ft-pt-prn-new-castle-county?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $82,640 - $123,960/year | Oct 28 |
+| CompHealth | [Traveling Position in Delaware for Occupational Therapist - Odessa, DE](https://carejobs.now/jobs/comphealth/traveling-position-in-delaware-for-occupational-therapist-odessa-de?utm_source=github&utm_medium=therapy-jobs-list) | Odessa, DE | $2119-$2264/wk | Oct 7 |
 | Health Advocates Network | [Occupational Therapist](https://carejobs.now/jobs/health-advocates-network/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Jan 1 |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://carejobs.now/jobs/bayada/occupational-therapist-ot-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 31 |
 | BAYADA Home Health Care | [Outpatient Occupational Therapist, (OT) - Senior Living](https://carejobs.now/jobs/bayada/outpatient-occupational-therapist-ot-senior-living?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE |  | Dec 30 |
@@ -138,11 +141,13 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 | Encompass Health | [Occupational Therapist](https://carejobs.now/jobs/encompass-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Middletown, DE |  | Oct 21 |
 | ATI Physical Therapy | [Occupational Therapist (Hand Therapy experience required / CHT preferred)](https://carejobs.now/jobs/ati-physical-therapy/occupational-therapist-hand-therapy-experience-required-cht-preferred?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $78k - $88k/year | Oct 19 |
 | Easterseals Delaware & Maryland's Eastern Shore | [Occupational Therapist](https://carejobs.now/jobs/easterseals-delaware-and-marylands-eastern-shore/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Oct 16 |
+| CompHealth | [A Traveling Occupational Therapist Is Needed - Wyoming, DE](https://carejobs.now/jobs/comphealth/a-traveling-occupational-therapist-is-needed-wyoming-de?utm_source=github&utm_medium=therapy-jobs-list) | Wyoming, DE | $2002-$2140/wk | Oct 12 |
 | Therapy Spot | [Occupational Therapist](https://carejobs.now/jobs/therapy-spot/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Delmar, DE | $40-$75/hr | Sep 30 |
+| CompHealth | [A Facility in DE Is Seeking a Traveling Occupational Therapist - Wilmington, DE](https://carejobs.now/jobs/comphealth/a-facility-in-de-is-seeking-a-traveling-occupational-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2295-$2502/wk | Sep 23 |
 
 ## Occupational therapy assistants
 
-**18 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $27.64 and $32.79, with $29.90 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**18 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $27.64 and $32.79, with $29.90 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -167,16 +172,19 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 
 ## Speech-language pathologists
 
-**64 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.75 and $59.00, with $50.85 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
+**72 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $47.75 and $59.00, with $50.85 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/delaware?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Speech Pathologist - Part-time Sussex County](https://carejobs.now/jobs/unitedhealth-group/speech-pathologist-part-time-sussex-county?utm_source=github&utm_medium=therapy-jobs-list) | Georgetown, DE | $78,880 - $118,320/year | Oct 30 |
+| All Medical Personnel | [Therapy - Speech Language Pathologist (SLP)](https://carejobs.now/jobs/all-medical-personnel/therapy-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Jan 2 |
+| Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Wilmington and 1 more, DE |  | Jan 2 |
+| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Lewes and Wilmington, DE | $1,822-$2,616/wk | Jan 2 |
+| Anders Group | [Travel Speech Language Pathologist](https://carejobs.now/jobs/anders-group/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lewes, DE |  | Jan 1 |
 | AHS Staffing | [SLP](https://carejobs.now/jobs/ahs-staffing/slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington and Millsboro, DE | $12-$25.51/hr | Jan 1 |
-| Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, Wilmington and 1 more, DE |  | Jan 1 |
-| Prime Healthcare Staffing | [Travel SLP - SNF](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-snf?utm_source=github&utm_medium=therapy-jobs-list) | Lewes and Wilmington, DE | $1,822-$2,616/wk | Jan 1 |
 | BAYADA Home Health Care | [Speech Language Pathologist, SLP - Home Health Visits](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp-home-health-visits?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 31 |
-| Anders Group | [Travel Speech Language Pathologist](https://carejobs.now/jobs/anders-group/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Lewes, DE |  | Dec 31 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Lewes, DE](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-lewes-de?utm_source=github&utm_medium=therapy-jobs-list) | Lewes, DE | $2160/wk | Dec 31 |
+| Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Millsboro, DE](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-millsboro-de?utm_source=github&utm_medium=therapy-jobs-list) | Millsboro, DE | $2160/wk | Dec 31 |
 | ADN Healthcare | [Travel Speech Language Pathologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 30 |
 | Amare Medical Network | [Travel Speech Language Pathologist (SLP)](https://carejobs.now/jobs/amare-medical-network/travel-speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 30 |
 | Wellspring One | [Travel Allied: Speech Language Pathologist - Wilmington, DE](https://carejobs.now/jobs/wellspring-one/travel-allied-speech-language-pathologist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2207/wk | Dec 30 |
@@ -187,6 +195,7 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 | Sunny Days | [Speech Language Pathologist](https://carejobs.now/jobs/sunny-days/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Delaware |  | Dec 19 |
 | Advantis Medical | [Travel Speech Language Pathologist - Wilmington, DE](https://carejobs.now/jobs/advantis-medical/travel-speech-language-pathologist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2,073-$2,078/wk | Dec 19 |
 | GLC Group (GLC On-The-Go) | [Speech Language Pathologist - Rehabilitation - Wilmington, DE](https://carejobs.now/jobs/glc-on-the-go/speech-language-pathologist-rehabilitation-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2,067-$2,400/wk | Dec 18 |
+| MedPro Healthcare Staffing | [Speech Language Pathologist - Wilmington, DE](https://carejobs.now/jobs/medpro-healthcare-staffing/speech-language-pathologist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $2141/wk | Dec 18 |
 | Select Medical | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/select-medical/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Dec 17 |
 | Nationwide Healthcare Services | [Speech Language Pathologist](https://carejobs.now/jobs/nationwide-healthcare-services/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Milford, DE |  | Dec 17 |
 | TidalHealth | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/tidalhealth/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Seaford, DE | $39.77-$61.64/hr | Dec 17 |
@@ -208,8 +217,4 @@ Jump to: [Physical therapists](#physical-therapists) (100), [Physical therapist 
 | FOX Rehabilitation | [Speech Language Pathologist - Newark, DE](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $72,000 - $105,000/year | Nov 17 |
 | Regency Healthcare and Rehabilitation Center | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/regency-healthcare-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Nov 11 |
 | Regal Heights Healthcare and Rehabilitation Center | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/regal-heights-healthcare-and-rehabilitation-center/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Hockessin, DE |  | Nov 11 |
-| FOX Rehabilitation | [Speech Language Pathologist - Dover, DE](https://carejobs.now/jobs/fox-rehabilitation/speech-language-pathologist-dover-de?utm_source=github&utm_medium=therapy-jobs-list) | Delaware |  | Nov 11 |
-| ChristianaCare | [Speech Language Pathologist Full or Part Time / HomeHealth](https://carejobs.now/jobs/christianacare/speech-language-pathologist-full-or-part-time-homehealth?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE | $36.10 - $57.76/hour | Nov 10 |
-| Ivy Rehab | [Pediatric Speech Language Pathologist - PRN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-prn?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE |  | Nov 10 |
-| Easterseals Delaware & Maryland's Eastern Shore | [Clinical Coordinator: SLP, OT, PT's Encouraged to Apply!!](https://carejobs.now/jobs/easterseals-delaware-and-marylands-eastern-shore/clinical-coordinator-slp-ot-pt-s-encouraged-to-apply?utm_source=github&utm_medium=therapy-jobs-list) | Dover, DE |  | Nov 5 |
 

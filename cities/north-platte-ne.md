@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in North Platte, NE (2027)"
-description: "11 open therapy jobs in North Platte, Nebraska, with the pay each posting states. Updated every day."
+description: "9 open therapy jobs in North Platte, Nebraska, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in North Platte, NE (2027)
 
-**11 open therapy jobs in North Platte, NE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nebraska: [physical therapists](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in North Platte, NE, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Nebraska: [physical therapists](https://carejobs.now/occupations/physical-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/nebraska?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/nebraska?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Nebraska](../states/nebraska.md) · [All therapy jobs](../README.md)
 
@@ -21,6 +21,4 @@ description: "11 open therapy jobs in North Platte, Nebraska, with the pay each 
 | Vetter Senior Living | [Physical Therapist (PT) - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-pt-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
 | Vetter Senior Living | [Physical Therapist Assistant (PTA) - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-assistant-pta-full-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 22 |
 | Vetter Senior Living | [Part-Time Occupational Therapist](https://carejobs.now/jobs/vetter-senior-living/part-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 18 |
-| Great Plains Health | [Speech Therapist](https://carejobs.now/jobs/great-plains-health/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
 | Adept Nursing & Rehab of North Platte | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/adept-nursing-and-rehab-of-north-platte/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |
-| Adept Nursing & Rehab of North Platte | [Physical Therapy Assistant](https://carejobs.now/jobs/adept-nursing-and-rehab-of-north-platte/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 11 |

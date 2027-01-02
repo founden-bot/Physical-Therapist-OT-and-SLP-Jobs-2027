@@ -1,34 +1,36 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Hawaii (2027)"
-description: "324 open therapy jobs in Hawaii, at Aegis Therapies, Always Best Care Senior Services, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "350 open therapy jobs in Hawaii, at Aegis Therapies, Always Best Care Senior Services, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Hawaii (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Honolulu](../cities/honolulu-hi.md) (39), [Hilo](../cities/hilo-hi.md) (32), [Waimea](../cities/waimea-hi.md) (16), [Lihue](../cities/lihue-hi.md) (12), [Wailuku](../cities/wailuku-hi.md) (12), [Pahala](../cities/pahala-hi.md) (8), [Big Island](../cities/big-island-hi.md) (6), [Kaneohe](../cities/kaneohe-hi.md) (6)
+By city: [Honolulu](../cities/honolulu-hi.md) (37), [Hilo](../cities/hilo-hi.md) (32), [Waimea](../cities/waimea-hi.md) (31), [Lihue](../cities/lihue-hi.md) (10), [Wailuku](../cities/wailuku-hi.md) (10), [Pahala](../cities/pahala-hi.md) (7), [Big Island](../cities/big-island-hi.md) (5), [Kaneohe](../cities/kaneohe-hi.md) (5)
 
-Jump to: [Physical therapists](#physical-therapists) (66), [Physical therapist assistants](#physical-therapist-assistants) (80), [Occupational therapists](#occupational-therapists) (72), [Occupational therapy assistants](#occupational-therapy-assistants) (80), [Speech-language pathologists](#speech-language-pathologists) (26)
+Jump to: [Physical therapists](#physical-therapists) (71), [Physical therapist assistants](#physical-therapist-assistants) (82), [Occupational therapists](#occupational-therapists) (89), [Occupational therapy assistants](#occupational-therapy-assistants) (80), [Speech-language pathologists](#speech-language-pathologists) (28)
 
 ## Physical therapists
 
-**66 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.25 and $61.07, with $56.94 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
+**71 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $49.25 and $61.07, with $56.94 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $36.83-$85.35/hr | Jan 1 |
-| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1,594-$3,554/wk | Jan 1 |
-| Pulse Healthcare Services | [Travel Allied Technician - Physical Therapist](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $41.05-$87.35/hr | Jan 1 |
-| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $997-$3,314/wk | Jan 1 |
+| Prime Time Healthcare | [Allied Healthcare Physical Therapist - Waimea, HI](https://carejobs.now/jobs/prime-time-healthcare/allied-healthcare-physical-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 2 |
+| Voca Healthcare | [Travel Physical Therapist](https://carejobs.now/jobs/voca-healthcare/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $36.83-$85.35/hr | Jan 2 |
+| Talent4Health | [Travel Physical Therapist](https://carejobs.now/jobs/talent4health/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1,594-$3,554/wk | Jan 2 |
+| Pulse Healthcare Services | [Travel Allied Technician - Physical Therapist](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $41.05-$87.35/hr | Jan 2 |
+| Converdia Health Staffing | [Travel Physical Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $997-$3,314/wk | Jan 2 |
+| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Jan 2 |
+| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1,367-$3,394/wk | Jan 2 |
+| Axis Medical Staffing | [Travel Therapy / Rehab - Physical Therapist (PT)](https://carejobs.now/jobs/axis-medical-staffing/travel-therapy-rehab-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Jan 2 |
 | Convergence Medical Staffing | [Travel Physical Therapist - Physical Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-physical-therapist-physical-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Jan 1 |
 | Prime Healthcare Staffing | [Travel PT - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-pt-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1,510-$2,827/wk | Jan 1 |
-| TGL MedStaff | [Travel Physical Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Jan 1 |
-| Skyline Med Staff | [Travel Physical Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1,367-$3,394/wk | Jan 1 |
 | Life Care Centers of America | [Physical Therapist (PT)](https://carejobs.now/jobs/life-care-centers-of-america/physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Kailua-Kona and Hilo, HI |  | Dec 31 |
 | Amare Medical Network | [Travel Physical Therapist (PT)](https://carejobs.now/jobs/amare-medical-network/travel-physical-therapist-pt?utm_source=github&utm_medium=therapy-jobs-list) | Lihue, HI | $49.55-$80.65/hr | Dec 30 |
 | Cross Country Healthcare | [Travel Physical Therapist SNF - Wailuku, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-physical-therapist-snf-wailuku-hi?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, HI | $2077/wk | Dec 29 |
@@ -59,94 +61,93 @@ Jump to: [Physical therapists](#physical-therapists) (66), [Physical therapist a
 | Stern At Home Therapy | [Physical Therapist (Mobile Outpatient, 1:1) – Hilo, HI – PRN](https://carejobs.now/jobs/stern-at-home-therapy/physical-therapist-mobile-outpatient-1-1-hilo-hi-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $65-$85/visit | Oct 20 |
 | Always Best Care Senior Services | [Physical Therapists - Build Your Practice With Us, Oahu](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapists-build-your-practice-with-us-oahu?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $100000-$120000/yr | Oct 12 |
 | Aegis Therapies | [Physical Therapist / PT - $10,000.00 Bonus!](https://carejobs.now/jobs/aegis-therapies/physical-therapist-pt-10-000-00-bonus?utm_source=github&utm_medium=therapy-jobs-list) | Hilo and Wailuku, HI | $40-$65/hr | Sep 24 |
-| Catalight | [Physical Therapist](https://carejobs.now/jobs/catalight/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lihue, HI | $36.50- $42 Hourly | Sep 14 |
-| Easterseals Hawaii | [Physical Therapist](https://carejobs.now/jobs/easterseals-hawaii/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lihue, HI | $36.50- $42 Hourly | Sep 14 |
 
 ## Physical therapist assistants
 
-**80 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.97 and $80.00, with $80.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
+**82 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $36.97 and $80.00, with $80.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/physical-therapist-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $27.89-$46.33/hr | Oct 20 |
-| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | May 11 |
+| Always Best Care Senior Services | [Per Diem PT & PTA Oahu - $80 Per Visit, Choose Your Own Patients, Flexible Schedule](https://carejobs.now/jobs/always-best-care-senior-services/per-diem-pt-pta-oahu-80-per-visit-choose-your-own-patients-flexible-schedule?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $100000-$120000/yr | Jan 2 |
+| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Lihue and Honolulu, HI |  | Jan 1 |
 | Life Care Centers of America | [Licensed Physical Therapist Assistant](https://carejobs.now/jobs/life-care-centers-of-america/licensed-physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 31 |
 | Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Moanalua](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-moanalua?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 30 |
 | Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Aina Haina](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-aina-haina?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 29 |
-| Aegis Therapies | [Physical Therapy Assistant / PTA](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Lihue and Honolulu, HI |  | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - Part Time](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Waianae, HI |  | Dec 29 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 28 |
-| Always Best Care Senior Services | [Physical Therapist (PT) & PTA - Kapalama](https://carejobs.now/jobs/always-best-care-senior-services/physical-therapist-pt-pta-kapalama?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/hr | Dec 26 |
 | BAYADA Home Health Care | [Physical Therapy Assistant, Home Health](https://carejobs.now/jobs/bayada/physical-therapy-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 23 |
 | Ohana Pacific Health | [Physical Therapy Assistant](https://carejobs.now/jobs/ohana-pacific-health/physical-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu and Lihue, HI | $35-$38.11/hr | Dec 18 |
 | BAYADA Home Health Care | [Physical Therapy Assistant, Visits](https://carejobs.now/jobs/bayada/physical-therapy-assistant-visits?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 17 |
 | Reliant Rehabilitation | [Physical Therapist Assistant](https://carejobs.now/jobs/reliant-rehabilitation/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 17 |
+| OneStaff Medical | [Travel Physical Therapist Assistant PTA - Waimea, HI](https://carejobs.now/jobs/onestaff-medical/travel-physical-therapist-assistant-pta-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $1,363-$1,728/wk | Dec 16 |
 | Kaiser Permanente | [Physical Therapist Assistant](https://carejobs.now/jobs/kaiser-permanente/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $25.09-$32.47/hr | Nov 20 |
 | Adventist Health | [Physical Therapist Assistant (Outpatient), Full-time, Day shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-full-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | Nov 17 |
 | Genesis HealthCare | [PT Assistant](https://carejobs.now/jobs/genesis-healthcare/pt-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $25-$55/hr | Nov 9 |
+| Adventist Health | [Physical Therapist Assistant (Home Health)](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $27.89-$46.33/hr | Oct 20 |
 | REHAB Hospital of the Pacific | [\*Physical Therapist Assistant - Inpatient (Regular Full/Part-Time and Call-In)](https://carejobs.now/jobs/rehab-hospital-of-the-pacific/physical-therapist-assistant-inpatient-regular-full-part-time-and-call-in?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $30.16 per hour | Oct 19 |
 | REHAB Hospital of the Pacific | [\*PHYSICAL THERAPIST ASSISTANT (Outpatient Nuuanu - Full/Part-Time and Call-In)](https://carejobs.now/jobs/rehab-hospital-of-the-pacific/physical-therapist-assistant-outpatient-nuuanu-full-part-time-and-call-in?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $30.16 per hour | Oct 19 |
+| Adventist Health | [Physical Therapist Assistant (Outpatient), Part-Time Benefits, Day Shift](https://carejobs.now/jobs/adventist-health/physical-therapist-assistant-outpatient-part-time-benefits-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $23.37-$32.05/hr | May 11 |
 | Hale Ho Aloha Nursing Home | [Physical Therapist Assistant](https://carejobs.now/jobs/hale-ho-aloha-nursing-home/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $29-$32/hr | Mar 31 |
 
 ## Occupational therapists
 
-**72 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.77 and $59.75, with $55.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
+**89 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $44.77 and $59.75, with $55.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $41.92-$74.95/hr | Jan 1 |
-| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea and Pahala, HI | $1,185-$2,859/wk | Jan 1 |
-| Convergence Medical Staffing | [Travel Occupational Therapist - Occupational Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-occupational-therapist-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI |  | Jan 1 |
-| TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI | $1,211-$3,001/wk | Jan 1 |
-| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $1,367-$2,914/wk | Jan 1 |
-| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Dec 31 |
-| Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Dec 31 |
+| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $1,560-$3,521/wk | Jan 2 |
+| All Medical Personnel | [Therapy - Occupational Therapist (OT)](https://carejobs.now/jobs/all-medical-personnel/therapy-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 2 |
+| Voca Healthcare | [Travel Occupational Therapist](https://carejobs.now/jobs/voca-healthcare/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $41.92-$74.95/hr | Jan 2 |
+| Talent4Health | [Travel Occupational Therapist (OT)](https://carejobs.now/jobs/talent4health/travel-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 2 |
+| Converdia Health Staffing | [Travel Occupational Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea and Pahala, HI | $1,185-$2,859/wk | Jan 2 |
+| Convergence Medical Staffing | [Travel Occupational Therapist - Occupational Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-occupational-therapist-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI |  | Jan 2 |
+| Prime Healthcare Staffing | [Travel OT - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ot-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $1,510-$2,697/wk | Jan 2 |
+| TGL MedStaff | [Travel Occupational Therapist](https://carejobs.now/jobs/tgl-medstaff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea and Pahala, HI | $1,211-$3,001/wk | Jan 2 |
+| Skyline Med Staff | [Travel Occupational Therapist](https://carejobs.now/jobs/skyline-med-staff/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $1,367-$2,914/wk | Jan 2 |
+| Axis Medical Staffing | [Travel Therapy / Rehab - Occupational Therapist (OT)](https://carejobs.now/jobs/axis-medical-staffing/travel-therapy-rehab-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Pahala and Waimea, HI | $888-$2,854/wk | Jan 2 |
+| RCM Health Care Services | [Occupational Therapist/OT](https://carejobs.now/jobs/rcm-healthcare/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Jan 2 |
+| Malone Healthcare | [Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 1 |
+| Anders Group | [Travel Occupational Therapist](https://carejobs.now/jobs/anders-group/travel-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 1 |
+| Coast Medical Service | [Rehab: Occupational Therapist](https://carejobs.now/jobs/coast-medical-service/rehab-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 1 |
+| Stability HealthCare | [Occupational Therapist - Travel Therapy](https://carejobs.now/jobs/stability-healthcare/occupational-therapist-travel-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $1,632-$3,564/wk | Jan 1 |
+| Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 1 |
+| TactStaff | [Therapist - Occupational Therapist](https://carejobs.now/jobs/tactstaff/therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Jan 1 |
+| Supplemental Health Care | [Occupational Therapist – Acute Care Setting](https://carejobs.now/jobs/supplemental-health-care/occupational-therapist-acute-care-setting?utm_source=github&utm_medium=therapy-jobs-list) | Waimea and Pahala, HI | $1,364-$2,389/wk | Dec 31 |
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 31 |
+| Medical Solutions | [OT (Occupational Therapist) OT (Occupational Therapy)](https://carejobs.now/jobs/medical-solutions/ot-occupational-therapist-ot-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Dec 31 |
 | ARMStaffing | [Travel OT Occupational Therapist - Waimea, HI - $2719 Est. Wkly - Waimea, HI](https://carejobs.now/jobs/armstaffing/travel-ot-occupational-therapist-waimea-hi-2719-est-wkly-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2719.5/wk | Dec 31 |
 | AHS Staffing | [HI - Occupational Therapy](https://carejobs.now/jobs/ahs-staffing/hi-occupational-therapy?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $16/hr | Dec 30 |
-| Trustaff | [Occupational Therapist](https://carejobs.now/jobs/trustaff/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea and Pahale, HI | $1,560-$3,521/wk | Dec 30 |
 | Adventist Health | [Occupational Therapist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/occupational-therapist-part-time-day-shift?utm_source=github&utm_medium=therapy-jobs-list) | Kailua, HI | $42.20-$68.03/hr | Dec 30 |
 | Advantis Medical | [Travel Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2496/wk | Dec 30 |
+| OneStaff Medical | [Travel Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2390.01/wk | Dec 30 |
 | Cross Country Healthcare | [Travel Occupational Therapist Inpatient - Waimea, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-inpatient-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2793/wk | Dec 30 |
-| Atlas MedStaff | [Occupational Therapist: Occupational Therapist](https://carejobs.now/jobs/atlas-medstaff/occupational-therapist-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Dec 30 |
 | TRS Healthcare | [Travel Occupational Therapist - Rehab Inpatient - Waimea, HI](https://carejobs.now/jobs/trs-healthcare/travel-occupational-therapist-rehab-inpatient-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2630.82/wk | Dec 30 |
 | Advantis Medical | [Travel Occupational Therapist - Hilo, HI](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-hilo-hi?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $2480/wk | Dec 30 |
 | iDEAL Hire | [Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/ideal-hire/occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2240/wk | Dec 30 |
+| MedPro Healthcare Staffing | [Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/medpro-healthcare-staffing/occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2726/wk | Dec 30 |
 | Pioneer Healthcare Services | [Travel Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/pioneer-healthcare-services/travel-occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI |  | Dec 30 |
 | ProCare USA | [Travel Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/procare-usa/travel-occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2088.64/wk | Dec 30 |
+| Ventura MedStaff | [Travel Occupational Therapist (OT) - Waimea, HI](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2815/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Occupational Therapist - Waimea, HI](https://carejobs.now/jobs/wellspring-one/travel-allied-occupational-therapist-waimea-hi?utm_source=github&utm_medium=therapy-jobs-list) | Waimea, HI | $2928/wk | Dec 30 |
+| OneStaff Medical | [Travel Occupational Therapist - Hilo, HI](https://carejobs.now/jobs/onestaff-medical/travel-occupational-therapist-hilo-hi?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1974.98/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Occupational Therapist SNF - Hilo, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-snf-hilo-hi?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $1886/wk | Dec 29 |
 | BAYADA Home Health Care | [Occupational Therapist- Visits](https://carejobs.now/jobs/bayada/occupational-therapist-visits?utm_source=github&utm_medium=therapy-jobs-list) | Pearl City and Ewa Beach, HI |  | Dec 29 |
 | Malone Healthcare | [Occupational Therapist - Pahala, HI](https://carejobs.now/jobs/malone-healthcare/occupational-therapist-pahala-hi?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI |  | Dec 29 |
 | Ohana Pacific Health | [Occupational Therapist](https://carejobs.now/jobs/ohana-pacific-health/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu and Hilo, HI | $61,801-$106,080/yr | Dec 29 |
 | Aegis Therapies | [Occupational Therapist / OT](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) | Lihue, HI |  | Dec 29 |
-| Hawaii Health Systems | [Occupational Therapist III](https://carejobs.now/jobs/hawaii-health-systems/occupational-therapist-iii?utm_source=github&utm_medium=therapy-jobs-list) | Big Island and Kauai, HI |  | Dec 29 |
-| Ventura MedStaff | [Travel Occupational Therapist (OT) - Hilo, HI](https://carejobs.now/jobs/ventura-medstaff/travel-occupational-therapist-ot-hilo-hi?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI | $2236/wk | Dec 29 |
-| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://carejobs.now/jobs/bayada/occupational-therapist-home-health?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 23 |
-| Aegis Therapies | [Occupational Therapist / OTR](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-otr?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, HI |  | Dec 22 |
-| Cross Country Healthcare | [Travel Occupational Therapist Outpatient - Pahala, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-occupational-therapist-outpatient-pahala-hi?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI | $2477/wk | Dec 18 |
-| CompHealth | [HI Facility Needs a Traveling Occupational Therapist - Wailuku, HI](https://carejobs.now/jobs/comphealth/hi-facility-needs-a-traveling-occupational-therapist-wailuku-hi?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, HI | $1650-$1780/wk | Dec 18 |
-| Reliant Rehabilitation | [Occupational Therapist](https://carejobs.now/jobs/reliant-rehabilitation/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 17 |
-| Advantis Medical | [Travel Occupational Therapist - Pahala, HI](https://carejobs.now/jobs/advantis-medical/travel-occupational-therapist-pahala-hi?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI | $2,259-$2,494/wk | Dec 17 |
-| GLC Group (GLC On-The-Go) | [Occupational Therapist - Rehabilitation - Pahala, HI](https://carejobs.now/jobs/glc-on-the-go/occupational-therapist-rehabilitation-pahala-hi?utm_source=github&utm_medium=therapy-jobs-list) | Pahala, HI | $2,220-$2,602/wk | Dec 17 |
-| Stern At Home Therapy | [Occupational Therapist (Mobile Outpatient, 1:1) – Honolulu, HI – Part-Time / PRN](https://carejobs.now/jobs/stern-at-home-therapy/occupational-therapist-mobile-outpatient-1-1-honolulu-hi-part-time-prn?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $65-$85/hr | Dec 17 |
-| Volare Health | [Occupational Therapist (OT) PRN](https://carejobs.now/jobs/volare-health/occupational-therapist-ot-prn?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 4 |
-| Genesis HealthCare | [OT-Assistant](https://carejobs.now/jobs/genesis-healthcare/ot-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $29-$40/hr | Nov 27 |
-| Pediatric Therapies Hawaii | [Part-Time Occupational Therapist on beautiful Maui!](https://carejobs.now/jobs/pediatric-therapies-hawaii/part-time-occupational-therapist-on-beautiful-maui?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, HI | $36-$43/hr | Nov 18 |
-| Genesis HealthCare | [Occupational Therapist](https://carejobs.now/jobs/genesis-healthcare/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $37-$75/hr | Nov 10 |
 
 ## Occupational therapy assistants
 
-**80 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.69 and $34.94, with $34.85 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
+**80 open in Hawaii. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $33.69 and $34.94, with $34.85 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/occupational-therapy-assistant/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Always Best Care Senior Services | [Per Diem OT & COTA Oahu - $80 Per Visit or Salary Option, Build Your Caseload](https://carejobs.now/jobs/always-best-care-senior-services/per-diem-ot-cota-oahu-80-per-visit-or-salary-option-build-your-caseload?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $100000-$120000/yr | Jan 2 |
 | AHS Staffing | [COTA](https://carejobs.now/jobs/ahs-staffing/cota?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Jan 1 |
+| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, Lihue and 2 more, HI |  | Jan 1 |
 | Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 31 |
 | Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Waialae](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-waialae?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $100000-$120000/yr | Dec 30 |
-| Aegis Therapies | [Occupational Therapy Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, Lihue and 2 more, HI |  | Dec 30 |
 | Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Waianae](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-waianae?utm_source=github&utm_medium=therapy-jobs-list) | Waianae, HI | $100000-$120000/yr | Dec 29 |
-| Always Best Care Senior Services | [Occupational Therapist (OT) & COTA - Kaneohe](https://carejobs.now/jobs/always-best-care-senior-services/occupational-therapist-ot-cota-kaneohe?utm_source=github&utm_medium=therapy-jobs-list) | Kaneohe, HI | $100000-$120000/yr | Dec 26 |
 | Ohana Pacific Health | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/ohana-pacific-health/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu and Lihue, HI | $34-$36.05/hr | Dec 18 |
 | Aegis Therapies | [Occupational Therapist Assistant / COTA](https://carejobs.now/jobs/aegis-therapies/occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 18 |
 | BAYADA Home Health Care | [Certified Occupational Therapy Assistant, COTA](https://carejobs.now/jobs/bayada/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 17 |
@@ -161,13 +162,14 @@ Jump to: [Physical therapists](#physical-therapists) (66), [Physical therapist a
 
 ## Speech-language pathologists
 
-**26 open in Hawaii. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
+**28 open in Hawaii. Updated Jan 2, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/speech-language-pathologist/hawaii?utm_source=github&utm_medium=therapy-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 31 |
 | Aegis Therapies | [Speech Language Pathologist/SLP](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Lihue and Hilo, HI |  | Dec 29 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku and Honolulu, HI |  | Dec 28 |
+| RCM Health Care Services | [Speech Language Pathologist](https://carejobs.now/jobs/rcm-healthcare/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 24 |
 | Ohana Pacific Health | [Speech Language Pathologist](https://carejobs.now/jobs/ohana-pacific-health/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu and Lihue, HI | $63,498-$111,405/yr | Dec 18 |
 | Always Best Care Senior Services | [Licensed SLP Oahu - Per Diem Home Health, $80 Per Visit, Flexible Schedule](https://carejobs.now/jobs/always-best-care-senior-services/licensed-slp-oahu-per-diem-home-health-80-per-visit-flexible-schedule?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI | $80/visit | Dec 17 |
 | BAYADA Home Health Care | [Speech Language Pathologist, SLP](https://carejobs.now/jobs/bayada/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Hilo, HI |  | Dec 17 |
@@ -177,6 +179,7 @@ Jump to: [Physical therapists](#physical-therapists) (66), [Physical therapist a
 | Volare Health | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/volare-health/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 4 |
 | Genesis HealthCare | [Speech Therapist](https://carejobs.now/jobs/genesis-healthcare/speech-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Honolulu, HI |  | Dec 1 |
 | Ventura MedStaff | [Travel Speech-Language Pathologist (SLP) - Wailuku, HI](https://carejobs.now/jobs/ventura-medstaff/travel-speech-language-pathologist-slp-wailuku-hi?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, HI | $1785/wk | Nov 28 |
+| CompHealth | [A Traveling Speech Language Pathologist Is Needed in Hawaii - Wailuku, HI](https://carejobs.now/jobs/comphealth/a-traveling-speech-language-pathologist-is-needed-in-hawaii-wailuku-hi?utm_source=github&utm_medium=therapy-jobs-list) | Wailuku, HI | $1532-$1654/wk | Nov 16 |
 | Hawaii Health Systems | [REGIONAL SPEECH PATHOLOGIST III (Part time/Per Diem)](https://carejobs.now/jobs/hawaii-health-systems/regional-speech-pathologist-iii-part-time-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | Big Island, HI |  | Nov 13 |
 | Pediatric Therapies Hawaii | [Pediatric Speech Language Pathologist](https://carejobs.now/jobs/pediatric-therapies-hawaii/pediatric-speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) | Makawao, Lahaina and 1 more, HI | $75000-$85000/yr | Oct 20 |
 

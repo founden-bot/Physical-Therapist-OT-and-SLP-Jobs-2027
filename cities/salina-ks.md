@@ -1,13 +1,13 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Salina, KS (2027)"
-description: "11 open therapy jobs in Salina, Kansas, with the pay each posting states. Updated every day."
+description: "10 open therapy jobs in Salina, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Salina, KS (2027)
 
-**11 open therapy jobs in Salina, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
+**10 open therapy jobs in Salina, KS, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Kansas: [physical therapists](https://carejobs.now/occupations/physical-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/kansas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/kansas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/kansas?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Kansas](../states/kansas.md) · [All therapy jobs](../README.md)
 
@@ -18,7 +18,6 @@ description: "11 open therapy jobs in Salina, Kansas, with the pay each posting 
 | Health Advocates Network | [Physical Therapist](https://carejobs.now/jobs/health-advocates-network/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
 | All Med Search | [Occupational Therapist - Salina, KS](https://carejobs.now/jobs/all-med-search/occupational-therapist-salina-ks?utm_source=github&utm_medium=therapy-jobs-list) | $80000-$104000/yr | Dec 31 |
 | All Med Search | [Physical Therapist - Salina, KS](https://carejobs.now/jobs/all-med-search/physical-therapist-salina-ks?utm_source=github&utm_medium=therapy-jobs-list) | $80000-$104000/yr | Dec 31 |
-| Health Carousel Travel Nursing | [Travel Physical Therapist](https://carejobs.now/jobs/health-carousel/travel-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | $2,257-$3,127/wk | Dec 30 |
 | Aegis Therapies | [Physical Therapy Assistant / PTA - PRN](https://carejobs.now/jobs/aegis-therapies/physical-therapy-assistant-pta-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | Aegis Therapies | [Speech Language Pathologist](https://carejobs.now/jobs/aegis-therapies/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |
 | HMG Healthcare | [Speech Therapist/CCC-SLP (PRN)](https://carejobs.now/jobs/hmg-healthcare/speech-therapist-ccc-slp-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |

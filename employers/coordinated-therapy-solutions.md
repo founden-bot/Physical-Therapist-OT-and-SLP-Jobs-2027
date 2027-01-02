@@ -5,9 +5,9 @@ description: "Open therapy jobs at Coordinated Therapy Solutions, with the pay e
 
 # Coordinated Therapy Solutions: therapy jobs (2027)
 
-**6 open therapy jobs at Coordinated Therapy Solutions on this list. Updated Jan 1, 2027.** [Coordinated Therapy Solutions on CareJobs.Now](https://carejobs.now/employers/coordinated-therapy-solutions?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at Coordinated Therapy Solutions on this list. Updated Jan 2, 2027.** [Coordinated Therapy Solutions on CareJobs.Now](https://carejobs.now/employers/coordinated-therapy-solutions?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "Open therapy jobs at Coordinated Therapy Solutions, with the pay e
 | [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Gardner and Wathena, KS |  | Dec 21 |
 | [Occupational Therapist or Occupational Therapy Assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/occupational-therapist-or-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Bedford, NH |  | Nov 11 |
 | [Speech Language Pathologist SLP](https://carejobs.now/jobs/coordinated-therapy-solutions/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Salina, Richmond and 2 more, KS |  | Nov 11 |
-| [physical therapist assistant](https://carejobs.now/jobs/coordinated-therapy-solutions/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Rochester, NH |  | Nov 11 |

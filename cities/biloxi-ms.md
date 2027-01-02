@@ -5,9 +5,9 @@ description: "5 open therapy jobs in Biloxi, Mississippi, with the pay each post
 
 # Physical Therapist, OT and SLP Jobs in Biloxi, MS (2027)
 
-**5 open therapy jobs in Biloxi, MS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Mississippi: [physical therapists](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
+**5 open therapy jobs in Biloxi, MS, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Mississippi: [physical therapists](https://carejobs.now/occupations/physical-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/mississippi?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/mississippi?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Mississippi](../states/mississippi.md) · [All therapy jobs](../README.md)
 
@@ -16,5 +16,5 @@ description: "5 open therapy jobs in Biloxi, Mississippi, with the pay each post
 | BenchMark Physical Therapy | [Physical Therapist](https://carejobs.now/jobs/benchmark-physical-therapy/physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Ventura MedStaff | [Travel Physical Therapist (PT) - Biloxi, MS](https://carejobs.now/jobs/ventura-medstaff/travel-physical-therapist-pt-biloxi-ms?utm_source=github&utm_medium=therapy-jobs-list) | $1927/wk | Dec 25 |
 | FOX Rehabilitation | [Occupational Therapist - Biloxi, MS](https://carejobs.now/jobs/fox-rehabilitation/occupational-therapist-biloxi-ms?utm_source=github&utm_medium=therapy-jobs-list) | $75,000 - $101,000/year | Nov 24 |
-| The Pillars | [Physical Therapist Assistant-Part Time](https://carejobs.now/jobs/the-pillars/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 9 |
+| The Pillars | [Physical Therapist Assistant-Part Time](https://carejobs.now/jobs/the-pillars/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 10 |
 | The Pillars | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/the-pillars/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Oct 21 |

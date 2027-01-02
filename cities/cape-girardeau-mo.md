@@ -5,9 +5,9 @@ description: "5 open therapy jobs in Cape Girardeau, Missouri, with the pay each
 
 # Physical Therapist, OT and SLP Jobs in Cape Girardeau, MO (2027)
 
-**5 open therapy jobs in Cape Girardeau, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [physical therapists](https://carejobs.now/occupations/physical-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
+**5 open therapy jobs in Cape Girardeau, MO, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Missouri: [physical therapists](https://carejobs.now/occupations/physical-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/missouri?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/missouri?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/missouri?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All therapy jobs](../README.md)
 
@@ -16,5 +16,5 @@ description: "5 open therapy jobs in Cape Girardeau, Missouri, with the pay each
 | Mercy | [Physical Therapist (PRN)](https://carejobs.now/jobs/mercy/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
 | Mercy | [Physical Therapy Assistant (PRN)](https://carejobs.now/jobs/mercy/physical-therapy-assistant-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 24 |
 | Mercy | [Occupational Therapist (PRN)](https://carejobs.now/jobs/mercy/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) |  | Nov 2 |
-| Humana | [Home Health Physical Therapist, Per Diem](https://carejobs.now/jobs/humana/home-health-physical-therapist-per-diem?utm_source=github&utm_medium=therapy-jobs-list) | $83,700-$153,600/yr | Dec 31 |
+| Supplemental Health Care | [Physical Therapist – Acute Care Setting](https://carejobs.now/jobs/supplemental-health-care/physical-therapist-acute-care-setting?utm_source=github&utm_medium=therapy-jobs-list) | $1,434-$2,706/wk | Jan 1 |
 | Lutheran Home | [Certified Occupational Therapy Assistant (COTA) / Part-Time](https://carejobs.now/jobs/lutheran-home/certified-occupational-therapy-assistant-cota-part-time?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 28 |

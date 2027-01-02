@@ -5,14 +5,15 @@ description: "Open therapy jobs at Ivy Rehab, with the pay each posting states. 
 
 # Ivy Rehab: therapy jobs (2027)
 
-**59 open therapy jobs at Ivy Rehab on this list. Updated Jan 1, 2027.** [Ivy Rehab on CareJobs.Now](https://carejobs.now/employers/ivy-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**42 open therapy jobs at Ivy Rehab on this list. Updated Jan 2, 2027.** [Ivy Rehab on CareJobs.Now](https://carejobs.now/employers/ivy-rehab?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Pediatric Speech Language Pathologist - Fenton, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-fenton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Fenton, MI |  | Jan 2 |
 | [Licensed Physical Therapist Assistant - Secaucus, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-secaucus-nj?utm_source=github&utm_medium=therapy-jobs-list) | Secaucus, NJ | $35-$40/hr | Jan 1 |
 | [Licensed Physical Therapist Assistant - Upper Saddle River, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-upper-saddle-river-nj?utm_source=github&utm_medium=therapy-jobs-list) | Upper Saddle River, NJ | $35-$40/hr | Jan 1 |
 | [Licensed Physical Therapist Assistant - West Orange, NJ](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-assistant-west-orange-nj?utm_source=github&utm_medium=therapy-jobs-list) | West Orange Township, NJ | $35-$40/hr | Jan 1 |
@@ -24,17 +25,11 @@ description: "Open therapy jobs at Ivy Rehab, with the pay each posting states. 
 | [Pediatric Speech Language Pathologist: Outpatient/EI - Aliquippa, PA](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-outpatient-ei-aliquippa-pa?utm_source=github&utm_medium=therapy-jobs-list) | Aliquippa, PA |  | Jan 1 |
 | [Pediatric Speech-Language Pathologist - Virginia Beach, VA](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-virginia-beach-va?utm_source=github&utm_medium=therapy-jobs-list) | Virginia Beach, VA | $66420.57-$108997/yr | Jan 1 |
 | [Physical therapist - Keego Harbor, MI](https://carejobs.now/jobs/ivy-rehab/physical-therapist-keego-harbor-mi?utm_source=github&utm_medium=therapy-jobs-list) | Keego Harbor, MI | $40-$55/hr | Jan 1 |
-| [Licensed Pelvic Physical Therapist - Muskegon, MI](https://carejobs.now/jobs/ivy-rehab/licensed-pelvic-physical-therapist-muskegon-mi?utm_source=github&utm_medium=therapy-jobs-list) | Muskegon, MI |  | Dec 31 |
-| [Licensed Physical Therapist (ATR) - Town & Country, MO](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-atr-town-country-mo?utm_source=github&utm_medium=therapy-jobs-list) | Town and Country, MO |  | Dec 31 |
-| [Licensed Physical Therapist - Bala Cynwyd, PA](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-bala-cynwyd-pa?utm_source=github&utm_medium=therapy-jobs-list) | Bala Cynwyd, PA |  | Dec 31 |
-| [Licensed Physical Therapist - Fenton, MI](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-fenton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Fenton, MI |  | Dec 31 |
 | [Pediatric Occupational Therapist - Canton, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-canton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Canton Township, MI |  | Dec 31 |
 | [Pediatric Occupational Therapist - DeWitt, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-dewitt-mi?utm_source=github&utm_medium=therapy-jobs-list) | DeWitt, MI |  | Dec 31 |
 | [Pediatric Occupational Therapist - Dearborn, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-dearborn-mi?utm_source=github&utm_medium=therapy-jobs-list) | Dearborn, MI |  | Dec 31 |
 | [Pediatric Speech Language Pathologist - Bingham Farm, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-bingham-farm-mi?utm_source=github&utm_medium=therapy-jobs-list) | Bingham Farm, MI |  | Dec 31 |
 | [Pediatric Speech Language Pathologist - Canton, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-canton-mi?utm_source=github&utm_medium=therapy-jobs-list) | Canton Township, MI |  | Dec 31 |
-| [Pediatric Speech Language Pathologist - Commerce Township, MI](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-commerce-township-mi?utm_source=github&utm_medium=therapy-jobs-list) | Commerce Township, MI |  | Dec 31 |
-| [Physical Therapist - Cherry Hill, NJ](https://carejobs.now/jobs/ivy-rehab/physical-therapist-cherry-hill-nj?utm_source=github&utm_medium=therapy-jobs-list) | Cherry Hill Township, NJ | $78,030-$105,570/yr | Dec 31 |
 | [PRN Licensed Physical Therapist Assistant - Cranston, RI](https://carejobs.now/jobs/ivy-rehab/prn-licensed-physical-therapist-assistant-cranston-ri?utm_source=github&utm_medium=therapy-jobs-list) | Cranston, RI | $28-$40/hr | Dec 30 |
 | [Pediatric Occupational Therapist - Outpatient & EI Split - Aliquippa, PA](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-outpatient-ei-split-aliquippa-pa?utm_source=github&utm_medium=therapy-jobs-list) | Aliquippa, PA |  | Dec 30 |
 | [Physical Therapist Assistant (PTA) Pantops - Charlottesville, VA](https://carejobs.now/jobs/ivy-rehab/physical-therapist-assistant-pta-pantops-charlottesville-va?utm_source=github&utm_medium=therapy-jobs-list) | Charlottesville, VA | $27-$40/hr | Dec 30 |
@@ -42,27 +37,15 @@ description: "Open therapy jobs at Ivy Rehab, with the pay each posting states. 
 | [Pediatric Speech Language Pathologist PRN - St Louis Park, MN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-prn-st-louis-park-mn?utm_source=github&utm_medium=therapy-jobs-list) | St. Louis Park, MN | $33.3-$49.95/hr | Dec 29 |
 | [Physical Therapy Assistant - Pittston, PA](https://carejobs.now/jobs/ivy-rehab/physical-therapy-assistant-pittston-pa?utm_source=github&utm_medium=therapy-jobs-list) | Pittston, PA |  | Dec 29 |
 | [(Float) Pediatric Speech Language Pathologist - Gibsonia, PA](https://carejobs.now/jobs/ivy-rehab/float-pediatric-speech-language-pathologist-gibsonia-pa?utm_source=github&utm_medium=therapy-jobs-list) | Gibsonia, PA |  | Dec 27 |
-| [Occupational Therapist - Gainesville, VA](https://carejobs.now/jobs/ivy-rehab/occupational-therapist-gainesville-va?utm_source=github&utm_medium=therapy-jobs-list) | Gainesville, VA | $73415.6-$110123.4/yr | Dec 27 |
-| [Pediatric Occupational Therapy - Leland, NC](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapy-leland-nc?utm_source=github&utm_medium=therapy-jobs-list) | Leland, NC |  | Dec 27 |
-| [Peds Speech Language Pathologist - Leland, NC](https://carejobs.now/jobs/ivy-rehab/peds-speech-language-pathologist-leland-nc?utm_source=github&utm_medium=therapy-jobs-list) | Leland, NC |  | Dec 27 |
-| [Physical Therapist Assistant - (PTA) License Required - Verona, VA](https://carejobs.now/jobs/ivy-rehab/physical-therapist-assistant-pta-license-required-verona-va?utm_source=github&utm_medium=therapy-jobs-list) | Verona, VA | $27.86-$37.69/hr | Dec 27 |
-| [Licensed Physical Therapy Assistant - Kings Mountain, NC](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapy-assistant-kings-mountain-nc?utm_source=github&utm_medium=therapy-jobs-list) | Kings Mountain, NC |  | Dec 26 |
 | [Licensed Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $80000-$97000/yr | Dec 25 |
 | [Part Time Physical Therapist - Wilmington, DE](https://carejobs.now/jobs/ivy-rehab/part-time-physical-therapist-wilmington-de?utm_source=github&utm_medium=therapy-jobs-list) | Wilmington, DE | $37-$50/hr | Dec 25 |
 | [Pediatric Speech Language Pathologist - Newtown, CT](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-newtown-ct?utm_source=github&utm_medium=therapy-jobs-list) | Newtown, CT |  | Dec 25 |
 | [Physical Therapy Assistant - Cedar Lake, IN](https://carejobs.now/jobs/ivy-rehab/physical-therapy-assistant-cedar-lake-in?utm_source=github&utm_medium=therapy-jobs-list) | Cedar Lake, IN | $28-$38/hr | Dec 25 |
 | [PRN Physical Therapist - Newark, DE](https://carejobs.now/jobs/ivy-rehab/prn-physical-therapist-newark-de?utm_source=github&utm_medium=therapy-jobs-list) | Newark, DE | $50-$60/hr | Dec 24 |
 | [Pediatric Occupational Therapist - Ramsey, NJ](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-ramsey-nj?utm_source=github&utm_medium=therapy-jobs-list) | Ramsey, NJ |  | Dec 24 |
-| [Physical Therapist Assistant - Aston, PA](https://carejobs.now/jobs/ivy-rehab/physical-therapist-assistant-aston-pa?utm_source=github&utm_medium=therapy-jobs-list) | Aston Township, PA | $28-$37/hr | Dec 24 |
-| [Physical Therapist Assistant - Philadelphia, PA](https://carejobs.now/jobs/ivy-rehab/physical-therapist-assistant-philadelphia-pa?utm_source=github&utm_medium=therapy-jobs-list) | Philadelphia, PA | $28.42-$38.45/hr | Dec 24 |
-| [Licensed Occupational Hand Therapist - Winfield, IN](https://carejobs.now/jobs/ivy-rehab/licensed-occupational-hand-therapist-winfield-in?utm_source=github&utm_medium=therapy-jobs-list) | Winfield, IN | $45-$60/hr | Dec 23 |
 | [Licensed Physical Therapy Assistant (PTA) - Portage, IN](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapy-assistant-pta-portage-in?utm_source=github&utm_medium=therapy-jobs-list) | Portage, IN | $28-$37/hr | Dec 23 |
-| [Pediatric Occupational Therapist - Midland Park, NJ](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-midland-park-nj?utm_source=github&utm_medium=therapy-jobs-list) | Midland Park, NJ |  | Dec 23 |
 | [Pediatric Speech Language Pathologist (PRN/Part-Time) CCC's required - Indianapolis, IN](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-prn-part-time-ccc-s-required-indianapolis-in?utm_source=github&utm_medium=therapy-jobs-list) | Indianapolis, IN |  | Dec 20 |
-| [Experienced Pediatric Occupational Therapist - FLOAT/EI Split - Seven Fields, PA](https://carejobs.now/jobs/ivy-rehab/experienced-pediatric-occupational-therapist-float-ei-split-seven-fields-pa?utm_source=github&utm_medium=therapy-jobs-list) | Seven Fields, PA |  | Dec 19 |
-| [Pediatric Speech Language Pathologist - Richmond, VA](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-richmond-va?utm_source=github&utm_medium=therapy-jobs-list) | Richmond, VA | $72665-$108997/yr | Dec 19 |
 | [Licensed Physical Therapist - Warwick, RI](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-warwick-ri?utm_source=github&utm_medium=therapy-jobs-list) | Warwick, RI | $85000/yr | Dec 18 |
-| [Occupational Therapist - Pelvic Health - Coatesville, PA](https://carejobs.now/jobs/ivy-rehab/occupational-therapist-pelvic-health-coatesville-pa?utm_source=github&utm_medium=therapy-jobs-list) | Coatesville, PA | $85000-$95000/yr | Dec 18 |
 | [Licensed Physical Therapist - Johnston, RI](https://carejobs.now/jobs/ivy-rehab/licensed-physical-therapist-johnston-ri?utm_source=github&utm_medium=therapy-jobs-list) | Johnston, RI | $85000-$100000/yr | Dec 17 |
 | [Pediatric Occupational Therapist/COTA - PRN - Champaign, IL](https://carejobs.now/jobs/ivy-rehab/pediatric-occupational-therapist-cota-prn-champaign-il?utm_source=github&utm_medium=therapy-jobs-list) | Champaign, IL | $23.52-$49.95/hr | Dec 17 |
 | [Pediatric Speech Language Pathologist - Horsham, PA](https://carejobs.now/jobs/ivy-rehab/pediatric-speech-language-pathologist-horsham-pa?utm_source=github&utm_medium=therapy-jobs-list) | Horsham Township, PA |  | Dec 17 |

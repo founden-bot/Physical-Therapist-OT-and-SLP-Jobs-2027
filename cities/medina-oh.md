@@ -5,9 +5,9 @@ description: "5 open therapy jobs in Medina, Ohio, with the pay each posting sta
 
 # Physical Therapist, OT and SLP Jobs in Medina, OH (2027)
 
-**5 open therapy jobs in Medina, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [physical therapists](https://carejobs.now/occupations/physical-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/ohio?utm_source=github&utm_medium=therapy-jobs-list).
+**5 open therapy jobs in Medina, OH, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Ohio: [physical therapists](https://carejobs.now/occupations/physical-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/ohio?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/ohio?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/ohio?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Ohio](../states/ohio.md) · [All therapy jobs](../README.md)
 

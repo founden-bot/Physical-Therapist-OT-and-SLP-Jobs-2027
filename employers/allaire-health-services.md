@@ -5,9 +5,9 @@ description: "Open therapy jobs at Allaire Health Services, with the pay each po
 
 # Allaire Health Services: therapy jobs (2027)
 
-**7 open therapy jobs at Allaire Health Services on this list. Updated Jan 1, 2027.** [Allaire Health Services on CareJobs.Now](https://carejobs.now/employers/allaire-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**5 open therapy jobs at Allaire Health Services on this list. Updated Jan 2, 2027.** [Allaire Health Services on CareJobs.Now](https://carejobs.now/employers/allaire-health-services?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -17,6 +17,4 @@ description: "Open therapy jobs at Allaire Health Services, with the pay each po
 | [Certified Occupational Therapist Assistant](https://carejobs.now/jobs/allaire-health-services/certified-occupational-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Morristown, NJ |  | Dec 14 |
 | [Physical Therapist Assistant](https://carejobs.now/jobs/allaire-health-services/physical-therapist-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Hoosick Falls, NY |  | Dec 14 |
 | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/allaire-health-services/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Perth Amboy and East Orange, NJ |  | Dec 4 |
-| [Occupational Therapist](https://carejobs.now/jobs/allaire-health-services/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Bennington, VT |  | Nov 7 |
-| [Certified Occupational Therapy Assistant](https://carejobs.now/jobs/allaire-health-services/certified-occupational-therapy-assistant?utm_source=github&utm_medium=therapy-jobs-list) | Boonton, NJ |  | Oct 29 |
 | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/allaire-health-services/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Bennington, VT |  | Oct 29 |

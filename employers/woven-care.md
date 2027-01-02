@@ -5,9 +5,9 @@ description: "Open therapy jobs at Woven Care, with the pay each posting states.
 
 # Woven Care: therapy jobs (2027)
 
-**20 open therapy jobs at Woven Care on this list. Updated Jan 1, 2027.** [Woven Care on CareJobs.Now](https://carejobs.now/employers/woven-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**19 open therapy jobs at Woven Care on this list. Updated Jan 2, 2027.** [Woven Care on CareJobs.Now](https://carejobs.now/employers/woven-care?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -30,6 +30,5 @@ description: "Open therapy jobs at Woven Care, with the pay each posting states.
 | [Speech-Language Pathologist (SLP) - Experienced Clinician](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp-experienced-clinician?utm_source=github&utm_medium=therapy-jobs-list) | Monument and Pueblo, CO |  | Nov 30 |
 | [COTA (Float)](https://carejobs.now/jobs/woven-care/cota-float?utm_source=github&utm_medium=therapy-jobs-list) | Colorado Springs, CO | $75,000 - $85,000/year | Dec 4 |
 | [Certified Occupational Therapy Assistant (COTA)](https://carejobs.now/jobs/woven-care/certified-occupational-therapy-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
-| [Occupational Therapist](https://carejobs.now/jobs/woven-care/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
 | [Physical Therapist Assistant (PTA)](https://carejobs.now/jobs/woven-care/physical-therapist-assistant-pta?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |
 | [Speech-Language Pathologist (SLP)](https://carejobs.now/jobs/woven-care/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) | Salt Lake City, UT |  | Oct 29 |

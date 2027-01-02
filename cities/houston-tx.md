@@ -1,26 +1,24 @@
 ---
 title: "Physical Therapist, OT and SLP Jobs in Houston, TX (2027)"
-description: "11 open therapy jobs in Houston, Texas, with the pay each posting states. Updated every day."
+description: "9 open therapy jobs in Houston, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Physical Therapist, OT and SLP Jobs in Houston, TX (2027)
 
-**11 open therapy jobs in Houston, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
+**9 open therapy jobs in Houston, TX, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs. All of them in Texas: [physical therapists](https://carejobs.now/occupations/physical-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [physical therapist assistants](https://carejobs.now/occupations/physical-therapist-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapists](https://carejobs.now/occupations/occupational-therapist/texas?utm_source=github&utm_medium=therapy-jobs-list), [occupational therapy assistants](https://carejobs.now/occupations/occupational-therapy-assistant/texas?utm_source=github&utm_medium=therapy-jobs-list), [speech-language pathologists](https://carejobs.now/occupations/speech-language-pathologist/texas?utm_source=github&utm_medium=therapy-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Texas](../states/texas.md) · [All therapy jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [Speech Language Pathologist](https://carejobs.now/jobs/health-advocates-network/speech-language-pathologist?utm_source=github&utm_medium=therapy-jobs-list) |  | Jan 2 |
+| Lucid Staffing Solutions | [Travel Speech Language Pathologist (SLP): Hospital - Houston, TX](https://carejobs.now/jobs/lucid-staffing-solutions/travel-speech-language-pathologist-slp-hospital-houston-tx?utm_source=github&utm_medium=therapy-jobs-list) | $1969.96/week | Jan 2 |
+| Ignite Medical Resorts | [Occupational Therapist PRN](https://carejobs.now/jobs/ignite-medical-resorts/occupational-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | $45-$60/hr | Jan 1 |
 | Prime Healthcare Staffing | [Travel SLP - Inpatient](https://carejobs.now/jobs/prime-healthcare-staffing/travel-slp-inpatient?utm_source=github&utm_medium=therapy-jobs-list) | $1,724-$2,758/wk | Jan 1 |
 | Skyline Med Staff | [Travel Therapy - SLP, Speech](https://carejobs.now/jobs/skyline-med-staff/travel-therapy-slp-speech?utm_source=github&utm_medium=therapy-jobs-list) | $1,812-$2,847/wk | Jan 1 |
 | Encompass Health | [Physical Therapist Asst.](https://carejobs.now/jobs/encompass-health/physical-therapist-asst?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Life Care Centers of America | [Certified Occupational Therapist Assistant (COTA)](https://carejobs.now/jobs/life-care-centers-of-america/certified-occupational-therapist-assistant-cota?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Life Care Centers of America | [Registered Occupational Therapist (OT)](https://carejobs.now/jobs/life-care-centers-of-america/registered-occupational-therapist-ot?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
 | Life Care Centers of America | [Speech Language Pathologist (SLP)](https://carejobs.now/jobs/life-care-centers-of-america/speech-language-pathologist-slp?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Nexus Health Systems | [Occupational Therapist](https://carejobs.now/jobs/nexus-health-systems/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Sevita | [Occupational Therapist](https://carejobs.now/jobs/sevita/occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Upstream Rehabilitation | [Physical Therapist National Traveler](https://carejobs.now/jobs/upstream-rehabilitation/physical-therapist-national-traveler?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 31 |
-| Dean's Professional Services | [Licensed Physical Therapy Assistant - Memorial City](https://carejobs.now/jobs/deans-professional-services/licensed-physical-therapy-assistant-memorial-city?utm_source=github&utm_medium=therapy-jobs-list) |  | Dec 30 |

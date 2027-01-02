@@ -5,9 +5,9 @@ description: "Open therapy jobs at Methodist Le Bonheur Healthcare, with the pay
 
 # Methodist Le Bonheur Healthcare: therapy jobs (2027)
 
-**8 open therapy jobs at Methodist Le Bonheur Healthcare on this list. Updated Jan 1, 2027.** [Methodist Le Bonheur Healthcare on CareJobs.Now](https://carejobs.now/employers/methodist-le-bonheur-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**8 open therapy jobs at Methodist Le Bonheur Healthcare on this list. Updated Jan 2, 2027.** [Methodist Le Bonheur Healthcare on CareJobs.Now](https://carejobs.now/employers/methodist-le-bonheur-healthcare?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 

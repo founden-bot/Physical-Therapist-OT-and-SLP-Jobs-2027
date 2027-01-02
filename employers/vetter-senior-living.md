@@ -5,9 +5,9 @@ description: "Open therapy jobs at Vetter Senior Living, with the pay each posti
 
 # Vetter Senior Living: therapy jobs (2027)
 
-**16 open therapy jobs at Vetter Senior Living on this list. Updated Jan 1, 2027.** [Vetter Senior Living on CareJobs.Now](https://carejobs.now/employers/vetter-senior-living?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
+**16 open therapy jobs at Vetter Senior Living on this list. Updated Jan 2, 2027.** [Vetter Senior Living on CareJobs.Now](https://carejobs.now/employers/vetter-senior-living?utm_source=github&utm_medium=therapy-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All therapy jobs](../README.md)
 
@@ -20,7 +20,7 @@ description: "Open therapy jobs at Vetter Senior Living, with the pay each posti
 | [Part-Time Physical Therapist](https://carejobs.now/jobs/vetter-senior-living/part-time-physical-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Lander, WY |  | Dec 22 |
 | [Physical Therapist (PT) - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-pt-full-time?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Dec 22 |
 | [Physical Therapist - PRN](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-prn?utm_source=github&utm_medium=therapy-jobs-list) | St. Edward, NE |  | Dec 22 |
-| [Physical Therapist Assistant (PTA) - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-assistant-pta-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Springfield, MO |  | Dec 22 |
+| [Physical Therapist Assistant (PTA) - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-assistant-pta-full-time?utm_source=github&utm_medium=therapy-jobs-list) | North Platte, NE |  | Dec 22 |
 | [Physical Therapist Assistant (Part-Time)](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-assistant-part-time?utm_source=github&utm_medium=therapy-jobs-list) | Lander, WY |  | Dec 22 |
 | [Physical Therapist Assistant - Full-Time](https://carejobs.now/jobs/vetter-senior-living/physical-therapist-assistant-full-time?utm_source=github&utm_medium=therapy-jobs-list) | Omaha, NE |  | Dec 22 |
 | [Part-Time Occupational Therapist](https://carejobs.now/jobs/vetter-senior-living/part-time-occupational-therapist?utm_source=github&utm_medium=therapy-jobs-list) | Emerson and North Platte, NE |  | Dec 18 |
